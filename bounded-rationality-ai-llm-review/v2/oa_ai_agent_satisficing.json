@@ -1,0 +1,3562 @@
+{
+  "query": "AI agent satisficing",
+  "total_count": 601,
+  "page": 1,
+  "per_page": 100,
+  "total_pages": 7,
+  "search_date": "2026-01-17T13:24:48.078716",
+  "filters": {
+    "concept": null,
+    "concepts": null,
+    "from_year": 2015,
+    "to_year": null,
+    "cited_by_count": null,
+    "open_access": false,
+    "peer_reviewed": false,
+    "type": null
+  },
+  "results": [
+    {
+      "title": "Artificial Intelligence and Management: The Automation–Augmentation Paradox",
+      "authors": "Raisch, S., & Krakowski, S.",
+      "year": 2021,
+      "journal": "Academy of Management Review",
+      "doi": "https://doi.org/10.5465/amr.2018.0072",
+      "cited_by_count": 1314,
+      "is_open_access": true,
+      "oa_url": "https://journals.aom.org/doi/full/10.5465/amr.2018.0072",
+      "apa_citation": "Raisch, S., & Krakowski, S. (2021). Artificial Intelligence and Management: The Automation–Augmentation Paradox. *Academy of Management Review*. https://doi.org/10.5465/amr.2018.0072",
+      "openalex_id": "https://openalex.org/W4247155454",
+      "abstract": "Taking three recent business books on artificial intelligence (AI) as a starting point, we explore the automation and augmentation concepts in the management domain. Whereas automation implies that machines take over a human task, augmentation means that humans collaborate closely with machines to perform a task. Taking a normative stance, the three books advise organizations to prioritize augmentation, which they relate to superior performance. Using a more comprehensive paradox theory perspect...",
+      "concepts": [
+        {
+          "name": "Automation",
+          "score": 0.7265713214874268
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.5663167238235474
+        },
+        {
+          "name": "Interdependence",
+          "score": 0.5635492205619812
+        },
+        {
+          "name": "Normative",
+          "score": 0.5604448318481445
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.5080108642578125
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "On Defining Artificial Intelligence",
+      "authors": "Wang, P.",
+      "year": 2019,
+      "journal": "Journal of Artificial General Intelligence",
+      "doi": "https://doi.org/10.2478/jagi-2019-0002",
+      "cited_by_count": 627,
+      "is_open_access": true,
+      "oa_url": "https://content.sciendo.com/downloadpdf/journals/jagi/10/2/article-p1.pdf",
+      "apa_citation": "Wang, P. (2019). On Defining Artificial Intelligence. *Journal of Artificial General Intelligence*. https://doi.org/10.2478/jagi-2019-0002",
+      "openalex_id": "https://openalex.org/W2969912247",
+      "abstract": "Abstract This article systematically analyzes the problem of defining “artificial intelligence.” It starts by pointing out that a definition influences the path of the research, then establishes four criteria of a good working definition of a notion: being similar to its common usage, drawing a sharp boundary, leading to fruitful research, and as simple as possible. According to these criteria, the representative definitions in the field are analyzed. A new definition is proposed, according to i...",
+      "concepts": [
+        {
+          "name": "Adaptation (eye)",
+          "score": 0.6795966625213623
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.6653721332550049
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6625156998634338
+        },
+        {
+          "name": "Simple (philosophy)",
+          "score": 0.5890969038009644
+        },
+        {
+          "name": "Foundation (evidence)",
+          "score": 0.5887780785560608
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Research Priorities for Robust and Beneficial Artificial Intelligence",
+      "authors": "Russell, S., Dewey, D., & Tegmark, M.",
+      "year": 2015,
+      "journal": "AI Magazine",
+      "doi": "https://doi.org/10.1609/aimag.v36i4.2577",
+      "cited_by_count": 613,
+      "is_open_access": true,
+      "oa_url": "https://aaai.org/ojs/index.php/aimagazine/article/download/2577/2521",
+      "apa_citation": "Russell, S., Dewey, D., & Tegmark, M. (2015). Research Priorities for Robust and Beneficial Artificial Intelligence. *AI Magazine*. https://doi.org/10.1609/aimag.v36i4.2577",
+      "openalex_id": "https://openalex.org/W2240086230",
+      "abstract": "Success in the quest for artificial intelligence has the potential to bring unprecedented benefits to humanity, and it is therefore worthwhile to investigate how to maximize these benefits while avoiding potential pitfalls. This article gives numerous examples (which should by no means be construed as an exhaustive list) of such worthwhile research aimed at ensuring that AI remains robust and beneficial.",
+      "concepts": [
+        {
+          "name": "Artificial intelligence",
+          "score": 0.532889723777771
+        },
+        {
+          "name": "Computer science",
+          "score": 0.504986584186554
+        },
+        {
+          "name": "Risk analysis (engineering)",
+          "score": 0.4913536608219147
+        },
+        {
+          "name": "Humanity",
+          "score": 0.44092363119125366
+        },
+        {
+          "name": "Management science",
+          "score": 0.429738312959671
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Artificial Intelligence, Values, and Alignment",
+      "authors": "Gabriel, I.",
+      "year": 2020,
+      "journal": "Minds and Machines",
+      "doi": "https://doi.org/10.1007/s11023-020-09539-2",
+      "cited_by_count": 497,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11023-020-09539-2.pdf",
+      "apa_citation": "Gabriel, I. (2020). Artificial Intelligence, Values, and Alignment. *Minds and Machines*. https://doi.org/10.1007/s11023-020-09539-2",
+      "openalex_id": "https://openalex.org/W3002093512",
+      "abstract": "Abstract This paper looks at philosophical questions that arise in the context of AI alignment. It defends three propositions. First, normative and technical aspects of the AI alignment problem are interrelated, creating space for productive engagement between people working in both domains. Second, it is important to be clear about the goal of alignment. There are significant differences between AI that aligns with instructions, intentions, revealed preferences, ideal preferences, interests and...",
+      "concepts": [],
+      "type": "article"
+    },
+    {
+      "title": "An Overview of Artificial Intelligence Ethics",
+      "authors": "Huang, C., Zhang, Z., Mao, B., & Yao, X.",
+      "year": 2022,
+      "journal": "IEEE Transactions on Artificial Intelligence",
+      "doi": "https://doi.org/10.1109/tai.2022.3194503",
+      "cited_by_count": 340,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/9078688/9184921/09844014.pdf",
+      "apa_citation": "Huang, C., Zhang, Z., Mao, B., & Yao, X. (2022). An Overview of Artificial Intelligence Ethics. *IEEE Transactions on Artificial Intelligence*. https://doi.org/10.1109/tai.2022.3194503",
+      "openalex_id": "https://openalex.org/W4288391568",
+      "abstract": "Artificial intelligence (AI) has profoundly changed and will continue to change our lives. AI is being applied in more and more fields and scenarios such as autonomous driving, medical care, media, finance, industrial robots, and internet services. The widespread application of AI and its deep integration with the economy and society have improved efficiency and produced benefits. At the same time, it will inevitably impact the existing social order and raise ethical concerns. Ethical issues, su...",
+      "concepts": [
+        {
+          "name": "Engineering ethics",
+          "score": 0.6162776947021484
+        },
+        {
+          "name": "Ethical issues",
+          "score": 0.550022542476654
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.49849486351013184
+        },
+        {
+          "name": "Ethics of technology",
+          "score": 0.4699447453022003
+        },
+        {
+          "name": "Political science",
+          "score": 0.44382333755493164
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Review of User Interface Design for Interactive Machine Learning",
+      "authors": "Dudley, J. J., & Kristensson, P. O.",
+      "year": 2018,
+      "journal": "ACM Transactions on Interactive Intelligent Systems",
+      "doi": "https://doi.org/10.1145/3185517",
+      "cited_by_count": 311,
+      "is_open_access": true,
+      "oa_url": "https://www.repository.cam.ac.uk/handle/1810/274032",
+      "apa_citation": "Dudley, J. J., & Kristensson, P. O. (2018). A Review of User Interface Design for Interactive Machine Learning. *ACM Transactions on Interactive Intelligent Systems*. https://doi.org/10.1145/3185517",
+      "openalex_id": "https://openalex.org/W2794079986",
+      "abstract": "Interactive Machine Learning (IML) seeks to complement human perception and intelligence by tightly integrating these strengths with the computational power and speed of computers. The interactive process is designed to involve input from the user but does not require the background knowledge or experience that might be necessary to work with more traditional machine learning techniques. Under the IML process, non-experts can apply their domain knowledge and insight over otherwise unwieldy datas...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.845454216003418
+        },
+        {
+          "name": "Human–computer interaction",
+          "score": 0.691044270992279
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.5926675200462341
+        },
+        {
+          "name": "Interface (matter)",
+          "score": 0.5859329700469971
+        },
+        {
+          "name": "Complement (music)",
+          "score": 0.5841646194458008
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Understanding and Resolving Failures in Human-Robot Interaction: Literature Review and Model Development",
+      "authors": "Honig, S., & Oron-Gilad, T.",
+      "year": 2018,
+      "journal": "Frontiers in Psychology",
+      "doi": "https://doi.org/10.3389/fpsyg.2018.00861",
+      "cited_by_count": 291,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2018.00861/pdf",
+      "apa_citation": "Honig, S., & Oron-Gilad, T. (2018). Understanding and Resolving Failures in Human-Robot Interaction: Literature Review and Model Development. *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2018.00861",
+      "openalex_id": "https://openalex.org/W2808048733",
+      "abstract": "While substantial effort has been invested in making robots more reliable, experience demonstrates that robots operating in unstructured environments are often challenged by frequent failures. Despite this, robots have not yet reached a level of design that allows effective management of faulty or unexpected behavior by untrained users. To understand why this may be the case, an in-depth literature review was done to explore when people perceive and resolve robot failures, how robots communicate...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.7692204713821411
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.46696048974990845
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.37602460384368896
+        },
+        {
+          "name": "Human–computer interaction",
+          "score": 0.3630688786506653
+        },
+        {
+          "name": "Computer science",
+          "score": 0.18518060445785522
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Computational Boundary of a “Self”: Developmental Bioelectricity Drives Multicellularity and Scale-Free Cognition",
+      "authors": "Levin, M.",
+      "year": 2019,
+      "journal": "Frontiers in Psychology",
+      "doi": "https://doi.org/10.3389/fpsyg.2019.02688",
+      "cited_by_count": 256,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2019.02688/pdf",
+      "apa_citation": "Levin, M. (2019). The Computational Boundary of a “Self”: Developmental Bioelectricity Drives Multicellularity and Scale-Free Cognition. *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2019.02688",
+      "openalex_id": "https://openalex.org/W2988114478",
+      "abstract": "All epistemic agents physically consist of parts that must somehow comprise an integrated cognitive self. Biological individuals consist of subunits (organs, cells, and molecular networks) that are themselves complex and competent in their own native contexts. How do coherent biological Individuals result from the activity of smaller sub-agents? To understand the evolution and function of metazoan creatures' bodies and minds, it is essential to conceptually explore the origin of multicellularity...",
+      "concepts": [
+        {
+          "name": "Cognition",
+          "score": 0.7333183288574219
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.6593214273452759
+        },
+        {
+          "name": "Multicellular organism",
+          "score": 0.616057813167572
+        },
+        {
+          "name": "Embodied cognition",
+          "score": 0.5729045867919922
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5409108400344849
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The future of skills: employment in 2030",
+      "authors": "Bakhshi, H., Downing, J. M., Osborne, M. A., & Schneider, P.",
+      "year": 2017,
+      "journal": "Oxford University Research Archive (ORA) (University of Oxford)",
+      "doi": "",
+      "cited_by_count": 242,
+      "is_open_access": true,
+      "oa_url": "https://ora.ox.ac.uk/objects/uuid:86577437-1353-4743-8520-401c1f99ad1b",
+      "apa_citation": "Bakhshi, H., Downing, J. M., Osborne, M. A., & Schneider, P. (2017). The future of skills: employment in 2030. *Oxford University Research Archive (ORA) (University of Oxford)*.",
+      "openalex_id": "https://openalex.org/W2894904181",
+      "abstract": "Recent debates about the future of jobs have mainly focused on whether or not they are at risk of automation (Arntz et. Al., 2016; Frey and Osborne, 2017; McKinsey, 2017; PwC, 2017). Studies have generally minimised the potential effects of automation on job creation, and have tended to ignore other relevant trends, including globalisation, population ageing, urbanisation, and the rise of the green economy. In this study we use a novel and comprehensive method to map out how employment is likely...",
+      "concepts": [
+        {
+          "name": "Globalization",
+          "score": 0.5702123641967773
+        },
+        {
+          "name": "Labour economics",
+          "score": 0.5511299967765808
+        },
+        {
+          "name": "Urbanization",
+          "score": 0.48307517170906067
+        },
+        {
+          "name": "Population ageing",
+          "score": 0.4505017399787903
+        },
+        {
+          "name": "Economics",
+          "score": 0.43106022477149963
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "From Skills to Symbols: Learning Symbolic Representations for Abstract High-Level Planning",
+      "authors": "Konidaris, G., Kaelbling, L. P., & Lozano‐Pérez, T.",
+      "year": 2018,
+      "journal": "Journal of Artificial Intelligence Research",
+      "doi": "https://doi.org/10.1613/jair.5575",
+      "cited_by_count": 239,
+      "is_open_access": true,
+      "oa_url": "https://jair.org/index.php/jair/article/download/11175/26380",
+      "apa_citation": "Konidaris, G., Kaelbling, L. P., & Lozano‐Pérez, T. (2018). From Skills to Symbols: Learning Symbolic Representations for Abstract High-Level Planning. *Journal of Artificial Intelligence Research*. https://doi.org/10.1613/jair.5575",
+      "openalex_id": "https://openalex.org/W2787066086",
+      "abstract": "We consider the problem of constructing abstract representations for planning in high-dimensional, continuous environments. We assume an agent equipped with a collection of high-level actions, and construct representations provably capable of evaluating plans composed of sequences of those actions. We first consider the deterministic planning case, and show that the relevant computation involves set operations performed over sets of states. We define the specific collection of sets that is neces...",
+      "concepts": [
+        {
+          "name": "Construct (python library)",
+          "score": 0.7713340520858765
+        },
+        {
+          "name": "Computer science",
+          "score": 0.702353835105896
+        },
+        {
+          "name": "Probabilistic logic",
+          "score": 0.6843985319137573
+        },
+        {
+          "name": "Representation (politics)",
+          "score": 0.6243293285369873
+        },
+        {
+          "name": "Domain (mathematical analysis)",
+          "score": 0.5809479355812073
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Towards Accountability for Machine Learning Datasets: Practices from Software Engineering and Infrastructure",
+      "authors": "Hutchinson, B., Smart, A., Hanna, A., Denton, E., Greer, C., Kjartansson, O., Barnes, P., & Mitchell, M.",
+      "year": 2021,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3442188.3445918",
+      "cited_by_count": 222,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3442188.3445918",
+      "apa_citation": "Hutchinson, B., Smart, A., Hanna, A., Denton, E., Greer, C., Kjartansson, O., Barnes, P., & Mitchell, M. (2021). Towards Accountability for Machine Learning Datasets: Practices from Software Engineering and Infrastructure. *Unknown Source*. https://doi.org/10.1145/3442188.3445918",
+      "openalex_id": "https://openalex.org/W3135371071",
+      "abstract": "Datasets that power machine learning are often used, shared, and reused with little visibility into the processes of deliberation that led to their creation. As artificial intelligence systems are increasingly used in high-stakes tasks, system development and deployment practices must be adapted to address the very real consequences of how model development data is constructed and used in practice. This includes greater transparency about data, and accountability for decisions made when developi...",
+      "concepts": [
+        {
+          "name": "Accountability",
+          "score": 0.8310607075691223
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7108843922615051
+        },
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.7011008858680725
+        },
+        {
+          "name": "Software deployment",
+          "score": 0.5412963628768921
+        },
+        {
+          "name": "Deliberation",
+          "score": 0.5046032667160034
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The anchoring bias reflects rational use of cognitive resources",
+      "authors": "Lieder, F., Griffiths, T. L., Huys, Q. J. M., & Goodman, N. D.",
+      "year": 2017,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/s13423-017-1286-8",
+      "cited_by_count": 218,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/s13423-017-1286-8.pdf",
+      "apa_citation": "Lieder, F., Griffiths, T. L., Huys, Q. J. M., & Goodman, N. D. (2017). The anchoring bias reflects rational use of cognitive resources. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/s13423-017-1286-8",
+      "openalex_id": "https://openalex.org/W2613289252",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Anchoring",
+          "score": 0.8804246187210083
+        },
+        {
+          "name": "Bounded rationality",
+          "score": 0.7783145904541016
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7329686880111694
+        },
+        {
+          "name": "Cognition",
+          "score": 0.6643723249435425
+        },
+        {
+          "name": "Irrational number",
+          "score": 0.6516302824020386
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Applications of artificial intelligence in dentistry: A comprehensive review",
+      "authors": "Carrillo‐Pérez, F., Pecho, Ó. E., Morales, J. C., Paravina, R. D., Bona, Á. D., Ghinea, R., Pulgar, R., Gómez, M. d. M. P., & Herrera, L. J.",
+      "year": 2021,
+      "journal": "Journal of Esthetic and Restorative Dentistry",
+      "doi": "https://doi.org/10.1111/jerd.12844",
+      "cited_by_count": 211,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jerd.12844",
+      "apa_citation": "Carrillo‐Pérez, F., Pecho, Ó. E., Morales, J. C., Paravina, R. D., Bona, Á. D., Ghinea, R., Pulgar, R., Gómez, M. d. M. P., & Herrera, L. J. (2021). Applications of artificial intelligence in dentistry: A comprehensive review. *Journal of Esthetic and Restorative Dentistry*. https://doi.org/10.1111/jerd.12844",
+      "openalex_id": "https://openalex.org/W3215605706",
+      "abstract": "Abstract Objective To perform a comprehensive review of the use of artificial intelligence (AI) and machine learning (ML) in dentistry, providing the community with a broad insight on the different advances that these technologies and tools have produced, paying special attention to the area of esthetic dentistry and color research. Materials and methods The comprehensive review was conducted in MEDLINE/PubMed, Web of Science, and Scopus databases, for papers published in English language in the...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.5665982365608215
+        },
+        {
+          "name": "Identification (biology)",
+          "score": 0.47706687450408936
+        },
+        {
+          "name": "Scopus",
+          "score": 0.46284788846969604
+        },
+        {
+          "name": "Dentistry",
+          "score": 0.4398638904094696
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.4338809847831726
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Cooperating with machines",
+      "authors": "Crandall, J. W., Oudah, M., Tennom, Ishowo-Oloko, F., Abdallah, S., Bonnefon, J., Cebrián, M., Shariff, A., Goodrich, M. A., & Rahwan, I.",
+      "year": 2018,
+      "journal": "Nature Communications",
+      "doi": "https://doi.org/10.1038/s41467-017-02597-8",
+      "cited_by_count": 210,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41467-017-02597-8.pdf",
+      "apa_citation": "Crandall, J. W., Oudah, M., Tennom, Ishowo-Oloko, F., Abdallah, S., Bonnefon, J., Cebrián, M., Shariff, A., Goodrich, M. A., & Rahwan, I. (2018). Cooperating with machines. *Nature Communications*. https://doi.org/10.1038/s41467-017-02597-8",
+      "openalex_id": "https://openalex.org/W2604175534",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7503610849380493
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.598308265209198
+        },
+        {
+          "name": "Turing",
+          "score": 0.5757424831390381
+        },
+        {
+          "name": "ENCODE",
+          "score": 0.5668987035751343
+        },
+        {
+          "name": "Reinforcement learning",
+          "score": 0.4863201081752777
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Explainability as a non-functional requirement: challenges and recommendations",
+      "authors": "Chazette, L., & Schneider, K.",
+      "year": 2020,
+      "journal": "Requirements Engineering",
+      "doi": "https://doi.org/10.1007/s00766-020-00333-1",
+      "cited_by_count": 182,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00766-020-00333-1.pdf",
+      "apa_citation": "Chazette, L., & Schneider, K. (2020). Explainability as a non-functional requirement: challenges and recommendations. *Requirements Engineering*. https://doi.org/10.1007/s00766-020-00333-1",
+      "openalex_id": "https://openalex.org/W3036972878",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.8815893530845642
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6615635752677917
+        },
+        {
+          "name": "Software",
+          "score": 0.488679438829422
+        },
+        {
+          "name": "Correctness",
+          "score": 0.459425687789917
+        },
+        {
+          "name": "Software engineering",
+          "score": 0.4505860209465027
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Non-Equilibrium Relations for Bounded Rational Decision-Making in Changing Environments",
+      "authors": "Grau-Moya, J., Krüger, M., & Braun, D. A.",
+      "year": 2017,
+      "journal": "Entropy",
+      "doi": "https://doi.org/10.3390/e20010001",
+      "cited_by_count": 175,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1099-4300/20/1/1/pdf?version=1513868451",
+      "apa_citation": "Grau-Moya, J., Krüger, M., & Braun, D. A. (2017). Non-Equilibrium Relations for Bounded Rational Decision-Making in Changing Environments. *Entropy*. https://doi.org/10.3390/e20010001",
+      "openalex_id": "https://openalex.org/W2776886510",
+      "abstract": "Living organisms from single cells to humans need to adapt continuously to respond to changes in their environment. The process of behavioural adaptation can be thought of as improving decision-making performance according to some utility function. Here, we consider an abstract model of organisms as decision-makers with limited information-processing resources that trade off between maximization of utility and computational costs measured by a relative entropy, in a similar fashion to thermodyna...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.5981884002685547
+        },
+        {
+          "name": "Bounded function",
+          "score": 0.5663195252418518
+        },
+        {
+          "name": "Inference",
+          "score": 0.5397573113441467
+        },
+        {
+          "name": "Maximization",
+          "score": 0.5384023785591125
+        },
+        {
+          "name": "Entropy maximization",
+          "score": 0.49993181228637695
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "From allostatic agents to counterfactual cognisers: active inference, biological regulation, and the origins of cognition",
+      "authors": "Corcoran, A. W., Pezzulo, G., & Hohwy, J.",
+      "year": 2020,
+      "journal": "Biology & Philosophy",
+      "doi": "https://doi.org/10.1007/s10539-020-09746-2",
+      "cited_by_count": 138,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10539-020-09746-2.pdf",
+      "apa_citation": "Corcoran, A. W., Pezzulo, G., & Hohwy, J. (2020). From allostatic agents to counterfactual cognisers: active inference, biological regulation, and the origins of cognition. *Biology & Philosophy*. https://doi.org/10.1007/s10539-020-09746-2",
+      "openalex_id": "https://openalex.org/W2984094534",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Counterfactual thinking",
+          "score": 0.8178873062133789
+        },
+        {
+          "name": "Cognition",
+          "score": 0.7341583967208862
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.7263489961624146
+        },
+        {
+          "name": "Inference",
+          "score": 0.5295133590698242
+        },
+        {
+          "name": "Function (biology)",
+          "score": 0.5258249044418335
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Knowing me, knowing you: theory of mind in AI",
+      "authors": "Cuzzolin, F., Morelli, A., Cîrstea, B., & Sahakian, B. J.",
+      "year": 2020,
+      "journal": "Psychological Medicine",
+      "doi": "https://doi.org/10.1017/s0033291720000835",
+      "cited_by_count": 135,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C935A66A018117BA5B1991071393655F/S0033291720000835a.pdf/div-class-title-knowing-me-knowing-you-theory-of-mind-in-ai-div.pdf",
+      "apa_citation": "Cuzzolin, F., Morelli, A., Cîrstea, B., & Sahakian, B. J. (2020). Knowing me, knowing you: theory of mind in AI. *Psychological Medicine*. https://doi.org/10.1017/s0033291720000835",
+      "openalex_id": "https://openalex.org/W3021931489",
+      "abstract": "Abstract Artificial intelligence has dramatically changed the world as we know it, but is yet to fully embrace ‘hot’ cognition, i.e., the way an intelligent being's thinking is affected by their emotional state. Artificial intelligence encompassing hot cognition will not only usher in enhanced machine-human interactions, but will also promote a much needed ethical approach. Theory of Mind, the ability of the human mind to attribute mental states to others, is a key component of hot cognition. To...",
+      "concepts": [
+        {
+          "name": "Cognition",
+          "score": 0.6810002326965332
+        },
+        {
+          "name": "Theory of mind",
+          "score": 0.6579540371894836
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.6178179979324341
+        },
+        {
+          "name": "Human intelligence",
+          "score": 0.5356985926628113
+        },
+        {
+          "name": "Computational theory of mind",
+          "score": 0.5331935882568359
+        }
+      ],
+      "type": "editorial"
+    },
+    {
+      "title": "The Sigma Cognitive Architecture and System: Towards Functionally Elegant Grand Unification",
+      "authors": "Rosenbloom, P. S., Demski, A., & Ustun, V.",
+      "year": 2016,
+      "journal": "Journal of Artificial General Intelligence",
+      "doi": "https://doi.org/10.1515/jagi-2016-0001",
+      "cited_by_count": 122,
+      "is_open_access": true,
+      "oa_url": "https://content.sciendo.com/downloadpdf/journals/jagi/7/1/article-p1.pdf",
+      "apa_citation": "Rosenbloom, P. S., Demski, A., & Ustun, V. (2016). The Sigma Cognitive Architecture and System: Towards Functionally Elegant Grand Unification. *Journal of Artificial General Intelligence*. https://doi.org/10.1515/jagi-2016-0001",
+      "openalex_id": "https://openalex.org/W2488240401",
+      "abstract": "Abstract Sigma (Σ) is a cognitive architecture and system whose development is driven by a combination of four desiderata: grand unification , generic cognition , functional elegance , and sufficient efficiency . Work towards these desiderata is guided by the graphical architecture hypothesis , that key to progress on them is combining what has been learned from over three decades’ worth of separate work on cognitive architectures and graphical models . In this article, these four desiderata are...",
+      "concepts": [
+        {
+          "name": "Unification",
+          "score": 0.8041963577270508
+        },
+        {
+          "name": "Cognitive architecture",
+          "score": 0.7771071195602417
+        },
+        {
+          "name": "Architecture",
+          "score": 0.738914966583252
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6580649614334106
+        },
+        {
+          "name": "Cognition",
+          "score": 0.5663251280784607
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Biography of an Algorithm: Performing algorithmic technologies in organizations",
+      "authors": "Glaser, V., Pollock, N., & D’Adderio, L.",
+      "year": 2021,
+      "journal": "Organization Theory",
+      "doi": "https://doi.org/10.1177/26317877211004609",
+      "cited_by_count": 118,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1177/26317877211004609",
+      "apa_citation": "Glaser, V., Pollock, N., & D’Adderio, L. (2021). The Biography of an Algorithm: Performing algorithmic technologies in organizations. *Organization Theory*. https://doi.org/10.1177/26317877211004609",
+      "openalex_id": "https://openalex.org/W3157668147",
+      "abstract": "Algorithms are ubiquitous in modern organizations. Typically, researchers have viewed algorithms as self-contained computational tools that either magnify organizational capabilities or generate unintended negative consequences. To overcome this limited understanding of algorithms as stable entities, we propose two moves. The first entails building on a performative perspective to theorize algorithms as entangled, relational, emergent, and nested assemblages that use theories—and the sociomateri...",
+      "concepts": [
+        {
+          "name": "Performative utterance",
+          "score": 0.8234306573867798
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.7776921987533569
+        },
+        {
+          "name": "Performativity",
+          "score": 0.6646690964698792
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6624555587768555
+        },
+        {
+          "name": "Key (lock)",
+          "score": 0.5707467794418335
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Competency in Navigating Arbitrary Spaces as an Invariant for Analyzing Cognition in Diverse Embodiments",
+      "authors": "Fields, C., & Levin, M.",
+      "year": 2022,
+      "journal": "Entropy",
+      "doi": "https://doi.org/10.3390/e24060819",
+      "cited_by_count": 114,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1099-4300/24/6/819/pdf?version=1655801162",
+      "apa_citation": "Fields, C., & Levin, M. (2022). Competency in Navigating Arbitrary Spaces as an Invariant for Analyzing Cognition in Diverse Embodiments. *Entropy*. https://doi.org/10.3390/e24060819",
+      "openalex_id": "https://openalex.org/W4282568588",
+      "abstract": "One of the most salient features of life is its capacity to handle novelty and namely to thrive and adapt to new circumstances and changes in both the environment and internal components. An understanding of this capacity is central to several fields: the evolution of form and function, the design of effective strategies for biomedicine, and the creation of novel life forms via chimeric and bioengineering technologies. Here, we review instructive examples of living organisms solving diverse prob...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.5658659934997559
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.5509733557701111
+        },
+        {
+          "name": "Thriving",
+          "score": 0.5321751236915588
+        },
+        {
+          "name": "Novelty",
+          "score": 0.4963839650154114
+        },
+        {
+          "name": "Cognition",
+          "score": 0.48645898699760437
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The effect of transparency and trust on intelligent system acceptance: Evidence from a user-based study",
+      "authors": "Wanner, J., Herm, L., Heinrich, K., & Janiesch, C.",
+      "year": 2022,
+      "journal": "Electronic Markets",
+      "doi": "https://doi.org/10.1007/s12525-022-00593-5",
+      "cited_by_count": 111,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s12525-022-00593-5.pdf",
+      "apa_citation": "Wanner, J., Herm, L., Heinrich, K., & Janiesch, C. (2022). The effect of transparency and trust on intelligent system acceptance: Evidence from a user-based study. *Electronic Markets*. https://doi.org/10.1007/s12525-022-00593-5",
+      "openalex_id": "https://openalex.org/W4307111677",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.8723412752151489
+        },
+        {
+          "name": "Perception",
+          "score": 0.5898042917251587
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5780730247497559
+        },
+        {
+          "name": "Technology acceptance model",
+          "score": 0.4870600998401642
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.46931907534599304
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The 2014 International Planning Competition: Progress and Trends",
+      "authors": "Vallati, M., Chrpa, L., Grześ, M., McCluskey, T., Roberts, M., & Sanner, S.",
+      "year": 2015,
+      "journal": "AI Magazine",
+      "doi": "https://doi.org/10.1609/aimag.v36i3.2571",
+      "cited_by_count": 110,
+      "is_open_access": true,
+      "oa_url": "https://aaai.org/ojs/index.php/aimagazine/article/download/2571/2492",
+      "apa_citation": "Vallati, M., Chrpa, L., Grześ, M., McCluskey, T., Roberts, M., & Sanner, S. (2015). The 2014 International Planning Competition: Progress and Trends. *AI Magazine*. https://doi.org/10.1609/aimag.v36i3.2571",
+      "openalex_id": "https://openalex.org/W2147277731",
+      "abstract": "This article reviews the 2014 International Planning Competition (IPC‐2014), the eighth in a series of competitions starting in 1998. IPC‐2014 was held in three separate parts to assess the state of the art in three prominent areas of planning research: the deterministic (classical) part (IPCD), the learning part (IPCL), and the probabilistic part (IPPC). Each part evaluated planning systems in ways that pushed the edge of existing planner performance by introducing new challenges, novel tasks, ...",
+      "concepts": [
+        {
+          "name": "Planner",
+          "score": 0.8509487509727478
+        },
+        {
+          "name": "Competition (biology)",
+          "score": 0.8257020711898804
+        },
+        {
+          "name": "Competitor analysis",
+          "score": 0.7956737875938416
+        },
+        {
+          "name": "Operations research",
+          "score": 0.4871780276298523
+        },
+        {
+          "name": "Probabilistic logic",
+          "score": 0.4347652494907379
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Knowledge Management Perspective of Generative Artificial Intelligence",
+      "authors": "Alavi, M., Leidner, D. E., & Mousavi, R.",
+      "year": 2024,
+      "journal": "Journal of the Association for Information Systems",
+      "doi": "https://doi.org/10.17705/1jais.00859",
+      "cited_by_count": 95,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Alavi, M., Leidner, D. E., & Mousavi, R. (2024). Knowledge Management Perspective of Generative Artificial Intelligence. *Journal of the Association for Information Systems*. https://doi.org/10.17705/1jais.00859",
+      "openalex_id": "https://openalex.org/W4390491274",
+      "abstract": "In this editorial, revisiting Alavi and Leidner (2001) as a conceptual lens, we consider the organizational implications of Generative Artificial Intelligence (GenAI) from a knowledge management (KM) perspective. We examine how GenAI impact the processes of knowledge creation, storage, transfer, and application, highlighting both the opportunities and challenges this technology presents. In knowledge creation, GenAI enhances information? processing and cognitive functions, fostering individual a...",
+      "concepts": [
+        {
+          "name": "Knowledge management",
+          "score": 0.7467900514602661
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.5225241184234619
+        },
+        {
+          "name": "Personal knowledge management",
+          "score": 0.5154205560684204
+        },
+        {
+          "name": "Generative grammar",
+          "score": 0.504032552242279
+        },
+        {
+          "name": "Tacit knowledge",
+          "score": 0.5001559257507324
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Foraging as an evidence accumulation process",
+      "authors": "Davidson, J. D., & Hady, A. E.",
+      "year": 2019,
+      "journal": "PLoS Computational Biology",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1007060",
+      "cited_by_count": 93,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1007060&type=printable",
+      "apa_citation": "Davidson, J. D., & Hady, A. E. (2019). Foraging as an evidence accumulation process. *PLoS Computational Biology*. https://doi.org/10.1371/journal.pcbi.1007060",
+      "openalex_id": "https://openalex.org/W2889694347",
+      "abstract": "The patch-leaving problem is a canonical foraging task, in which a forager must decide to leave a current resource in search for another. Theoretical work has derived optimal strategies for when to leave a patch, and experiments have tested for conditions where animals do or do not follow an optimal strategy. Nevertheless, models of patch-leaving decisions do not consider the imperfect and noisy sampling process through which an animal gathers information, and how this process is constrained by ...",
+      "concepts": [
+        {
+          "name": "Foraging",
+          "score": 0.8180723190307617
+        },
+        {
+          "name": "Optimal foraging theory",
+          "score": 0.7746800780296326
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5615864992141724
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.5015578269958496
+        },
+        {
+          "name": "Resource (disambiguation)",
+          "score": 0.4220463037490845
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The hidden side of sustainable operations and supply chain management: unanticipated outcomes, trade-offs and tensions",
+      "authors": "Matos, S., Schleper, M. C., Gold, S., & Hall, J.",
+      "year": 2020,
+      "journal": "International Journal of Operations & Production Management",
+      "doi": "https://doi.org/10.1108/ijopm-12-2020-833",
+      "cited_by_count": 93,
+      "is_open_access": true,
+      "oa_url": "https://www.emerald.com/insight/content/doi/10.1108/IJOPM-12-2020-833/full/pdf?title=the-hidden-side-of-sustainable-operations-and-supply-chain-management-unanticipated-outcomes-trade-offs-and-tensions",
+      "apa_citation": "Matos, S., Schleper, M. C., Gold, S., & Hall, J. (2020). The hidden side of sustainable operations and supply chain management: unanticipated outcomes, trade-offs and tensions. *International Journal of Operations & Production Management*. https://doi.org/10.1108/ijopm-12-2020-833",
+      "openalex_id": "https://openalex.org/W3110709668",
+      "abstract": "Purpose The research is based on a critically analyzed literature review focused on the unanticipated outcomes, trade-offs and tensions of sustainable operations and supply chain management (OSCM), including the articles selected for this special issue. Design/methodology/approach The authors introduce the key concepts, issues and theoretical foundations of this special issue on “The hidden side of sustainable operations and supply chain management (OSCM): Unanticipated outcomes, trade-offs and ...",
+      "concepts": [
+        {
+          "name": "Originality",
+          "score": 0.632655918598175
+        },
+        {
+          "name": "Supply chain",
+          "score": 0.6159881353378296
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6038805246353149
+        },
+        {
+          "name": "Sustainability",
+          "score": 0.5846357345581055
+        },
+        {
+          "name": "Supply chain management",
+          "score": 0.5145961046218872
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Behavioral Inattention",
+      "authors": "Gabaix, X.",
+      "year": 2017,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w24096",
+      "cited_by_count": 91,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w24096",
+      "apa_citation": "Gabaix, X. (2017). Behavioral Inattention. *Unknown Source*. https://doi.org/10.3386/w24096",
+      "openalex_id": "https://openalex.org/W4232011058",
+      "abstract": "Inattention is a central, unifying theme for much of behavioral economics.It permeates such disparate fields as microeconomics, macroeconomics, finance, public economics, and industrial organization.It enables us to think in a rather consistent way about behavioral biases, speculate about their origins, and trace out their implications for market outcomes.This survey first discusses the most basic models of attention, using a fairly unified framework.Then, it discusses the methods used to measur...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.4945223033428192
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "The Active Inference Approach to Ecological Perception: General Information Dynamics for Natural and Artificial Embodied Cognition",
+      "authors": "Linson, A., Clark, A., Ramamoorthy, S., & Friston, K.",
+      "year": 2018,
+      "journal": "Frontiers in Robotics and AI",
+      "doi": "https://doi.org/10.3389/frobt.2018.00021",
+      "cited_by_count": 89,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/frobt.2018.00021/pdf",
+      "apa_citation": "Linson, A., Clark, A., Ramamoorthy, S., & Friston, K. (2018). The Active Inference Approach to Ecological Perception: General Information Dynamics for Natural and Artificial Embodied Cognition. *Frontiers in Robotics and AI*. https://doi.org/10.3389/frobt.2018.00021",
+      "openalex_id": "https://openalex.org/W2793764002",
+      "abstract": "The emerging neurocomputational vision of humans as embodied, ecologically embedded, social agents-who shape and are shaped by their environment-offers a golden opportunity to revisit and revise ideas about the physical and information-theoretic underpinnings of life, mind, and consciousness itself. In particular, the active inference framework (AIF) makes it possible to bridge connections from computational neuroscience and robotics/AI to ecological psychology and phenomenology, revealing commo...",
+      "concepts": [
+        {
+          "name": "Embodied cognition",
+          "score": 0.7605201005935669
+        },
+        {
+          "name": "Consciousness",
+          "score": 0.634334921836853
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.6239991188049316
+        },
+        {
+          "name": "Artificial life",
+          "score": 0.5990197658538818
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5726028084754944
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "APPLICATION OF MULTIPLE CRITERIA DECISION MAKING METHODS IN CONSTRUCTION: A SYSTEMATIC LITERATURE REVIEW",
+      "authors": "Zhu, X., Meng, X., & Zhang, M.",
+      "year": 2021,
+      "journal": "Journal of Civil Engineering and Management",
+      "doi": "https://doi.org/10.3846/jcem.2021.15260",
+      "cited_by_count": 86,
+      "is_open_access": true,
+      "oa_url": "https://journals.vilniustech.lt/index.php/JCEM/article/download/15260/10645",
+      "apa_citation": "Zhu, X., Meng, X., & Zhang, M. (2021). APPLICATION OF MULTIPLE CRITERIA DECISION MAKING METHODS IN CONSTRUCTION: A SYSTEMATIC LITERATURE REVIEW. *Journal of Civil Engineering and Management*. https://doi.org/10.3846/jcem.2021.15260",
+      "openalex_id": "https://openalex.org/W3165505073",
+      "abstract": "Decision making is a key to business or project success in any sectors, especially in construction that requires handling numerous information and knowledge. Multiple criteria decision making (MCDM) is an important tool for decision problem solving due to simultaneous consideration of multiple criteria and objectives. Various MCDM methods are continually emerging and tend to be increasingly adopted to address the real-world construction problems. Therefore, it is urged to systematically review t...",
+      "concepts": [
+        {
+          "name": "Multiple-criteria decision analysis",
+          "score": 0.9367045164108276
+        },
+        {
+          "name": "Management science",
+          "score": 0.6755712628364563
+        },
+        {
+          "name": "Robustness (evolution)",
+          "score": 0.5765633583068848
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5591842532157898
+        },
+        {
+          "name": "Mainstream",
+          "score": 0.54679274559021
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Explicability? Legibility? Predictability? Transparency? Privacy? Security? The Emerging Landscape of Interpretable Agent Behavior",
+      "authors": "Chakraborti, T., Kulkarni, A., Sreedharan, S., Smith, D. E., & Kambhampati, S.",
+      "year": 2019,
+      "journal": "Proceedings of the International Conference on Automated Planning and Scheduling",
+      "doi": "https://doi.org/10.1609/icaps.v29i1.3463",
+      "cited_by_count": 86,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/ICAPS/article/download/3463/3331",
+      "apa_citation": "Chakraborti, T., Kulkarni, A., Sreedharan, S., Smith, D. E., & Kambhampati, S. (2019). Explicability? Legibility? Predictability? Transparency? Privacy? Security? The Emerging Landscape of Interpretable Agent Behavior. *Proceedings of the International Conference on Automated Planning and Scheduling*. https://doi.org/10.1609/icaps.v29i1.3463",
+      "openalex_id": "https://openalex.org/W2901232217",
+      "abstract": "There has been significant interest of late in generating behavior of agents that is interpretable to the human (observer) in the loop. However, the work in this area has typically lacked coherence on the topic, with proposed solutions for “explicable”, “legible”, “predictable” and “transparent” planning with overlapping, and sometimes conflicting, semantics all aimed at some notion of understanding what intentions the observer will ascribe to an agent by observing its behavior. This is also tru...",
+      "concepts": [
+        {
+          "name": "Legibility",
+          "score": 0.831145167350769
+        },
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.6304658651351929
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6154348254203796
+        },
+        {
+          "name": "Predictability",
+          "score": 0.591956377029419
+        },
+        {
+          "name": "Coherence (philosophical gambling strategy)",
+          "score": 0.42077136039733887
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A systematic review on supplier selection and order allocation problems",
+      "authors": "Aouadni, S., Aouadni, I., & Rebaï, A.",
+      "year": 2019,
+      "journal": "Journal of industrial engineering international",
+      "doi": "https://doi.org/10.1007/s40092-019-00334-y",
+      "cited_by_count": 80,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s40092-019-00334-y.pdf",
+      "apa_citation": "Aouadni, S., Aouadni, I., & Rebaï, A. (2019). A systematic review on supplier selection and order allocation problems. *Journal of industrial engineering international*. https://doi.org/10.1007/s40092-019-00334-y",
+      "openalex_id": "https://openalex.org/W2986487249",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Selection (genetic algorithm)",
+          "score": 0.7543880939483643
+        },
+        {
+          "name": "Purchasing",
+          "score": 0.7309089303016663
+        },
+        {
+          "name": "Order (exchange)",
+          "score": 0.6320269107818604
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6274361610412598
+        },
+        {
+          "name": "Management science",
+          "score": 0.6011909246444702
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Explainable Artificial Intelligence (XAI)",
+      "authors": "Ridley, M.",
+      "year": 2022,
+      "journal": "Information Technology and Libraries",
+      "doi": "https://doi.org/10.6017/ital.v41i2.14683",
+      "cited_by_count": 76,
+      "is_open_access": true,
+      "oa_url": "https://ejournals.bc.edu/index.php/ital/article/download/14683/11243",
+      "apa_citation": "Ridley, M. (2022). Explainable Artificial Intelligence (XAI). *Information Technology and Libraries*. https://doi.org/10.6017/ital.v41i2.14683",
+      "openalex_id": "https://openalex.org/W4283268983",
+      "abstract": "The field of explainable artificial intelligence (XAI) advances techniques, processes, and strategies that provide explanations for the predictions, recommendations, and decisions of opaque and complex machine learning systems. Increasingly academic libraries are providing library users with systems, services, and collections created and delivered by machine learning. Academic libraries should adopt XAI as a tool set to verify and validate these resources, and advocate for public policy regardin...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6780343055725098
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5986188054084778
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5026025772094727
+        },
+        {
+          "name": "Library classification",
+          "score": 0.42253443598747253
+        },
+        {
+          "name": "Data science",
+          "score": 0.3518097996711731
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Perceived value of AI-based recommendations service: the case of voice assistants",
+      "authors": "Akdim, K., & Casaló, L. V.",
+      "year": 2023,
+      "journal": "Service Business",
+      "doi": "https://doi.org/10.1007/s11628-023-00527-x",
+      "cited_by_count": 76,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11628-023-00527-x.pdf",
+      "apa_citation": "Akdim, K., & Casaló, L. V. (2023). Perceived value of AI-based recommendations service: the case of voice assistants. *Service Business*. https://doi.org/10.1007/s11628-023-00527-x",
+      "openalex_id": "https://openalex.org/W4322490125",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Personalization",
+          "score": 0.7462574243545532
+        },
+        {
+          "name": "Intrusiveness",
+          "score": 0.7449314594268799
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.47429731488227844
+        },
+        {
+          "name": "Service provider",
+          "score": 0.4545416831970215
+        },
+        {
+          "name": "Cognition",
+          "score": 0.4513702094554901
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "‘Just like I thought’: Street‐level bureaucrats trust <scp>AI</scp> recommendations if they confirm their professional judgment",
+      "authors": "Selten, F., Robeer, M., & Grimmelikhuijsen, S.",
+      "year": 2023,
+      "journal": "Public Administration Review",
+      "doi": "https://doi.org/10.1111/puar.13602",
+      "cited_by_count": 72,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/puar.13602",
+      "apa_citation": "Selten, F., Robeer, M., & Grimmelikhuijsen, S. (2023). ‘Just like I thought’: Street‐level bureaucrats trust <scp>AI</scp> recommendations if they confirm their professional judgment. *Public Administration Review*. https://doi.org/10.1111/puar.13602",
+      "openalex_id": "https://openalex.org/W4313590506",
+      "abstract": "Abstract Artificial Intelligence is increasingly used to support and improve street‐level decision‐making, but empirical evidence on how street‐level bureaucrats' work is affected by AI technologies is scarce. We investigate how AI recommendations affect street‐level bureaucrats' decision‐making and if explainable AI increases trust in such recommendations. We experimentally tested a realistic mock predictive policing system in a sample of Dutch police officers using a 2 × 2 factorial design. We...",
+      "concepts": [
+        {
+          "name": "Discretion",
+          "score": 0.8862972259521484
+        },
+        {
+          "name": "Affect (linguistics)",
+          "score": 0.48323139548301697
+        },
+        {
+          "name": "Psychology",
+          "score": 0.4797307550907135
+        },
+        {
+          "name": "Empirical evidence",
+          "score": 0.4493669271469116
+        },
+        {
+          "name": "Work (physics)",
+          "score": 0.4147164225578308
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Aligning Superhuman AI with Human Behavior",
+      "authors": "McIlroy-Young, R., Sen, S., Kleinberg, J., & Anderson, A.",
+      "year": 2020,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3394486.3403219",
+      "cited_by_count": 71,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3394486.3403219",
+      "apa_citation": "McIlroy-Young, R., Sen, S., Kleinberg, J., & Anderson, A. (2020). Aligning Superhuman AI with Human Behavior. *Unknown Source*. https://doi.org/10.1145/3394486.3403219",
+      "openalex_id": "https://openalex.org/W3033620876",
+      "abstract": "As artificial intelligence becomes increasingly intelligent---in some cases,\\nachieving superhuman performance---there is growing potential for humans to\\nlearn from and collaborate with algorithms. However, the ways in which AI\\nsystems approach problems are often different from the ways people do, and thus\\nmay be uninterpretable and hard to learn from. A crucial step in bridging this\\ngap between human and artificial intelligence is modeling the granular actions\\nthat constitute human behavio...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7733253240585327
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6401863098144531
+        },
+        {
+          "name": "Bridging (networking)",
+          "score": 0.5978986024856567
+        },
+        {
+          "name": "Mistake",
+          "score": 0.5475224256515503
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5372365117073059
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Advances in the agent-based modeling of economic and social behavior",
+      "authors": "Steinbacher, M., Raddant, M., Karimi, F., Camacho-Cuena, E., Alfarano, S., Iori, G., & Lux, T.",
+      "year": 2021,
+      "journal": "SN Business & Economics",
+      "doi": "https://doi.org/10.1007/s43546-021-00103-3",
+      "cited_by_count": 70,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s43546-021-00103-3.pdf",
+      "apa_citation": "Steinbacher, M., Raddant, M., Karimi, F., Camacho-Cuena, E., Alfarano, S., Iori, G., & Lux, T. (2021). Advances in the agent-based modeling of economic and social behavior. *SN Business & Economics*. https://doi.org/10.1007/s43546-021-00103-3",
+      "openalex_id": "https://openalex.org/W3127065574",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.661078929901123
+        },
+        {
+          "name": "Heuristic",
+          "score": 0.6463572978973389
+        },
+        {
+          "name": "Agent-based social simulation",
+          "score": 0.5479384660720825
+        },
+        {
+          "name": "Management science",
+          "score": 0.5122265219688416
+        },
+        {
+          "name": "Economic model",
+          "score": 0.465585857629776
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Challenges of human—machine collaboration in risky decision-making",
+      "authors": "Wei, X., Fan, H., Ma, L., & Wang, C.",
+      "year": 2022,
+      "journal": "Frontiers of Engineering Management",
+      "doi": "https://doi.org/10.1007/s42524-021-0182-0",
+      "cited_by_count": 68,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s42524-021-0182-0.pdf",
+      "apa_citation": "Wei, X., Fan, H., Ma, L., & Wang, C. (2022). Challenges of human—machine collaboration in risky decision-making. *Frontiers of Engineering Management*. https://doi.org/10.1007/s42524-021-0182-0",
+      "openalex_id": "https://openalex.org/W4213319945",
+      "abstract": "Abstract The purpose of this paper is to delineate the research challenges of human—machine collaboration in risky decision-making. Technological advances in machine intelligence have enabled a growing number of applications in human—machine collaborative decision-making. Therefore, it is desirable to achieve superior performance by fully leveraging human and machine capabilities. In risky decision-making, a human decision-maker is vulnerable to cognitive biases when judging the possible outcome...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7072346806526184
+        },
+        {
+          "name": "Human–machine system",
+          "score": 0.6650333404541016
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5505104064941406
+        },
+        {
+          "name": "Human intelligence",
+          "score": 0.5485771298408508
+        },
+        {
+          "name": "Decision engineering",
+          "score": 0.5326684713363647
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Applying XAI to an AI-based system for candidate management to mitigate bias and discrimination in hiring",
+      "authors": "Hofeditz, L., Clausen, S., Rieß, A., Mirbabaie, M., & Stieglitz, S.",
+      "year": 2022,
+      "journal": "Electronic Markets",
+      "doi": "https://doi.org/10.1007/s12525-022-00600-9",
+      "cited_by_count": 68,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s12525-022-00600-9.pdf",
+      "apa_citation": "Hofeditz, L., Clausen, S., Rieß, A., Mirbabaie, M., & Stieglitz, S. (2022). Applying XAI to an AI-based system for candidate management to mitigate bias and discrimination in hiring. *Electronic Markets*. https://doi.org/10.1007/s12525-022-00600-9",
+      "openalex_id": "https://openalex.org/W4312212046",
+      "abstract": "Abstract Assuming that potential biases of Artificial Intelligence (AI)-based systems can be identified and controlled for (e.g., by providing high quality training data), employing such systems to augment human resource (HR)-decision makers in candidate selection provides an opportunity to make selection processes more objective. However, as the final hiring decision is likely to remain with humans, prevalent human biases could still cause discrimination. This work investigates the impact of an...",
+      "concepts": [
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6598862409591675
+        },
+        {
+          "name": "Selection (genetic algorithm)",
+          "score": 0.5333751440048218
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5077851414680481
+        },
+        {
+          "name": "Quality (philosophy)",
+          "score": 0.4951449930667877
+        },
+        {
+          "name": "Human resources",
+          "score": 0.4397367835044861
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Exposing implicit biases and stereotypes in human and artificial intelligence: state of the art and challenges with a focus on gender",
+      "authors": "Marinucci, L., Mazzuca, C., & Gangemi, A.",
+      "year": 2022,
+      "journal": "AI & Society",
+      "doi": "https://doi.org/10.1007/s00146-022-01474-3",
+      "cited_by_count": 66,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1007/s00146-022-01474-3",
+      "apa_citation": "Marinucci, L., Mazzuca, C., & Gangemi, A. (2022). Exposing implicit biases and stereotypes in human and artificial intelligence: state of the art and challenges with a focus on gender. *AI & Society*. https://doi.org/10.1007/s00146-022-01474-3",
+      "openalex_id": "https://openalex.org/W4281566718",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Cognition",
+          "score": 0.6562409996986389
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5352533459663391
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5124581456184387
+        },
+        {
+          "name": "Cognitive bias",
+          "score": 0.474921315908432
+        },
+        {
+          "name": "Bridging (networking)",
+          "score": 0.46586230397224426
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "SearchBuddies: Bringing Search Engines into the Conversation",
+      "authors": "Hecht, B., Teevan, J., Morris, M. R., & Liebling, D.",
+      "year": 2021,
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "doi": "https://doi.org/10.1609/icwsm.v6i1.14269",
+      "cited_by_count": 66,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/ICWSM/article/download/14269/14118",
+      "apa_citation": "Hecht, B., Teevan, J., Morris, M. R., & Liebling, D. (2021). SearchBuddies: Bringing Search Engines into the Conversation. *Proceedings of the International AAAI Conference on Web and Social Media*. https://doi.org/10.1609/icwsm.v6i1.14269",
+      "openalex_id": "https://openalex.org/W1576032514",
+      "abstract": "Although people receive trusted, personalized recommendations and auxiliary social benefits when they ask questions of their friends, using a search engine is often a more effective way to find an answer. Attempts to integrate social and algorithmic search have thus far focused on bringing social content into algorithmic search results. However, more of the benefits of social search can be preserved by reversing this approach and bringing algorithmic content into natural question-based conversat...",
+      "concepts": [
+        {
+          "name": "Software deployment",
+          "score": 0.6973022222518921
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6870364546775818
+        },
+        {
+          "name": "Conversation",
+          "score": 0.6591594219207764
+        },
+        {
+          "name": "Search engine",
+          "score": 0.6010411977767944
+        },
+        {
+          "name": "Search analytics",
+          "score": 0.5991138815879822
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Determining lines of therapy in patients with solid cancers: a proposed new systematic and comprehensive framework",
+      "authors": "Saini, K. S., & Twelves, C.",
+      "year": 2021,
+      "journal": "British Journal of Cancer",
+      "doi": "https://doi.org/10.1038/s41416-021-01319-8",
+      "cited_by_count": 66,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41416-021-01319-8.pdf",
+      "apa_citation": "Saini, K. S., & Twelves, C. (2021). Determining lines of therapy in patients with solid cancers: a proposed new systematic and comprehensive framework. *British Journal of Cancer*. https://doi.org/10.1038/s41416-021-01319-8",
+      "openalex_id": "https://openalex.org/W3153222535",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.705784022808075
+        },
+        {
+          "name": "Audit",
+          "score": 0.633926510810852
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5591475963592529
+        },
+        {
+          "name": "Plot (graphics)",
+          "score": 0.521123468875885
+        },
+        {
+          "name": "Clinical trial",
+          "score": 0.4925104081630707
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "A brief history of heuristics: how did research on heuristics evolve?",
+      "authors": "Hjeij, M., & Vilks, A.",
+      "year": 2023,
+      "journal": "Humanities and Social Sciences Communications",
+      "doi": "https://doi.org/10.1057/s41599-023-01542-z",
+      "cited_by_count": 62,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41599-023-01542-z.pdf",
+      "apa_citation": "Hjeij, M., & Vilks, A. (2023). A brief history of heuristics: how did research on heuristics evolve?. *Humanities and Social Sciences Communications*. https://doi.org/10.1057/s41599-023-01542-z",
+      "openalex_id": "https://openalex.org/W4321212768",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Heuristics",
+          "score": 0.8929578065872192
+        },
+        {
+          "name": "Social heuristics",
+          "score": 0.7585281133651733
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5795732736587524
+        },
+        {
+          "name": "Bounded rationality",
+          "score": 0.5523560047149658
+        },
+        {
+          "name": "Toolbox",
+          "score": 0.45093145966529846
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Driver Behavior Modeling Toward Autonomous Vehicles: Comprehensive Review",
+      "authors": "Negash, N. M., & Yang, J.",
+      "year": 2023,
+      "journal": "IEEE Access",
+      "doi": "https://doi.org/10.1109/access.2023.3249144",
+      "cited_by_count": 61,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/10005208/10054035.pdf",
+      "apa_citation": "Negash, N. M., & Yang, J. (2023). Driver Behavior Modeling Toward Autonomous Vehicles: Comprehensive Review. *IEEE Access*. https://doi.org/10.1109/access.2023.3249144",
+      "openalex_id": "https://openalex.org/W4323796747",
+      "abstract": "© 2013 IEEE. cc-by-nc-nd",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7538028955459595
+        },
+        {
+          "name": "Advanced driver assistance systems",
+          "score": 0.5730753540992737
+        },
+        {
+          "name": "Wireless",
+          "score": 0.4399332106113434
+        },
+        {
+          "name": "Coaching",
+          "score": 0.4324191212654114
+        },
+        {
+          "name": "Human–computer interaction",
+          "score": 0.3696005642414093
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Exploring the artificial intelligence “Trust paradox”: Evidence from a survey experiment in the United States",
+      "authors": "Kreps, S., George, J., Lushenko, P., & Rao, A.",
+      "year": 2023,
+      "journal": "PLoS ONE",
+      "doi": "https://doi.org/10.1371/journal.pone.0288109",
+      "cited_by_count": 60,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0288109&type=printable",
+      "apa_citation": "Kreps, S., George, J., Lushenko, P., & Rao, A. (2023). Exploring the artificial intelligence “Trust paradox”: Evidence from a survey experiment in the United States. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0288109",
+      "openalex_id": "https://openalex.org/W4384663237",
+      "abstract": "Advances in Artificial Intelligence (AI) are poised to transform society, national defense, and the economy by increasing efficiency, precision, and safety. Yet, widespread adoption within society depends on public trust and willingness to use AI-enabled technologies. In this study, we propose the possibility of an AI “trust paradox,” in which individuals’ willingness to use AI-enabled technologies exceeds their level of trust in these capabilities. We conduct a two-part study to explore the tru...",
+      "concepts": [
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6042342782020569
+        },
+        {
+          "name": "Optimism",
+          "score": 0.5188533067703247
+        },
+        {
+          "name": "Emerging technologies",
+          "score": 0.48097360134124756
+        },
+        {
+          "name": "Big data",
+          "score": 0.47346678376197815
+        },
+        {
+          "name": "Mediation",
+          "score": 0.46906566619873047
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Understanding How People Reason about Aesthetic Evaluations of Artificial Intelligence",
+      "authors": "Oh, C., Kim, S., Choi, J., Eun, J., Kim, S., Kim, J., Lee, J., & Suh, B.",
+      "year": 2020,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3357236.3395430",
+      "cited_by_count": 60,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3357236.3395430",
+      "apa_citation": "Oh, C., Kim, S., Choi, J., Eun, J., Kim, S., Kim, J., Lee, J., & Suh, B. (2020). Understanding How People Reason about Aesthetic Evaluations of Artificial Intelligence. *Unknown Source*. https://doi.org/10.1145/3357236.3395430",
+      "openalex_id": "https://openalex.org/W3040360103",
+      "abstract": "Artificial intelligence (AI) algorithms are making remarkable achievements even in creative fields such as aesthetics. However, whether those outside the machine learning (ML) community can sufficiently interpret or agree with their results, especially in such highly subjective domains, is being questioned. In this paper, we try to understand how different user communities reason about AI algorithm results in subjective domains. We designed AI Mirror, a research probe that tells users the algori...",
+      "concepts": [
+        {
+          "name": "Interpretability",
+          "score": 0.8704105615615845
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6056211590766907
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.586013913154602
+        },
+        {
+          "name": "Perception",
+          "score": 0.5197044014930725
+        },
+        {
+          "name": "Domain (mathematical analysis)",
+          "score": 0.49752166867256165
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "An Ethical Framework for the Design, Development, Implementation, and Assessment of Drones Used in Public Healthcare",
+      "authors": "Cawthorne, D., & Wynsberghe, A. R.",
+      "year": 2020,
+      "journal": "Science and Engineering Ethics",
+      "doi": "https://doi.org/10.1007/s11948-020-00233-1",
+      "cited_by_count": 59,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11948-020-00233-1.pdf",
+      "apa_citation": "Cawthorne, D., & Wynsberghe, A. R. (2020). An Ethical Framework for the Design, Development, Implementation, and Assessment of Drones Used in Public Healthcare. *Science and Engineering Ethics*. https://doi.org/10.1007/s11948-020-00233-1",
+      "openalex_id": "https://openalex.org/W3037072806",
+      "abstract": "Abstract The use of drones in public healthcare is suggested as a means to improve efficiency under constrained resources and personnel. This paper begins by framing drones in healthcare as a social experiment where ethical guidelines are needed to protect those impacted while fully realizing the benefits the technology offers. Then we propose an ethical framework to facilitate the design, development, implementation, and assessment of drones used in public healthcare. Given the healthcare conte...",
+      "concepts": [
+        {
+          "name": "Autonomy",
+          "score": 0.7242911458015442
+        },
+        {
+          "name": "Beneficence",
+          "score": 0.7233428359031677
+        },
+        {
+          "name": "Operationalization",
+          "score": 0.7178798913955688
+        },
+        {
+          "name": "Framing (construction)",
+          "score": 0.6196421384811401
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.6087287664413452
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "How Do Living Systems Create Meaning?",
+      "authors": "Fields, C., & Levin, M.",
+      "year": 2020,
+      "journal": "Philosophies",
+      "doi": "https://doi.org/10.3390/philosophies5040036",
+      "cited_by_count": 55,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2409-9287/5/4/36/pdf?version=1606229849",
+      "apa_citation": "Fields, C., & Levin, M. (2020). How Do Living Systems Create Meaning?. *Philosophies*. https://doi.org/10.3390/philosophies5040036",
+      "openalex_id": "https://openalex.org/W3099576249",
+      "abstract": "Meaning has traditionally been regarded as a problem for philosophers and psychologists. Advances in cognitive science since the early 1960s, however, broadened discussions of meaning, or more technically, the semantics of perceptions, representations, and/or actions, into biology and computer science. Here, we review the notion of “meaning” as it applies to living systems, and argue that the question of how living systems create meaning unifies the biological and cognitive sciences across both ...",
+      "concepts": [
+        {
+          "name": "Meaning (existential)",
+          "score": 0.8414909839630127
+        },
+        {
+          "name": "Cognition",
+          "score": 0.5848103761672974
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.5818294286727905
+        },
+        {
+          "name": "Epistemology",
+          "score": 0.5738155245780945
+        },
+        {
+          "name": "Perception",
+          "score": 0.5430577993392944
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "What Constitutes an ‘Actionable Insight’ in Learning Analytics?",
+      "authors": "Jørnø, R. L. V., & Gynther, K.",
+      "year": 2018,
+      "journal": "Journal of Learning Analytics",
+      "doi": "https://doi.org/10.18608/jla.2018.53.13",
+      "cited_by_count": 55,
+      "is_open_access": true,
+      "oa_url": "https://learning-analytics.info/index.php/JLA/article/download/5897/7043",
+      "apa_citation": "Jørnø, R. L. V., & Gynther, K. (2018). What Constitutes an ‘Actionable Insight’ in Learning Analytics?. *Journal of Learning Analytics*. https://doi.org/10.18608/jla.2018.53.13",
+      "openalex_id": "https://openalex.org/W2903766440",
+      "abstract": "The possibilities of Learning Analytics as a tool for empowering teachers and educators have created a steep interest in how to provide so-called actionable insights. However, the literature offers little in the way of defining or discussing what the term “actionable insight” means. This selective literature review provides a look into the use of the term in current literature. The review points to a dominant perspective in the literature that assumes the perspective of a rational actor, where a...",
+      "concepts": [
+        {
+          "name": "Learning analytics",
+          "score": 0.7868443131446838
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.7220384478569031
+        },
+        {
+          "name": "Analytics",
+          "score": 0.6117286086082458
+        },
+        {
+          "name": "Term (time)",
+          "score": 0.5938593149185181
+        },
+        {
+          "name": "Data science",
+          "score": 0.593161940574646
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Analyzing the determinants to accept a virtual assistant and use cases among cancer patients: a mixed methods study",
+      "authors": "Bussel, M. J. P. v., Odekerken‐Schröder, G., Ou, C. X., Swart, R., & Jacobs, M.",
+      "year": 2022,
+      "journal": "BMC Health Services Research",
+      "doi": "https://doi.org/10.1186/s12913-022-08189-7",
+      "cited_by_count": 54,
+      "is_open_access": true,
+      "oa_url": "https://bmchealthservres.biomedcentral.com/counter/pdf/10.1186/s12913-022-08189-7",
+      "apa_citation": "Bussel, M. J. P. v., Odekerken‐Schröder, G., Ou, C. X., Swart, R., & Jacobs, M. (2022). Analyzing the determinants to accept a virtual assistant and use cases among cancer patients: a mixed methods study. *BMC Health Services Research*. https://doi.org/10.1186/s12913-022-08189-7",
+      "openalex_id": "https://openalex.org/W4284965683",
+      "abstract": "Abstract Background Technological progress in artificial intelligence has led to the increasing popularity of virtual assistants, i.e., embodied or disembodied conversational agents that allow chatting with a technical system in a natural language. However, only little comprehensive research is conducted about patients' perceptions and possible applications of virtual assistant in healthcare with cancer patients. This research aims to investigate the key acceptance factors and value-adding use c...",
+      "concepts": [
+        {
+          "name": "Unified theory of acceptance and use of technology",
+          "score": 0.7679834365844727
+        },
+        {
+          "name": "Expectancy theory",
+          "score": 0.7374817728996277
+        },
+        {
+          "name": "Popularity",
+          "score": 0.5729556679725647
+        },
+        {
+          "name": "Health informatics",
+          "score": 0.5046771764755249
+        },
+        {
+          "name": "Social influence",
+          "score": 0.43576785922050476
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Data-driven agriculture and sustainable farming: friends or foes?",
+      "authors": "Rozenstein, O., Cohen, Y., Alchanatis, V., Behrendt, K., Bonfil, D. J., Eshel, G., Harari, A. R., Harris, W. E., Klapp, I., Laor, Y., Linker, R., Paz‐Kagan, T., Peets, S., Rutter, S. M., Salzer, Y., & Lowenberg‐DeBoer, J.",
+      "year": 2023,
+      "journal": "Precision Agriculture",
+      "doi": "https://doi.org/10.1007/s11119-023-10061-5",
+      "cited_by_count": 54,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11119-023-10061-5.pdf",
+      "apa_citation": "Rozenstein, O., Cohen, Y., Alchanatis, V., Behrendt, K., Bonfil, D. J., Eshel, G., Harari, A. R., Harris, W. E., Klapp, I., Laor, Y., Linker, R., Paz‐Kagan, T., Peets, S., Rutter, S. M., Salzer, Y., & Lowenberg‐DeBoer, J. (2023). Data-driven agriculture and sustainable farming: friends or foes?. *Precision Agriculture*. https://doi.org/10.1007/s11119-023-10061-5",
+      "openalex_id": "https://openalex.org/W4385838052",
+      "abstract": "Abstract Sustainability in our food and fiber agriculture systems is inherently knowledge intensive. It is more likely to be achieved by using all the knowledge, technology, and resources available, including data-driven agricultural technology and precision agriculture methods, than by relying entirely on human powers of observation, analysis, and memory following practical experience. Data collected by sensors and digested by artificial intelligence (AI) can help farmers learn about synergies ...",
+      "concepts": [
+        {
+          "name": "Sustainability",
+          "score": 0.7110307216644287
+        },
+        {
+          "name": "Agriculture",
+          "score": 0.6405807137489319
+        },
+        {
+          "name": "Sustainable agriculture",
+          "score": 0.5613099336624146
+        },
+        {
+          "name": "Food security",
+          "score": 0.5581480264663696
+        },
+        {
+          "name": "Precision agriculture",
+          "score": 0.5131495594978333
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Generalized Planning in PDDL Domains with Pretrained Large Language Models",
+      "authors": "Silver, T., Dan, S., Srinivas, K., Tenenbaum, J. B., Kaelbling, L. P., & Katz, M. B.",
+      "year": 2024,
+      "journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "doi": "https://doi.org/10.1609/aaai.v38i18.30006",
+      "cited_by_count": 53,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/30006/31766",
+      "apa_citation": "Silver, T., Dan, S., Srinivas, K., Tenenbaum, J. B., Kaelbling, L. P., & Katz, M. B. (2024). Generalized Planning in PDDL Domains with Pretrained Large Language Models. *Proceedings of the AAAI Conference on Artificial Intelligence*. https://doi.org/10.1609/aaai.v38i18.30006",
+      "openalex_id": "https://openalex.org/W4393160795",
+      "abstract": "Recent work has considered whether large language models (LLMs) can function as planners: given a task, generate a plan. We investigate whether LLMs can serve as generalized planners: given a domain and training tasks, generate a program that efficiently produces plans for other tasks in the domain. In particular, we consider PDDL domains and use GPT-4 to synthesize Python programs. We also consider (1) Chain-of-Thought (CoT) summarization, where the LLM is prompted to summarize the domain and p...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7570338845252991
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.5470914244651794
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5175535082817078
+        },
+        {
+          "name": "Programming language",
+          "score": 0.48704031109809875
+        },
+        {
+          "name": "Linguistics",
+          "score": 0.358162522315979
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "What are natural concepts? A design perspective",
+      "authors": "Douven, I., & Gärdenfors, P.",
+      "year": 2019,
+      "journal": "Mind & Language",
+      "doi": "https://doi.org/10.1111/mila.12240",
+      "cited_by_count": 50,
+      "is_open_access": true,
+      "oa_url": "https://philpapers.org/archive/DOUWAN.pdf",
+      "apa_citation": "Douven, I., & Gärdenfors, P. (2019). What are natural concepts? A design perspective. *Mind & Language*. https://doi.org/10.1111/mila.12240",
+      "openalex_id": "https://openalex.org/W2954219865",
+      "abstract": "Abstract Conceptual spaces have become an increasingly popular modeling tool in cognitive psychology. The core idea of the conceptual spaces approach is that concepts can be represented as regions in similarity spaces. While it is generally acknowledged that not every region in such a space represents a natural concept, it is still an open question what distinguishes those regions that represent natural concepts from those that do not. The central claim of this paper is that natural concepts are...",
+      "concepts": [
+        {
+          "name": "Natural (archaeology)",
+          "score": 0.7790248394012451
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.6728163957595825
+        },
+        {
+          "name": "Space (punctuation)",
+          "score": 0.6317005753517151
+        },
+        {
+          "name": "Similarity (geometry)",
+          "score": 0.607538104057312
+        },
+        {
+          "name": "Epistemology",
+          "score": 0.5561109781265259
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Counterexample-Guided Cartesian Abstraction Refinement for Classical Planning",
+      "authors": "Seipp, J., & Helmert, M.",
+      "year": 2018,
+      "journal": "Journal of Artificial Intelligence Research",
+      "doi": "https://doi.org/10.1613/jair.1.11217",
+      "cited_by_count": 49,
+      "is_open_access": true,
+      "oa_url": "https://jair.org/index.php/jair/article/download/11217/26428",
+      "apa_citation": "Seipp, J., & Helmert, M. (2018). Counterexample-Guided Cartesian Abstraction Refinement for Classical Planning. *Journal of Artificial Intelligence Research*. https://doi.org/10.1613/jair.1.11217",
+      "openalex_id": "https://openalex.org/W2888752104",
+      "abstract": "&#x0D; &#x0D; &#x0D; Counterexample-guided abstraction refinement (CEGAR) is a method for incrementally computing abstractions of transition systems. We propose a CEGAR algorithm for computing abstraction heuristics for optimal classical planning. Starting from a coarse abstraction of the planning task, we iteratively compute an optimal abstract solution, check if and why it fails for the concrete planning task and refine the abstraction so that the same failure cannot occur in future iterations...",
+      "concepts": [
+        {
+          "name": "Heuristics",
+          "score": 0.8364434242248535
+        },
+        {
+          "name": "Abstraction",
+          "score": 0.8033198118209839
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7486768364906311
+        },
+        {
+          "name": "Counterexample",
+          "score": 0.7252715826034546
+        },
+        {
+          "name": "Benchmark (surveying)",
+          "score": 0.5956818461418152
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Learning action models with minimal observability",
+      "authors": "Aineto, D., Celorrio, S. J., & Onaindía, E.",
+      "year": 2019,
+      "journal": "Artificial Intelligence",
+      "doi": "https://doi.org/10.1016/j.artint.2019.05.003",
+      "cited_by_count": 48,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0004370218304259",
+      "apa_citation": "Aineto, D., Celorrio, S. J., & Onaindía, E. (2019). Learning action models with minimal observability. *Artificial Intelligence*. https://doi.org/10.1016/j.artint.2019.05.003",
+      "openalex_id": "https://openalex.org/W2945938295",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Leverage (statistics)",
+          "score": 0.7557413578033447
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7552896738052368
+        },
+        {
+          "name": "Unobservable",
+          "score": 0.7377468347549438
+        },
+        {
+          "name": "Observability",
+          "score": 0.721319317817688
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.641620397567749
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "How should utilitarians think about the future?",
+      "authors": "Mulgan, T.",
+      "year": 2017,
+      "journal": "Canadian Journal of Philosophy",
+      "doi": "https://doi.org/10.1080/00455091.2017.1279517",
+      "cited_by_count": 47,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5912A9CFD9DCBDEDCA8E32CB6FD5EC06/S0045509100023419a.pdf/div-class-title-how-should-utilitarians-think-about-the-future-div.pdf",
+      "apa_citation": "Mulgan, T. (2017). How should utilitarians think about the future?. *Canadian Journal of Philosophy*. https://doi.org/10.1080/00455091.2017.1279517",
+      "openalex_id": "https://openalex.org/W2574005150",
+      "abstract": "Abstract Utilitarians must think collectively about the future because many contemporary moral issues require collective responses to avoid possible future harms. But current rule utilitarianism does not accommodate the distant future. Drawing on my recent books Future People and Ethics for a Broken World , I defend a new utilitarianism whose central ethical question is: What moral code should we teach the next generation? This new theory honours utilitarianism’s past and provides the flexibilit...",
+      "concepts": [
+        {
+          "name": "Utilitarianism",
+          "score": 0.8939037322998047
+        },
+        {
+          "name": "Futures contract",
+          "score": 0.8017960786819458
+        },
+        {
+          "name": "Flexibility (engineering)",
+          "score": 0.5141928195953369
+        },
+        {
+          "name": "Consequentialism",
+          "score": 0.4676218628883362
+        },
+        {
+          "name": "Economics",
+          "score": 0.442910373210907
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "KABOOM: an agent-based model for simulating cognitive style in team problem solving",
+      "authors": "Lapp, S., Jablokow, K., & McComb, C.",
+      "year": 2019,
+      "journal": "Design Science",
+      "doi": "https://doi.org/10.1017/dsj.2019.12",
+      "cited_by_count": 47,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DA2EA6A5A1E4472707B9C8C5FF642EA0/S205347011900012Xa.pdf/div-class-title-kaboom-an-agent-based-model-for-simulating-cognitive-style-in-team-problem-solving-div.pdf",
+      "apa_citation": "Lapp, S., Jablokow, K., & McComb, C. (2019). KABOOM: an agent-based model for simulating cognitive style in team problem solving. *Design Science*. https://doi.org/10.1017/dsj.2019.12",
+      "openalex_id": "https://openalex.org/W2968058968",
+      "abstract": "The performance of a design team is influenced by each team member’s unique cognitive style – i.e., their preferred manner of managing structure as they solve problems, make decisions, and seek to bring about change. Cognitive style plays an important role in how teams of engineers design and collaborate, but the interactions of cognitive style with team organization and processes have not been well studied. The limitations of small-scale behavioral experiments have led researchers to develop co...",
+      "concepts": [
+        {
+          "name": "Cognitive style",
+          "score": 0.7764483690261841
+        },
+        {
+          "name": "Teamwork",
+          "score": 0.7588772177696228
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.616223156452179
+        },
+        {
+          "name": "Cognition",
+          "score": 0.6094068288803101
+        },
+        {
+          "name": "Style (visual arts)",
+          "score": 0.5410377979278564
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Revisiting Human-Agent Communication: The Importance of Joint Co-construction and Understanding Mental States",
+      "authors": "Kopp, S., & Krämer, N. C.",
+      "year": 2021,
+      "journal": "Frontiers in Psychology",
+      "doi": "https://doi.org/10.3389/fpsyg.2021.580955",
+      "cited_by_count": 47,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.580955/pdf",
+      "apa_citation": "Kopp, S., & Krämer, N. C. (2021). Revisiting Human-Agent Communication: The Importance of Joint Co-construction and Understanding Mental States. *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2021.580955",
+      "openalex_id": "https://openalex.org/W3136983296",
+      "abstract": "The study of human-human communication and the development of computational models for human-agent communication have diverged significantly throughout the last decade. Yet, despite frequently made claims of “super-human performance” in, e.g., speech recognition or image processing, so far, no system is able to lead a half-decent coherent conversation with a human. In this paper, we argue that we must start to re-consider the hallmarks of cooperative communication and the core capabilities that ...",
+      "concepts": [
+        {
+          "name": "Conversation",
+          "score": 0.8033912181854248
+        },
+        {
+          "name": "Argument (complex analysis)",
+          "score": 0.7700393199920654
+        },
+        {
+          "name": "Human communication",
+          "score": 0.7495365142822266
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5186909437179565
+        },
+        {
+          "name": "Joint (building)",
+          "score": 0.5170867443084717
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Truth machines: synthesizing veracity in AI language models",
+      "authors": "Munn, L., Magee, L., & Arora, V.",
+      "year": 2023,
+      "journal": "AI & Society",
+      "doi": "https://doi.org/10.1007/s00146-023-01756-4",
+      "cited_by_count": 47,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00146-023-01756-4.pdf",
+      "apa_citation": "Munn, L., Magee, L., & Arora, V. (2023). Truth machines: synthesizing veracity in AI language models. *AI & Society*. https://doi.org/10.1007/s00146-023-01756-4",
+      "openalex_id": "https://openalex.org/W4386225382",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Operationalization",
+          "score": 0.7064899206161499
+        },
+        {
+          "name": "Pragmatic theory of truth",
+          "score": 0.7060897350311279
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5968114137649536
+        },
+        {
+          "name": "Social media",
+          "score": 0.5227099657058716
+        },
+        {
+          "name": "Ground truth",
+          "score": 0.5153340697288513
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Attentional Demand of Automobile Driving Revisited",
+      "authors": "Kujala, T., Mäkelä, J., Kotilainen, I., & Tokkonen, T.",
+      "year": 2015,
+      "journal": "Human Factors The Journal of the Human Factors and Ergonomics Society",
+      "doi": "https://doi.org/10.1177/0018720815595901",
+      "cited_by_count": 46,
+      "is_open_access": true,
+      "oa_url": "http://urn.fi/URN:NBN:fi:jyu-201602171592",
+      "apa_citation": "Kujala, T., Mäkelä, J., Kotilainen, I., & Tokkonen, T. (2015). The Attentional Demand of Automobile Driving Revisited. *Human Factors The Journal of the Human Factors and Ergonomics Society*. https://doi.org/10.1177/0018720815595901",
+      "openalex_id": "https://openalex.org/W2276630403",
+      "abstract": "Objective: We studied the utility of occlusion distance as a function of task-relevant event density in realistic traffic scenarios with self-controlled speed. Background: The visual occlusion technique is an established method for assessing visual demands of driving. However, occlusion time is not a highly informative measure of environmental task-relevant event density in self-paced driving scenarios because it partials out the effects of changes in driving speed. Method: Self-determined occlu...",
+      "concepts": [
+        {
+          "name": "Distraction",
+          "score": 0.7968648672103882
+        },
+        {
+          "name": "Occlusion",
+          "score": 0.6889188289642334
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.650351881980896
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.6010368466377258
+        },
+        {
+          "name": "Event (particle physics)",
+          "score": 0.49488013982772827
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Simultaneously Searching with Multiple Settings: An Alternative to Parameter Tuning for Suboptimal Single-Agent Search Algorithms",
+      "authors": "Valenzano, R., Sturtevant, N., Schaeffer, J., Buro, K., & Kishimoto, A.",
+      "year": 2021,
+      "journal": "Proceedings of the International Conference on Automated Planning and Scheduling",
+      "doi": "https://doi.org/10.1609/icaps.v20i1.13423",
+      "cited_by_count": 45,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/ICAPS/article/download/13423/13272",
+      "apa_citation": "Valenzano, R., Sturtevant, N., Schaeffer, J., Buro, K., & Kishimoto, A. (2021). Simultaneously Searching with Multiple Settings: An Alternative to Parameter Tuning for Suboptimal Single-Agent Search Algorithms. *Proceedings of the International Conference on Automated Planning and Scheduling*. https://doi.org/10.1609/icaps.v20i1.13423",
+      "openalex_id": "https://openalex.org/W2171440583",
+      "abstract": "Many search algorithms have parameters that need to be tuned to get the best performance. Typically, the parameters are tuned offline, resulting in a generic setting that is supposed to be effective on all problem instances. For suboptimal single-agent search, problem-instance-specific parameter settings can result in substantially reduced search effort. We consider the use of dovetailing as a way to take advantage of this fact. Dovetailing is a procedure that performs search with multiple param...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7103358507156372
+        },
+        {
+          "name": "Parallelizable manifold",
+          "score": 0.6359926462173462
+        },
+        {
+          "name": "Algorithm",
+          "score": 0.513482391834259
+        },
+        {
+          "name": "Domain (mathematical analysis)",
+          "score": 0.4845494329929352
+        },
+        {
+          "name": "Mathematical optimization",
+          "score": 0.3329296112060547
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Heuristics as conceptual lens for understanding and studying the usage of bibliometrics in research evaluation",
+      "authors": "Bornmann, L., & Marewski, J. N.",
+      "year": 2019,
+      "journal": "Scientometrics",
+      "doi": "https://doi.org/10.1007/s11192-019-03018-x",
+      "cited_by_count": 45,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11192-019-03018-x.pdf",
+      "apa_citation": "Bornmann, L., & Marewski, J. N. (2019). Heuristics as conceptual lens for understanding and studying the usage of bibliometrics in research evaluation. *Scientometrics*. https://doi.org/10.1007/s11192-019-03018-x",
+      "openalex_id": "https://openalex.org/W2883709920",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Heuristics",
+          "score": 0.9289988279342651
+        },
+        {
+          "name": "Bibliometrics",
+          "score": 0.7859774827957153
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7030432224273682
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.577782928943634
+        },
+        {
+          "name": "Data science",
+          "score": 0.5484141707420349
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "An Integrative Framework for Artificial Intelligence Education",
+      "authors": "Langley, P.",
+      "year": 2019,
+      "journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "doi": "https://doi.org/10.1609/aaai.v33i01.33019670",
+      "cited_by_count": 43,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/5032/4905",
+      "apa_citation": "Langley, P. (2019). An Integrative Framework for Artificial Intelligence Education. *Proceedings of the AAAI Conference on Artificial Intelligence*. https://doi.org/10.1609/aaai.v33i01.33019670",
+      "openalex_id": "https://openalex.org/W2966398836",
+      "abstract": "Modern introductory courses on AI do not train students to create intelligent systems or provide broad coverage of this complex field. In this paper, we identify problems with common approaches to teaching artificial intelligence and suggest alternative principles that courses should adopt instead. We illustrate these principles in a proposed course that teaches students not only about component methods, such as pattern matching and decision making, but also about their combination into higher-l...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7336695790290833
+        },
+        {
+          "name": "Component (thermodynamics)",
+          "score": 0.6805181503295898
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.6269734501838684
+        },
+        {
+          "name": "Matching (statistics)",
+          "score": 0.6140360832214355
+        },
+        {
+          "name": "Plan (archaeology)",
+          "score": 0.6090213060379028
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Object Allocation via Swaps along a Social Network",
+      "authors": "Gourvès, L., Lesca, J., & Wilczynski, A.",
+      "year": 2017,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.24963/ijcai.2017/31",
+      "cited_by_count": 42,
+      "is_open_access": true,
+      "oa_url": "https://www.ijcai.org/proceedings/2017/0031.pdf",
+      "apa_citation": "Gourvès, L., Lesca, J., & Wilczynski, A. (2017). Object Allocation via Swaps along a Social Network. *Unknown Source*. https://doi.org/10.24963/ijcai.2017/31",
+      "openalex_id": "https://openalex.org/W2741643477",
+      "abstract": "This article deals with object allocation where each agent receives a single item. Starting from an initial endowment, the agents can be better off by exchanging their objects. However, not all trades are likely because some participants are unable to communicate. By considering that the agents are embedded in a social network, we propose to study the allocations emerging from a sequence of simple swaps between pairs of neighbors in the network. This model raises natural questions regarding (i) ...",
+      "concepts": [
+        {
+          "name": "Object (grammar)",
+          "score": 0.6828893423080444
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6747463941574097
+        },
+        {
+          "name": "Reachability",
+          "score": 0.6710549592971802
+        },
+        {
+          "name": "Social network (sociolinguistics)",
+          "score": 0.5313663482666016
+        },
+        {
+          "name": "Endowment",
+          "score": 0.45913487672805786
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Car style-holon recognition in computer-aided design",
+      "authors": "Ostrosi, E., Bluntzer, J., Zhang, Z., & Stjepandić, J.",
+      "year": 2018,
+      "journal": "Journal of Computational Design and Engineering",
+      "doi": "https://doi.org/10.1016/j.jcde.2018.10.005",
+      "cited_by_count": 42,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/jcde/article-pdf/6/4/719/33136141/j.jcde.2018.10.005.pdf",
+      "apa_citation": "Ostrosi, E., Bluntzer, J., Zhang, Z., & Stjepandić, J. (2018). Car style-holon recognition in computer-aided design. *Journal of Computational Design and Engineering*. https://doi.org/10.1016/j.jcde.2018.10.005",
+      "openalex_id": "https://openalex.org/W2896326983",
+      "abstract": "Abstract Multi-scale design can presumably stimulate greater intelligence in computer-aided design (CAD). Using the style-holon concept, this paper proposes a computational approach to address multi-scale style recognition for automobiles. A style-holon is both a whole—it contains sub-styles of which it is composed—as well as a part of a broader style. In this paper, we first apply a variable precision rough set-based approach to car evaluation and ranking. Secondly, we extracted and subsequentl...",
+      "concepts": [
+        {
+          "name": "Property (philosophy)",
+          "score": 0.6624152660369873
+        },
+        {
+          "name": "Style (visual arts)",
+          "score": 0.6360323429107666
+        },
+        {
+          "name": "Ranking (information retrieval)",
+          "score": 0.6187383532524109
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5479167103767395
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5131350159645081
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Human and Machine Learning",
+      "authors": "Kao, Y., & Venkatachalam, R.",
+      "year": 2018,
+      "journal": "Computational Economics",
+      "doi": "https://doi.org/10.1007/s10614-018-9803-z",
+      "cited_by_count": 42,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10614-018-9803-z.pdf",
+      "apa_citation": "Kao, Y., & Venkatachalam, R. (2018). Human and Machine Learning. *Computational Economics*. https://doi.org/10.1007/s10614-018-9803-z",
+      "openalex_id": "https://openalex.org/W2789070602",
+      "abstract": "Abstract In this paper, we consider learning by human beings and machines in the light of Herbert Simon’s pioneering contributions to the theory of Human Problem Solving. Using board games of perfect information as a paradigm, we explore differences in human and machine learning in complex strategic environments. In doing so, we contrast theories of learning in classical game theory with computational game theory proposed by Simon. Among theories that invoke computation, we make a further distin...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6663087010383606
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6212429404258728
+        },
+        {
+          "name": "Computational learning theory",
+          "score": 0.6118669509887695
+        },
+        {
+          "name": "Algorithmic learning theory",
+          "score": 0.5878435373306274
+        },
+        {
+          "name": "Learning theory",
+          "score": 0.4848872125148773
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Survey on Mission Planning of Multiple Unmanned Aerial Vehicles",
+      "authors": "Song, J., Zhao, K., & Liu, Y.",
+      "year": 2023,
+      "journal": "Aerospace",
+      "doi": "https://doi.org/10.3390/aerospace10030208",
+      "cited_by_count": 41,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2226-4310/10/3/208/pdf?version=1677138216",
+      "apa_citation": "Song, J., Zhao, K., & Liu, Y. (2023). Survey on Mission Planning of Multiple Unmanned Aerial Vehicles. *Aerospace*. https://doi.org/10.3390/aerospace10030208",
+      "openalex_id": "https://openalex.org/W4321597924",
+      "abstract": "The task assignment issue and the path planning problem of Multiple Unmanned Aerial Vehicles (Multi-UAV) are collectively referred to as the Mission Planning Problem (MPP). This review article provides an update on the progress of the MPP on Multi-UAV. Focusing on the burning issue of task assignment, this paper focuses on the comparison of the characteristics of the mathematical programming method, heuristic algorithm, negotiation algorithm and neural networks. According to different constraint...",
+      "concepts": [
+        {
+          "name": "Task (project management)",
+          "score": 0.7159572243690491
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6705372333526611
+        },
+        {
+          "name": "Dimension (graph theory)",
+          "score": 0.6602953672409058
+        },
+        {
+          "name": "Heuristic",
+          "score": 0.6509196162223816
+        },
+        {
+          "name": "Motion planning",
+          "score": 0.5829492807388306
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "totSAT - Totally-Ordered Hierarchical Planning Through SAT",
+      "authors": "Behnke, G., Höller, D., & Biundo, S.",
+      "year": 2018,
+      "journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "doi": "https://doi.org/10.1609/aaai.v32i1.12083",
+      "cited_by_count": 41,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/12083/11942",
+      "apa_citation": "Behnke, G., Höller, D., & Biundo, S. (2018). totSAT - Totally-Ordered Hierarchical Planning Through SAT. *Proceedings of the AAAI Conference on Artificial Intelligence*. https://doi.org/10.1609/aaai.v32i1.12083",
+      "openalex_id": "https://openalex.org/W2788226513",
+      "abstract": "In this paper, we propose a novel SAT-based planning approach for hierarchical planning by introducing the SAT-based planner totSAT for the class of totally-ordered HTN planning problems. We use the same general approach as SAT planning for classical planning does: bound the problem, translate the problem into a formula, and if the formula is not satisfiable, increase the bound. In HTN planning, a suitable bound is the maximum depth of decomposition. We show how totally-ordered HTN planning prob...",
+      "concepts": [
+        {
+          "name": "Planner",
+          "score": 0.8295658826828003
+        },
+        {
+          "name": "Class (philosophy)",
+          "score": 0.5670948624610901
+        },
+        {
+          "name": "Upper and lower bounds",
+          "score": 0.5210332870483398
+        },
+        {
+          "name": "Decomposition",
+          "score": 0.5106835961341858
+        },
+        {
+          "name": "Computer science",
+          "score": 0.507867157459259
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Bounded Rational Decision-Making from Elementary Computations That Reduce Uncertainty",
+      "authors": "Gottwald, S., & Braun, D. A.",
+      "year": 2019,
+      "journal": "Entropy",
+      "doi": "https://doi.org/10.3390/e21040375",
+      "cited_by_count": 40,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1099-4300/21/4/375/pdf?version=1556185954",
+      "apa_citation": "Gottwald, S., & Braun, D. A. (2019). Bounded Rational Decision-Making from Elementary Computations That Reduce Uncertainty. *Entropy*. https://doi.org/10.3390/e21040375",
+      "openalex_id": "https://openalex.org/W2934590717",
+      "abstract": "In its most basic form, decision-making can be viewed as a computational process that progressively eliminates alternatives, thereby reducing uncertainty. Such processes are generally costly, meaning that the amount of uncertainty that can be reduced is limited by the amount of available computational resources. Here, we introduce the notion of elementary computation based on a fundamental principle for probability transfers that reduce uncertainty. Elementary computations can be considered as t...",
+      "concepts": [
+        {
+          "name": "Preorder",
+          "score": 0.7410802841186523
+        },
+        {
+          "name": "Majorization",
+          "score": 0.6777685880661011
+        },
+        {
+          "name": "Computation",
+          "score": 0.5611220598220825
+        },
+        {
+          "name": "Mathematics",
+          "score": 0.537163496017456
+        },
+        {
+          "name": "Bounded function",
+          "score": 0.5307042002677917
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Out-of-Domain Detection for Low-Resource Text Classification Tasks",
+      "authors": "Tan, M., Yu, Y., Wang, H., Wang, D., Potdar, S., Chang, S., & Yu, M.",
+      "year": 2019,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.18653/v1/d19-1364",
+      "cited_by_count": 39,
+      "is_open_access": true,
+      "oa_url": "https://www.aclweb.org/anthology/D19-1364.pdf",
+      "apa_citation": "Tan, M., Yu, Y., Wang, H., Wang, D., Potdar, S., Chang, S., & Yu, M. (2019). Out-of-Domain Detection for Low-Resource Text Classification Tasks. *Unknown Source*. https://doi.org/10.18653/v1/d19-1364",
+      "openalex_id": "https://openalex.org/W2970855255",
+      "abstract": "Ming Tan, Yang Yu, Haoyu Wang, Dakuo Wang, Saloni Potdar, Shiyu Chang, Mo Yu. Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP). 2019.",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7326232194900513
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.6013702154159546
+        },
+        {
+          "name": "Domain (mathematical analysis)",
+          "score": 0.5702990889549255
+        },
+        {
+          "name": "Joint (building)",
+          "score": 0.5356786847114563
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.4812609851360321
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Learning Generalized Reactive Policies Using Deep Neural Networks",
+      "authors": "Groshev, E., Tamar, A., Srivastava, S., Abbeel, P., & Abbeel, P.",
+      "year": 2018,
+      "journal": "Proceedings of the International Conference on Automated Planning and Scheduling",
+      "doi": "https://doi.org/10.1609/icaps.v28i1.13872",
+      "cited_by_count": 39,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/ICAPS/article/download/13872/13721",
+      "apa_citation": "Groshev, E., Tamar, A., Srivastava, S., Abbeel, P., & Abbeel, P. (2018). Learning Generalized Reactive Policies Using Deep Neural Networks. *Proceedings of the International Conference on Automated Planning and Scheduling*. https://doi.org/10.1609/icaps.v28i1.13872",
+      "openalex_id": "https://openalex.org/W2749952662",
+      "abstract": "We present a new approach to learning for planning, where knowledge acquired while solving a given set of planning problems is used to plan faster in related, but new problem instances. We show that a deep neural network can be used to learn and represent a generalized reactive policy (GRP) that maps a problem instance and a state to an action, and that the learned GRPs efficiently solve large classes of challenging problem instances. In contrast to prior efforts in this direction, our approach ...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7620017528533936
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.7006850242614746
+        },
+        {
+          "name": "Heuristic",
+          "score": 0.634986162185669
+        },
+        {
+          "name": "Suite",
+          "score": 0.6115503311157227
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5835269093513489
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "An overview of consensus models for group decision-making and group recommender systems",
+      "authors": "Tran, T. N. T., Felfernig, A., & Le, V.",
+      "year": 2023,
+      "journal": "User Modeling and User-Adapted Interaction",
+      "doi": "https://doi.org/10.1007/s11257-023-09380-z",
+      "cited_by_count": 38,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11257-023-09380-z.pdf",
+      "apa_citation": "Tran, T. N. T., Felfernig, A., & Le, V. (2023). An overview of consensus models for group decision-making and group recommender systems. *User Modeling and User-Adapted Interaction*. https://doi.org/10.1007/s11257-023-09380-z",
+      "openalex_id": "https://openalex.org/W4386964423",
+      "abstract": "Abstract Group decision-making processes can be supported by group recommender systems that help groups of users obtain satisfying decision outcomes. These systems integrate a consensus-achieving process, allowing group members to discuss with each other on the potential items, adapt their opinions accordingly, and achieve an agreement on a selected item. Such a process, therefore, helps to generate group recommendations with a high satisfaction level of group members. Our article provides a rig...",
+      "concepts": [
+        {
+          "name": "Group decision-making",
+          "score": 0.7063759565353394
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6657111644744873
+        },
+        {
+          "name": "Recommender system",
+          "score": 0.662139892578125
+        },
+        {
+          "name": "Centrality",
+          "score": 0.6240042448043823
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.5349290370941162
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Handling Model Uncertainty and Multiplicity in Explanations via Model Reconciliation",
+      "authors": "Sreedharan, S., Chakraborti, T., & Kambhampati, S.",
+      "year": 2018,
+      "journal": "Proceedings of the International Conference on Automated Planning and Scheduling",
+      "doi": "https://doi.org/10.1609/icaps.v28i1.13930",
+      "cited_by_count": 38,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/ICAPS/article/download/13930/13779",
+      "apa_citation": "Sreedharan, S., Chakraborti, T., & Kambhampati, S. (2018). Handling Model Uncertainty and Multiplicity in Explanations via Model Reconciliation. *Proceedings of the International Conference on Automated Planning and Scheduling*. https://doi.org/10.1609/icaps.v28i1.13930",
+      "openalex_id": "https://openalex.org/W2811164150",
+      "abstract": "Model reconciliation has been proposed as a way for an agent to explain its decisions to a human who may have a different understanding of the same planning problem by explaining its decisions in terms of these model differences.However, often the human's mental model (and hence the difference) is not known precisely and such explanations cannot be readily computed.In this paper, we show how the explanation generation process evolves in the presence of such model uncertainty or incompleteness by...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7069994807243347
+        },
+        {
+          "name": "Supervisor",
+          "score": 0.6239664554595947
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.568740725517273
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.5640166401863098
+        },
+        {
+          "name": "Overhead (engineering)",
+          "score": 0.4402253031730652
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The two kinds of free energy and the Bayesian revolution",
+      "authors": "Gottwald, S., & Braun, D. A.",
+      "year": 2020,
+      "journal": "PLoS Computational Biology",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1008420",
+      "cited_by_count": 37,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1008420&type=printable",
+      "apa_citation": "Gottwald, S., & Braun, D. A. (2020). The two kinds of free energy and the Bayesian revolution. *PLoS Computational Biology*. https://doi.org/10.1371/journal.pcbi.1008420",
+      "openalex_id": "https://openalex.org/W3017784344",
+      "abstract": "The concept of free energy has its origins in 19th century thermodynamics, but has recently found its way into the behavioral and neural sciences, where it has been promoted for its wide applicability and has even been suggested as a fundamental principle of understanding intelligent behavior and brain function. We argue that there are essentially two different notions of free energy in current models of intelligent agency, that can both be considered as applications of Bayesian inference to the...",
+      "concepts": [
+        {
+          "name": "Free energy principle",
+          "score": 0.6567455530166626
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6323887705802917
+        },
+        {
+          "name": "Action selection",
+          "score": 0.5854638814926147
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5566883683204651
+        },
+        {
+          "name": "Inference",
+          "score": 0.5436093807220459
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Role of Platform Quality on Consumer Purchase Intention in the Context of Cross-Border E-Commerce: The Evidence from Africa",
+      "authors": "Han, L., Ma, Y., Addo, P. C., Liao, M., & Fang, J.",
+      "year": 2023,
+      "journal": "Behavioral Sciences",
+      "doi": "https://doi.org/10.3390/bs13050385",
+      "cited_by_count": 36,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2076-328X/13/5/385/pdf?version=1683357804",
+      "apa_citation": "Han, L., Ma, Y., Addo, P. C., Liao, M., & Fang, J. (2023). The Role of Platform Quality on Consumer Purchase Intention in the Context of Cross-Border E-Commerce: The Evidence from Africa. *Behavioral Sciences*. https://doi.org/10.3390/bs13050385",
+      "openalex_id": "https://openalex.org/W4378348491",
+      "abstract": "Africa, as one of the rapidly growing markets, presents a significant opportunity for cross-border e-commerce companies to penetrate their consumer market, which is in dire need of development. This study utilizes the Information System Success model to investigate the impact of cross-border e-commerce platform quality on consumers’ purchase intentions. Additionally, the study identifies the role of perceived value and trust in the purchase process. Moreover, the moderating effect of consumer ac...",
+      "concepts": [
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6990818977355957
+        },
+        {
+          "name": "Quality (philosophy)",
+          "score": 0.6593342423439026
+        },
+        {
+          "name": "Business",
+          "score": 0.5871020555496216
+        },
+        {
+          "name": "E-commerce",
+          "score": 0.5359286665916443
+        },
+        {
+          "name": "Marketing",
+          "score": 0.4426892101764679
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Conservatism predicts aversion to consequential Artificial Intelligence",
+      "authors": "Castelo, N., & Ward, A. F.",
+      "year": 2021,
+      "journal": "PLoS ONE",
+      "doi": "https://doi.org/10.1371/journal.pone.0261467",
+      "cited_by_count": 35,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0261467&type=printable",
+      "apa_citation": "Castelo, N., & Ward, A. F. (2021). Conservatism predicts aversion to consequential Artificial Intelligence. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0261467",
+      "openalex_id": "https://openalex.org/W4200010586",
+      "abstract": "Artificial intelligence (AI) has the potential to revolutionize society by automating tasks as diverse as driving cars, diagnosing diseases, and providing legal advice. The degree to which AI can improve outcomes in these and other domains depends on how comfortable people are trusting AI for these tasks, which in turn depends on lay perceptions of AI. The present research examines how these critical lay perceptions may vary as a function of conservatism. Using five survey experiments, we find t...",
+      "concepts": [
+        {
+          "name": "Conservatism",
+          "score": 0.9449306130409241
+        },
+        {
+          "name": "Risk aversion (psychology)",
+          "score": 0.6340714693069458
+        },
+        {
+          "name": "Cognitive reframing",
+          "score": 0.608377993106842
+        },
+        {
+          "name": "Perception",
+          "score": 0.5871124863624573
+        },
+        {
+          "name": "Intervention (counseling)",
+          "score": 0.5821349620819092
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "HTN Planning as Heuristic Progression Search",
+      "authors": "Höller, D., Bercher, P., Behnke, G., & Biundo, S.",
+      "year": 2020,
+      "journal": "Journal of Artificial Intelligence Research",
+      "doi": "https://doi.org/10.1613/jair.1.11282",
+      "cited_by_count": 35,
+      "is_open_access": true,
+      "oa_url": "https://jair.org/index.php/jair/article/download/11282/26578",
+      "apa_citation": "Höller, D., Bercher, P., Behnke, G., & Biundo, S. (2020). HTN Planning as Heuristic Progression Search. *Journal of Artificial Intelligence Research*. https://doi.org/10.1613/jair.1.11282",
+      "openalex_id": "https://openalex.org/W3019128105",
+      "abstract": "The majority of search-based HTN planning systems can be divided into those searching a space of partial plans (a plan space) and those performing progression search, i.e., that build the solution in a forward manner. So far, all HTN planners that guide the search by using heuristic functions are based on plan space search. Those systems represent the set of search nodes more effectively by maintaining a partial ordering between tasks, but they have only limited information about the current sta...",
+      "concepts": [
+        {
+          "name": "Heuristics",
+          "score": 0.9143369197845459
+        },
+        {
+          "name": "Incremental heuristic search",
+          "score": 0.7530316710472107
+        },
+        {
+          "name": "Heuristic",
+          "score": 0.6485887169837952
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6275581121444702
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5473157167434692
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Goal Probability Analysis in Probabilistic Planning: Exploring and Enhancing the State of the Art",
+      "authors": "Steinmetz, M., Hoffmann, J., & Buffet, O.",
+      "year": 2016,
+      "journal": "Journal of Artificial Intelligence Research",
+      "doi": "https://doi.org/10.1613/jair.5153",
+      "cited_by_count": 35,
+      "is_open_access": true,
+      "oa_url": "https://jair.org/index.php/jair/article/download/11027/26191",
+      "apa_citation": "Steinmetz, M., Hoffmann, J., & Buffet, O. (2016). Goal Probability Analysis in Probabilistic Planning: Exploring and Enhancing the State of the Art. *Journal of Artificial Intelligence Research*. https://doi.org/10.1613/jair.5153",
+      "openalex_id": "https://openalex.org/W2548674525",
+      "abstract": "Unavoidable dead-ends are common in many probabilistic planning problems, e.g. when actions may fail or when operating under resource constraints. An important objective in such settings is MaxProb, determining the maximal probability with which the goal can be reached, and a policy achieving that probability. Yet algorithms for MaxProb probabilistic planning are severely underexplored, to the extent that there is scant evidence of what the empirical state of the art actually is. We close this g...",
+      "concepts": [
+        {
+          "name": "Probabilistic logic",
+          "score": 0.672539472579956
+        },
+        {
+          "name": "Heuristics",
+          "score": 0.6548774838447571
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6472253203392029
+        },
+        {
+          "name": "Benchmark (surveying)",
+          "score": 0.5587885975837708
+        },
+        {
+          "name": "Pruning",
+          "score": 0.5002877712249756
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Multiparty Dynamics and Failure Modes for Machine Learning and Artificial Intelligence",
+      "authors": "Manheim, D.",
+      "year": 2019,
+      "journal": "Big Data and Cognitive Computing",
+      "doi": "https://doi.org/10.3390/bdcc3020021",
+      "cited_by_count": 35,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2504-2289/3/2/21/pdf?version=1554453421",
+      "apa_citation": "Manheim, D. (2019). Multiparty Dynamics and Failure Modes for Machine Learning and Artificial Intelligence. *Big Data and Cognitive Computing*. https://doi.org/10.3390/bdcc3020021",
+      "openalex_id": "https://openalex.org/W2918981486",
+      "abstract": "An important challenge for safety in machine learning and artificial intelligence systems is a set of related failures involving specification gaming, reward hacking, fragility to distributional shifts, and Goodhart’s or Campbell’s law. This paper presents additional failure modes for interactions within multi-agent systems that are closely related. These multi-agent failure modes are more complex, more problematic, and less well understood than the single-agent case, and are also already occurr...",
+      "concepts": [],
+      "type": "article"
+    },
+    {
+      "title": "Collaborative Planning with Encoding of Users' High-Level Strategies",
+      "authors": "Kim, J., Banks, C., & Shah, J.",
+      "year": 2017,
+      "journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "doi": "https://doi.org/10.1609/aaai.v31i1.10627",
+      "cited_by_count": 34,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/10627/10486",
+      "apa_citation": "Kim, J., Banks, C., & Shah, J. (2017). Collaborative Planning with Encoding of Users' High-Level Strategies. *Proceedings of the AAAI Conference on Artificial Intelligence*. https://doi.org/10.1609/aaai.v31i1.10627",
+      "openalex_id": "https://openalex.org/W2605273686",
+      "abstract": "The generation of near-optimal plans for multi-agent systems with numerical states and temporal actions is computationally challenging. Current off-the-shelf planners can take a very long time before generating a near-optimal solution. In an effort to reduce plan computation time, increase the quality of the resulting plans, and make them more interpretable by humans, we explore collaborative planning techniques that actively involve human users in plan generation. Specifically, we explore a fra...",
+      "concepts": [
+        {
+          "name": "Planner",
+          "score": 0.8335298299789429
+        },
+        {
+          "name": "Plan (archaeology)",
+          "score": 0.7888069152832031
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7591767311096191
+        },
+        {
+          "name": "Encoding (memory)",
+          "score": 0.6556524038314819
+        },
+        {
+          "name": "Computation",
+          "score": 0.6145950555801392
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Inform the Uninformed: Improving Online Informed Consent Reading with an AI-Powered Chatbot",
+      "authors": "Xiao, Z., Li, T. W., Karahalios, K., & Sundaram, H.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3544548.3581252",
+      "cited_by_count": 34,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3544548.3581252",
+      "apa_citation": "Xiao, Z., Li, T. W., Karahalios, K., & Sundaram, H. (2023). Inform the Uninformed: Improving Online Informed Consent Reading with an AI-Powered Chatbot. *Unknown Source*. https://doi.org/10.1145/3544548.3581252",
+      "openalex_id": "https://openalex.org/W4319165762",
+      "abstract": "Informed consent is a core cornerstone of ethics in human subject research.\\nThrough the informed consent process, participants learn about the study\\nprocedure, benefits, risks, and more to make an informed decision. However,\\nrecent studies showed that current practices might lead to uninformed decisions\\nand expose participants to unknown risks, especially in online studies. Without\\nthe researcher's presence and guidance, online participants must read a lengthy\\nform on their own with no ans...",
+      "concepts": [
+        {
+          "name": "Chatbot",
+          "score": 0.9039413928985596
+        },
+        {
+          "name": "Informed consent",
+          "score": 0.7598754167556763
+        },
+        {
+          "name": "Reading (process)",
+          "score": 0.5919540524482727
+        },
+        {
+          "name": "Cornerstone",
+          "score": 0.5382134318351746
+        },
+        {
+          "name": "Exploratory research",
+          "score": 0.5099035501480103
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Subgoaling Techniques for Satisficing and Optimal Numeric Planning",
+      "authors": "Scala, E., Haslum, P., Thiébaux, S., & Ramírez, M.",
+      "year": 2020,
+      "journal": "Journal of Artificial Intelligence Research",
+      "doi": "https://doi.org/10.1613/jair.1.11875",
+      "cited_by_count": 34,
+      "is_open_access": true,
+      "oa_url": "https://www.jair.org/index.php/jair/article/download/11875/26598",
+      "apa_citation": "Scala, E., Haslum, P., Thiébaux, S., & Ramírez, M. (2020). Subgoaling Techniques for Satisficing and Optimal Numeric Planning. *Journal of Artificial Intelligence Research*. https://doi.org/10.1613/jair.1.11875",
+      "openalex_id": "https://openalex.org/W3048427244",
+      "abstract": "This paper studies novel subgoaling relaxations for automated planning with propositional and numeric state variables. Subgoaling relaxations address one source of complexity of the planning problem: the requirement to satisfy conditions simultaneously. The core idea is to relax this requirement by recursively decomposing conditions into atomic subgoals that are considered in isolation. Such relaxations are typically used for pruning, or as the basis for computing admissible or inadmissible heur...",
+      "concepts": [
+        {
+          "name": "Satisficing",
+          "score": 0.9501385688781738
+        },
+        {
+          "name": "Heuristics",
+          "score": 0.8567384481430054
+        },
+        {
+          "name": "Pruning",
+          "score": 0.6979749202728271
+        },
+        {
+          "name": "Heuristic",
+          "score": 0.6641064882278442
+        },
+        {
+          "name": "Mathematical optimization",
+          "score": 0.6613972187042236
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "God meets Satan’s Apple: the paradox of creation",
+      "authors": "Rubio, D.",
+      "year": 2017,
+      "journal": "Philosophical Studies",
+      "doi": "https://doi.org/10.1007/s11098-017-0991-5",
+      "cited_by_count": 34,
+      "is_open_access": true,
+      "oa_url": "https://philpapers.org/archive/RUBGMS.pdf",
+      "apa_citation": "Rubio, D. (2017). God meets Satan’s Apple: the paradox of creation. *Philosophical Studies*. https://doi.org/10.1007/s11098-017-0991-5",
+      "openalex_id": "https://openalex.org/W2762452883",
+      "abstract": "It is now the majority view amongst philosophers and theologians that any world could have been better. This places the choice of which world to create into an especially challenging class of decision problems: those that are discontinuous in the limit. I argue that combining some weak, plausible norms governing this type of problem with a creator who has the attributes of the god of classical theism results in a paradox: no world is possible. After exploring some ways out of the paradox, I conc...",
+      "concepts": [
+        {
+          "name": "Theism",
+          "score": 0.8154332637786865
+        },
+        {
+          "name": "Philosophy of mind",
+          "score": 0.7248057723045349
+        },
+        {
+          "name": "Rationality",
+          "score": 0.7088455557823181
+        },
+        {
+          "name": "Philosophy",
+          "score": 0.6793303489685059
+        },
+        {
+          "name": "Philosophy of language",
+          "score": 0.654669463634491
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Design principles for artificial intelligence-augmented decision making: An action design research study",
+      "authors": "Pathirannehelage, S. H., Shrestha, Y. R., & Krogh, G. v.",
+      "year": 2024,
+      "journal": "European Journal of Information Systems",
+      "doi": "https://doi.org/10.1080/0960085x.2024.2330402",
+      "cited_by_count": 34,
+      "is_open_access": true,
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/0960085X.2024.2330402?download=true",
+      "apa_citation": "Pathirannehelage, S. H., Shrestha, Y. R., & Krogh, G. v. (2024). Design principles for artificial intelligence-augmented decision making: An action design research study. *European Journal of Information Systems*. https://doi.org/10.1080/0960085x.2024.2330402",
+      "openalex_id": "https://openalex.org/W4393000854",
+      "abstract": "Artificial intelligence (AI) applications have proliferated, garnering significant interest among information systems (IS) scholars. AI-powered analytics, promising effective and low-cost decision augmentation, has become a ubiquitous aspect of contemporary organisations. Unlike traditional decision support systems (DSS) designed to support decisionmakers with fixed decision rules and models that often generate stable outcomes and rely on human agentic primacy, AI systems learn, adapt, and act a...",
+      "concepts": [
+        {
+          "name": "Soft systems methodology",
+          "score": 0.6365148425102234
+        },
+        {
+          "name": "Computer science",
+          "score": 0.609211802482605
+        },
+        {
+          "name": "Management science",
+          "score": 0.5936214923858643
+        },
+        {
+          "name": "Strategic information system",
+          "score": 0.5164546966552734
+        },
+        {
+          "name": "Management information systems",
+          "score": 0.47745874524116516
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Typology for Characterizing Human Action in MultiSector Dynamics Models",
+      "authors": "Yoon, J., Romero‐Lankao, P., Yang, Y. E., Klassert, C., Urban, N. M., Kaiser, K. E., Keller, K., Yarlagadda, B., Voisin, N., Reed, P. M., & Moss, R. H.",
+      "year": 2022,
+      "journal": "Earth s Future",
+      "doi": "https://doi.org/10.1029/2021ef002641",
+      "cited_by_count": 34,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2021EF002641",
+      "apa_citation": "Yoon, J., Romero‐Lankao, P., Yang, Y. E., Klassert, C., Urban, N. M., Kaiser, K. E., Keller, K., Yarlagadda, B., Voisin, N., Reed, P. M., & Moss, R. H. (2022). A Typology for Characterizing Human Action in MultiSector Dynamics Models. *Earth s Future*. https://doi.org/10.1029/2021ef002641",
+      "openalex_id": "https://openalex.org/W4283779598",
+      "abstract": "Abstract The role of individual and collective human action is increasingly recognized as a prominent and arguably paramount determinant in shaping the behavior, trajectory, and vulnerability of multisector systems. This human influence operates at multiple scales: from short‐term (hourly to daily) to long‐term (annually to centennial) timescales, and from the local to the global, pushing systems toward either desirable or undesirable outcomes. However, the effort to represent human systems in m...",
+      "concepts": [
+        {
+          "name": "Typology",
+          "score": 0.871767520904541
+        },
+        {
+          "name": "Human systems engineering",
+          "score": 0.642723560333252
+        },
+        {
+          "name": "Operationalization",
+          "score": 0.6227418780326843
+        },
+        {
+          "name": "Action (physics)",
+          "score": 0.521379292011261
+        },
+        {
+          "name": "Salient",
+          "score": 0.47676974534988403
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Scalar reward is not enough: a response to Silver, Singh, Precup and Sutton (2021)",
+      "authors": "Vamplew, P., Smith, B. J., Källström, J., Ramos, G. d. O., Rădulescu, R., Roijers, D. M., Hayes, C. F., Heintz, F., Mannion, P., Libin, P., Dazeley, R., & Foale, C.",
+      "year": 2022,
+      "journal": "Autonomous Agents and Multi-Agent Systems",
+      "doi": "https://doi.org/10.1007/s10458-022-09575-5",
+      "cited_by_count": 34,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10458-022-09575-5.pdf",
+      "apa_citation": "Vamplew, P., Smith, B. J., Källström, J., Ramos, G. d. O., Rădulescu, R., Roijers, D. M., Hayes, C. F., Heintz, F., Mannion, P., Libin, P., Dazeley, R., & Foale, C. (2022). Scalar reward is not enough: a response to Silver, Singh, Precup and Sutton (2021). *Autonomous Agents and Multi-Agent Systems*. https://doi.org/10.1007/s10458-022-09575-5",
+      "openalex_id": "https://openalex.org/W4285588358",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "CONTEST",
+          "score": 0.7278305292129517
+        },
+        {
+          "name": "Scalar (mathematics)",
+          "score": 0.7095955014228821
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.500335693359375
+        },
+        {
+          "name": "Computer science",
+          "score": 0.3964079022407532
+        },
+        {
+          "name": "Psychology",
+          "score": 0.3595251142978668
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Attitudes Toward the Adoption of 2 Artificial Intelligence–Enabled Mental Health Tools Among Prospective Psychotherapists: Cross-sectional Study",
+      "authors": "Kleine, A., Kokje, E., Lermer, E., & Gaube, S.",
+      "year": 2023,
+      "journal": "JMIR Human Factors",
+      "doi": "https://doi.org/10.2196/46859",
+      "cited_by_count": 33,
+      "is_open_access": true,
+      "oa_url": "https://humanfactors.jmir.org/2023/1/e46859/PDF",
+      "apa_citation": "Kleine, A., Kokje, E., Lermer, E., & Gaube, S. (2023). Attitudes Toward the Adoption of 2 Artificial Intelligence–Enabled Mental Health Tools Among Prospective Psychotherapists: Cross-sectional Study. *JMIR Human Factors*. https://doi.org/10.2196/46859",
+      "openalex_id": "https://openalex.org/W4376612788",
+      "abstract": "Background Despite growing efforts to develop user-friendly artificial intelligence (AI) applications for clinical care, their adoption remains limited because of the barriers at individual, organizational, and system levels. There is limited research on the intention to use AI systems in mental health care. Objective This study aimed to address this gap by examining the predictors of psychology students’ and early practitioners’ intention to use 2 specific AI-enabled mental health tools based o...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.6538546085357666
+        },
+        {
+          "name": "Mental health",
+          "score": 0.621249258518219
+        },
+        {
+          "name": "Applied psychology",
+          "score": 0.5107741355895996
+        },
+        {
+          "name": "Mood",
+          "score": 0.4892103672027588
+        },
+        {
+          "name": "Health care",
+          "score": 0.45603951811790466
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The best task allocation process is to decide on one’s own: effects of the allocation agent in human–robot interaction on perceived work characteristics and satisfaction",
+      "authors": "Tausch, A., & Kluge, A.",
+      "year": 2020,
+      "journal": "Cognition Technology & Work",
+      "doi": "https://doi.org/10.1007/s10111-020-00656-7",
+      "cited_by_count": 33,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10111-020-00656-7.pdf",
+      "apa_citation": "Tausch, A., & Kluge, A. (2020). The best task allocation process is to decide on one’s own: effects of the allocation agent in human–robot interaction on perceived work characteristics and satisfaction. *Cognition Technology & Work*. https://doi.org/10.1007/s10111-020-00656-7",
+      "openalex_id": "https://openalex.org/W3113781365",
+      "abstract": "Abstract New technologies are ever evolving and have the power to change human work for the better or the worse depending on the implementation. For human–robot interaction (HRI), it is decisive how humans and robots will share tasks and who will be in charge for decisions on task allocation. The aim of this online experiment was to examine the influence of different decision agents on the perception of a task allocation process in HRI. We assume that inclusion of the worker in the allocation wi...",
+      "concepts": [
+        {
+          "name": "Task (project management)",
+          "score": 0.712979793548584
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.555821418762207
+        },
+        {
+          "name": "Perception",
+          "score": 0.5372791886329651
+        },
+        {
+          "name": "Human–robot interaction",
+          "score": 0.5325233936309814
+        },
+        {
+          "name": "Autonomy",
+          "score": 0.5298514366149902
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Choice freedom",
+      "authors": "Botti, S., Iyengar, S. S., & McGill, A. L.",
+      "year": 2022,
+      "journal": "Journal of Consumer Psychology",
+      "doi": "https://doi.org/10.1002/jcpy.1325",
+      "cited_by_count": 31,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jcpy.1325",
+      "apa_citation": "Botti, S., Iyengar, S. S., & McGill, A. L. (2022). Choice freedom. *Journal of Consumer Psychology*. https://doi.org/10.1002/jcpy.1325",
+      "openalex_id": "https://openalex.org/W4295974699",
+      "abstract": "Abstract Individuals seek and value choice freedom, firms provide consumers ever‐increasing opportunities to exercise it, citizens worry about protecting their right to choose freely, and scholars across different disciplines study the topic around the globe. We adopt a consumer psychology perspective to systematize the vast literature on choice freedom, and we present a framework to examine the relationship between choice freedom and personal and societal well‐being. We begin by proposing choic...",
+      "concepts": [
+        {
+          "name": "Freedom of choice",
+          "score": 0.8066648244857788
+        },
+        {
+          "name": "Autonomy",
+          "score": 0.7156033515930176
+        },
+        {
+          "name": "Globe",
+          "score": 0.6352211236953735
+        },
+        {
+          "name": "Antecedent (behavioral psychology)",
+          "score": 0.6070354580879211
+        },
+        {
+          "name": "Meaning (existential)",
+          "score": 0.5832070708274841
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Toward a Model Undergraduate Curriculum for the Emerging Business Intelligence and Analytics Discipline",
+      "authors": "Mitri, M., & Palocsay, S. W.",
+      "year": 2015,
+      "journal": "Communications of the Association for Information Systems",
+      "doi": "https://doi.org/10.17705/1cais.03731",
+      "cited_by_count": 31,
+      "is_open_access": true,
+      "oa_url": "https://aisel.aisnet.org/cgi/viewcontent.cgi?article=3896&context=cais",
+      "apa_citation": "Mitri, M., & Palocsay, S. W. (2015). Toward a Model Undergraduate Curriculum for the Emerging Business Intelligence and Analytics Discipline. *Communications of the Association for Information Systems*. https://doi.org/10.17705/1cais.03731",
+      "openalex_id": "https://openalex.org/W1905623124",
+      "abstract": "Business intelligence (BI) combined with business analytics (BA) is an increasingly prominent strategic objective for many organizations. As a pedagogical subject, BI/BA is still in its infancy, and, in order for this to mature, we need to develop an undergraduate model BI/BA curriculum. BI/BA as an academic domain is emerging as a hybrid of disciplines, including information systems, statistics, management science, artificial intelligence, computer science, and business practice/theory. Based o...",
+      "concepts": [
+        {
+          "name": "Curriculum",
+          "score": 0.8018044233322144
+        },
+        {
+          "name": "Business intelligence",
+          "score": 0.686970591545105
+        },
+        {
+          "name": "Accreditation",
+          "score": 0.6244044303894043
+        },
+        {
+          "name": "Analytics",
+          "score": 0.5927186012268066
+        },
+        {
+          "name": "Business analytics",
+          "score": 0.5618482828140259
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global Talent Management: A Critical Review and Research Agenda for the New Organizational Reality",
+      "authors": "Caligiuri, P., Collings, D. G., Cieri, H. D., & Lazarova, M.",
+      "year": 2024,
+      "journal": "Annual Review of Organizational Psychology and Organizational Behavior",
+      "doi": "https://doi.org/10.1146/annurev-orgpsych-111821-033121",
+      "cited_by_count": 30,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-orgpsych-111821-033121",
+      "apa_citation": "Caligiuri, P., Collings, D. G., Cieri, H. D., & Lazarova, M. (2024). Global Talent Management: A Critical Review and Research Agenda for the New Organizational Reality. *Annual Review of Organizational Psychology and Organizational Behavior*. https://doi.org/10.1146/annurev-orgpsych-111821-033121",
+      "openalex_id": "https://openalex.org/W4391100270",
+      "abstract": "Global talent management (GTM) refers to management activities in a multinational enterprise (MNE) that focus on attracting, motivating, deploying, and retaining high performing and/or high potential employees in strategic roles across a firm's global operations. Despite the critical importance for individual and firm outcomes, scholarly analysis and understanding lack synthesis, and there is limited evidence that MNEs are managing their talent effectively on a global scale. In this article, we ...",
+      "concepts": [
+        {
+          "name": "Multinational corporation",
+          "score": 0.8188797235488892
+        },
+        {
+          "name": "Talent management",
+          "score": 0.7240116596221924
+        },
+        {
+          "name": "Business",
+          "score": 0.6119716167449951
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.583074688911438
+        },
+        {
+          "name": "Macro",
+          "score": 0.4275689721107483
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Has Dynamic Programming Improved Decision Making?",
+      "authors": "Rust, J.",
+      "year": 2019,
+      "journal": "Annual Review of Economics",
+      "doi": "https://doi.org/10.1146/annurev-economics-080218-025721",
+      "cited_by_count": 30,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-economics-080218-025721",
+      "apa_citation": "Rust, J. (2019). Has Dynamic Programming Improved Decision Making?. *Annual Review of Economics*. https://doi.org/10.1146/annurev-economics-080218-025721",
+      "openalex_id": "https://openalex.org/W2960748279",
+      "abstract": "Dynamic programming (DP) is a powerful tool for solving a wide class of sequential decision-making problems under uncertainty. In principle, it enables us to compute optimal decision rules that specify the best possible decision in any situation. This article reviews developments in DP and contrasts its revolutionary impact on economics, operations research, engineering, and artificial intelligence with the comparative paucity of its real-world applications to improve the decision making of indi...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6501232981681824
+        },
+        {
+          "name": "Key (lock)",
+          "score": 0.5813660025596619
+        },
+        {
+          "name": "Optimal decision",
+          "score": 0.5669223070144653
+        },
+        {
+          "name": "Management science",
+          "score": 0.5575309991836548
+        },
+        {
+          "name": "Dynamic decision-making",
+          "score": 0.5399087071418762
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Stackelberg Planning: Towards Effective Leader-Follower State Space Search",
+      "authors": "Speicher, P., Steinmetz, M., Backes, M., Hoffmann, J., & Künnemann, R.",
+      "year": 2018,
+      "journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "doi": "https://doi.org/10.1609/aaai.v32i1.12090",
+      "cited_by_count": 30,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/12090/11949",
+      "apa_citation": "Speicher, P., Steinmetz, M., Backes, M., Hoffmann, J., & Künnemann, R. (2018). Stackelberg Planning: Towards Effective Leader-Follower State Space Search. *Proceedings of the AAAI Conference on Artificial Intelligence*. https://doi.org/10.1609/aaai.v32i1.12090",
+      "openalex_id": "https://openalex.org/W2789221435",
+      "abstract": "Inspired by work on Stackelberg security games, we introduce Stackelberg planning, where a leader player in a classical planning task chooses a minimum-cost action sequence aimed at maximizing the plan cost of a follower player in the same task. Such Stackelberg planning can provide useful analyses not only in planning-based security applications like network penetration testing, but also to measure robustness against perturbances in more traditional planning applications (e. g. with a leader sa...",
+      "concepts": [
+        {
+          "name": "Stackelberg competition",
+          "score": 0.968368649482727
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6385786533355713
+        },
+        {
+          "name": "Robustness (evolution)",
+          "score": 0.5681774020195007
+        },
+        {
+          "name": "Planner",
+          "score": 0.5562865734100342
+        },
+        {
+          "name": "Mathematical optimization",
+          "score": 0.5530409216880798
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Formalising theories of human decision-making for agent-based modelling of social-ecological systems: practical lessons learned and ways forward",
+      "authors": "Schwarz, N., Dreßler, G., Frank, K., Jager, W., Janssen, M. A., Müller, B., Schlüter‬, M., Wijermans, N., & Groeneveld, J.",
+      "year": 2020,
+      "journal": "Socio-Environmental Systems Modeling",
+      "doi": "https://doi.org/10.18174/sesmo.2020a16340",
+      "cited_by_count": 30,
+      "is_open_access": true,
+      "oa_url": "https://sesmo.org/article/download/16340/17396",
+      "apa_citation": "Schwarz, N., Dreßler, G., Frank, K., Jager, W., Janssen, M. A., Müller, B., Schlüter‬, M., Wijermans, N., & Groeneveld, J. (2020). Formalising theories of human decision-making for agent-based modelling of social-ecological systems: practical lessons learned and ways forward. *Socio-Environmental Systems Modeling*. https://doi.org/10.18174/sesmo.2020a16340",
+      "openalex_id": "https://openalex.org/W3112303996",
+      "abstract": "Incorporating representations of human decision-making that are based on social science theories into social-ecological models is considered increasingly important – yet choosing and formalising a theory for a particular modelling context remains challenging. Here, we reflect on our experiences of selecting, formalising and documenting psychological and economic theories of human decision-making for inclusion in different agent-based models (ABMs) of natural resource use. We discuss the challeng...",
+      "concepts": [
+        {
+          "name": "Management science",
+          "score": 0.6150458455085754
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5460692644119263
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5229823589324951
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5147294998168945
+        },
+        {
+          "name": "Face (sociological concept)",
+          "score": 0.4821767210960388
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Patients-centered SurvivorShIp care plan after Cancer treatments based on Big Data and Artificial Intelligence technologies (PERSIST): a multicenter study protocol to evaluate efficacy of digital tools supporting cancer survivors",
+      "authors": "Mlakar, I., Lin, S., Aleksandraviča, I., Arcimoviča, K., Eglītis, J., Leja, M., Salgado‐Barreira, Á., Gómez, J. G., Salgado, M., Mata, J. G., Batorek, D., Horvat, M., Molan, M., Ravnik, M., Kaux, J., Bleret, V., Loly, C., Maquet, D., Sartini, E., & Smrke, U.",
+      "year": 2021,
+      "journal": "BMC Medical Informatics and Decision Making",
+      "doi": "https://doi.org/10.1186/s12911-021-01603-w",
+      "cited_by_count": 30,
+      "is_open_access": true,
+      "oa_url": "https://bmcmedinformdecismak.biomedcentral.com/track/pdf/10.1186/s12911-021-01603-w",
+      "apa_citation": "Mlakar, I., Lin, S., Aleksandraviča, I., Arcimoviča, K., Eglītis, J., Leja, M., Salgado‐Barreira, Á., Gómez, J. G., Salgado, M., Mata, J. G., Batorek, D., Horvat, M., Molan, M., Ravnik, M., Kaux, J., Bleret, V., Loly, C., Maquet, D., Sartini, E., & Smrke, U. (2021). Patients-centered SurvivorShIp care plan after Cancer treatments based on Big Data and Artificial Intelligence technologies (PERSIST): a multicenter study protocol to evaluate efficacy of digital tools supporting cancer survivors. *BMC Medical Informatics and Decision Making*. https://doi.org/10.1186/s12911-021-01603-w",
+      "openalex_id": "https://openalex.org/W3194539532",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.6467620134353638
+        },
+        {
+          "name": "Quality of life (healthcare)",
+          "score": 0.5160107612609863
+        },
+        {
+          "name": "Survivorship curve",
+          "score": 0.5011415481567383
+        },
+        {
+          "name": "Cancer",
+          "score": 0.4856787919998169
+        },
+        {
+          "name": "Health informatics",
+          "score": 0.4653051495552063
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Mapping the discourse on evidence-based policy, artificial intelligence, and the ethical practice of policy analysis",
+      "authors": "Newman, J., & Mintrom, M.",
+      "year": 2023,
+      "journal": "Journal of European Public Policy",
+      "doi": "https://doi.org/10.1080/13501763.2023.2193223",
+      "cited_by_count": 30,
+      "is_open_access": true,
+      "oa_url": "https://www.tandfonline.com/doi/epdf/10.1080/13501763.2023.2193223?needAccess=true&role=button",
+      "apa_citation": "Newman, J., & Mintrom, M. (2023). Mapping the discourse on evidence-based policy, artificial intelligence, and the ethical practice of policy analysis. *Journal of European Public Policy*. https://doi.org/10.1080/13501763.2023.2193223",
+      "openalex_id": "https://openalex.org/W4361216116",
+      "abstract": "Scholarship on evidence-based policy, a subset of the policy analysis literature, largely assumes information is produced and consumed by humans. However, due to the expansion of artificial intelligence in the public sector, debates no longer capture the full range concerns. Here, we derive a typology of arguments on evidence-based policy that performs two functions: taken separately, the categories serve as directions in which debates may proceed, in light of advances in technology; taken toget...",
+      "concepts": [
+        {
+          "name": "Acknowledgement",
+          "score": 0.7868852019309998
+        },
+        {
+          "name": "Typology",
+          "score": 0.7614091038703918
+        },
+        {
+          "name": "Policy analysis",
+          "score": 0.6738763451576233
+        },
+        {
+          "name": "Evidence-based policy",
+          "score": 0.6638855934143066
+        },
+        {
+          "name": "Relevance (law)",
+          "score": 0.6600103974342346
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Pertinence of reactive, active, and robust adaptation strategies in forest management under climate change",
+      "authors": "Yousefpour, R., Augustynczik, A. L. D., & Hanewinkel, M.",
+      "year": 2017,
+      "journal": "Annals of Forest Science",
+      "doi": "https://doi.org/10.1007/s13595-017-0640-3",
+      "cited_by_count": 30,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s13595-017-0640-3.pdf",
+      "apa_citation": "Yousefpour, R., Augustynczik, A. L. D., & Hanewinkel, M. (2017). Pertinence of reactive, active, and robust adaptation strategies in forest management under climate change. *Annals of Forest Science*. https://doi.org/10.1007/s13595-017-0640-3",
+      "openalex_id": "https://openalex.org/W2610428718",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Climate change",
+          "score": 0.7583026885986328
+        },
+        {
+          "name": "Environmental resource management",
+          "score": 0.6130689382553101
+        },
+        {
+          "name": "Adaptation (eye)",
+          "score": 0.5877032279968262
+        },
+        {
+          "name": "Forest management",
+          "score": 0.5337435007095337
+        },
+        {
+          "name": "Climate change adaptation",
+          "score": 0.4818114638328552
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Automated Dynamic Algorithm Configuration",
+      "authors": "Adriænsen, S., Biedenkapp, A., Shala, G., Awad, N. H., Eimer, T., Lindauer, M., & Hutter, F.",
+      "year": 2022,
+      "journal": "Journal of Artificial Intelligence Research",
+      "doi": "https://doi.org/10.1613/jair.1.13922",
+      "cited_by_count": 29,
+      "is_open_access": true,
+      "oa_url": "https://jair.org/index.php/jair/article/download/13922/26882",
+      "apa_citation": "Adriænsen, S., Biedenkapp, A., Shala, G., Awad, N. H., Eimer, T., Lindauer, M., & Hutter, F. (2022). Automated Dynamic Algorithm Configuration. *Journal of Artificial Intelligence Research*. https://doi.org/10.1613/jair.1.13922",
+      "openalex_id": "https://openalex.org/W4313395123",
+      "abstract": "The performance of an algorithm often critically depends on its parameter configuration. While a variety of automated algorithm configuration methods have been proposed to relieve users from the tedious and error-prone task of manually tuning parameters, there is still a lot of untapped potential as the learned configuration is static, i.e., parameter settings remain fixed throughout the run. However, it has been shown that some algorithm parameters are best adjusted dynamically during execution...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.8058762550354004
+        },
+        {
+          "name": "Heuristics",
+          "score": 0.7410775423049927
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.6241555213928223
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6222234964370728
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.5964210033416748
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Multi-Agent Optimization for Residential Demand Response under Real-Time Pricing",
+      "authors": "Wang, Z., Paranjape, R., Chen, Z., & Zeng, K.",
+      "year": 2019,
+      "journal": "Energies",
+      "doi": "https://doi.org/10.3390/en12152867",
+      "cited_by_count": 29,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1996-1073/12/15/2867/pdf?version=1564055022",
+      "apa_citation": "Wang, Z., Paranjape, R., Chen, Z., & Zeng, K. (2019). Multi-Agent Optimization for Residential Demand Response under Real-Time Pricing. *Energies*. https://doi.org/10.3390/en12152867",
+      "openalex_id": "https://openalex.org/W2962947610",
+      "abstract": "Demand response (DR) programs encourage consumers to adapt the time of using electricity based on certain factors, such as cost of electricity, renewable energy availability, and ancillary request. It is one of the most economical methods to improve power system stability and energy efficiency. Residential electricity consumption occupies approximately one-third of global electricity usage and has great potential in DR applications. In this study, we propose a multi-agent optimization approach t...",
+      "concepts": [
+        {
+          "name": "Demand response",
+          "score": 0.7793638110160828
+        },
+        {
+          "name": "Electricity",
+          "score": 0.7527886033058167
+        },
+        {
+          "name": "Flexibility (engineering)",
+          "score": 0.6790826916694641
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6077654361724854
+        },
+        {
+          "name": "Electricity market",
+          "score": 0.57340407371521
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Two is better than one: Apologies from two robots are preferred",
+      "authors": "Okada, Y., Kimoto, M., Iio, T., Shimohara, K., & Shiomi, M.",
+      "year": 2023,
+      "journal": "PLoS ONE",
+      "doi": "https://doi.org/10.1371/journal.pone.0281604",
+      "cited_by_count": 29,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0281604&type=printable",
+      "apa_citation": "Okada, Y., Kimoto, M., Iio, T., Shimohara, K., & Shiomi, M. (2023). Two is better than one: Apologies from two robots are preferred. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0281604",
+      "openalex_id": "https://openalex.org/W4321488446",
+      "abstract": "Although the capabilities of service robots are increasing, avoiding any mistakes is difficult. Therefore, strategies for mitigating mistakes, such as apology behavior designs, are essential for service robots. Past studies reported that costly apology is perceived as more sincere than non-costly ones and more acceptable. To increase the apology cost in robot service situations, we thought that using multiple robots would increase the perceived costs in the of financial, physical, and time costs...",
+      "concepts": [
+        {
+          "name": "Robot",
+          "score": 0.8683094382286072
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6898916959762573
+        },
+        {
+          "name": "Mistake",
+          "score": 0.5679101943969727
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5265120267868042
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4829804003238678
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Constrained Federated Learning for AoI-Limited SFC in UAV-Aided MEC for Smart Agriculture",
+      "authors": "Akbari, M., Syed, A., Kennedy, W. S., & Erol‐Kantarci, M.",
+      "year": 2023,
+      "journal": "IEEE Transactions on Machine Learning in Communications and Networking",
+      "doi": "https://doi.org/10.1109/tmlcn.2023.3311749",
+      "cited_by_count": 29,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/9882533/10070384/10238738.pdf",
+      "apa_citation": "Akbari, M., Syed, A., Kennedy, W. S., & Erol‐Kantarci, M. (2023). Constrained Federated Learning for AoI-Limited SFC in UAV-Aided MEC for Smart Agriculture. *IEEE Transactions on Machine Learning in Communications and Networking*. https://doi.org/10.1109/tmlcn.2023.3311749",
+      "openalex_id": "https://openalex.org/W4386432057",
+      "abstract": "For a wide range of smart agriculture use cases, the prospects of utilizing the Internet of Things (IoT) are immense. Many IoT devices can be deployed for precision farming, soil management, automated irritation, information gathering, or performing some local processing to provide various services. Due to the computational capacity limitation of IoT devices and their limited power, UAV-aided mobile-edge computing (MEC) is proposed to provide IoT nodes with additional resources by hosting their ...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6222761869430542
+        },
+        {
+          "name": "Human–computer interaction",
+          "score": 0.4461303651332855
+        },
+        {
+          "name": "Agriculture",
+          "score": 0.4319410026073456
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.34835824370384216
+        },
+        {
+          "name": "Geography",
+          "score": 0.06382709741592407
+        }
+      ],
+      "type": "article"
+    }
+  ]
+}

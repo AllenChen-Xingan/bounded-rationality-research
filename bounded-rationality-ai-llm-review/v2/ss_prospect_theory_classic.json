@@ -1,0 +1,1480 @@
+{
+  "query": "prospect theory Kahneman Tversky",
+  "total_count": 74,
+  "offset": 0,
+  "limit": 100,
+  "search_date": "2026-01-17T13:15:27.006845",
+  "filters": {
+    "field": null,
+    "year": null,
+    "min_citations": 200,
+    "open_access": false
+  },
+  "results": [
+    {
+      "title": "Notes on : Prospect Theory : An Analysis of Decision Under Risk ( Kahneman and Tversky 1979 ) Modigliani Group :",
+      "authors": "Chavez, B., Huang, Y., & Mallavarapu, T.",
+      "year": 2012,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 4830,
+      "influential_citations": 467,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Chavez, B., Huang, Y., & Mallavarapu, T. (2012). Notes on : Prospect Theory : An Analysis of Decision Under Risk ( Kahneman and Tversky 1979 ) Modigliani Group :. *Unknown Source*.",
+      "semantic_scholar_id": "fbf449c368d0a873e9e5e28f313a67cf07b85dbd",
+      "url": "https://www.semanticscholar.org/paper/fbf449c368d0a873e9e5e28f313a67cf07b85dbd",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Prospect Theory: An Analysis of Decision Under Risk (Kahneman and Tversky, 1979)",
+      "authors": "Young, A.",
+      "year": 2011,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 1325,
+      "influential_citations": 96,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Young, A. (2011). Prospect Theory: An Analysis of Decision Under Risk (Kahneman and Tversky, 1979). *Unknown Source*.",
+      "semantic_scholar_id": "a82162e4e0cbce6bfb8510071a3340d2323bb971",
+      "url": "https://www.semanticscholar.org/paper/a82162e4e0cbce6bfb8510071a3340d2323bb971",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Advances in prospect theory: Cumulative representation of uncertainty",
+      "authors": "Tversky, A., & Kahneman, D.",
+      "year": 1992,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1007/BF00122574",
+      "cited_by_count": 14959,
+      "influential_citations": 1937,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Tversky, A., & Kahneman, D. (1992). Advances in prospect theory: Cumulative representation of uncertainty. *Unknown Source*. https://doi.org/10.1007/BF00122574",
+      "semantic_scholar_id": "9b129513de0da471a204b953528c437e4a4c30ef",
+      "url": "https://www.semanticscholar.org/paper/9b129513de0da471a204b953528c437e4a4c30ef",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Prospect theory: An analysis of decision under risk Econometrica 47",
+      "authors": "Kahneman, D., & Tversky, A.",
+      "year": 1979,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1017/CBO9780511609220.014",
+      "cited_by_count": 37016,
+      "influential_citations": 1754,
+      "is_open_access": true,
+      "oa_url": "http://www.dklevine.com/archive/refs47656.pdf",
+      "apa_citation": "Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk Econometrica 47. *Unknown Source*. https://doi.org/10.1017/CBO9780511609220.014",
+      "semantic_scholar_id": "2daaf5c34d456a3ba739cfb16293f97561d3a301",
+      "url": "https://www.semanticscholar.org/paper/2daaf5c34d456a3ba739cfb16293f97561d3a301",
+      "abstract": "",
+      "fields": [
+        "Geology",
+        "Economics",
+        "Engineering"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Prospect Theory. An Analysis of Decision Making Under Risk",
+      "authors": "Kahneman, D., & Tversky, A.",
+      "year": 1977,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.21236/ada045771",
+      "cited_by_count": 1282,
+      "influential_citations": 95,
+      "is_open_access": true,
+      "oa_url": "http://www.dtic.mil/dtic/tr/fulltext/u2/a045771.pdf",
+      "apa_citation": "Kahneman, D., & Tversky, A. (1977). Prospect Theory. An Analysis of Decision Making Under Risk. *Unknown Source*. https://doi.org/10.21236/ada045771",
+      "semantic_scholar_id": "b0e560b17d89fe17aa8dfe60c0fd29dc7a4d7110",
+      "url": "https://www.semanticscholar.org/paper/b0e560b17d89fe17aa8dfe60c0fd29dc7a4d7110",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "KTO: Model Alignment as Prospect Theoretic Optimization",
+      "authors": "Ethayarajh, K., Xu, W., Muennighoff, N., Jurafsky, D., & Kiela, D.",
+      "year": 2024,
+      "journal": "International Conference on Machine Learning",
+      "doi": "",
+      "cited_by_count": 824,
+      "influential_citations": 147,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Ethayarajh, K., Xu, W., Muennighoff, N., Jurafsky, D., & Kiela, D. (2024). KTO: Model Alignment as Prospect Theoretic Optimization. *International Conference on Machine Learning*.",
+      "semantic_scholar_id": "c0d8e5ee66c279299012cc3b8d0519011b3f4998",
+      "url": "https://www.semanticscholar.org/paper/c0d8e5ee66c279299012cc3b8d0519011b3f4998",
+      "abstract": "Kahneman&Tversky's $\\textit{prospect theory}$ tells us that humans perceive random variables in a biased but well-defined manner (1992); for example, humans are famously loss-averse. We show that objectives for aligning LLMs with human feedback implicitly incorporate many of these biases -- the success of these objectives (e.g., DPO) over cross-entropy minimization can partly be ascribed to them belonging to a family of loss functions that we call $\\textit{human-aware losses}$ (HALOs). However, ...",
+      "fields": [
+        "Computer Science",
+        "Mathematics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Replicating patterns of prospect theory for decision under risk",
+      "authors": "Ruggeri, K., Alí, S., Berge, M. L., Bertoldo, G., Bjørndal, L., Cortijos-Bernabeu, A., Davison, C., Demic, E., Esteban-Serna, C., Friedemann, M., Gibson, S. P., Jarke, H., Karakasheva, R., Khorrami, P. R., Kveder, J., Andersen, T., Lofthus, I., McGill, L., Nieto, A., ... Pérez, J.",
+      "year": 2020,
+      "journal": "Nature Human Behaviour",
+      "doi": "https://doi.org/10.1038/s41562-020-0886-x",
+      "cited_by_count": 216,
+      "influential_citations": 7,
+      "is_open_access": true,
+      "oa_url": "https://osf.io/download/5d5d30ad9aa3820018fb0d28/",
+      "apa_citation": "Ruggeri, K., Alí, S., Berge, M. L., Bertoldo, G., Bjørndal, L., Cortijos-Bernabeu, A., Davison, C., Demic, E., Esteban-Serna, C., Friedemann, M., Gibson, S. P., Jarke, H., Karakasheva, R., Khorrami, P. R., Kveder, J., Andersen, T., Lofthus, I., McGill, L., Nieto, A., ... Pérez, J. (2020). Replicating patterns of prospect theory for decision under risk. *Nature Human Behaviour*. https://doi.org/10.1038/s41562-020-0886-x",
+      "semantic_scholar_id": "010d7580536b4bc043ce1070cccfd2e4c2e86624",
+      "url": "https://www.semanticscholar.org/paper/010d7580536b4bc043ce1070cccfd2e4c2e86624",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Thirty Years of Prospect Theory in Economics: A Review and Assessment",
+      "authors": "Barberis, N.",
+      "year": 2012,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.2139/ssrn.2177288",
+      "cited_by_count": 1331,
+      "influential_citations": 154,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.27.1.173",
+      "apa_citation": "Barberis, N. (2012). Thirty Years of Prospect Theory in Economics: A Review and Assessment. *Unknown Source*. https://doi.org/10.2139/ssrn.2177288",
+      "semantic_scholar_id": "6284eb72dab755f90364d93416e69471595a6271",
+      "url": "https://www.semanticscholar.org/paper/6284eb72dab755f90364d93416e69471595a6271",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Regret Theory: An alternative theory of rational choice under uncertainty Review of Economic Studies",
+      "authors": "Loomes, G., & Sugden, R.",
+      "year": 1982,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.2307/2232669",
+      "cited_by_count": 4044,
+      "influential_citations": 170,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Loomes, G., & Sugden, R. (1982). Regret Theory: An alternative theory of rational choice under uncertainty Review of Economic Studies. *Unknown Source*. https://doi.org/10.2307/2232669",
+      "semantic_scholar_id": "aad70f07a1466a9ae9d89e05dafa4a469d76fa76",
+      "url": "https://www.semanticscholar.org/paper/aad70f07a1466a9ae9d89e05dafa4a469d76fa76",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Mathematics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Portfolio Choice Under Cumulative Prospect Theory: An Analytical Treatment",
+      "authors": "He, X., & Zhou, X.",
+      "year": 2010,
+      "journal": "Management Sciences",
+      "doi": "https://doi.org/10.2139/ssrn.1479580",
+      "cited_by_count": 304,
+      "influential_citations": 35,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "He, X., & Zhou, X. (2010). Portfolio Choice Under Cumulative Prospect Theory: An Analytical Treatment. *Management Sciences*. https://doi.org/10.2139/ssrn.1479580",
+      "semantic_scholar_id": "62b57b7feb6d33d653c95f29700da7b8279b573e",
+      "url": "https://www.semanticscholar.org/paper/62b57b7feb6d33d653c95f29700da7b8279b573e",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Computer Science",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Cumulative prospect theory's functional menagerie",
+      "authors": "Stott, H.",
+      "year": 2006,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1007/S11166-006-8289-6",
+      "cited_by_count": 467,
+      "influential_citations": 59,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Stott, H. (2006). Cumulative prospect theory's functional menagerie. *Unknown Source*. https://doi.org/10.1007/S11166-006-8289-6",
+      "semantic_scholar_id": "12385d13537e2407352bf8873f0efe2f06c96e08",
+      "url": "https://www.semanticscholar.org/paper/12385d13537e2407352bf8873f0efe2f06c96e08",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "A perspective on judgment and choice: mapping bounded rationality.",
+      "authors": "Kahneman, D.",
+      "year": 2003,
+      "journal": "American Psychologist",
+      "doi": "https://doi.org/10.1037/0003-066X.58.9.697",
+      "cited_by_count": 5273,
+      "influential_citations": 455,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kahneman, D. (2003). A perspective on judgment and choice: mapping bounded rationality.. *American Psychologist*. https://doi.org/10.1037/0003-066X.58.9.697",
+      "semantic_scholar_id": "5e23b4bc089dc6aa9855e4abdaec172171b03f00",
+      "url": "https://www.semanticscholar.org/paper/5e23b4bc089dc6aa9855e4abdaec172171b03f00",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Rational choice and the framing of decisions",
+      "authors": "Tversky, A., & Kahneman, D.",
+      "year": 1990,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1086/296365",
+      "cited_by_count": 5586,
+      "influential_citations": 171,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Tversky, A., & Kahneman, D. (1990). Rational choice and the framing of decisions. *Unknown Source*. https://doi.org/10.1086/296365",
+      "semantic_scholar_id": "8af7775ab34b4e629bb1491f8128ffa8cc0cdfc8",
+      "url": "https://www.semanticscholar.org/paper/8af7775ab34b4e629bb1491f8128ffa8cc0cdfc8",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Economics",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Escalating Commitment in Individual and Group Decision Making: A Prospect Theory Approach",
+      "authors": "Whyte, G. R.",
+      "year": 1993,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1006/OBHD.1993.1018",
+      "cited_by_count": 322,
+      "influential_citations": 21,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Whyte, G. R. (1993). Escalating Commitment in Individual and Group Decision Making: A Prospect Theory Approach. *Unknown Source*. https://doi.org/10.1006/OBHD.1993.1018",
+      "semantic_scholar_id": "8965fe9b3368e1b41e0df2c94b291604fbe68024",
+      "url": "https://www.semanticscholar.org/paper/8965fe9b3368e1b41e0df2c94b291604fbe68024",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Myopic Loss Aversion and the Equity Premium Puzzle",
+      "authors": "Benartzi, S., & Thaler, R.",
+      "year": 1993,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.2307/2118511",
+      "cited_by_count": 2868,
+      "influential_citations": 286,
+      "is_open_access": true,
+      "oa_url": "http://www.nber.org/papers/w4369.pdf",
+      "apa_citation": "Benartzi, S., & Thaler, R. (1993). Myopic Loss Aversion and the Equity Premium Puzzle. *Unknown Source*. https://doi.org/10.2307/2118511",
+      "semantic_scholar_id": "830f43ab71d471f4ca532dbd2b0d9ccd46f559a5",
+      "url": "https://www.semanticscholar.org/paper/830f43ab71d471f4ca532dbd2b0d9ccd46f559a5",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Stocks as Lotteries: The Implications of Probability Weighting for Security Prices",
+      "authors": "Barberis, N., & Huang, M.",
+      "year": 2007,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.2139/ssrn.649421",
+      "cited_by_count": 1487,
+      "influential_citations": 191,
+      "is_open_access": true,
+      "oa_url": "http://papers.nber.org/papers/w12936.pdf",
+      "apa_citation": "Barberis, N., & Huang, M. (2007). Stocks as Lotteries: The Implications of Probability Weighting for Security Prices. *Unknown Source*. https://doi.org/10.2139/ssrn.649421",
+      "semantic_scholar_id": "5fec1cda9869d91a1935efa317fe222c646b81b2",
+      "url": "https://www.semanticscholar.org/paper/5fec1cda9869d91a1935efa317fe222c646b81b2",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Economics",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Goals as Reference Points",
+      "authors": "Heath, C., Larrick, R. P., & Wu, G.",
+      "year": 1999,
+      "journal": "Cognitive Psychology",
+      "doi": "https://doi.org/10.1006/cogp.1998.0708",
+      "cited_by_count": 1052,
+      "influential_citations": 57,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Heath, C., Larrick, R. P., & Wu, G. (1999). Goals as Reference Points. *Cognitive Psychology*. https://doi.org/10.1006/cogp.1998.0708",
+      "semantic_scholar_id": "787648e203428f1e3839e6656677eaf371f78d17",
+      "url": "https://www.semanticscholar.org/paper/787648e203428f1e3839e6656677eaf371f78d17",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Modeling Loss Aversion and Reference Dependence Effects on Brand Choice",
+      "authors": "Hardie, B. G. S., Johnson, E. J., & Fader, P.",
+      "year": 1993,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1287/MKSC.12.4.378",
+      "cited_by_count": 914,
+      "influential_citations": 37,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Hardie, B. G. S., Johnson, E. J., & Fader, P. (1993). Modeling Loss Aversion and Reference Dependence Effects on Brand Choice. *Unknown Source*. https://doi.org/10.1287/MKSC.12.4.378",
+      "semantic_scholar_id": "2a76109836ff272b119bdb8fb0715eb0da9f54b8",
+      "url": "https://www.semanticscholar.org/paper/2a76109836ff272b119bdb8fb0715eb0da9f54b8",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Distinguishing Gains from Nonlosses and Losses from Nongains: A Regulatory Focus Perspective on Hedonic Intensity",
+      "authors": "Idson, L. C., Liberman, N., & Higgins, E.",
+      "year": 2000,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1006/JESP.1999.1402",
+      "cited_by_count": 644,
+      "influential_citations": 41,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Idson, L. C., Liberman, N., & Higgins, E. (2000). Distinguishing Gains from Nonlosses and Losses from Nongains: A Regulatory Focus Perspective on Hedonic Intensity. *Unknown Source*. https://doi.org/10.1006/JESP.1999.1402",
+      "semantic_scholar_id": "ec731be154dadfc51ace05b33e224cc4adce620e",
+      "url": "https://www.semanticscholar.org/paper/ec731be154dadfc51ace05b33e224cc4adce620e",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Risk-Sensitive Reinforcement Learning",
+      "authors": "Shen, Y., Tobia, M. J., Sommer, T., & Obermayer, K.",
+      "year": 2013,
+      "journal": "Neural Computation",
+      "doi": "https://doi.org/10.1162/NECO_a_00600",
+      "cited_by_count": 339,
+      "influential_citations": 34,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/1311.2097",
+      "apa_citation": "Shen, Y., Tobia, M. J., Sommer, T., & Obermayer, K. (2013). Risk-Sensitive Reinforcement Learning. *Neural Computation*. https://doi.org/10.1162/NECO_a_00600",
+      "semantic_scholar_id": "f0c4b7568f378e652645232e66a1dab4c5b5293f",
+      "url": "https://www.semanticscholar.org/paper/f0c4b7568f378e652645232e66a1dab4c5b5293f",
+      "abstract": "We derive a family of risk-sensitive reinforcement learning methods for agents, who face sequential decision-making tasks in uncertain environments. By applying a utility function to the temporal difference (TD) error, nonlinear transformations are effectively applied not only to the received rewards but also to the true transition probabilities of the underlying Markov decision process. When appropriate utility functions are chosen, the agents’ behaviors express key features of human behavior a...",
+      "fields": [
+        "Medicine",
+        "Computer Science",
+        "Mathematics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Frames of mind in intertemporal choice",
+      "authors": "Loewenstein, G.",
+      "year": 1988,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1287/MNSC.34.2.200",
+      "cited_by_count": 657,
+      "influential_citations": 56,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Loewenstein, G. (1988). Frames of mind in intertemporal choice. *Unknown Source*. https://doi.org/10.1287/MNSC.34.2.200",
+      "semantic_scholar_id": "ee0ad16ac40e72c5df16c23975adc37dd8b876ca",
+      "url": "https://www.semanticscholar.org/paper/ee0ad16ac40e72c5df16c23975adc37dd8b876ca",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Influence of Message Framing on Intentions to Perform Health Behaviors",
+      "authors": "Rothman, A. J., Salovey, P., Antone, C., Keough, K., & Martin, C. D.",
+      "year": 1993,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1006/JESP.1993.1019",
+      "cited_by_count": 624,
+      "influential_citations": 33,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Rothman, A. J., Salovey, P., Antone, C., Keough, K., & Martin, C. D. (1993). The Influence of Message Framing on Intentions to Perform Health Behaviors. *Unknown Source*. https://doi.org/10.1006/JESP.1993.1019",
+      "semantic_scholar_id": "77d3b762bd2ae1821d9e2bed1c157042e0175fdf",
+      "url": "https://www.semanticscholar.org/paper/77d3b762bd2ae1821d9e2bed1c157042e0175fdf",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Message framing and sunscreen use: gain-framed messages motivate beach-goers.",
+      "authors": "Detweiler, J. B., Bedell, B. T., Salovey, P., Pronin, E., & Rothman, A. J.",
+      "year": 1999,
+      "journal": "Health Psychology",
+      "doi": "https://doi.org/10.1037/0278-6133.18.2.189",
+      "cited_by_count": 513,
+      "influential_citations": 23,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Detweiler, J. B., Bedell, B. T., Salovey, P., Pronin, E., & Rothman, A. J. (1999). Message framing and sunscreen use: gain-framed messages motivate beach-goers.. *Health Psychology*. https://doi.org/10.1037/0278-6133.18.2.189",
+      "semantic_scholar_id": "48cc4dcab8b9712dc356fdab696920b8cf89b81b",
+      "url": "https://www.semanticscholar.org/paper/48cc4dcab8b9712dc356fdab696920b8cf89b81b",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Medicine",
+        "Environmental Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Disparity Between Willingness to Accept and Willingness to Pay Measures of Value",
+      "authors": "Coursey, D., Hovis, J. L., & Schulze, W.",
+      "year": 1987,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.2307/1884223",
+      "cited_by_count": 552,
+      "influential_citations": 25,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Coursey, D., Hovis, J. L., & Schulze, W. (1987). The Disparity Between Willingness to Accept and Willingness to Pay Measures of Value. *Unknown Source*. https://doi.org/10.2307/1884223",
+      "semantic_scholar_id": "5fd068c2251d81ff4f2d227ebd396d9db2d8ff78",
+      "url": "https://www.semanticscholar.org/paper/5fd068c2251d81ff4f2d227ebd396d9db2d8ff78",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "BEHAVIORAL PORTFOLIO SELECTION IN CONTINUOUS TIME",
+      "authors": "Jin, H., & Zhou, X. Y.",
+      "year": 2007,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1111/j.1467-9965.2008.00339.x",
+      "cited_by_count": 333,
+      "influential_citations": 53,
+      "is_open_access": true,
+      "oa_url": "http://arxiv.org/pdf/0709.2830",
+      "apa_citation": "Jin, H., & Zhou, X. Y. (2007). BEHAVIORAL PORTFOLIO SELECTION IN CONTINUOUS TIME. *Unknown Source*. https://doi.org/10.1111/j.1467-9965.2008.00339.x",
+      "semantic_scholar_id": "f356264f287106f3be5639ab2ec69302bfd321eb",
+      "url": "https://www.semanticscholar.org/paper/f356264f287106f3be5639ab2ec69302bfd321eb",
+      "abstract": "This paper formulates and studies a general continuous‐time behavioral portfolio selection model under Kahneman and Tversky's (cumulative) prospect theory, featuring S‐shaped utility (value) functions and probability distortions. Unlike the conventional expected utility maximization model, such a behavioral model could be easily mis‐formulated (a.k.a. ill‐posed) if its different components do not coordinate well with each other. Certain classes of an ill‐posed model are identified. A systematic ...",
+      "fields": [
+        "Economics",
+        "Mathematics",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Narrow Bracketing and Dominated Choices",
+      "authors": "Rabin, M., & Weizsacker, G.",
+      "year": 2007,
+      "journal": "Social Science Research Network",
+      "doi": "https://doi.org/10.1257/AER.99.4.1508",
+      "cited_by_count": 284,
+      "influential_citations": 18,
+      "is_open_access": true,
+      "oa_url": "http://discovery.ucl.ac.uk/14374/1/14374.pdf",
+      "apa_citation": "Rabin, M., & Weizsacker, G. (2007). Narrow Bracketing and Dominated Choices. *Social Science Research Network*. https://doi.org/10.1257/AER.99.4.1508",
+      "semantic_scholar_id": "c647378c894e67e1802774e800b32e877b056d2c",
+      "url": "https://www.semanticscholar.org/paper/c647378c894e67e1802774e800b32e877b056d2c",
+      "abstract": "An experiment by Tversky and Kahneman (1981) illustrates that people's tendency to evaluate risky decisions separately can lead them to choose combinations of choices that are first-order stochastically dominated by other available combinations. We investigate the generality of this effect both theoretically and experimentally. We show that for any decisionmaker who does not have constant-absolute-risk-averse preferences and who evaluates her decisions one by one, there exists a simple pair of i...",
+      "fields": [
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Framing and conflict: aspiration level contingency, the status quo, and current theories of risky choice.",
+      "authors": "Schneider, S.",
+      "year": 1992,
+      "journal": "Journal of Experimental Psychology. Learning, Memory and Cognition",
+      "doi": "https://doi.org/10.1037/0278-7393.18.5.1040",
+      "cited_by_count": 333,
+      "influential_citations": 10,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Schneider, S. (1992). Framing and conflict: aspiration level contingency, the status quo, and current theories of risky choice.. *Journal of Experimental Psychology. Learning, Memory and Cognition*. https://doi.org/10.1037/0278-7393.18.5.1040",
+      "semantic_scholar_id": "0c35f6dda116e2996ecf7b76ea8f1aca3660d454",
+      "url": "https://www.semanticscholar.org/paper/0c35f6dda116e2996ecf7b76ea8f1aca3660d454",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Medicine"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Translation of Gambles and Aspiration Level Effects in Risky Choice Behavior",
+      "authors": "Payne, J., Laughhunn, D. J., & Crum, R. L.",
+      "year": 1980,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1287/MNSC.26.10.1039",
+      "cited_by_count": 349,
+      "influential_citations": 14,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Payne, J., Laughhunn, D. J., & Crum, R. L. (1980). Translation of Gambles and Aspiration Level Effects in Risky Choice Behavior. *Unknown Source*. https://doi.org/10.1287/MNSC.26.10.1039",
+      "semantic_scholar_id": "5e918b5ab2609513c79a828521fca43e63dda812",
+      "url": "https://www.semanticscholar.org/paper/5e918b5ab2609513c79a828521fca43e63dda812",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Response Mode, Framing and Information-processing Effects in Risk Assessment",
+      "authors": "Slovic, P., Fischhoff, B., & Lichtenstein, S.",
+      "year": 1988,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1017/CBO9780511598951.010",
+      "cited_by_count": 228,
+      "influential_citations": 4,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Slovic, P., Fischhoff, B., & Lichtenstein, S. (1988). Response Mode, Framing and Information-processing Effects in Risk Assessment. *Unknown Source*. https://doi.org/10.1017/CBO9780511598951.010",
+      "semantic_scholar_id": "863ce87b7844bcd3941c285159e6bce32ddf5640",
+      "url": "https://www.semanticscholar.org/paper/863ce87b7844bcd3941c285159e6bce32ddf5640",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Prospect Theory : An Analysis of Decision under Risk Author ( s ) :",
+      "authors": "Kahneman, D.",
+      "year": 2007,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 13429,
+      "influential_citations": 1442,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kahneman, D. (2007). Prospect Theory : An Analysis of Decision under Risk Author ( s ) :. *Unknown Source*.",
+      "semantic_scholar_id": "3cef3fc08b6188197eb470d3a0950bdf8999ce49",
+      "url": "https://www.semanticscholar.org/paper/3cef3fc08b6188197eb470d3a0950bdf8999ce49",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "An axiomatization of cumulative prospect theory",
+      "authors": "Wakker, P., & Tversky, A.",
+      "year": 1993,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1007/BF01065812",
+      "cited_by_count": 516,
+      "influential_citations": 38,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Wakker, P., & Tversky, A. (1993). An axiomatization of cumulative prospect theory. *Unknown Source*. https://doi.org/10.1007/BF01065812",
+      "semantic_scholar_id": "dc997abd7d8bfc28d4733f032f65aa82727fc306",
+      "url": "https://www.semanticscholar.org/paper/dc997abd7d8bfc28d4733f032f65aa82727fc306",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Mathematics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "“Decisions from experience” = sampling error + prospect theory: Reconsidering Hertwig, Barron, Weber & Erev (2004)",
+      "authors": "Fox, C., & Hadar, L.",
+      "year": 2006,
+      "journal": "Judgment and Decision Making",
+      "doi": "https://doi.org/10.1017/s1930297500002370",
+      "cited_by_count": 212,
+      "influential_citations": 13,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1017/s1930297500002370",
+      "apa_citation": "Fox, C., & Hadar, L. (2006). “Decisions from experience” = sampling error + prospect theory: Reconsidering Hertwig, Barron, Weber & Erev (2004). *Judgment and Decision Making*. https://doi.org/10.1017/s1930297500002370",
+      "semantic_scholar_id": "9414fb3744e0ed9e8a1bbb504a407dad95b5c852",
+      "url": "https://www.semanticscholar.org/paper/9414fb3744e0ed9e8a1bbb504a407dad95b5c852",
+      "abstract": "According to prospect theory, people overweight low probability events and underweight high probability events. Several recent papers (notably, Hertwig, Barron, Weber & Erev, 2004) have argued that although this pattern holds for “description-based” decisions, in which people are explicitly provided with probability distributions over potential outcomes, it is actually reversed in “experience-based” decisions, in which people must learn these distributions through sampling. We reanalyze the data...",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The framing of decisions and the psychology of choice.",
+      "authors": "Tversky, A., & Kahneman, D.",
+      "year": 1981,
+      "journal": "Science",
+      "doi": "https://doi.org/10.1126/SCIENCE.7455683",
+      "cited_by_count": 17320,
+      "influential_citations": 687,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Tversky, A., & Kahneman, D. (1981). The framing of decisions and the psychology of choice.. *Science*. https://doi.org/10.1126/SCIENCE.7455683",
+      "semantic_scholar_id": "e552054dbd030b8414058639389b4a63e727aedb",
+      "url": "https://www.semanticscholar.org/paper/e552054dbd030b8414058639389b4a63e727aedb",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Loss Aversion in Riskless Choice: A Reference-Dependent Model",
+      "authors": "Tversky, A., & Kahneman, D.",
+      "year": 1991,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.2307/2937956",
+      "cited_by_count": 6602,
+      "influential_citations": 307,
+      "is_open_access": true,
+      "oa_url": "http://www.sscnet.ucla.edu/polisci/faculty/chwe/austen/tversky1991.pdf",
+      "apa_citation": "Tversky, A., & Kahneman, D. (1991). Loss Aversion in Riskless Choice: A Reference-Dependent Model. *Unknown Source*. https://doi.org/10.2307/2937956",
+      "semantic_scholar_id": "86af5b4ce3324624bbb499eb79ee0901d6375df9",
+      "url": "https://www.semanticscholar.org/paper/86af5b4ce3324624bbb499eb79ee0901d6375df9",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Contrasting Rational and Psychological Analyses of Political Choice",
+      "authors": "Quattrone, G. A., & Tversky, A.",
+      "year": 1988,
+      "journal": "American Political Science Review",
+      "doi": "https://doi.org/10.2307/1962487",
+      "cited_by_count": 866,
+      "influential_citations": 22,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Quattrone, G. A., & Tversky, A. (1988). Contrasting Rational and Psychological Analyses of Political Choice. *American Political Science Review*. https://doi.org/10.2307/1962487",
+      "semantic_scholar_id": "d6569a06d8647ee72790ff92d1bebc43d3ee89cf",
+      "url": "https://www.semanticscholar.org/paper/d6569a06d8647ee72790ff92d1bebc43d3ee89cf",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Political Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Disjunction Effect in Choice under Uncertainty",
+      "authors": "Tversky, A., & Shafir, E.",
+      "year": 1992,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1111/j.1467-9280.1992.tb00678.x",
+      "cited_by_count": 607,
+      "influential_citations": 67,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Tversky, A., & Shafir, E. (1992). The Disjunction Effect in Choice under Uncertainty. *Unknown Source*. https://doi.org/10.1111/j.1467-9280.1992.tb00678.x",
+      "semantic_scholar_id": "034e44db4924bd7568b56c8babd65e755c406791",
+      "url": "https://www.semanticscholar.org/paper/034e44db4924bd7568b56c8babd65e755c406791",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Boundaries of Loss Aversion",
+      "authors": "Novemsky, N., & Kahneman, D.",
+      "year": 2005,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1509/jmkr.42.2.119.62292",
+      "cited_by_count": 676,
+      "influential_citations": 32,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Novemsky, N., & Kahneman, D. (2005). The Boundaries of Loss Aversion. *Unknown Source*. https://doi.org/10.1509/jmkr.42.2.119.62292",
+      "semantic_scholar_id": "d02510dcb76c905bc53ff4a5f5bd34ceca630afe",
+      "url": "https://www.semanticscholar.org/paper/d02510dcb76c905bc53ff4a5f5bd34ceca630afe",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Psychology",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Mindful Economics: The Production, Consumption, and Value of Beliefs",
+      "authors": "Bénabou, R., & Tirole, J.",
+      "year": 2016,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1257/JEP.30.3.141",
+      "cited_by_count": 386,
+      "influential_citations": 7,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.30.3.141",
+      "apa_citation": "Bénabou, R., & Tirole, J. (2016). Mindful Economics: The Production, Consumption, and Value of Beliefs. *Unknown Source*. https://doi.org/10.1257/JEP.30.3.141",
+      "semantic_scholar_id": "f4ed1d95daa98cf6a49fc1e7703795e7da9b30aa",
+      "url": "https://www.semanticscholar.org/paper/f4ed1d95daa98cf6a49fc1e7703795e7da9b30aa",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Psychology of Preferences",
+      "authors": "Kahneman, D., & Tversky, A.",
+      "year": 1982,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1038/SCIENTIFICAMERICAN0182-160",
+      "cited_by_count": 1113,
+      "influential_citations": 25,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kahneman, D., & Tversky, A. (1982). The Psychology of Preferences. *Unknown Source*. https://doi.org/10.1038/SCIENTIFICAMERICAN0182-160",
+      "semantic_scholar_id": "a3fd66d3405b19f666fcfecb9230430c49e0880a",
+      "url": "https://www.semanticscholar.org/paper/a3fd66d3405b19f666fcfecb9230430c49e0880a",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Causes of Preference Reversal",
+      "authors": "Tversky, A., Slovic, P., & Kahneman, D.",
+      "year": 1990,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1017/CBO9780511618031.009",
+      "cited_by_count": 859,
+      "influential_citations": 34,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Tversky, A., Slovic, P., & Kahneman, D. (1990). The Causes of Preference Reversal. *Unknown Source*. https://doi.org/10.1017/CBO9780511618031.009",
+      "semantic_scholar_id": "3634d03eed3f39df9262843a401d17df222099a2",
+      "url": "https://www.semanticscholar.org/paper/3634d03eed3f39df9262843a401d17df222099a2",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Mindful Economics : The Production , Consumption , and Value of Beliefs",
+      "authors": "Wells, T. A.",
+      "year": 2016,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 241,
+      "influential_citations": 20,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Wells, T. A. (2016). Mindful Economics : The Production , Consumption , and Value of Beliefs. *Unknown Source*.",
+      "semantic_scholar_id": "82f144078bb55f753ff8ef386df78bf1e52045c3",
+      "url": "https://www.semanticscholar.org/paper/82f144078bb55f753ff8ef386df78bf1e52045c3",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "A Belief-Based Account of Decision Under Uncertainty",
+      "authors": "Fox, C., & Tversky, A.",
+      "year": 1998,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1287/MNSC.44.7.879",
+      "cited_by_count": 407,
+      "influential_citations": 15,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Fox, C., & Tversky, A. (1998). A Belief-Based Account of Decision Under Uncertainty. *Unknown Source*. https://doi.org/10.1287/MNSC.44.7.879",
+      "semantic_scholar_id": "ffa4abadbe337acced6c057280eb74e7f5b01db4",
+      "url": "https://www.semanticscholar.org/paper/ffa4abadbe337acced6c057280eb74e7f5b01db4",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Journal of Personality and Social Psychology Error Management Theory: a New Perspective on Biases in Cross-sex Mind Reading",
+      "authors": "Haselton, M., Buss, D., Bleske, A., Brown, R., Diehl, R., We, L. K., Isaia, A., Moliski, L., Semmelroth, J., Shackelford, T., & Strother, L.",
+      "year": null,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 935,
+      "influential_citations": 66,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Haselton, M., Buss, D., Bleske, A., Brown, R., Diehl, R., We, L. K., Isaia, A., Moliski, L., Semmelroth, J., Shackelford, T., & Strother, L. (None). Journal of Personality and Social Psychology Error Management Theory: a New Perspective on Biases in Cross-sex Mind Reading. *Unknown Source*.",
+      "semantic_scholar_id": "a1af39a6164c5512325b3587299848045e849f44",
+      "url": "https://www.semanticscholar.org/paper/a1af39a6164c5512325b3587299848045e849f44",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Distinguishing the reflective, algorithmic, and autonomous minds: Is it time for a tri-process theory?",
+      "authors": "Stanovich, K.",
+      "year": 2008,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1093/acprof:oso/9780199230167.003.0003",
+      "cited_by_count": 488,
+      "influential_citations": 60,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Stanovich, K. (2008). Distinguishing the reflective, algorithmic, and autonomous minds: Is it time for a tri-process theory?. *Unknown Source*. https://doi.org/10.1093/acprof:oso/9780199230167.003.0003",
+      "semantic_scholar_id": "435b8ce2b431ff1797008ae4633ba4fd3549c8fc",
+      "url": "https://www.semanticscholar.org/paper/435b8ce2b431ff1797008ae4633ba4fd3549c8fc",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Can quantum probability provide a new direction for cognitive modeling?",
+      "authors": "Pothos, E., & Busemeyer, J.",
+      "year": 2013,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/S0140525X12001525",
+      "cited_by_count": 387,
+      "influential_citations": 20,
+      "is_open_access": true,
+      "oa_url": "http://www.hss.cmu.edu/departments/sds/ddmlab/papers/S0140525X12002956a.pdf",
+      "apa_citation": "Pothos, E., & Busemeyer, J. (2013). Can quantum probability provide a new direction for cognitive modeling?. *Behavioral and Brain Sciences*. https://doi.org/10.1017/S0140525X12001525",
+      "semantic_scholar_id": "3be2697ee9b069dc340f08ea93a0a2e85b542ad4",
+      "url": "https://www.semanticscholar.org/paper/3be2697ee9b069dc340f08ea93a0a2e85b542ad4",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology",
+        "Physics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "All Frames Are Not Created Equal: A Typology and Critical Analysis of Framing Effects.",
+      "authors": "Levin, I., Schneider, S., & Gaeth, G.",
+      "year": 1998,
+      "journal": "Organizational Behavior and Human Decision Processes",
+      "doi": "https://doi.org/10.1006/OBHD.1998.2804",
+      "cited_by_count": 2609,
+      "influential_citations": 213,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Levin, I., Schneider, S., & Gaeth, G. (1998). All Frames Are Not Created Equal: A Typology and Critical Analysis of Framing Effects.. *Organizational Behavior and Human Decision Processes*. https://doi.org/10.1006/OBHD.1998.2804",
+      "semantic_scholar_id": "6981295c720ab95dcbfc3c270419b39c790059d2",
+      "url": "https://www.semanticscholar.org/paper/6981295c720ab95dcbfc3c270419b39c790059d2",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "MAPS OF BOUNDED RATIONALITY: A PERSPECTIVE ON INTUITIVE JUDGMENT AND CHOICE",
+      "authors": "Kahneman, D.",
+      "year": 2003,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 1055,
+      "influential_citations": 93,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kahneman, D. (2003). MAPS OF BOUNDED RATIONALITY: A PERSPECTIVE ON INTUITIVE JUDGMENT AND CHOICE. *Unknown Source*.",
+      "semantic_scholar_id": "2f7396b735d02672904ff441dff6c81efe964b61",
+      "url": "https://www.semanticscholar.org/paper/2f7396b735d02672904ff441dff6c81efe964b61",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Curvature of the Probability Weighting Function",
+      "authors": "Wu, G., & Gonzalez, R.",
+      "year": 1996,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1287/MNSC.42.12.1676",
+      "cited_by_count": 1058,
+      "influential_citations": 118,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Wu, G., & Gonzalez, R. (1996). Curvature of the Probability Weighting Function. *Unknown Source*. https://doi.org/10.1287/MNSC.42.12.1676",
+      "semantic_scholar_id": "9d80bb6c155dae893cb75011dc0457ad73640117",
+      "url": "https://www.semanticscholar.org/paper/9d80bb6c155dae893cb75011dc0457ad73640117",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Weighing Risk and Uncertainty",
+      "authors": "Tversky, A., & Fox, C.",
+      "year": 1995,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1037/0033-295X.102.2.269",
+      "cited_by_count": 1015,
+      "influential_citations": 64,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Tversky, A., & Fox, C. (1995). Weighing Risk and Uncertainty. *Unknown Source*. https://doi.org/10.1037/0033-295X.102.2.269",
+      "semantic_scholar_id": "1447f687d619a494f605b8f8f5857c40a6001d2c",
+      "url": "https://www.semanticscholar.org/paper/1447f687d619a494f605b8f8f5857c40a6001d2c",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Options traders exhibit subadditive decision weights",
+      "authors": "Fox, C., Rogers, B. A., & Tversky, A.",
+      "year": 1996,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1007/BF00055335",
+      "cited_by_count": 230,
+      "influential_citations": 14,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Fox, C., Rogers, B. A., & Tversky, A. (1996). Options traders exhibit subadditive decision weights. *Unknown Source*. https://doi.org/10.1007/BF00055335",
+      "semantic_scholar_id": "7b65b4abadf163f18e4c665808e891f38404a954",
+      "url": "https://www.semanticscholar.org/paper/7b65b4abadf163f18e4c665808e891f38404a954",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "A Test of the Theory of Reference-Dependent Preferences",
+      "authors": "Bateman, I., Munro, A., Rhodes, B., Starmer, C., & Sugden, R.",
+      "year": 1997,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1162/003355397555262",
+      "cited_by_count": 445,
+      "influential_citations": 31,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Bateman, I., Munro, A., Rhodes, B., Starmer, C., & Sugden, R. (1997). A Test of the Theory of Reference-Dependent Preferences. *Unknown Source*. https://doi.org/10.1162/003355397555262",
+      "semantic_scholar_id": "61d48d44a5842716713b3fc88a3eeb2b52dfa6d7",
+      "url": "https://www.semanticscholar.org/paper/61d48d44a5842716713b3fc88a3eeb2b52dfa6d7",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Cognitive sophistication does not attenuate the bias blind spot.",
+      "authors": "West, R. F., Meserve, R. J., & Stanovich, K.",
+      "year": 2012,
+      "journal": "Journal of Personality and Social Psychology",
+      "doi": "https://doi.org/10.1037/a0028857",
+      "cited_by_count": 289,
+      "influential_citations": 24,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "West, R. F., Meserve, R. J., & Stanovich, K. (2012). Cognitive sophistication does not attenuate the bias blind spot.. *Journal of Personality and Social Psychology*. https://doi.org/10.1037/a0028857",
+      "semantic_scholar_id": "ed32e5b2e2a4585927efd1bb55f4ec0914a6bbf5",
+      "url": "https://www.semanticscholar.org/paper/ed32e5b2e2a4585927efd1bb55f4ec0914a6bbf5",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Causal Schemata in Judgments under Uncertainty",
+      "authors": "Tversky, A., & Kahneman, D.",
+      "year": 1982,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1017/CBO9780511809477.009",
+      "cited_by_count": 654,
+      "influential_citations": 14,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Tversky, A., & Kahneman, D. (1982). Causal Schemata in Judgments under Uncertainty. *Unknown Source*. https://doi.org/10.1017/CBO9780511809477.009",
+      "semantic_scholar_id": "95a0c7fcb2516044f88cc2a14942953fa71786eb",
+      "url": "https://www.semanticscholar.org/paper/95a0c7fcb2516044f88cc2a14942953fa71786eb",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Fairness and the Assumptions of Economics",
+      "authors": "Kahneman, D., Knetsch, J., & Thaler, R.",
+      "year": 1986,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1086/296367",
+      "cited_by_count": 2517,
+      "influential_citations": 121,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kahneman, D., Knetsch, J., & Thaler, R. (1986). Fairness and the Assumptions of Economics. *Unknown Source*. https://doi.org/10.1086/296367",
+      "semantic_scholar_id": "a3d2dcfed78248ac3944c6b00ef97ed36807a1c1",
+      "url": "https://www.semanticscholar.org/paper/a3d2dcfed78248ac3944c6b00ef97ed36807a1c1",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "On the Framing of Multiple Prospects",
+      "authors": "Redelmeier, D., & Tversky, A.",
+      "year": 1992,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1111/j.1467-9280.1992.tb00025.x",
+      "cited_by_count": 224,
+      "influential_citations": 15,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Redelmeier, D., & Tversky, A. (1992). On the Framing of Multiple Prospects. *Unknown Source*. https://doi.org/10.1111/j.1467-9280.1992.tb00025.x",
+      "semantic_scholar_id": "bd604a66ded36b979143854df29007c5a5556195",
+      "url": "https://www.semanticscholar.org/paper/bd604a66ded36b979143854df29007c5a5556195",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Heuristics and biases",
+      "authors": "Fiedler, K., & Sydow, M.",
+      "year": 2015,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 319,
+      "influential_citations": 8,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Fiedler, K., & Sydow, M. (2015). Heuristics and biases. *Unknown Source*.",
+      "semantic_scholar_id": "1198fca2588fa18cab928d03fde2740050333db3",
+      "url": "https://www.semanticscholar.org/paper/1198fca2588fa18cab928d03fde2740050333db3",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Loss aversion and inhibition in dynamical models of multialternative choice.",
+      "authors": "Usher, M., & McClelland, J. L.",
+      "year": 2004,
+      "journal": "Psychology Review",
+      "doi": "https://doi.org/10.1037/0033-295X.111.3.757",
+      "cited_by_count": 374,
+      "influential_citations": 29,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Usher, M., & McClelland, J. L. (2004). Loss aversion and inhibition in dynamical models of multialternative choice.. *Psychology Review*. https://doi.org/10.1037/0033-295X.111.3.757",
+      "semantic_scholar_id": "97c7c53c074abc109a3ed7a018c208815b0ca98b",
+      "url": "https://www.semanticscholar.org/paper/97c7c53c074abc109a3ed7a018c208815b0ca98b",
+      "abstract": "The roles of loss aversion and inhibition among alternatives are examined in models of the similarity, compromise, and attraction effects that arise in choices among 3 alternatives differing on 2 attributes. R. M. Roe, J. R. Busemeyer, and J. T. Townsend (2001) have proposed a linear model in which effects previously attributed to loss aversion (A. Tversky & D. Kahneman, 1991) arise from attention switching between attributes and similarity-dependent inhibitory interactions among alternatives. H...",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Framing of Decisions and the Rationality of Choice.",
+      "authors": "Tversky, A., & Kahneman, D.",
+      "year": 1980,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 372,
+      "influential_citations": 19,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Tversky, A., & Kahneman, D. (1980). The Framing of Decisions and the Rationality of Choice.. *Unknown Source*.",
+      "semantic_scholar_id": "da37319ba64591bb74488fa341b59ed3e5be7683",
+      "url": "https://www.semanticscholar.org/paper/da37319ba64591bb74488fa341b59ed3e5be7683",
+      "abstract": "",
+      "fields": [
+        "Political Science",
+        "Psychology",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Venture Theory: A Model of Decision Weights",
+      "authors": "Hogarth, R., & Einhorn, H. J.",
+      "year": 1990,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1287/MNSC.36.7.780",
+      "cited_by_count": 366,
+      "influential_citations": 19,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Hogarth, R., & Einhorn, H. J. (1990). Venture Theory: A Model of Decision Weights. *Unknown Source*. https://doi.org/10.1287/MNSC.36.7.780",
+      "semantic_scholar_id": "f05775702fa1fea727524eb63b66dbd2d58fe45f",
+      "url": "https://www.semanticscholar.org/paper/f05775702fa1fea727524eb63b66dbd2d58fe45f",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Presentation and content: The use of base rates as a continuous variable.",
+      "authors": "Gigerenzer, G., Hell, W., & Blank, H.",
+      "year": 1988,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1037/0096-1523.14.3.513",
+      "cited_by_count": 381,
+      "influential_citations": 10,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_2547878_4/component/file_2561291/GG_Presentation_1988.pdf",
+      "apa_citation": "Gigerenzer, G., Hell, W., & Blank, H. (1988). Presentation and content: The use of base rates as a continuous variable.. *Unknown Source*. https://doi.org/10.1037/0096-1523.14.3.513",
+      "semantic_scholar_id": "fe96815993b8ee07f27fd084d224d3fc899ee32c",
+      "url": "https://www.semanticscholar.org/paper/fe96815993b8ee07f27fd084d224d3fc899ee32c",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Looking for Loss Aversion in Scanner Panel Data: The Confounding Effect of Price Response Heterogeneity",
+      "authors": "Bell, D. R., & Lattin, J.",
+      "year": 2000,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1287/MKSC.19.2.185.11802",
+      "cited_by_count": 249,
+      "influential_citations": 21,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Bell, D. R., & Lattin, J. (2000). Looking for Loss Aversion in Scanner Panel Data: The Confounding Effect of Price Response Heterogeneity. *Unknown Source*. https://doi.org/10.1287/MKSC.19.2.185.11802",
+      "semantic_scholar_id": "b7b291e71cd358be3232534b6a7a75ee38f16b16",
+      "url": "https://www.semanticscholar.org/paper/b7b291e71cd358be3232534b6a7a75ee38f16b16",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "A Handbook for data analysis in the behavioral sciences : methodological issues",
+      "authors": "Keren, G., & Lewis, C.",
+      "year": 1993,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.5860/choice.31-0602",
+      "cited_by_count": 298,
+      "influential_citations": 4,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Keren, G., & Lewis, C. (1993). A Handbook for data analysis in the behavioral sciences : methodological issues. *Unknown Source*. https://doi.org/10.5860/choice.31-0602",
+      "semantic_scholar_id": "6ab9127bc0dd0b88984fd84737a87b98b9898d44",
+      "url": "https://www.semanticscholar.org/paper/6ab9127bc0dd0b88984fd84737a87b98b9898d44",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Sources of the continued influence effect: When misinformation in memory affects later inferences.",
+      "authors": "Johnson, H. M., & Seifert, C.",
+      "year": 1994,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1037/0278-7393.20.6.1420",
+      "cited_by_count": 515,
+      "influential_citations": 54,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Johnson, H. M., & Seifert, C. (1994). Sources of the continued influence effect: When misinformation in memory affects later inferences.. *Unknown Source*. https://doi.org/10.1037/0278-7393.20.6.1420",
+      "semantic_scholar_id": "17936961f3d3cf4487a6c7d37f704e74394891fc",
+      "url": "https://www.semanticscholar.org/paper/17936961f3d3cf4487a6c7d37f704e74394891fc",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "New Paradoxes of Risky Decision Making",
+      "authors": "Birnbaum, M., Brandstätter, E., Luce, R. D., & Wakker, P.",
+      "year": null,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 334,
+      "influential_citations": 39,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Birnbaum, M., Brandstätter, E., Luce, R. D., & Wakker, P. (None). New Paradoxes of Risky Decision Making. *Unknown Source*.",
+      "semantic_scholar_id": "940f3968358d017abc66f72744295a3adf30bd65",
+      "url": "https://www.semanticscholar.org/paper/940f3968358d017abc66f72744295a3adf30bd65",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Informal Conceptions of Probability",
+      "authors": "Konold, C. E.",
+      "year": 1989,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1207/S1532690XCI0601_3",
+      "cited_by_count": 361,
+      "influential_citations": 45,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Konold, C. E. (1989). Informal Conceptions of Probability. *Unknown Source*. https://doi.org/10.1207/S1532690XCI0601_3",
+      "semantic_scholar_id": "04a6e740cd12c7581efbdce18420046186deb03e",
+      "url": "https://www.semanticscholar.org/paper/04a6e740cd12c7581efbdce18420046186deb03e",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Mental Simulation of Causality",
+      "authors": "Wells, G., & Gavanski, I.",
+      "year": 1989,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1037/0022-3514.56.2.161",
+      "cited_by_count": 399,
+      "influential_citations": 16,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Wells, G., & Gavanski, I. (1989). Mental Simulation of Causality. *Unknown Source*. https://doi.org/10.1037/0022-3514.56.2.161",
+      "semantic_scholar_id": "362090332d86a608732d866cc890c0113913ab39",
+      "url": "https://www.semanticscholar.org/paper/362090332d86a608732d866cc890c0113913ab39",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Asymmetric Promotion Effects and Brand Positioning",
+      "authors": "Bronnenberg, B. J., & Wathieu, L.",
+      "year": 1996,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1287/MKSC.15.4.379",
+      "cited_by_count": 209,
+      "influential_citations": 5,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Bronnenberg, B. J., & Wathieu, L. (1996). Asymmetric Promotion Effects and Brand Positioning. *Unknown Source*. https://doi.org/10.1287/MKSC.15.4.379",
+      "semantic_scholar_id": "567b756eb13d657416134ace7d5a44c08d81a92b",
+      "url": "https://www.semanticscholar.org/paper/567b756eb13d657416134ace7d5a44c08d81a92b",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Worry is reasonable: the role of explanations in pessimism about future personal events.",
+      "authors": "MacLeod, A., Williams, J., & Bekerian, D.",
+      "year": 1991,
+      "journal": "Journal of Abnormal Psychology",
+      "doi": "https://doi.org/10.1037//0021-843X.100.4.478",
+      "cited_by_count": 218,
+      "influential_citations": 5,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "MacLeod, A., Williams, J., & Bekerian, D. (1991). Worry is reasonable: the role of explanations in pessimism about future personal events.. *Journal of Abnormal Psychology*. https://doi.org/10.1037//0021-843X.100.4.478",
+      "semantic_scholar_id": "b59c9651d88ca4e538e87ce0ed53a2a3b90c986d",
+      "url": "https://www.semanticscholar.org/paper/b59c9651d88ca4e538e87ce0ed53a2a3b90c986d",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Medicine"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Recent EFFECTS OF FEAR AND ANGER ON PERCEIVED RISKS OF TERRORISM A National Field Experiment",
+      "authors": "Lerner, J. S., Gonzalez, R. M., Small, D. A., & Fischhoff, B.",
+      "year": 2002,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 266,
+      "influential_citations": 20,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Lerner, J. S., Gonzalez, R. M., Small, D. A., & Fischhoff, B. (2002). Recent EFFECTS OF FEAR AND ANGER ON PERCEIVED RISKS OF TERRORISM A National Field Experiment. *Unknown Source*.",
+      "semantic_scholar_id": "a0595ff4395f2dd6850a2fd6baf98df56722bfcf",
+      "url": "https://www.semanticscholar.org/paper/a0595ff4395f2dd6850a2fd6baf98df56722bfcf",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Political Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Adult Age Differences in Dual Information Processes: Implications for the Role of Affective and Deliberative Processes in Older Adults' Decision Making",
+      "authors": "Peters, E., Hess, T., Västfjäll, D., & Auman, C.",
+      "year": 2007,
+      "journal": "Perspectives on Psychological Science",
+      "doi": "https://doi.org/10.1111/j.1745-6916.2007.00025.x",
+      "cited_by_count": 348,
+      "influential_citations": 14,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Peters, E., Hess, T., Västfjäll, D., & Auman, C. (2007). Adult Age Differences in Dual Information Processes: Implications for the Role of Affective and Deliberative Processes in Older Adults' Decision Making. *Perspectives on Psychological Science*. https://doi.org/10.1111/j.1745-6916.2007.00025.x",
+      "semantic_scholar_id": "2028d56e2472f9ab9a05507d6f8459b5bea0dcfe",
+      "url": "https://www.semanticscholar.org/paper/2028d56e2472f9ab9a05507d6f8459b5bea0dcfe",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Medicine"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Conflict Between Intuitive and Rational Processing: When People Behave Against Their Better Judgment",
+      "authors": "Denes-Raj, V., & Epstein, S.",
+      "year": 1994,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1037/0022-3514.66.5.819",
+      "cited_by_count": 446,
+      "influential_citations": 12,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Denes-Raj, V., & Epstein, S. (1994). Conflict Between Intuitive and Rational Processing: When People Behave Against Their Better Judgment. *Unknown Source*. https://doi.org/10.1037/0022-3514.66.5.819",
+      "semantic_scholar_id": "27c508add6408280b2db9f7346417703cda03184",
+      "url": "https://www.semanticscholar.org/paper/27c508add6408280b2db9f7346417703cda03184",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Preference for Insuring against Probable Small Losses: Insurance Implications",
+      "authors": "Slovic, P., Fischhoff, B., Lichtenstein, S., Corrigan, B., & Combs, B.",
+      "year": 1977,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.2307/252136",
+      "cited_by_count": 416,
+      "influential_citations": 15,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Slovic, P., Fischhoff, B., Lichtenstein, S., Corrigan, B., & Combs, B. (1977). Preference for Insuring against Probable Small Losses: Insurance Implications. *Unknown Source*. https://doi.org/10.2307/252136",
+      "semantic_scholar_id": "c52114b44cad3ca661a918a5a945e0e4d735b34b",
+      "url": "https://www.semanticscholar.org/paper/c52114b44cad3ca661a918a5a945e0e4d735b34b",
+      "abstract": "",
+      "fields": [
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Myth of the Rational Market: A History of Risk, Reward, and Delusion on Wall Street",
+      "authors": "Fox, J.",
+      "year": 2009,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.5860/choice.47-5763",
+      "cited_by_count": 237,
+      "influential_citations": 15,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Fox, J. (2009). The Myth of the Rational Market: A History of Risk, Reward, and Delusion on Wall Street. *Unknown Source*. https://doi.org/10.5860/choice.47-5763",
+      "semantic_scholar_id": "e209cc8afc77bd3c91be399ae2e327fab0e5769f",
+      "url": "https://www.semanticscholar.org/paper/e209cc8afc77bd3c91be399ae2e327fab0e5769f",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "History",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Medical Heuristics: The Silent Adjudicators of Clinical Practice",
+      "authors": "McDonald, C. J.",
+      "year": 1996,
+      "journal": "Annals of Internal Medicine",
+      "doi": "https://doi.org/10.7326/0003-4819-124-1_Part_1-199601010-00009",
+      "cited_by_count": 217,
+      "influential_citations": 6,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "McDonald, C. J. (1996). Medical Heuristics: The Silent Adjudicators of Clinical Practice. *Annals of Internal Medicine*. https://doi.org/10.7326/0003-4819-124-1_Part_1-199601010-00009",
+      "semantic_scholar_id": "aa08bbaa122b8693acc50d15ce7550abbe4a35a9",
+      "url": "https://www.semanticscholar.org/paper/aa08bbaa122b8693acc50d15ce7550abbe4a35a9",
+      "abstract": "",
+      "fields": [
+        "Medicine"
+      ],
+      "source": "Semantic Scholar"
+    }
+  ]
+}

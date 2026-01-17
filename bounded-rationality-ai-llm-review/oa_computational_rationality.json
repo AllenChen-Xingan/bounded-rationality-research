@@ -1,0 +1,1800 @@
+{
+  "query": "computational rationality machine learning",
+  "total_count": 43454,
+  "page": 1,
+  "per_page": 50,
+  "total_pages": 870,
+  "search_date": "2026-01-17T12:56:39.417110",
+  "filters": {
+    "concept": "Cognitive Science",
+    "concepts": null,
+    "from_year": 2015,
+    "to_year": null,
+    "cited_by_count": null,
+    "open_access": false,
+    "peer_reviewed": false,
+    "type": null
+  },
+  "results": [
+    {
+      "title": "Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications",
+      "authors": "Al‐Fuqaha, A., Guizani, M., Mohammadi, M., Aledhari, M., & Ayyash, M.",
+      "year": 2015,
+      "journal": "IEEE Communications Surveys & Tutorials",
+      "doi": "https://doi.org/10.1109/comst.2015.2444095",
+      "cited_by_count": 7963,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/9739/7331734/07123563.pdf",
+      "apa_citation": "Al‐Fuqaha, A., Guizani, M., Mohammadi, M., Aledhari, M., & Ayyash, M. (2015). Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications. *IEEE Communications Surveys & Tutorials*. https://doi.org/10.1109/comst.2015.2444095",
+      "openalex_id": "https://openalex.org/W2134295053",
+      "abstract": "This paper provides an overview of the Internet of Things (IoT) with emphasis on enabling technologies, protocols, and application issues. The IoT is enabled by the latest developments in RFID, smart sensors, communication technologies, and Internet protocols. The basic premise is to have smart sensors collaborate directly without human involvement to deliver a new class of applications. The current revolution in Internet, mobile, and machine-to-machine (M2M) technologies can be seen as the firs...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.8215416669845581
+        },
+        {
+          "name": "Cloud computing",
+          "score": 0.6559300422668457
+        },
+        {
+          "name": "Internet of Things",
+          "score": 0.5586729049682617
+        },
+        {
+          "name": "Big data",
+          "score": 0.5176509022712708
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5119975209236145
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "SCENIC: single-cell regulatory network inference and clustering",
+      "authors": "Aibar, S., González‐Blas, C. B., Moerman, T., Huynh‐Thu, V. A., Imrichová, H., Hulselmans, G., Rambow, F., Marine, J., Geurts, P., Aerts, J., Oord, J. v. d., Atak, Z. K., Wouters, J., & Aerts, S.",
+      "year": 2017,
+      "journal": "Nature Methods",
+      "doi": "https://doi.org/10.1038/nmeth.4463",
+      "cited_by_count": 6275,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/nmeth.4463.pdf",
+      "apa_citation": "Aibar, S., González‐Blas, C. B., Moerman, T., Huynh‐Thu, V. A., Imrichová, H., Hulselmans, G., Rambow, F., Marine, J., Geurts, P., Aerts, J., Oord, J. v. d., Atak, Z. K., Wouters, J., & Aerts, S. (2017). SCENIC: single-cell regulatory network inference and clustering. *Nature Methods*. https://doi.org/10.1038/nmeth.4463",
+      "openalex_id": "https://openalex.org/W2616922646",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Cluster analysis",
+          "score": 0.7028442621231079
+        },
+        {
+          "name": "Inference",
+          "score": 0.6669564247131348
+        },
+        {
+          "name": "Computational biology",
+          "score": 0.6029925346374512
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5103957056999207
+        },
+        {
+          "name": "Gene regulatory network",
+          "score": 0.4360297918319702
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Dynamic Graph CNN for Learning on Point Clouds",
+      "authors": "Wang, Y., Sun, Y., Liu, Z., Sarma, S. E., Bronstein, M. M., & Solomon, J.",
+      "year": 2019,
+      "journal": "ACM Transactions on Graphics",
+      "doi": "https://doi.org/10.1145/3326362",
+      "cited_by_count": 6215,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3326362",
+      "apa_citation": "Wang, Y., Sun, Y., Liu, Z., Sarma, S. E., Bronstein, M. M., & Solomon, J. (2019). Dynamic Graph CNN for Learning on Point Clouds. *ACM Transactions on Graphics*. https://doi.org/10.1145/3326362",
+      "openalex_id": "https://openalex.org/W2979750740",
+      "abstract": "Point clouds provide a flexible geometric representation suitable for countless applications in computer graphics; they also comprise the raw output of most 3D data acquisition devices. While hand-designed features on point clouds have long been proposed in graphics and vision, however, the recent overwhelming success of convolutional neural networks (CNNs) for image analysis suggests the value of adapting insight from CNN to the point cloud world. Point clouds inherently lack topological inform...",
+      "concepts": [
+        {
+          "name": "Point cloud",
+          "score": 0.8819293975830078
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7835632562637329
+        },
+        {
+          "name": "Representation (politics)",
+          "score": 0.562655508518219
+        },
+        {
+          "name": "Convolutional neural network",
+          "score": 0.5174639821052551
+        },
+        {
+          "name": "Embedding",
+          "score": 0.5066860318183899
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Natural products in drug discovery: advances and opportunities",
+      "authors": "Atanasov, A. G., Zotchev, S. B., Dirsch, V. M., Orhan, İ. E., Banach, M., Rollinger, J. M., Barreca, D., Weckwerth, W., Bauer, R., Bayer, E. A., Majeed, S., Bishayee, A., Bochkov, V. N., Bonn, G. K., Braidy, N., Bučar, F., Cifuentes, A., D’Onofrio, G., Bodkin, M. J., ... Diederich, M.",
+      "year": 2021,
+      "journal": "Nature Reviews Drug Discovery",
+      "doi": "https://doi.org/10.1038/s41573-020-00114-z",
+      "cited_by_count": 4471,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41573-020-00114-z.pdf",
+      "apa_citation": "Atanasov, A. G., Zotchev, S. B., Dirsch, V. M., Orhan, İ. E., Banach, M., Rollinger, J. M., Barreca, D., Weckwerth, W., Bauer, R., Bayer, E. A., Majeed, S., Bishayee, A., Bochkov, V. N., Bonn, G. K., Braidy, N., Bučar, F., Cifuentes, A., D’Onofrio, G., Bodkin, M. J., ... Diederich, M. (2021). Natural products in drug discovery: advances and opportunities. *Nature Reviews Drug Discovery*. https://doi.org/10.1038/s41573-020-00114-z",
+      "openalex_id": "https://openalex.org/W3119952098",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Drug discovery",
+          "score": 0.689194917678833
+        },
+        {
+          "name": "Isolation (microbiology)",
+          "score": 0.510489821434021
+        },
+        {
+          "name": "Risk analysis (engineering)",
+          "score": 0.4975621998310089
+        },
+        {
+          "name": "Pharmaceutical industry",
+          "score": 0.4850582182407379
+        },
+        {
+          "name": "Natural (archaeology)",
+          "score": 0.47912073135375977
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Systematic review of research on artificial intelligence applications in higher education – where are the educators?",
+      "authors": "Zawacki‐Richter, O., Marín, V. I., Bond, M., & Gouverneur, F.",
+      "year": 2019,
+      "journal": "International Journal of Educational Technology in Higher Education",
+      "doi": "https://doi.org/10.1186/s41239-019-0171-0",
+      "cited_by_count": 4006,
+      "is_open_access": true,
+      "oa_url": "https://educationaltechnologyjournal.springeropen.com/track/pdf/10.1186/s41239-019-0171-0",
+      "apa_citation": "Zawacki‐Richter, O., Marín, V. I., Bond, M., & Gouverneur, F. (2019). Systematic review of research on artificial intelligence applications in higher education – where are the educators?. *International Journal of Educational Technology in Higher Education*. https://doi.org/10.1186/s41239-019-0171-0",
+      "openalex_id": "https://openalex.org/W2981863007",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Personalization",
+          "score": 0.6892635226249695
+        },
+        {
+          "name": "Profiling (computer programming)",
+          "score": 0.6379835605621338
+        },
+        {
+          "name": "Higher education",
+          "score": 0.5153176784515381
+        },
+        {
+          "name": "Scale (ratio)",
+          "score": 0.4708171486854553
+        },
+        {
+          "name": "Inclusion (mineral)",
+          "score": 0.4631836414337158
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",
+      "authors": "Dwivedi, Y. K., Hughes, L., Ismagilova, E., Aarts, G., Coombs, C., Crick, T., Duan, Y., Dwivedi, R., Edwards, J. S., Eirug, A., Galanos, V., Ilavarasan, P. V., Janssen, M., Jones, P., Kar, A. K., Kizgin, H., Kronemann, B., Lal, B., Lucini, B., ... Medaglia, R.",
+      "year": 2019,
+      "journal": "International Journal of Information Management",
+      "doi": "https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
+      "cited_by_count": 3558,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S026840121930917X",
+      "apa_citation": "Dwivedi, Y. K., Hughes, L., Ismagilova, E., Aarts, G., Coombs, C., Crick, T., Duan, Y., Dwivedi, R., Edwards, J. S., Eirug, A., Galanos, V., Ilavarasan, P. V., Janssen, M., Jones, P., Kar, A. K., Kizgin, H., Kronemann, B., Lal, B., Lucini, B., ... Medaglia, R. (2019). Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy. *International Journal of Information Management*. https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
+      "openalex_id": "https://openalex.org/W2969625533",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Pace",
+          "score": 0.8688945770263672
+        },
+        {
+          "name": "Transformative learning",
+          "score": 0.711154580116272
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.5423853993415833
+        },
+        {
+          "name": "Multidisciplinary approach",
+          "score": 0.5423179268836975
+        },
+        {
+          "name": "Supply chain",
+          "score": 0.44495099782943726
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Molecular Docking and Structure-Based Drug Design Strategies",
+      "authors": "Ferreira, L. L. G., Santos, R. N. d., Oliva, G., & Andricopulo, A. D.",
+      "year": 2015,
+      "journal": "Molecules",
+      "doi": "https://doi.org/10.3390/molecules200713384",
+      "cited_by_count": 2248,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1420-3049/20/7/13384/pdf?version=1437563670",
+      "apa_citation": "Ferreira, L. L. G., Santos, R. N. d., Oliva, G., & Andricopulo, A. D. (2015). Molecular Docking and Structure-Based Drug Design Strategies. *Molecules*. https://doi.org/10.3390/molecules200713384",
+      "openalex_id": "https://openalex.org/W1653739410",
+      "abstract": "Pharmaceutical research has successfully incorporated a wealth of molecular modeling methods, within a variety of drug discovery programs, to study complex biological and chemical systems. The integration of computational and experimental strategies has been of great value in the identification and development of novel promising compounds. Broadly used in modern drug design, molecular docking methods explore the ligand conformations adopted within the binding sites of macromolecular targets. Thi...",
+      "concepts": [
+        {
+          "name": "Docking (animal)",
+          "score": 0.7042223215103149
+        },
+        {
+          "name": "Computational biology",
+          "score": 0.6633591651916504
+        },
+        {
+          "name": "Drug discovery",
+          "score": 0.6347874402999878
+        },
+        {
+          "name": "Biochemical engineering",
+          "score": 0.5965770483016968
+        },
+        {
+          "name": "Protein–ligand docking",
+          "score": 0.48658668994903564
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "SeqGAN: Sequence Generative Adversarial Nets with Policy Gradient",
+      "authors": "Yu, L., Zhang, W., Wang, J., & Yu, Y.",
+      "year": 2017,
+      "journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "doi": "https://doi.org/10.1609/aaai.v31i1.10804",
+      "cited_by_count": 2248,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/10804/10663",
+      "apa_citation": "Yu, L., Zhang, W., Wang, J., & Yu, Y. (2017). SeqGAN: Sequence Generative Adversarial Nets with Policy Gradient. *Proceedings of the AAAI Conference on Artificial Intelligence*. https://doi.org/10.1609/aaai.v31i1.10804",
+      "openalex_id": "https://openalex.org/W2964268978",
+      "abstract": "As a new way of training generative models, Generative Adversarial Net (GAN) that uses a discriminative model to guide the training of the generative model has enjoyed considerable success in generating real-valued data. However, it has limitations when the goal is for generating sequences of discrete tokens. A major reason lies in that the discrete outputs from the generative model make it difficult to pass the gradient update from the discriminative model to the generative model. Also, the dis...",
+      "concepts": [
+        {
+          "name": "Discriminative model",
+          "score": 0.8014500141143799
+        },
+        {
+          "name": "Sequence (biology)",
+          "score": 0.7356579303741455
+        },
+        {
+          "name": "Generator (circuit theory)",
+          "score": 0.7322961688041687
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7321377992630005
+        },
+        {
+          "name": "Discriminator",
+          "score": 0.6723570823669434
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Where Is Current Research on Blockchain Technology?—A Systematic Review",
+      "authors": "Yli-Huumo, J., Ko, D., Choi, S., Park, S., & Smolander, K.",
+      "year": 2016,
+      "journal": "PLoS ONE",
+      "doi": "https://doi.org/10.1371/journal.pone.0163477",
+      "cited_by_count": 2234,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0163477&type=printable",
+      "apa_citation": "Yli-Huumo, J., Ko, D., Choi, S., Park, S., & Smolander, K. (2016). Where Is Current Research on Blockchain Technology?—A Systematic Review. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0163477",
+      "openalex_id": "https://openalex.org/W2527800909",
+      "abstract": "Blockchain is a decentralized transaction and data management technology developed first for Bitcoin cryptocurrency. The interest in Blockchain technology has been increasing since the idea was coined in 2008. The reason for the interest in Blockchain is its central attributes that provide security, anonymity and data integrity without any third party organization in control of the transactions, and therefore it creates interesting research areas, especially from the perspective of technical cha...",
+      "concepts": [
+        {
+          "name": "Blockchain",
+          "score": 0.9633657932281494
+        },
+        {
+          "name": "Cryptocurrency",
+          "score": 0.7920644879341125
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6429416537284851
+        },
+        {
+          "name": "Scalability",
+          "score": 0.5762888789176941
+        },
+        {
+          "name": "Data science",
+          "score": 0.556891679763794
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Recent advances and applications of machine learning in solid-state materials science",
+      "authors": "Schmidt, J., Marques, M. R. G., Botti, S., & Marques, M. A. L.",
+      "year": 2019,
+      "journal": "npj Computational Materials",
+      "doi": "https://doi.org/10.1038/s41524-019-0221-0",
+      "cited_by_count": 2200,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41524-019-0221-0.pdf",
+      "apa_citation": "Schmidt, J., Marques, M. R. G., Botti, S., & Marques, M. A. L. (2019). Recent advances and applications of machine learning in solid-state materials science. *npj Computational Materials*. https://doi.org/10.1038/s41524-019-0221-0",
+      "openalex_id": "https://openalex.org/W2968923792",
+      "abstract": "Abstract One of the most exciting tools that have entered the material science toolbox in recent years is machine learning. This collection of statistical methods has already proved to be capable of considerably speeding up both fundamental and applied research. At present, we are witnessing an explosion of works that develop and apply machine learning to solid-state systems. We provide a comprehensive overview and analysis of the most recent research in this topic. As a starting point, we intro...",
+      "concepts": [
+        {
+          "name": "Interpretability",
+          "score": 0.8451576828956604
+        },
+        {
+          "name": "Toolbox",
+          "score": 0.7814731597900391
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.7652289867401123
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.7290407419204712
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7001760005950928
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Open Quantum Materials Database (OQMD): assessing the accuracy of DFT formation energies",
+      "authors": "Kirklin, S., Saal, J. E., Meredig, B., Thompson, A., Doak, J. W., Aykol, M., Rühl, S., & Wolverton, C.",
+      "year": 2015,
+      "journal": "npj Computational Materials",
+      "doi": "https://doi.org/10.1038/npjcompumats.2015.10",
+      "cited_by_count": 2153,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/npjcompumats201510.pdf",
+      "apa_citation": "Kirklin, S., Saal, J. E., Meredig, B., Thompson, A., Doak, J. W., Aykol, M., Rühl, S., & Wolverton, C. (2015). The Open Quantum Materials Database (OQMD): assessing the accuracy of DFT formation energies. *npj Computational Materials*. https://doi.org/10.1038/npjcompumats.2015.10",
+      "openalex_id": "https://openalex.org/W2278970271",
+      "abstract": "Abstract The Open Quantum Materials Database (OQMD) is a high-throughput database currently consisting of nearly 300,000 density functional theory (DFT) total energy calculations of compounds from the Inorganic Crystal Structure Database (ICSD) and decorations of commonly occurring crystal structures. To maximise the impact of these data, the entire database is being made available, without restrictions, at www.oqmd.org/download . In this paper, we outline the structure and contents of the datab...",
+      "concepts": [
+        {
+          "name": "Density functional theory",
+          "score": 0.606597900390625
+        },
+        {
+          "name": "Database",
+          "score": 0.58202064037323
+        },
+        {
+          "name": "Atom (system on chip)",
+          "score": 0.5727559328079224
+        },
+        {
+          "name": "Stability (learning theory)",
+          "score": 0.49631816148757935
+        },
+        {
+          "name": "Error bar",
+          "score": 0.46377792954444885
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "NetMHCpan-4.1 and NetMHCIIpan-4.0: improved predictions of MHC antigen presentation by concurrent motif deconvolution and integration of MS MHC eluted ligand data",
+      "authors": "Reynisson, B., Alvarez, B., Paul, S., Peters, B., & Nielsen, M.",
+      "year": 2020,
+      "journal": "Nucleic Acids Research",
+      "doi": "https://doi.org/10.1093/nar/gkaa379",
+      "cited_by_count": 2060,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/nar/article-pdf/48/W1/W449/33433048/gkaa379.pdf",
+      "apa_citation": "Reynisson, B., Alvarez, B., Paul, S., Peters, B., & Nielsen, M. (2020). NetMHCpan-4.1 and NetMHCIIpan-4.0: improved predictions of MHC antigen presentation by concurrent motif deconvolution and integration of MS MHC eluted ligand data. *Nucleic Acids Research*. https://doi.org/10.1093/nar/gkaa379",
+      "openalex_id": "https://openalex.org/W3024570138",
+      "abstract": "Abstract Major histocompatibility complex (MHC) molecules are expressed on the cell surface, where they present peptides to T cells, which gives them a key role in the development of T-cell immune responses. MHC molecules come in two main variants: MHC Class I (MHC-I) and MHC Class II (MHC-II). MHC-I predominantly present peptides derived from intracellular proteins, whereas MHC-II predominantly presents peptides from extracellular proteins. In both cases, the binding between MHC and antigenic p...",
+      "concepts": [
+        {
+          "name": "Biology",
+          "score": 0.8803046941757202
+        },
+        {
+          "name": "Major histocompatibility complex",
+          "score": 0.5891539454460144
+        },
+        {
+          "name": "Antigen processing",
+          "score": 0.5557025074958801
+        },
+        {
+          "name": "Deconvolution",
+          "score": 0.51528000831604
+        },
+        {
+          "name": "Antigen",
+          "score": 0.47995880246162415
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Molecular Docking: Shifting Paradigms in Drug Discovery",
+      "authors": "Pinzi, L., & Rastelli, G.",
+      "year": 2019,
+      "journal": "International Journal of Molecular Sciences",
+      "doi": "https://doi.org/10.3390/ijms20184331",
+      "cited_by_count": 2037,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1422-0067/20/18/4331/pdf?version=1567591766",
+      "apa_citation": "Pinzi, L., & Rastelli, G. (2019). Molecular Docking: Shifting Paradigms in Drug Discovery. *International Journal of Molecular Sciences*. https://doi.org/10.3390/ijms20184331",
+      "openalex_id": "https://openalex.org/W2971801381",
+      "abstract": "Molecular docking is an established in silico structure-based method widely used in drug discovery. Docking enables the identification of novel compounds of therapeutic interest, predicting ligand-target interactions at a molecular level, or delineating structure-activity relationships (SAR), without knowing a priori the chemical structure of other target modulators. Although it was originally developed to help understanding the mechanisms of molecular recognition between small and large molecul...",
+      "concepts": [
+        {
+          "name": "Drug discovery",
+          "score": 0.7377805709838867
+        },
+        {
+          "name": "Docking (animal)",
+          "score": 0.6866450905799866
+        },
+        {
+          "name": "Drug repositioning",
+          "score": 0.6733351349830627
+        },
+        {
+          "name": "In silico",
+          "score": 0.6112165451049805
+        },
+        {
+          "name": "Computational biology",
+          "score": 0.6046813726425171
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Empirical Asset Pricing via Machine Learning",
+      "authors": "Gu, S., Kelly, B., & Xiu, D.",
+      "year": 2020,
+      "journal": "Review of Financial Studies",
+      "doi": "https://doi.org/10.1093/rfs/hhaa009",
+      "cited_by_count": 1895,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/rfs/article-pdf/33/5/2223/33209812/hhaa009.pdf",
+      "apa_citation": "Gu, S., Kelly, B., & Xiu, D. (2020). Empirical Asset Pricing via Machine Learning. *Review of Financial Studies*. https://doi.org/10.1093/rfs/hhaa009",
+      "openalex_id": "https://openalex.org/W4205539948",
+      "abstract": "Abstract We perform a comparative analysis of machine learning methods for the canonical problem of empirical asset pricing: measuring asset risk premiums. We demonstrate large economic gains to investors using machine learning forecasts, in some cases doubling the performance of leading regression-based strategies from the literature. We identify the best-performing methods (trees and neural networks) and trace their predictive gains to allowing nonlinear predictor interactions missed by other ...",
+      "concepts": [
+        {
+          "name": "Capital asset pricing model",
+          "score": 0.7436144351959229
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.6426714658737183
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6057676076889038
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5858373641967773
+        },
+        {
+          "name": "Artificial neural network",
+          "score": 0.5564541816711426
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Inverse molecular design using machine learning: Generative models for matter engineering",
+      "authors": "Sánchez-Lengeling, B., & Aspuru‐Guzik, A.",
+      "year": 2018,
+      "journal": "Science",
+      "doi": "https://doi.org/10.1126/science.aat2663",
+      "cited_by_count": 1876,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Sánchez-Lengeling, B., & Aspuru‐Guzik, A. (2018). Inverse molecular design using machine learning: Generative models for matter engineering. *Science*. https://doi.org/10.1126/science.aat2663",
+      "openalex_id": "https://openalex.org/W2883583109",
+      "abstract": "The discovery of new materials can bring enormous societal and technological progress. In this context, exploring completely the large space of potential materials is computationally intractable. Here, we review methods for achieving inverse design, which aims to discover tailored materials from the starting point of a particular desired functionality. Recent advances from the rapidly growing field of artificial intelligence, mostly from the subfield of machine learning, have resulted in a ferti...",
+      "concepts": [
+        {
+          "name": "Generative grammar",
+          "score": 0.7037906646728516
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6123313903808594
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5871790647506714
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.5097734332084656
+        },
+        {
+          "name": "Pace",
+          "score": 0.49672776460647583
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Evaluation of off-target and on-target scoring algorithms and integration into the guide RNA selection tool CRISPOR",
+      "authors": "Haeussler, M., Schönig, K., Eckert, H., Eschstruth, A., Mianné, J., Renaud, J., Schneider‐Maunoury, S., Shkumatava, A., Teboul, L., Kent, J., Joly, J., & Concordet, J.",
+      "year": 2016,
+      "journal": "Genome biology",
+      "doi": "https://doi.org/10.1186/s13059-016-1012-2",
+      "cited_by_count": 1785,
+      "is_open_access": true,
+      "oa_url": "https://genomebiology.biomedcentral.com/counter/pdf/10.1186/s13059-016-1012-2",
+      "apa_citation": "Haeussler, M., Schönig, K., Eckert, H., Eschstruth, A., Mianné, J., Renaud, J., Schneider‐Maunoury, S., Shkumatava, A., Teboul, L., Kent, J., Joly, J., & Concordet, J. (2016). Evaluation of off-target and on-target scoring algorithms and integration into the guide RNA selection tool CRISPOR. *Genome biology*. https://doi.org/10.1186/s13059-016-1012-2",
+      "openalex_id": "https://openalex.org/W2461013690",
+      "abstract": "Abstract Background The success of the CRISPR/Cas9 genome editing technique depends on the choice of the guide RNA sequence, which is facilitated by various websites. Despite the importance and popularity of these algorithms, it is unclear to which extent their predictions are in agreement with actual measurements. Results We conduct the first independent evaluation of CRISPR/Cas9 predictions. To this end, we collect data from eight SpCas9 off-target studies and compare them with the sites predi...",
+      "concepts": [
+        {
+          "name": "Biology",
+          "score": 0.7277529239654541
+        },
+        {
+          "name": "CRISPR",
+          "score": 0.6654676198959351
+        },
+        {
+          "name": "Popularity",
+          "score": 0.6074848771095276
+        },
+        {
+          "name": "Selection (genetic algorithm)",
+          "score": 0.6064240336418152
+        },
+        {
+          "name": "Human genetics",
+          "score": 0.6042030453681946
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The <scp>BioGRID</scp> database: A comprehensive biomedical resource of curated protein, genetic, and chemical interactions",
+      "authors": "Oughtred, R., Rust, J., Chang, C., Breitkreutz, B., Stark, C., Willems, A., Boucher, L., Leung, G., Kolas, N. K., Zhang, F., Dolma, S., Coulombe‐Huntington, J., Chatr‐aryamontri, A., Dolinski, K., & Tyers, M.",
+      "year": 2020,
+      "journal": "Protein Science",
+      "doi": "https://doi.org/10.1002/pro.3978",
+      "cited_by_count": 1726,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/pro.3978",
+      "apa_citation": "Oughtred, R., Rust, J., Chang, C., Breitkreutz, B., Stark, C., Willems, A., Boucher, L., Leung, G., Kolas, N. K., Zhang, F., Dolma, S., Coulombe‐Huntington, J., Chatr‐aryamontri, A., Dolinski, K., & Tyers, M. (2020). The <scp>BioGRID</scp> database: A comprehensive biomedical resource of curated protein, genetic, and chemical interactions. *Protein Science*. https://doi.org/10.1002/pro.3978",
+      "openalex_id": "https://openalex.org/W3093053585",
+      "abstract": "Abstract The BioGRID (Biological General Repository for Interaction Datasets, thebiogrid.org ) is an open‐access database resource that houses manually curated protein and genetic interactions from multiple species including yeast, worm, fly, mouse, and human. The ~1.93 million curated interactions in BioGRID can be used to build complex networks to facilitate biomedical discoveries, particularly as related to human health and disease. All BioGRID content is curated from primary experimental evi...",
+      "concepts": [
+        {
+          "name": "Resource (disambiguation)",
+          "score": 0.4761269688606262
+        },
+        {
+          "name": "Database",
+          "score": 0.4703426957130432
+        },
+        {
+          "name": "Computational biology",
+          "score": 0.45906713604927063
+        },
+        {
+          "name": "Chemistry",
+          "score": 0.3930782973766327
+        },
+        {
+          "name": "Biology",
+          "score": 0.32345229387283325
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Graph convolutional networks: a comprehensive review",
+      "authors": "Zhang, S., Tong, H., Xu, J., & Maciejewski, R.",
+      "year": 2019,
+      "journal": "Computational Social Networks",
+      "doi": "https://doi.org/10.1186/s40649-019-0069-y",
+      "cited_by_count": 1628,
+      "is_open_access": true,
+      "oa_url": "https://computationalsocialnetworks.springeropen.com/track/pdf/10.1186/s40649-019-0069-y",
+      "apa_citation": "Zhang, S., Tong, H., Xu, J., & Maciejewski, R. (2019). Graph convolutional networks: a comprehensive review. *Computational Social Networks*. https://doi.org/10.1186/s40649-019-0069-y",
+      "openalex_id": "https://openalex.org/W2985331920",
+      "abstract": "Abstract Graphs naturally appear in numerous application domains, ranging from social analysis, bioinformatics to computer vision. The unique capability of graphs enables capturing the structural relations among data, and thus allows to harvest more insights compared to analyzing data in isolation. However, it is often very challenging to solve the learning problems on graphs, because (1) many types of data are not originally structured as graphs, such as images and text data, and (2) for graph-...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.5066138505935669
+        },
+        {
+          "name": "Graph",
+          "score": 0.484823614358902
+        },
+        {
+          "name": "Theoretical computer science",
+          "score": 0.11884191632270813
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Machine learning in materials informatics: recent applications and prospects",
+      "authors": "Ramprasad, R., Batra, R., Pilania, G., Mannodi‐Kanakkithodi, A., & Kim, C.",
+      "year": 2017,
+      "journal": "npj Computational Materials",
+      "doi": "https://doi.org/10.1038/s41524-017-0056-5",
+      "cited_by_count": 1627,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41524-017-0056-5.pdf",
+      "apa_citation": "Ramprasad, R., Batra, R., Pilania, G., Mannodi‐Kanakkithodi, A., & Kim, C. (2017). Machine learning in materials informatics: recent applications and prospects. *npj Computational Materials*. https://doi.org/10.1038/s41524-017-0056-5",
+      "openalex_id": "https://openalex.org/W2963784900",
+      "abstract": "Abstract Propelled partly by the Materials Genome Initiative, and partly by the algorithmic developments and the resounding successes of data-driven efforts in other domains, informatics strategies are beginning to take shape within materials science. These approaches lead to surrogate machine learning models that enable rapid predictions based purely on past data rather than by direct experimentation or by computations/simulations in which fundamental equations are explicitly solved. Data-centr...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6980394721031189
+        },
+        {
+          "name": "Informatics",
+          "score": 0.6778385639190674
+        },
+        {
+          "name": "Data science",
+          "score": 0.6716209650039673
+        },
+        {
+          "name": "Domain (mathematical analysis)",
+          "score": 0.5613667368888855
+        },
+        {
+          "name": "Fingerprint (computing)",
+          "score": 0.5255624055862427
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Natural language processing: state of the art, current trends and challenges",
+      "authors": "Khurana, D., Koli, A., Khatter, K., & Singh, S.",
+      "year": 2022,
+      "journal": "Multimedia Tools and Applications",
+      "doi": "https://doi.org/10.1007/s11042-022-13428-4",
+      "cited_by_count": 1564,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11042-022-13428-4.pdf",
+      "apa_citation": "Khurana, D., Koli, A., Khatter, K., & Singh, S. (2022). Natural language processing: state of the art, current trends and challenges. *Multimedia Tools and Applications*. https://doi.org/10.1007/s11042-022-13428-4",
+      "openalex_id": "https://openalex.org/W2747680751",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Automatic summarization",
+          "score": 0.9348819255828857
+        },
+        {
+          "name": "Computer science",
+          "score": 0.9244873523712158
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.7600528001785278
+        },
+        {
+          "name": "Machine translation",
+          "score": 0.7408267259597778
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.7295196056365967
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A general-purpose machine learning framework for predicting properties of inorganic materials",
+      "authors": "Ward, L., Agrawal, A., Choudhary, A., & Wolverton, C.",
+      "year": 2016,
+      "journal": "npj Computational Materials",
+      "doi": "https://doi.org/10.1038/npjcompumats.2016.28",
+      "cited_by_count": 1525,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/npjcompumats201628.pdf",
+      "apa_citation": "Ward, L., Agrawal, A., Choudhary, A., & Wolverton, C. (2016). A general-purpose machine learning framework for predicting properties of inorganic materials. *npj Computational Materials*. https://doi.org/10.1038/npjcompumats.2016.28",
+      "openalex_id": "https://openalex.org/W2464725281",
+      "abstract": "Abstract A very active area of materials research is to devise methods that use machine learning to automatically extract predictive models from existing materials data. While prior examples have demonstrated successful models for some applications, many more applications exist where machine learning can make a strong impact. To enable faster development of machine-learning-based models for such applications, we have created a framework capable of being applied to a broad range of materials data...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7177993655204773
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.6573723554611206
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.5816711783409119
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5580894351005554
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5311656594276428
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Causability and explainability of artificial intelligence in medicine",
+      "authors": "Holzinger, A., Langs, G., Denk, H., Zatloukal, K., & Müller, H.",
+      "year": 2019,
+      "journal": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
+      "doi": "https://doi.org/10.1002/widm.1312",
+      "cited_by_count": 1499,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/widm.1312",
+      "apa_citation": "Holzinger, A., Langs, G., Denk, H., Zatloukal, K., & Müller, H. (2019). Causability and explainability of artificial intelligence in medicine. *Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery*. https://doi.org/10.1002/widm.1312",
+      "openalex_id": "https://openalex.org/W2927351257",
+      "abstract": "Explainable artificial intelligence (AI) is attracting much interest in medicine. Technically, the problem of explainability is as old as AI itself and classic AI represented comprehensible retraceable approaches. However, their weakness was in dealing with uncertainties of the real world. Through the introduction of probabilistic learning, applications became increasingly successful, but increasingly opaque. Explainable AI deals with the implementation of transparency and traceability of statis...",
+      "concepts": [
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.7351721525192261
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6697574853897095
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5802075862884521
+        },
+        {
+          "name": "Usability",
+          "score": 0.5391530990600586
+        },
+        {
+          "name": "Probabilistic logic",
+          "score": 0.5285621881484985
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "NetMHCpan-4.0: Improved Peptide–MHC Class I Interaction Predictions Integrating Eluted Ligand and Peptide Binding Affinity Data",
+      "authors": "Jurtz, V., Paul, S., Andreatta, M., Marcatili, P., Peters, B., & Nielsen, M.",
+      "year": 2017,
+      "journal": "The Journal of Immunology",
+      "doi": "https://doi.org/10.4049/jimmunol.1700893",
+      "cited_by_count": 1457,
+      "is_open_access": true,
+      "oa_url": "https://www.jimmunol.org/content/jimmunol/199/9/3360.full.pdf",
+      "apa_citation": "Jurtz, V., Paul, S., Andreatta, M., Marcatili, P., Peters, B., & Nielsen, M. (2017). NetMHCpan-4.0: Improved Peptide–MHC Class I Interaction Predictions Integrating Eluted Ligand and Peptide Binding Affinity Data. *The Journal of Immunology*. https://doi.org/10.4049/jimmunol.1700893",
+      "openalex_id": "https://openalex.org/W2953065444",
+      "abstract": "Abstract Cytotoxic T cells are of central importance in the immune system’s response to disease. They recognize defective cells by binding to peptides presented on the cell surface by MHC class I molecules. Peptide binding to MHC molecules is the single most selective step in the Ag-presentation pathway. Therefore, in the quest for T cell epitopes, the prediction of peptide binding to MHC molecules has attracted widespread attention. In the past, predictors of peptide–MHC interactions have prima...",
+      "concepts": [
+        {
+          "name": "Peptide",
+          "score": 0.7424070835113525
+        },
+        {
+          "name": "Elution",
+          "score": 0.6708119511604309
+        },
+        {
+          "name": "Ligand (biochemistry)",
+          "score": 0.5805896520614624
+        },
+        {
+          "name": "Chemistry",
+          "score": 0.5440908670425415
+        },
+        {
+          "name": "Class (philosophy)",
+          "score": 0.4672422707080841
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "ARTIFICIAL INTELLIGENCE FOR THE REAL WORLD",
+      "authors": "Unknown Author",
+      "year": 2023,
+      "journal": "International Research Journal of Modernization in Engineering Technology and Science",
+      "doi": "https://doi.org/10.56726/irjmets42512",
+      "cited_by_count": 1447,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.56726/irjmets42512",
+      "apa_citation": "Unknown Author (2023). ARTIFICIAL INTELLIGENCE FOR THE REAL WORLD. *International Research Journal of Modernization in Engineering Technology and Science*. https://doi.org/10.56726/irjmets42512",
+      "openalex_id": "https://openalex.org/W4382987554",
+      "abstract": "Artificial intelligence (A.I.) is a multidisciplinary field aimed at automating tasks that currently need human intelligence.Despite its lack of general familiarity, artificial intelligence (AI) is a technology that is revolutionizing every aspect of life.This article aims to educate laypeople about AI and encourage them to utilize it as a tool in many disciplines to rethink how we combine data, analyze it, and make choices.We quickly covered what artificial intelligence (AI) is, how it works, a...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.36997196078300476
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.3418131470680237
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Antimicrobial Peptides: Classification, Design, Application and Research Progress in Multiple Fields",
+      "authors": "Huan, Y., Kong, Q., Mou, H., & Yi, H.",
+      "year": 2020,
+      "journal": "Frontiers in Microbiology",
+      "doi": "https://doi.org/10.3389/fmicb.2020.582779",
+      "cited_by_count": 1442,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2020.582779/pdf",
+      "apa_citation": "Huan, Y., Kong, Q., Mou, H., & Yi, H. (2020). Antimicrobial Peptides: Classification, Design, Application and Research Progress in Multiple Fields. *Frontiers in Microbiology*. https://doi.org/10.3389/fmicb.2020.582779",
+      "openalex_id": "https://openalex.org/W3092909579",
+      "abstract": "Antimicrobial peptides (AMPs) are a class of small peptides that widely exist in nature and they are an important part of the innate immune system of different organisms. AMPs have a wide range of inhibitory effects against bacteria, fungi, parasites and viruses. The emergence of antibiotic-resistant microorganisms and the increasing of concerns about the use of antibiotics resulted in the development of AMPs, which have a good application prospect in medicine, food, animal husbandry, agricultur...",
+      "concepts": [
+        {
+          "name": "Antimicrobial peptides",
+          "score": 0.6483761072158813
+        },
+        {
+          "name": "Antimicrobial",
+          "score": 0.6425809860229492
+        },
+        {
+          "name": "Computational biology",
+          "score": 0.4696098268032074
+        },
+        {
+          "name": "Biology",
+          "score": 0.43890029191970825
+        },
+        {
+          "name": "Computer science",
+          "score": 0.34887540340423584
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Extended <scp>tight‐binding</scp> quantum chemistry methods",
+      "authors": "Bannwarth, C., Caldeweyher, E., Ehlert, S., Hansen, A., Pracht, P., Seibert, J., Spicher, S., & Grimme, S.",
+      "year": 2020,
+      "journal": "Wiley Interdisciplinary Reviews Computational Molecular Science",
+      "doi": "https://doi.org/10.1002/wcms.1493",
+      "cited_by_count": 1374,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wcms.1493",
+      "apa_citation": "Bannwarth, C., Caldeweyher, E., Ehlert, S., Hansen, A., Pracht, P., Seibert, J., Spicher, S., & Grimme, S. (2020). Extended <scp>tight‐binding</scp> quantum chemistry methods. *Wiley Interdisciplinary Reviews Computational Molecular Science*. https://doi.org/10.1002/wcms.1493",
+      "openalex_id": "https://openalex.org/W3048565185",
+      "abstract": "Abstract This review covers a family of atomistic, mostly quantum chemistry (QC) based semiempirical methods for the fast and reasonably accurate description of large molecules in gas and condensed phase. The theory is derived from a density functional (DFT) perturbation expansion of the electron density in fluctuation terms to various orders similar to the original density functional tight binding model. The term “eXtended” in their name (xTB) emphasizes the parameter availability for almost th...",
+      "concepts": [
+        {
+          "name": "Multipole expansion",
+          "score": 0.579922080039978
+        },
+        {
+          "name": "Statistical physics",
+          "score": 0.5541613698005676
+        },
+        {
+          "name": "Perturbation theory (quantum mechanics)",
+          "score": 0.5054407119750977
+        },
+        {
+          "name": "Density functional theory",
+          "score": 0.49747636914253235
+        },
+        {
+          "name": "Quantum chemistry",
+          "score": 0.45476916432380676
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Artificial Intelligence and Management: The Automation–Augmentation Paradox",
+      "authors": "Raisch, S., & Krakowski, S.",
+      "year": 2021,
+      "journal": "Academy of Management Review",
+      "doi": "https://doi.org/10.5465/amr.2018.0072",
+      "cited_by_count": 1314,
+      "is_open_access": true,
+      "oa_url": "https://journals.aom.org/doi/full/10.5465/amr.2018.0072",
+      "apa_citation": "Raisch, S., & Krakowski, S. (2021). Artificial Intelligence and Management: The Automation–Augmentation Paradox. *Academy of Management Review*. https://doi.org/10.5465/amr.2018.0072",
+      "openalex_id": "https://openalex.org/W4247155454",
+      "abstract": "Taking three recent business books on artificial intelligence (AI) as a starting point, we explore the automation and augmentation concepts in the management domain. Whereas automation implies that machines take over a human task, augmentation means that humans collaborate closely with machines to perform a task. Taking a normative stance, the three books advise organizations to prioritize augmentation, which they relate to superior performance. Using a more comprehensive paradox theory perspect...",
+      "concepts": [
+        {
+          "name": "Automation",
+          "score": 0.7265713214874268
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.5663167238235474
+        },
+        {
+          "name": "Interdependence",
+          "score": 0.5635492205619812
+        },
+        {
+          "name": "Normative",
+          "score": 0.5604448318481445
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.5080108642578125
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Data Feminism",
+      "authors": "D’Ignazio, C., & Klein, L.",
+      "year": 2020,
+      "journal": "The MIT Press eBooks",
+      "doi": "https://doi.org/10.7551/mitpress/11805.001.0001",
+      "cited_by_count": 1283,
+      "is_open_access": true,
+      "oa_url": "https://direct.mit.edu/books/book-pdf/2390355/book_9780262358521.pdf",
+      "apa_citation": "D’Ignazio, C., & Klein, L. (2020). Data Feminism. *The MIT Press eBooks*. https://doi.org/10.7551/mitpress/11805.001.0001",
+      "openalex_id": "https://openalex.org/W4242918116",
+      "abstract": "A new way of thinking about data science and data ethics that is informed by the ideas of intersectional feminism. Today, data science is a form of power. It has been used to expose injustice, improve health outcomes, and topple governments. But it has also been used to discriminate, police, and surveil. This potential for good, on the one hand, and harm, on the other, makes it essential to ask: Data science by whom? Data science for whom? Data science with whose interests in mind? The narrative...",
+      "concepts": [
+        {
+          "name": "Feminism",
+          "score": 0.8395800590515137
+        },
+        {
+          "name": "Big data",
+          "score": 0.5084356665611267
+        },
+        {
+          "name": "Injustice",
+          "score": 0.44801682233810425
+        },
+        {
+          "name": "Sociology",
+          "score": 0.3876326084136963
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.33319342136383057
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "A strategic framework for artificial intelligence in marketing",
+      "authors": "Huang, M., & Rust, R. T.",
+      "year": 2020,
+      "journal": "Journal of the Academy of Marketing Science",
+      "doi": "https://doi.org/10.1007/s11747-020-00749-9",
+      "cited_by_count": 1257,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11747-020-00749-9.pdf",
+      "apa_citation": "Huang, M., & Rust, R. T. (2020). A strategic framework for artificial intelligence in marketing. *Journal of the Academy of Marketing Science*. https://doi.org/10.1007/s11747-020-00749-9",
+      "openalex_id": "https://openalex.org/W3094793347",
+      "abstract": "Abstract The authors develop a three-stage framework for strategic marketing planning, incorporating multiple artificial intelligence (AI) benefits: mechanical AI for automating repetitive marketing functions and activities, thinking AI for processing data to arrive at decisions, and feeling AI for analyzing interactions and human emotions. This framework lays out the ways that AI can be used for marketing research, strategy (segmentation, targeting, and positioning, STP), and actions. At the ma...",
+      "concepts": [
+        {
+          "name": "Personalization",
+          "score": 0.6646221876144409
+        },
+        {
+          "name": "Feeling",
+          "score": 0.6126742959022522
+        },
+        {
+          "name": "Market segmentation",
+          "score": 0.5812984704971313
+        },
+        {
+          "name": "Marketing research",
+          "score": 0.579798698425293
+        },
+        {
+          "name": "Marketing and artificial intelligence",
+          "score": 0.5765012502670288
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Bayesian New Statistics: Hypothesis testing, estimation, meta-analysis, and power analysis from a Bayesian perspective",
+      "authors": "Kruschke, J. K., & Liddell, T. M.",
+      "year": 2017,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/s13423-016-1221-4",
+      "cited_by_count": 1251,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/s13423-016-1221-4.pdf",
+      "apa_citation": "Kruschke, J. K., & Liddell, T. M. (2017). The Bayesian New Statistics: Hypothesis testing, estimation, meta-analysis, and power analysis from a Bayesian perspective. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/s13423-016-1221-4",
+      "openalex_id": "https://openalex.org/W3124625789",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Frequentist inference",
+          "score": 0.9422287940979004
+        },
+        {
+          "name": "Bayesian statistics",
+          "score": 0.7500119209289551
+        },
+        {
+          "name": "Bayesian probability",
+          "score": 0.6793883442878723
+        },
+        {
+          "name": "Statistical hypothesis testing",
+          "score": 0.5653558969497681
+        },
+        {
+          "name": "Bayes factor",
+          "score": 0.559476912021637
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Deep Neural Networks: A New Framework for Modeling Biological Vision and Brain Information Processing",
+      "authors": "Kriegeskorte, N.",
+      "year": 2015,
+      "journal": "Annual Review of Vision Science",
+      "doi": "https://doi.org/10.1146/annurev-vision-082114-035447",
+      "cited_by_count": 1100,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-vision-082114-035447",
+      "apa_citation": "Kriegeskorte, N. (2015). Deep Neural Networks: A New Framework for Modeling Biological Vision and Brain Information Processing. *Annual Review of Vision Science*. https://doi.org/10.1146/annurev-vision-082114-035447",
+      "openalex_id": "https://openalex.org/W2176287621",
+      "abstract": "Recent advances in neural network modeling have enabled major strides in computer vision and other artificial intelligence applications. Human-level visual recognition abilities are coming within reach of artificial systems. Artificial neural networks are inspired by the brain, and their computations could be implemented in biological neurons. Convolutional feedforward networks, which now dominate computer vision, take further inspiration from the architecture of the primate visual hierarchy. Ho...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7002029418945312
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.679969072341919
+        },
+        {
+          "name": "Feed forward",
+          "score": 0.5908771753311157
+        },
+        {
+          "name": "Artificial neural network",
+          "score": 0.5490154027938843
+        },
+        {
+          "name": "Computational model",
+          "score": 0.503703773021698
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Fairness and Abstraction in Sociotechnical Systems",
+      "authors": "Selbst, A. D., boyd, d., Friedler, S. A., Venkatasubramanian, S., & Vertesi, J.",
+      "year": 2019,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3287560.3287598",
+      "cited_by_count": 1097,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3287560.3287598",
+      "apa_citation": "Selbst, A. D., boyd, d., Friedler, S. A., Venkatasubramanian, S., & Vertesi, J. (2019). Fairness and Abstraction in Sociotechnical Systems. *Unknown Source*. https://doi.org/10.1145/3287560.3287598",
+      "openalex_id": "https://openalex.org/W2897154134",
+      "abstract": "A key goal of the fair-ML community is to develop machine-learning based systems that, once introduced into a social context, can achieve social and legal outcomes such as fairness, justice, and due process. Bedrock concepts in computer science---such as abstraction and modular design---are used to define notions of fairness and discrimination, to produce fairness-aware learning algorithms, and to intervene at different stages of a decision-making pipeline to produce \"fair\" outcomes. In this pap...",
+      "concepts": [
+        {
+          "name": "Sociotechnical system",
+          "score": 0.9302752017974854
+        },
+        {
+          "name": "Abstraction",
+          "score": 0.7571583986282349
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7353072762489319
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6316409111022949
+        },
+        {
+          "name": "Pipeline (software)",
+          "score": 0.5345667004585266
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Review on Linear Regression Comprehensive in Machine Learning",
+      "authors": "Maulud, D. H., & Abdulazeez, A. M.",
+      "year": 2020,
+      "journal": "Journal of Applied Science and Technology Trends",
+      "doi": "https://doi.org/10.38094/jastt1457",
+      "cited_by_count": 1096,
+      "is_open_access": true,
+      "oa_url": "https://jastt.org/index.php/jasttpath/article/download/57/20",
+      "apa_citation": "Maulud, D. H., & Abdulazeez, A. M. (2020). A Review on Linear Regression Comprehensive in Machine Learning. *Journal of Applied Science and Technology Trends*. https://doi.org/10.38094/jastt1457",
+      "openalex_id": "https://openalex.org/W3118299338",
+      "abstract": "Perhaps one of the most common and comprehensive statistical and machine learning algorithms are linear regression. Linear regression is used to find a linear relationship between one or more predictors. The linear regression has two types: simple regression and multiple regression (MLR). This paper discusses various works by different researchers on linear regression and polynomial regression and compares their performance using the best approach to optimize prediction and precision. Almost all...",
+      "concepts": [
+        {
+          "name": "Proper linear model",
+          "score": 0.8086767196655273
+        },
+        {
+          "name": "Linear regression",
+          "score": 0.7402860522270203
+        },
+        {
+          "name": "Polynomial regression",
+          "score": 0.7124077081680298
+        },
+        {
+          "name": "Regression diagnostic",
+          "score": 0.6903350353240967
+        },
+        {
+          "name": "Regression analysis",
+          "score": 0.6045580506324768
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "DARPA's Explainable Artificial Intelligence Program",
+      "authors": "Gunning, D., & Aha, D. W.",
+      "year": 2019,
+      "journal": "AI Magazine",
+      "doi": "https://doi.org/10.1609/aimag.v40i2.2850",
+      "cited_by_count": 1091,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/aimagazine/article/download/2850/3419",
+      "apa_citation": "Gunning, D., & Aha, D. W. (2019). DARPA's Explainable Artificial Intelligence Program. *AI Magazine*. https://doi.org/10.1609/aimag.v40i2.2850",
+      "openalex_id": "https://openalex.org/W2954503794",
+      "abstract": "Dramatic success in machine learning has led to a new wave of AI applications (for example, transportation, security, medicine, finance, defense) that offer tremendous benefits but cannot explain their decisions and actions to human users. DARPA's explainable artificial intelligence (XAI) program endeavors to create AI systems whose learned models and decisions can be understood and appropriately trusted by end users. Realizing this goal requires methods for learning more explainable models, des...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7091721892356873
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.6145921349525452
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.4278530478477478
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.39413583278656006
+        },
+        {
+          "name": "Management science",
+          "score": 0.3371308445930481
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A practical guide to single-cell RNA-sequencing for biomedical research and clinical applications",
+      "authors": "Haque, A., Engel, J. A., Teichmann, S. A., & Lönnberg, T.",
+      "year": 2017,
+      "journal": "Genome Medicine",
+      "doi": "https://doi.org/10.1186/s13073-017-0467-4",
+      "cited_by_count": 1073,
+      "is_open_access": true,
+      "oa_url": "https://genomemedicine.biomedcentral.com/counter/pdf/10.1186/s13073-017-0467-4",
+      "apa_citation": "Haque, A., Engel, J. A., Teichmann, S. A., & Lönnberg, T. (2017). A practical guide to single-cell RNA-sequencing for biomedical research and clinical applications. *Genome Medicine*. https://doi.org/10.1186/s13073-017-0467-4",
+      "openalex_id": "https://openalex.org/W2746479894",
+      "abstract": "RNA sequencing (RNA-seq) is a genomic approach for the detection and quantitative analysis of messenger RNA molecules in a biological sample and is useful for studying cellular responses. RNA-seq has fueled much discovery and innovation in medicine over recent years. For practical reasons, the technique is usually conducted on samples comprising thousands to millions of cells. However, this has hindered direct assessment of the fundamental unit of biology-the cell. Since the first single-cell RN...",
+      "concepts": [
+        {
+          "name": "Computational biology",
+          "score": 0.6118203401565552
+        },
+        {
+          "name": "Human genetics",
+          "score": 0.6018520593643188
+        },
+        {
+          "name": "Molecular cell biology",
+          "score": 0.47017496824264526
+        },
+        {
+          "name": "Systems biology",
+          "score": 0.44266873598098755
+        },
+        {
+          "name": "Genome Biology",
+          "score": 0.424194872379303
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Toward a Rational and Mechanistic Account of Mental Effort",
+      "authors": "Shenhav, A., Musslick, S., Lieder, F., Kool, W., Griffiths, T. L., Cohen, J. D., & Botvinick, M.",
+      "year": 2017,
+      "journal": "Annual Review of Neuroscience",
+      "doi": "https://doi.org/10.1146/annurev-neuro-072116-031526",
+      "cited_by_count": 1069,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-neuro-072116-031526",
+      "apa_citation": "Shenhav, A., Musslick, S., Lieder, F., Kool, W., Griffiths, T. L., Cohen, J. D., & Botvinick, M. (2017). Toward a Rational and Mechanistic Account of Mental Effort. *Annual Review of Neuroscience*. https://doi.org/10.1146/annurev-neuro-072116-031526",
+      "openalex_id": "https://openalex.org/W2600886565",
+      "abstract": "In spite of its familiar phenomenology, the mechanistic basis for mental effort remains poorly understood. Although most researchers agree that mental effort is aversive and stems from limitations in our capacity to exercise cognitive control, it is unclear what gives rise to those limitations and why they result in an experience of control as costly. The presence of these control costs also raises further questions regarding how best to allocate mental effort to minimize those costs and maximiz...",
+      "concepts": [
+        {
+          "name": "Cognition",
+          "score": 0.628386914730072
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6107609272003174
+        },
+        {
+          "name": "Mental effort",
+          "score": 0.5743327140808105
+        },
+        {
+          "name": "Mechanism (biology)",
+          "score": 0.5352082848548889
+        },
+        {
+          "name": "Control (management)",
+          "score": 0.5043078660964966
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "CO2 hydrogenation to high-value products via heterogeneous catalysis",
+      "authors": "Ye, R., Ding, J., Gong, W., Argyle, M. D., Zhong, Q., Wang, Y., Russell, C. K., Xu, Z., Russell, A. G., Li, Q., Fan, M., & Yao, Y.",
+      "year": 2019,
+      "journal": "Nature Communications",
+      "doi": "https://doi.org/10.1038/s41467-019-13638-9",
+      "cited_by_count": 1031,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41467-019-13638-9.pdf",
+      "apa_citation": "Ye, R., Ding, J., Gong, W., Argyle, M. D., Zhong, Q., Wang, Y., Russell, C. K., Xu, Z., Russell, A. G., Li, Q., Fan, M., & Yao, Y. (2019). CO2 hydrogenation to high-value products via heterogeneous catalysis. *Nature Communications*. https://doi.org/10.1038/s41467-019-13638-9",
+      "openalex_id": "https://openalex.org/W2995656838",
+      "abstract": "Abstract Recently, carbon dioxide capture and conversion, along with hydrogen from renewable resources, provide an alternative approach to synthesis of useful fuels and chemicals. People are increasingly interested in developing innovative carbon dioxide hydrogenation catalysts, and the pace of progress in this area is accelerating. Accordingly, this perspective presents current state of the art and outlook in synthesis of light olefins, dimethyl ether, liquid fuels, and alcohols through two lea...",
+      "concepts": [
+        {
+          "name": "Value (mathematics)",
+          "score": 0.5657237768173218
+        },
+        {
+          "name": "Catalysis",
+          "score": 0.5108330249786377
+        },
+        {
+          "name": "Chemistry",
+          "score": 0.42399781942367554
+        },
+        {
+          "name": "Business",
+          "score": 0.36987993121147156
+        },
+        {
+          "name": "Computer science",
+          "score": 0.26996079087257385
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Control strategies for active lower extremity prosthetics and orthotics: a review",
+      "authors": "Tucker, M. R., Olivier, J., Pagel, A., Bleuler, H., Bouri, M., Lambercy, O., Millán, J. d. R., Riener, R., Vallery, H., & Gassert, R.",
+      "year": 2015,
+      "journal": "Journal of NeuroEngineering and Rehabilitation",
+      "doi": "https://doi.org/10.1186/1743-0003-12-1",
+      "cited_by_count": 1031,
+      "is_open_access": true,
+      "oa_url": "https://jneuroengrehab.biomedcentral.com/counter/pdf/10.1186/1743-0003-12-1",
+      "apa_citation": "Tucker, M. R., Olivier, J., Pagel, A., Bleuler, H., Bouri, M., Lambercy, O., Millán, J. d. R., Riener, R., Vallery, H., & Gassert, R. (2015). Control strategies for active lower extremity prosthetics and orthotics: a review. *Journal of NeuroEngineering and Rehabilitation*. https://doi.org/10.1186/1743-0003-12-1",
+      "openalex_id": "https://openalex.org/W2142114107",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Orthotics",
+          "score": 0.7077051997184753
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.612371027469635
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5821006298065186
+        },
+        {
+          "name": "Wearable computer",
+          "score": 0.574114978313446
+        },
+        {
+          "name": "Control (management)",
+          "score": 0.5676108002662659
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "End-to-end design of wearable sensors",
+      "authors": "Ates, H. C., Nguyen, P. Q., Gonzalez‐Macia, L., Morales‐Narváez, E., Güder, F., Collins, J. J., & Dincer, C.",
+      "year": 2022,
+      "journal": "Nature Reviews Materials",
+      "doi": "https://doi.org/10.1038/s41578-022-00460-x",
+      "cited_by_count": 990,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41578-022-00460-x.pdf",
+      "apa_citation": "Ates, H. C., Nguyen, P. Q., Gonzalez‐Macia, L., Morales‐Narváez, E., Güder, F., Collins, J. J., & Dincer, C. (2022). End-to-end design of wearable sensors. *Nature Reviews Materials*. https://doi.org/10.1038/s41578-022-00460-x",
+      "openalex_id": "https://openalex.org/W4286560842",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Wearable computer",
+          "score": 0.8917473554611206
+        },
+        {
+          "name": "Wearable technology",
+          "score": 0.6687873005867004
+        },
+        {
+          "name": "Computer science",
+          "score": 0.649321973323822
+        },
+        {
+          "name": "Smartwatch",
+          "score": 0.4735628366470337
+        },
+        {
+          "name": "Human–computer interaction",
+          "score": 0.44073253870010376
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Computational approaches streamlining drug discovery",
+      "authors": "Sadybekov, A., & Katritch, V.",
+      "year": 2023,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-023-05905-z",
+      "cited_by_count": 972,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-023-05905-z.pdf",
+      "apa_citation": "Sadybekov, A., & Katritch, V. (2023). Computational approaches streamlining drug discovery. *Nature*. https://doi.org/10.1038/s41586-023-05905-z",
+      "openalex_id": "https://openalex.org/W4367049415",
+      "abstract": "Computer-aided drug discovery has been around for decades, although the past few years have seen a tectonic shift towards embracing computational technologies in both academia and pharma. This shift is largely defined by the flood of data on ligand properties and binding to therapeutic targets and their 3D structures, abundant computing capacities and the advent of on-demand virtual libraries of drug-like small molecules in their billions. Taking full advantage of these resources requires fast c...",
+      "concepts": [
+        {
+          "name": "Drug discovery",
+          "score": 0.8697309494018555
+        },
+        {
+          "name": "Virtual screening",
+          "score": 0.8508635759353638
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6267465949058533
+        },
+        {
+          "name": "Data science",
+          "score": 0.5029601454734802
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.49974799156188965
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "A Survey on Consensus Mechanisms and Mining Strategy Management in Blockchain Networks",
+      "authors": "Wang, W., Hoang, D. T., Hu, P., Xiong, Z., Niyato, D., Wang, P., Wen, Y., & Kim, D. I.",
+      "year": 2019,
+      "journal": "IEEE Access",
+      "doi": "https://doi.org/10.1109/access.2019.2896108",
+      "cited_by_count": 958,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08629877.pdf",
+      "apa_citation": "Wang, W., Hoang, D. T., Hu, P., Xiong, Z., Niyato, D., Wang, P., Wen, Y., & Kim, D. I. (2019). A Survey on Consensus Mechanisms and Mining Strategy Management in Blockchain Networks. *IEEE Access*. https://doi.org/10.1109/access.2019.2896108",
+      "openalex_id": "https://openalex.org/W2905867785",
+      "abstract": "The past decade has witnessed the rapid evolution in blockchain technologies, which has attracted tremendous interests from both the research communities and industries. The blockchain network was originated from the Internet financial sector as a decentralized, immutable ledger system for transactional data ordering. Nowadays, it is envisioned as a powerful backbone/framework for decentralized data processing and data-driven self-organization in flat, open-access networks. In particular, the pl...",
+      "concepts": [
+        {
+          "name": "Blockchain",
+          "score": 0.9598312377929688
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6270769834518433
+        },
+        {
+          "name": "Consensus algorithm",
+          "score": 0.41714349389076233
+        },
+        {
+          "name": "Data mining",
+          "score": 0.33104413747787476
+        },
+        {
+          "name": "Data science",
+          "score": 0.3227473497390747
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Machine learning &amp; artificial intelligence in the quantum domain: a review of recent progress",
+      "authors": "Dunjko, V., & Briegel, H. J.",
+      "year": 2018,
+      "journal": "Reports on Progress in Physics",
+      "doi": "https://doi.org/10.1088/1361-6633/aab406",
+      "cited_by_count": 952,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/abs/1709.02779",
+      "apa_citation": "Dunjko, V., & Briegel, H. J. (2018). Machine learning &amp; artificial intelligence in the quantum domain: a review of recent progress. *Reports on Progress in Physics*. https://doi.org/10.1088/1361-6633/aab406",
+      "openalex_id": "https://openalex.org/W2792315573",
+      "abstract": "Quantum information technologies, on the one hand, and intelligent learning systems, on the other, are both emergent technologies that are likely to have a transformative impact on our society in the future. The respective underlying fields of basic research-quantum information versus machine learning (ML) and artificial intelligence (AI)-have their own specific questions and challenges, which have hitherto been investigated largely independently. However, in a growing body of recent work, resea...",
+      "concepts": [
+        {
+          "name": "Transformative learning",
+          "score": 0.6427200436592102
+        },
+        {
+          "name": "Quantum",
+          "score": 0.6310610771179199
+        },
+        {
+          "name": "Quantum machine learning",
+          "score": 0.5590864419937134
+        },
+        {
+          "name": "Quantum computer",
+          "score": 0.5493407845497131
+        },
+        {
+          "name": "Physics",
+          "score": 0.5335636138916016
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "AI-based chatbots in customer service and their effects on user compliance",
+      "authors": "Adam, M., Wessel, M., & Benlian, A.",
+      "year": 2020,
+      "journal": "Electronic Markets",
+      "doi": "https://doi.org/10.1007/s12525-020-00414-7",
+      "cited_by_count": 941,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s12525-020-00414-7.pdf",
+      "apa_citation": "Adam, M., Wessel, M., & Benlian, A. (2020). AI-based chatbots in customer service and their effects on user compliance. *Electronic Markets*. https://doi.org/10.1007/s12525-020-00414-7",
+      "openalex_id": "https://openalex.org/W3012220842",
+      "abstract": "Abstract Communicating with customers through live chat interfaces has become an increasingly popular means to provide real-time customer service in many e-commerce settings. Today, human chat service agents are frequently replaced by conversational software agents or chatbots, which are systems designed to communicate with human users by means of natural language often based on artificial intelligence (AI). Though cost- and time-saving opportunities triggered a widespread implementation of AI-b...",
+      "concepts": [
+        {
+          "name": "Chatbot",
+          "score": 0.9736993312835693
+        },
+        {
+          "name": "Consistency (knowledge bases)",
+          "score": 0.6981250643730164
+        },
+        {
+          "name": "Computer science",
+          "score": 0.661849856376648
+        },
+        {
+          "name": "Compliance (psychology)",
+          "score": 0.6526750326156616
+        },
+        {
+          "name": "Customer service",
+          "score": 0.6177344918251038
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Reservoir computing using dynamic memristors for temporal information processing",
+      "authors": "Du, C., Cai, F., Zidan, M. A., Ma, W., Lee, S. H., & Lü, W.",
+      "year": 2017,
+      "journal": "Nature Communications",
+      "doi": "https://doi.org/10.1038/s41467-017-02337-y",
+      "cited_by_count": 925,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41467-017-02337-y.pdf",
+      "apa_citation": "Du, C., Cai, F., Zidan, M. A., Ma, W., Lee, S. H., & Lü, W. (2017). Reservoir computing using dynamic memristors for temporal information processing. *Nature Communications*. https://doi.org/10.1038/s41467-017-02337-y",
+      "openalex_id": "https://openalex.org/W2772397789",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Reservoir computing",
+          "score": 0.8820294141769409
+        },
+        {
+          "name": "Memristor",
+          "score": 0.8788574934005737
+        },
+        {
+          "name": "Computer science",
+          "score": 0.816957950592041
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.5444406867027283
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.5333046317100525
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Importance Nested Sampling and the MultiNest Algorithm",
+      "authors": "Feroz, F., Hobson, M. P., Cameron, E., & Pettitt, A. N.",
+      "year": 2019,
+      "journal": "The Open Journal of Astrophysics",
+      "doi": "https://doi.org/10.21105/astro.1306.2144",
+      "cited_by_count": 921,
+      "is_open_access": true,
+      "oa_url": "https://astro.theoj.org/article/11120.pdf",
+      "apa_citation": "Feroz, F., Hobson, M. P., Cameron, E., & Pettitt, A. N. (2019). Importance Nested Sampling and the MultiNest Algorithm. *The Open Journal of Astrophysics*. https://doi.org/10.21105/astro.1306.2144",
+      "openalex_id": "https://openalex.org/W1886713477",
+      "abstract": "Bayesian inference involves two main computational challenges. First, in\\nestimating the parameters of some model for the data, the posterior\\ndistribution may well be highly multi-modal: a regime in which the convergence\\nto stationarity of traditional Markov Chain Monte Carlo (MCMC) techniques\\nbecomes incredibly slow. Second, in selecting between a set of competing models\\nthe necessary estimation of the Bayesian evidence for each is, by definition, a\\n(possibly high-dimensional) integration ...",
+      "concepts": [
+        {
+          "name": "Markov chain Monte Carlo",
+          "score": 0.7877011299133301
+        },
+        {
+          "name": "Computer science",
+          "score": 0.623763918876648
+        },
+        {
+          "name": "Algorithm",
+          "score": 0.6169463992118835
+        },
+        {
+          "name": "Bayesian inference",
+          "score": 0.5968632102012634
+        },
+        {
+          "name": "Bayesian probability",
+          "score": 0.5709061622619629
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Bias in data‐driven artificial intelligence systems—An introductory survey",
+      "authors": "Ntoutsi, E., Fafalios, P., Gadiraju, U., Iosifidis, V., Nejdl, W., Vidal, M., Ruggieri, S., Turini, F., Papadopoulos, S., Krasanakis, E., Kompatsiaris, I., Kinder‐Kurlanda, K., Wagner, C., Karimi, F., Fernández, M., Alani, H., Berendt, B., Kruegel, T., Heinze, C., ... Broelemann, K.",
+      "year": 2020,
+      "journal": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
+      "doi": "https://doi.org/10.1002/widm.1356",
+      "cited_by_count": 919,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/widm.1356",
+      "apa_citation": "Ntoutsi, E., Fafalios, P., Gadiraju, U., Iosifidis, V., Nejdl, W., Vidal, M., Ruggieri, S., Turini, F., Papadopoulos, S., Krasanakis, E., Kompatsiaris, I., Kinder‐Kurlanda, K., Wagner, C., Karimi, F., Fernández, M., Alani, H., Berendt, B., Kruegel, T., Heinze, C., ... Broelemann, K. (2020). Bias in data‐driven artificial intelligence systems—An introductory survey. *Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery*. https://doi.org/10.1002/widm.1356",
+      "openalex_id": "https://openalex.org/W3004493409",
+      "abstract": "Abstract Artificial Intelligence (AI)‐based systems are widely employed nowadays to make decisions that have far‐reaching impact on individuals and society. Their decisions might affect everyone, everywhere, and anytime, entailing concerns about potential human rights issues. Therefore, it is necessary to move beyond traditional AI algorithms optimized for predictive performance and embed ethical and legal principles in their design, training, and deployment to ensure social good while still ben...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6980424523353577
+        },
+        {
+          "name": "Big data",
+          "score": 0.6293061971664429
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6219213008880615
+        },
+        {
+          "name": "Software deployment",
+          "score": 0.6191319823265076
+        },
+        {
+          "name": "Ethical issues",
+          "score": 0.5369249582290649
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Scaling deep learning for materials discovery",
+      "authors": "Merchant, A., Batzner, S., Schoenholz, S. S., Aykol, M., Cheon, G., & Cubuk, E. D.",
+      "year": 2023,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-023-06735-9",
+      "cited_by_count": 915,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-023-06735-9.pdf",
+      "apa_citation": "Merchant, A., Batzner, S., Schoenholz, S. S., Aykol, M., Cheon, G., & Cubuk, E. D. (2023). Scaling deep learning for materials discovery. *Nature*. https://doi.org/10.1038/s41586-023-06735-9",
+      "openalex_id": "https://openalex.org/W4389132751",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6216340065002441
+        },
+        {
+          "name": "Deep learning",
+          "score": 0.41978245973587036
+        },
+        {
+          "name": "Convex hull",
+          "score": 0.41741806268692017
+        },
+        {
+          "name": "Scaling",
+          "score": 0.414595365524292
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.39417409896850586
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Survey of Quantization Methods for Efficient Neural Network Inference",
+      "authors": "Gholami, A., Kim, S., Dong, Z., Yao, Z., Mahoney, M. W., & Keutzer, K.",
+      "year": 2022,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1201/9781003162810-13",
+      "cited_by_count": 912,
+      "is_open_access": true,
+      "oa_url": "https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.1201/9781003162810-13&type=chapterpdf",
+      "apa_citation": "Gholami, A., Kim, S., Dong, Z., Yao, Z., Mahoney, M. W., & Keutzer, K. (2022). A Survey of Quantization Methods for Efficient Neural Network Inference. *Unknown Source*. https://doi.org/10.1201/9781003162810-13",
+      "openalex_id": "https://openalex.org/W3137147200",
+      "abstract": "As soon as abstract mathematical computations were adapted to computation on digital computers, the problem of efficient representation, manipulation, and communication of the numerical values in those computations arose.Strongly related to the problem of numerical representation is the problem of quantization: in what manner should a set of continuous real-valued numbers be distributed over a fixed discrete set of numbers to minimize the number of bits required and also to maximize the accuracy...",
+      "concepts": [
+        {
+          "name": "Artificial neural network",
+          "score": 0.6412742733955383
+        },
+        {
+          "name": "Inference",
+          "score": 0.6386726498603821
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5472825765609741
+        },
+        {
+          "name": "Quantization (signal processing)",
+          "score": 0.5394400358200073
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.42277202010154724
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "Machine learning in materials science",
+      "authors": "Wei, J., Chu, X., Sun, X., Xu, K., Deng, H., Chen, J., Wei, Z., & Lei, M.",
+      "year": 2019,
+      "journal": "InfoMat",
+      "doi": "https://doi.org/10.1002/inf2.12028",
+      "cited_by_count": 907,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/inf2.12028",
+      "apa_citation": "Wei, J., Chu, X., Sun, X., Xu, K., Deng, H., Chen, J., Wei, Z., & Lei, M. (2019). Machine learning in materials science. *InfoMat*. https://doi.org/10.1002/inf2.12028",
+      "openalex_id": "https://openalex.org/W2972418846",
+      "abstract": "Abstract Traditional methods of discovering new materials, such as the empirical trial and error method and the density functional theory (DFT)‐based method, are unable to keep pace with the development of materials science today due to their long development cycles, low efficiency, and high costs. Accordingly, due to its low computational cost and short development cycle, machine learning is coupled with powerful data processing and high prediction performance and is being widely used in materi...",
+      "concepts": [
+        {
+          "name": "Pace",
+          "score": 0.7790430784225464
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7196688055992126
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.5401481986045837
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.47467803955078125
+        },
+        {
+          "name": "Development (topology)",
+          "score": 0.453507661819458
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Single-molecule localization microscopy",
+      "authors": "Lelek, M., Gyparaki, M. T., Beliu, G., Schueder, F., Griffié, J., Manley, S., Jungmann, R., Sauer, M., Lakadamyali, M., & Zimmer, C.",
+      "year": 2021,
+      "journal": "Nature Reviews Methods Primers",
+      "doi": "https://doi.org/10.1038/s43586-021-00038-x",
+      "cited_by_count": 893,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s43586-021-00038-x.pdf",
+      "apa_citation": "Lelek, M., Gyparaki, M. T., Beliu, G., Schueder, F., Griffié, J., Manley, S., Jungmann, R., Sauer, M., Lakadamyali, M., & Zimmer, C. (2021). Single-molecule localization microscopy. *Nature Reviews Methods Primers*. https://doi.org/10.1038/s43586-021-00038-x",
+      "openalex_id": "https://openalex.org/W3167557279",
+      "abstract": "Single-molecule localization microscopy (SMLM) describes a family of powerful imaging techniques that dramatically improve spatial resolution over standard, diffraction-limited microscopy techniques and can image biological structures at the molecular scale. In SMLM, individual fluorescent molecules are computationally localized from diffraction-limited image sequences and the localizations are used to generate a super-resolution image or a time course of super-resolution images, or to define mo...",
+      "concepts": [
+        {
+          "name": "Resolution (logic)",
+          "score": 0.5548499822616577
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5273669362068176
+        },
+        {
+          "name": "Superresolution",
+          "score": 0.527237594127655
+        },
+        {
+          "name": "Microscopy",
+          "score": 0.5180159211158752
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.49508658051490784
+        }
+      ],
+      "type": "article"
+    }
+  ]
+}

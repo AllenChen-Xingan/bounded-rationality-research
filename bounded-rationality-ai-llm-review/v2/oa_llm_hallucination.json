@@ -1,0 +1,3560 @@
+{
+  "query": "LLM hallucination",
+  "total_count": 10542,
+  "page": 1,
+  "per_page": 100,
+  "total_pages": 106,
+  "search_date": "2026-01-17T13:24:41.847908",
+  "filters": {
+    "concept": null,
+    "concepts": null,
+    "from_year": 2022,
+    "to_year": null,
+    "cited_by_count": null,
+    "open_access": false,
+    "peer_reviewed": false,
+    "type": null
+  },
+  "results": [
+    {
+      "title": "ChatGPT Utility in Healthcare Education, Research, and Practice: Systematic Review on the Promising Perspectives and Valid Concerns",
+      "authors": "Sallam, M.",
+      "year": 2023,
+      "journal": "Healthcare",
+      "doi": "https://doi.org/10.3390/healthcare11060887",
+      "cited_by_count": 2445,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2227-9032/11/6/887/pdf?version=1679359384",
+      "apa_citation": "Sallam, M. (2023). ChatGPT Utility in Healthcare Education, Research, and Practice: Systematic Review on the Promising Perspectives and Valid Concerns. *Healthcare*. https://doi.org/10.3390/healthcare11060887",
+      "openalex_id": "https://openalex.org/W4327946446",
+      "abstract": "ChatGPT is an artificial intelligence (AI)-based conversational large language model (LLM). The potential applications of LLMs in health care education, research, and practice could be promising if the associated valid concerns are proactively examined and addressed. The current systematic review aimed to investigate the utility of ChatGPT in health care education, research, and practice and to highlight its potential limitations. Using the PRIMSA guidelines, a systematic search was conducted to...",
+      "concepts": [
+        {
+          "name": "Health care",
+          "score": 0.6327419281005859
+        },
+        {
+          "name": "Documentation",
+          "score": 0.49680617451667786
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.4834097623825073
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.46689853072166443
+        },
+        {
+          "name": "Medical education",
+          "score": 0.45745033025741577
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Large language models encode clinical knowledge",
+      "authors": "Singhal, K., Azizi, S., Tu, T., Mahdavi, S. S., Lee, J., Chung, H. W., Scales, N., Tanwani, A. K., Cole-Lewis, H., Pfohl, S., Payne, P. W., Seneviratne, M., Gamble, P., Kelly, C., Babiker, A., Schärli, N., Chowdhery, A., Mansfield, P., Demner‐Fushman, D., ... Arcas, B. A. y.",
+      "year": 2023,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-023-06291-2",
+      "cited_by_count": 2399,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-023-06291-2.pdf",
+      "apa_citation": "Singhal, K., Azizi, S., Tu, T., Mahdavi, S. S., Lee, J., Chung, H. W., Scales, N., Tanwani, A. K., Cole-Lewis, H., Pfohl, S., Payne, P. W., Seneviratne, M., Gamble, P., Kelly, C., Babiker, A., Schärli, N., Chowdhery, A., Mansfield, P., Demner‐Fushman, D., ... Arcas, B. A. y. (2023). Large language models encode clinical knowledge. *Nature*. https://doi.org/10.1038/s41586-023-06291-2",
+      "openalex_id": "https://openalex.org/W4384071683",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7156330347061157
+        },
+        {
+          "name": "Benchmark (surveying)",
+          "score": 0.5696850419044495
+        },
+        {
+          "name": "Language model",
+          "score": 0.5208899974822998
+        },
+        {
+          "name": "Comprehension",
+          "score": 0.5193799138069153
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5067122578620911
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Revolutionizing healthcare: the role of artificial intelligence in clinical practice",
+      "authors": "Alowais, S. A., Alghamdi, S. S., Alsuhebany, N., Alqahtani, T., Alshaya, A., Almohareb, S. N., Aldairem, A., Alrashed, M., Saleh, K. B., Badreldin, H. A., Yami, M. S. A., Harbi, S. A., & Albekairy, A.",
+      "year": 2023,
+      "journal": "BMC Medical Education",
+      "doi": "https://doi.org/10.1186/s12909-023-04698-z",
+      "cited_by_count": 2319,
+      "is_open_access": true,
+      "oa_url": "https://bmcmededuc.biomedcentral.com/counter/pdf/10.1186/s12909-023-04698-z",
+      "apa_citation": "Alowais, S. A., Alghamdi, S. S., Alsuhebany, N., Alqahtani, T., Alshaya, A., Almohareb, S. N., Aldairem, A., Alrashed, M., Saleh, K. B., Badreldin, H. A., Yami, M. S. A., Harbi, S. A., & Albekairy, A. (2023). Revolutionizing healthcare: the role of artificial intelligence in clinical practice. *BMC Medical Education*. https://doi.org/10.1186/s12909-023-04698-z",
+      "openalex_id": "https://openalex.org/W4386958277",
+      "abstract": "Abstract Introduction Healthcare systems are complex and challenging for all stakeholders, but artificial intelligence (AI) has transformed various fields, including healthcare, with the potential to improve patient care and quality of life. Rapid AI advancements can revolutionize healthcare by integrating it into clinical practice. Reporting AI’s role in clinical practice is crucial for successful implementation by equipping healthcare providers with essential knowledge and tools. Research Sign...",
+      "concepts": [
+        {
+          "name": "Health care",
+          "score": 0.7640427947044373
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.49577197432518005
+        },
+        {
+          "name": "Applications of artificial intelligence",
+          "score": 0.48470258712768555
+        },
+        {
+          "name": "Medicine",
+          "score": 0.43311747908592224
+        },
+        {
+          "name": "Leverage (statistics)",
+          "score": 0.419842392206192
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "How Does ChatGPT Perform on the United States Medical Licensing Examination (USMLE)? The Implications of Large Language Models for Medical Education and Knowledge Assessment",
+      "authors": "Gilson, A., Safranek, C., Huang, T., Socrates, V., Chi, L., Taylor, R. A., & Chartash, D.",
+      "year": 2023,
+      "journal": "JMIR Medical Education",
+      "doi": "https://doi.org/10.2196/45312",
+      "cited_by_count": 1848,
+      "is_open_access": true,
+      "oa_url": "https://mededu.jmir.org/2023/1/e45312/PDF",
+      "apa_citation": "Gilson, A., Safranek, C., Huang, T., Socrates, V., Chi, L., Taylor, R. A., & Chartash, D. (2023). How Does ChatGPT Perform on the United States Medical Licensing Examination (USMLE)? The Implications of Large Language Models for Medical Education and Knowledge Assessment. *JMIR Medical Education*. https://doi.org/10.2196/45312",
+      "openalex_id": "https://openalex.org/W4319460874",
+      "abstract": "Background Chat Generative Pre-trained Transformer (ChatGPT) is a 175-billion-parameter natural language processing model that can generate conversation-style responses to user input. Objective This study aimed to evaluate the performance of ChatGPT on questions within the scope of the United States Medical Licensing Examination (USMLE) Step 1 and Step 2 exams, as well as to analyze responses for user interpretability. Methods We used 2 sets of multiple-choice questions to evaluate ChatGPT’s per...",
+      "concepts": [
+        {
+          "name": "Interpretability",
+          "score": 0.642863929271698
+        },
+        {
+          "name": "United States Medical Licensing Examination",
+          "score": 0.5854576230049133
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5590518712997437
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5363966226577759
+        },
+        {
+          "name": "Medical education",
+          "score": 0.3753146529197693
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "ChatGPT: Bullshit spewer or the end of traditional assessments in higher education?",
+      "authors": "Rudolph, J., Tan, S., & Tan, S.",
+      "year": 2023,
+      "journal": "Journal of Applied Learning & Teaching",
+      "doi": "https://doi.org/10.37074/jalt.2023.6.1.9",
+      "cited_by_count": 1534,
+      "is_open_access": true,
+      "oa_url": "https://journals.sfu.ca/jalt/index.php/jalt/article/download/689/539",
+      "apa_citation": "Rudolph, J., Tan, S., & Tan, S. (2023). ChatGPT: Bullshit spewer or the end of traditional assessments in higher education?. *Journal of Applied Learning & Teaching*. https://doi.org/10.37074/jalt.2023.6.1.9",
+      "openalex_id": "https://openalex.org/W4317910584",
+      "abstract": "ChatGPT is the world’s most advanced chatbot thus far. Unlike other chatbots, it can create impressive prose within seconds, and it has created much hype and doomsday predictions when it comes to student assessment in higher education and a host of other matters. ChatGPT is a state-of-the-art language model (a variant of OpenAI’s Generative Pretrained Transformer (GPT) language model) designed to generate text that can be indistinguishable from text written by humans. It can engage in conversati...",
+      "concepts": [
+        {
+          "name": "Chatbot",
+          "score": 0.5685620307922363
+        },
+        {
+          "name": "Conversation",
+          "score": 0.5327069163322449
+        },
+        {
+          "name": "Relevance (law)",
+          "score": 0.48142310976982117
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.4811764657497406
+        },
+        {
+          "name": "Higher education",
+          "score": 0.4760836660861969
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Evaluating the Feasibility of ChatGPT in Healthcare: An Analysis of Multiple Clinical and Research Scenarios",
+      "authors": "Cascella, M., Montomoli, J., Bellini, V., & Bignami, E.",
+      "year": 2023,
+      "journal": "Journal of Medical Systems",
+      "doi": "https://doi.org/10.1007/s10916-023-01925-4",
+      "cited_by_count": 1015,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10916-023-01925-4.pdf",
+      "apa_citation": "Cascella, M., Montomoli, J., Bellini, V., & Bignami, E. (2023). Evaluating the Feasibility of ChatGPT in Healthcare: An Analysis of Multiple Clinical and Research Scenarios. *Journal of Medical Systems*. https://doi.org/10.1007/s10916-023-01925-4",
+      "openalex_id": "https://openalex.org/W4323050332",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Health care",
+          "score": 0.5735139846801758
+        },
+        {
+          "name": "Health informatics",
+          "score": 0.5710916519165039
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5250884294509888
+        },
+        {
+          "name": "Data science",
+          "score": 0.43926504254341125
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.4200121760368347
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+      "authors": "Huang, L., Yu, W., Ma, W., Zhong, W., Feng, Z., Wang, H., Chen, Q., Peng, W., Feng, X., Qin, B., & Liu, T.",
+      "year": 2024,
+      "journal": "ACM Transactions on Information Systems",
+      "doi": "https://doi.org/10.1145/3703155",
+      "cited_by_count": 836,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3703155",
+      "apa_citation": "Huang, L., Yu, W., Ma, W., Zhong, W., Feng, Z., Wang, H., Chen, Q., Peng, W., Feng, X., Qin, B., & Liu, T. (2024). A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions. *ACM Transactions on Information Systems*. https://doi.org/10.1145/3703155",
+      "openalex_id": "https://openalex.org/W4404534210",
+      "abstract": "The emergence of large language models (LLMs) has marked a significant breakthrough in natural language processing (NLP), fueling a paradigm shift in information acquisition. Nevertheless, LLMs are prone to hallucination, generating plausible yet nonfactual content. This phenomenon raises significant concerns over the reliability of LLMs in real-world information retrieval (IR) systems and has attracted intensive research to detect and mitigate such hallucinations. Given the open-ended general-p...",
+      "concepts": [
+        {
+          "name": "Visual Hallucination",
+          "score": 0.5640968084335327
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5297112464904785
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.40583133697509766
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.15057167410850525
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Shaping the Future of Education: Exploring the Potential and Consequences of AI and ChatGPT in Educational Settings",
+      "authors": "Grassini, S.",
+      "year": 2023,
+      "journal": "Education Sciences",
+      "doi": "https://doi.org/10.3390/educsci13070692",
+      "cited_by_count": 803,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2227-7102/13/7/692/pdf?version=1688728852",
+      "apa_citation": "Grassini, S. (2023). Shaping the Future of Education: Exploring the Potential and Consequences of AI and ChatGPT in Educational Settings. *Education Sciences*. https://doi.org/10.3390/educsci13070692",
+      "openalex_id": "https://openalex.org/W4383818129",
+      "abstract": "Over the last decade, technological advancements, especially artificial intelligence (AI), have significantly transformed educational practices. Recently, the development and adoption of Generative Pre-trained Transformers (GPT), particularly OpenAI’s ChatGPT, has sparked considerable interest. The unprecedented capabilities of these models, such as generating humanlike text and facilitating automated conversations, have broad implications in various sectors, including education and health. Desp...",
+      "concepts": [
+        {
+          "name": "Extant taxon",
+          "score": 0.5792560577392578
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.4844813048839569
+        },
+        {
+          "name": "Political science",
+          "score": 0.40813344717025757
+        },
+        {
+          "name": "Public relations",
+          "score": 0.3545699119567871
+        },
+        {
+          "name": "Psychology",
+          "score": 0.33332180976867676
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A survey on large language model based autonomous agents",
+      "authors": "Wang, L., Ma, C., Feng, X., Zhang, Z., Yang, H., Zhang, J., Chen, Z., Tang, J., Chen, X., Lin, Y., Zhao, W. X., Wei, Z., & Wen, J.",
+      "year": 2024,
+      "journal": "Frontiers of Computer Science",
+      "doi": "https://doi.org/10.1007/s11704-024-40231-1",
+      "cited_by_count": 721,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11704-024-40231-1.pdf",
+      "apa_citation": "Wang, L., Ma, C., Feng, X., Zhang, Z., Yang, H., Zhang, J., Chen, Z., Tang, J., Chen, X., Lin, Y., Zhao, W. X., Wei, Z., & Wen, J. (2024). A survey on large language model based autonomous agents. *Frontiers of Computer Science*. https://doi.org/10.1007/s11704-024-40231-1",
+      "openalex_id": "https://openalex.org/W4393065402",
+      "abstract": "Abstract Autonomous agents have long been a research focus in academic and industry communities. Previous research often focuses on training agents with limited knowledge within isolated environments, which diverges significantly from human learning processes, and makes the agents hard to achieve human-like decisions. Recently, through the acquisition of vast amounts of Web knowledge, large language models (LLMs) have shown potential in human-level intelligence, leading to a surge in research on...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.9063363075256348
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.33282819390296936
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Human resource management in the age of generative artificial intelligence: Perspectives and research directions on ChatGPT",
+      "authors": "Budhwar, P., Chowdhury, S., Wood, G., Aguinis, H., Bamber, G. J., Beltran, J. R., Boselie, P., Cooke, F. L., Decker, S., DeNisi, A. S., Dey, P. K., Guest, D., Knoblich, A. J., Malik, A., Paauwe, J., Papagiannidis, S., Patel, C., Pereira, V., Ren, S., ... Rogelberg, S. G.",
+      "year": 2023,
+      "journal": "Human Resource Management Journal",
+      "doi": "https://doi.org/10.1111/1748-8583.12524",
+      "cited_by_count": 637,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1748-8583.12524",
+      "apa_citation": "Budhwar, P., Chowdhury, S., Wood, G., Aguinis, H., Bamber, G. J., Beltran, J. R., Boselie, P., Cooke, F. L., Decker, S., DeNisi, A. S., Dey, P. K., Guest, D., Knoblich, A. J., Malik, A., Paauwe, J., Papagiannidis, S., Patel, C., Pereira, V., Ren, S., ... Rogelberg, S. G. (2023). Human resource management in the age of generative artificial intelligence: Perspectives and research directions on ChatGPT. *Human Resource Management Journal*. https://doi.org/10.1111/1748-8583.12524",
+      "openalex_id": "https://openalex.org/W4383913712",
+      "abstract": "Abstract ChatGPT and its variants that use generative artificial intelligence (AI) models have rapidly become a focal point in academic and media discussions about their potential benefits and drawbacks across various sectors of the economy, democracy, society, and environment. It remains unclear whether these technologies result in job displacement or creation, or if they merely shift human labour by generating new, potentially trivial or practically irrelevant, information and decisions. Accor...",
+      "concepts": [
+        {
+          "name": "Generative grammar",
+          "score": 0.7403106093406677
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.548534631729126
+        },
+        {
+          "name": "Stakeholder",
+          "score": 0.4932634234428406
+        },
+        {
+          "name": "Scholarship",
+          "score": 0.48708227276802063
+        },
+        {
+          "name": "Realm",
+          "score": 0.4745520055294037
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "ChatGPT and Open-AI Models: A Preliminary Review",
+      "authors": "Roumeliotis, K. I., & Tselikas, N. D.",
+      "year": 2023,
+      "journal": "Future Internet",
+      "doi": "https://doi.org/10.3390/fi15060192",
+      "cited_by_count": 603,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1999-5903/15/6/192/pdf?version=1685089354",
+      "apa_citation": "Roumeliotis, K. I., & Tselikas, N. D. (2023). ChatGPT and Open-AI Models: A Preliminary Review. *Future Internet*. https://doi.org/10.3390/fi15060192",
+      "openalex_id": "https://openalex.org/W4378574344",
+      "abstract": "According to numerous reports, ChatGPT represents a significant breakthrough in the field of artificial intelligence. ChatGPT is a pre-trained AI model designed to engage in natural language conversations, utilizing sophisticated techniques from Natural Language Processing (NLP), Supervised Learning, and Reinforcement Learning to comprehend and generate text comparable to human-generated text. This article provides an overview of the training process and fundamental functionality of ChatGPT, acc...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.8810724020004272
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.6432920694351196
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5986815690994263
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.5504164695739746
+        },
+        {
+          "name": "Reinforcement learning",
+          "score": 0.4658651649951935
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Autonomous chemical research with large language models",
+      "authors": "Boiko, D. A., MacKnight, R., Kline, B., & Gomes, G. d. P.",
+      "year": 2023,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-023-06792-0",
+      "cited_by_count": 601,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-023-06792-0.pdf",
+      "apa_citation": "Boiko, D. A., MacKnight, R., Kline, B., & Gomes, G. d. P. (2023). Autonomous chemical research with large language models. *Nature*. https://doi.org/10.1038/s41586-023-06792-0",
+      "openalex_id": "https://openalex.org/W4389991792",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7491552829742432
+        },
+        {
+          "name": "Documentation",
+          "score": 0.6299862861633301
+        },
+        {
+          "name": "Automation",
+          "score": 0.5485549569129944
+        },
+        {
+          "name": "Transformer",
+          "score": 0.5314183235168457
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.4668391942977905
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "authors": "Gao, Y., Xiong, Y., Gao, X., Jia, K., Pan, J., Bi, Y., Dai, Y., Sun, J., Wang, H., & Haofen, W.",
+      "year": 2023,
+      "journal": "arXiv (Cornell University)",
+      "doi": "https://doi.org/10.48550/arxiv.2312.10997",
+      "cited_by_count": 581,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2312.10997",
+      "apa_citation": "Gao, Y., Xiong, Y., Gao, X., Jia, K., Pan, J., Bi, Y., Dai, Y., Sun, J., Wang, H., & Haofen, W. (2023). Retrieval-Augmented Generation for Large Language Models: A Survey. *arXiv (Cornell University)*. https://doi.org/10.48550/arxiv.2312.10997",
+      "openalex_id": "https://openalex.org/W4389984066",
+      "abstract": "Large Language Models (LLMs) showcase impressive capabilities but encounter challenges like hallucination, outdated knowledge, and non-transparent, untraceable reasoning processes. Retrieval-Augmented Generation (RAG) has emerged as a promising solution by incorporating knowledge from external databases. This enhances the accuracy and credibility of the generation, particularly for knowledge-intensive tasks, and allows for continuous knowledge updates and integration of domain-specific informati...",
+      "concepts": [
+        {
+          "name": "Credibility",
+          "score": 0.7182440757751465
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7089972496032715
+        },
+        {
+          "name": "Modular design",
+          "score": 0.6329991817474365
+        },
+        {
+          "name": "Benchmark (surveying)",
+          "score": 0.6015439629554749
+        },
+        {
+          "name": "Data science",
+          "score": 0.5123575925827026
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "From ChatGPT to ThreatGPT: Impact of Generative AI in Cybersecurity and Privacy",
+      "authors": "Gupta, M., Akiri, C., Aryal, K., Parker, E., & Praharaj, L.",
+      "year": 2023,
+      "journal": "IEEE Access",
+      "doi": "https://doi.org/10.1109/access.2023.3300381",
+      "cited_by_count": 578,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10198233.pdf",
+      "apa_citation": "Gupta, M., Akiri, C., Aryal, K., Parker, E., & Praharaj, L. (2023). From ChatGPT to ThreatGPT: Impact of Generative AI in Cybersecurity and Privacy. *IEEE Access*. https://doi.org/10.1109/access.2023.3300381",
+      "openalex_id": "https://openalex.org/W4385452929",
+      "abstract": "Undoubtedly, the evolution of Generative AI (GenAI) models has been the highlight of digital transformation in the year 2022. As the different GenAI models like ChatGPT and Google Bard continue to foster their complexity and capability, it&#x2019;s critical to understand its consequences from a cybersecurity perspective. Several instances recently have demonstrated the use of GenAI tools in both the defensive and offensive side of cybersecurity, and focusing on the social, ethical and privacy im...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7346480488777161
+        },
+        {
+          "name": "Computer security",
+          "score": 0.6767638921737671
+        },
+        {
+          "name": "Information privacy",
+          "score": 0.49773839116096497
+        },
+        {
+          "name": "Generative grammar",
+          "score": 0.4102836549282074
+        },
+        {
+          "name": "Internet privacy",
+          "score": 0.40015336871147156
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Multitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity",
+      "authors": "Bang, Y., Cahyawijaya, S., Lee, N., Dai, W., Su, D., Wilie, B., Lovenia, H., Ji, Z., Yu, T., Chung, W., Quyet, V., Xu, Y., & Fung, P.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.18653/v1/2023.ijcnlp-main.45",
+      "cited_by_count": 563,
+      "is_open_access": true,
+      "oa_url": "https://aclanthology.org/2023.ijcnlp-main.45.pdf",
+      "apa_citation": "Bang, Y., Cahyawijaya, S., Lee, N., Dai, W., Su, D., Wilie, B., Lovenia, H., Ji, Z., Yu, T., Chung, W., Quyet, V., Xu, Y., & Fung, P. (2023). A Multitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity. *Unknown Source*. https://doi.org/10.18653/v1/2023.ijcnlp-main.45",
+      "openalex_id": "https://openalex.org/W4392669753",
+      "abstract": "Yejin Bang, Samuel Cahyawijaya, Nayeon Lee, Wenliang Dai, Dan Su, Bryan Wilie, Holy Lovenia, Ziwei Ji, Tiezheng Yu, Willy Chung, Quyet V. Do, Yan Xu, Pascale Fung. Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers). 2023.",
+      "concepts": [
+        {
+          "name": "Interactivity",
+          "score": 0.8306713104248047
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7002249956130981
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.4766724407672882
+        },
+        {
+          "name": "Multimodal interaction",
+          "score": 0.4340454339981079
+        },
+        {
+          "name": "Multimodal therapy",
+          "score": 0.42982104420661926
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Embracing the future of Artificial Intelligence in the classroom: the relevance of AI literacy, prompt engineering, and critical thinking in modern education",
+      "authors": "Walter, Y.",
+      "year": 2024,
+      "journal": "International Journal of Educational Technology in Higher Education",
+      "doi": "https://doi.org/10.1186/s41239-024-00448-3",
+      "cited_by_count": 543,
+      "is_open_access": true,
+      "oa_url": "https://educationaltechnologyjournal.springeropen.com/counter/pdf/10.1186/s41239-024-00448-3",
+      "apa_citation": "Walter, Y. (2024). Embracing the future of Artificial Intelligence in the classroom: the relevance of AI literacy, prompt engineering, and critical thinking in modern education. *International Journal of Educational Technology in Higher Education*. https://doi.org/10.1186/s41239-024-00448-3",
+      "openalex_id": "https://openalex.org/W4392773210",
+      "abstract": "Abstract The present discussion examines the transformative impact of Artificial Intelligence (AI) in educational settings, focusing on the necessity for AI literacy, prompt engineering proficiency, and enhanced critical thinking skills. The introduction of AI into education marks a significant departure from conventional teaching methods, offering personalized learning and support for diverse educational requirements, including students with special needs. However, this integration presents cha...",
+      "concepts": [
+        {
+          "name": "Relevance (law)",
+          "score": 0.7764363884925842
+        },
+        {
+          "name": "Critical thinking",
+          "score": 0.6009426116943359
+        },
+        {
+          "name": "Literacy",
+          "score": 0.5484023690223694
+        },
+        {
+          "name": "Higher education",
+          "score": 0.522972583770752
+        },
+        {
+          "name": "Mathematics education",
+          "score": 0.43921053409576416
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Practical and ethical challenges of large language models in education: A systematic scoping review",
+      "authors": "Yan, L., Sha, L., Zhao, L., Li, Y., Martínez‐Maldonado, R., Chen, G., Li, X., Jin, Y., & Gašević, D.",
+      "year": 2023,
+      "journal": "British Journal of Educational Technology",
+      "doi": "https://doi.org/10.1111/bjet.13370",
+      "cited_by_count": 504,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/bjet.13370",
+      "apa_citation": "Yan, L., Sha, L., Zhao, L., Li, Y., Martínez‐Maldonado, R., Chen, G., Li, X., Jin, Y., & Gašević, D. (2023). Practical and ethical challenges of large language models in education: A systematic scoping review. *British Journal of Educational Technology*. https://doi.org/10.1111/bjet.13370",
+      "openalex_id": "https://openalex.org/W4385632485",
+      "abstract": "Abstract Educational technology innovations leveraging large language models (LLMs) have shown the potential to automate the laborious process of generating and analysing textual content. While various innovations have been developed to automate a range of educational tasks (eg, question generation, feedback provision, and essay grading), there are concerns regarding the practicality and ethicality of these innovations. Such concerns may hinder future research and the adoption of LLMs‐based inno...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.5306262969970703
+        },
+        {
+          "name": "Grading (engineering)",
+          "score": 0.5271589159965515
+        },
+        {
+          "name": "Systematic review",
+          "score": 0.47233667969703674
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.41207030415534973
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.3681454658508301
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Review on Large Language Models: Architectures, Applications, Taxonomies, Open Issues and Challenges",
+      "authors": "Raiaan, M. A. K., Mukta, M. S. H., Fatema, K., Fahad, N. M., Sakib, S., Mim, M. M. J., Ahmad, J., Ali, M. E., & Azam, S.",
+      "year": 2024,
+      "journal": "IEEE Access",
+      "doi": "https://doi.org/10.1109/access.2024.3365742",
+      "cited_by_count": 488,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10433480.pdf",
+      "apa_citation": "Raiaan, M. A. K., Mukta, M. S. H., Fatema, K., Fahad, N. M., Sakib, S., Mim, M. M. J., Ahmad, J., Ali, M. E., & Azam, S. (2024). A Review on Large Language Models: Architectures, Applications, Taxonomies, Open Issues and Challenges. *IEEE Access*. https://doi.org/10.1109/access.2024.3365742",
+      "openalex_id": "https://openalex.org/W4391855109",
+      "abstract": "Large Language Models (LLMs) recently demonstrated extraordinary capability in various natural language processing (NLP) tasks including language translation, text generation, question answering, etc. Moreover, LLMs are new and essential part of computerized language processing, having the ability to understand complex verbal patterns and generate coherent and appropriate replies in a given context. Though this success of LLMs has prompted a substantial increase in research contributions, rapid ...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7990404367446899
+        },
+        {
+          "name": "Open research",
+          "score": 0.4150713384151459
+        },
+        {
+          "name": "Data science",
+          "score": 0.40544137358665466
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.320198655128479
+        },
+        {
+          "name": "World Wide Web",
+          "score": 0.26218676567077637
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The role of ChatGPT in higher education: Benefits, challenges, and future research directions",
+      "authors": "Rasul, T., Nair, S., Kalendra, D. R., Robin, M., Santini, F. d. O., Ladeira, W. J., Sun, M., Day, I., Rather, R. A., & Heathcote, L.",
+      "year": 2023,
+      "journal": "Journal of Applied Learning & Teaching",
+      "doi": "https://doi.org/10.37074/jalt.2023.6.1.29",
+      "cited_by_count": 480,
+      "is_open_access": true,
+      "oa_url": "https://journals.sfu.ca/jalt/index.php/jalt/article/download/787/583",
+      "apa_citation": "Rasul, T., Nair, S., Kalendra, D. R., Robin, M., Santini, F. d. O., Ladeira, W. J., Sun, M., Day, I., Rather, R. A., & Heathcote, L. (2023). The role of ChatGPT in higher education: Benefits, challenges, and future research directions. *Journal of Applied Learning & Teaching*. https://doi.org/10.37074/jalt.2023.6.1.29",
+      "openalex_id": "https://openalex.org/W4376139682",
+      "abstract": "This paper examines the potential benefits and challenges of using the generative AI model, ChatGPT, in higher education, in the backdrop of the constructivist theory of learning. This perspective-type study presents five benefits of ChatGPT: the potential to facilitate adaptive learning, provide personalised feedback, support research and data analysis, offer automated administrative services, and aid in developing innovative assessments. Additionally, the paper identifies five challenges: acad...",
+      "concepts": [
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.6367462873458862
+        },
+        {
+          "name": "Higher education",
+          "score": 0.5096101760864258
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.46966278553009033
+        },
+        {
+          "name": "Reliability (semiconductor)",
+          "score": 0.46108976006507874
+        },
+        {
+          "name": "Computer science",
+          "score": 0.447710245847702
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "ChatGPT makes medicine easy to swallow: an exploratory case study on simplified radiology reports",
+      "authors": "Jeblick, K., Schachtner, B., Dexl, J., Mittermeier, A., Stüber, A. T., Topalis, J., Weber, T., Wesp, P., Sabel, B. O., Ricke, J., & Ingrisch, M.",
+      "year": 2023,
+      "journal": "European Radiology",
+      "doi": "https://doi.org/10.1007/s00330-023-10213-1",
+      "cited_by_count": 462,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00330-023-10213-1.pdf",
+      "apa_citation": "Jeblick, K., Schachtner, B., Dexl, J., Mittermeier, A., Stüber, A. T., Topalis, J., Weber, T., Wesp, P., Sabel, B. O., Ricke, J., & Ingrisch, M. (2023). ChatGPT makes medicine easy to swallow: an exploratory case study on simplified radiology reports. *European Radiology*. https://doi.org/10.1007/s00330-023-10213-1",
+      "openalex_id": "https://openalex.org/W4387356888",
+      "abstract": "Abstract Objectives To assess the quality of simplified radiology reports generated with the large language model (LLM) ChatGPT and to discuss challenges and chances of ChatGPT-like LLMs for medical text simplification. Methods In this exploratory case study, a radiologist created three fictitious radiology reports which we simplified by prompting ChatGPT with “Explain this medical report to a child using simple language.” In a questionnaire, we tasked 15 radiologists to rate the quality of the ...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.6682291626930237
+        },
+        {
+          "name": "Radiology",
+          "score": 0.562350869178772
+        },
+        {
+          "name": "Likert scale",
+          "score": 0.5487778782844543
+        },
+        {
+          "name": "Quality (philosophy)",
+          "score": 0.5360145568847656
+        },
+        {
+          "name": "Interventional radiology",
+          "score": 0.5151561498641968
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "G-Eval: NLG Evaluation using Gpt-4 with Better Human Alignment",
+      "authors": "Liu, Y., Iter, D., Yi‐chong, X., Wang, S., Xu, R., & Zhu, C.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.153",
+      "cited_by_count": 423,
+      "is_open_access": true,
+      "oa_url": "https://aclanthology.org/2023.emnlp-main.153.pdf",
+      "apa_citation": "Liu, Y., Iter, D., Yi‐chong, X., Wang, S., Xu, R., & Zhu, C. (2023). G-Eval: NLG Evaluation using Gpt-4 with Better Human Alignment. *Unknown Source*. https://doi.org/10.18653/v1/2023.emnlp-main.153",
+      "openalex_id": "https://openalex.org/W4389519254",
+      "abstract": "The quality of texts generated by natural language generation (NLG) systems is hard to measure automatically. Conventional reference-based metrics, such as BLEU and ROUGE, have been shown to have relatively low correlation with human judgments, especially for tasks that require creativity and diversity. Recent studies suggest using large language models (LLMs) as reference-free metrics for NLG evaluation, which have the benefit of being applicable to new tasks that lack human references. However...",
+      "concepts": [
+        {
+          "name": "Automatic summarization",
+          "score": 0.9363285899162292
+        },
+        {
+          "name": "Natural language generation",
+          "score": 0.7955187559127808
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7904622554779053
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6662421226501465
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.6048343777656555
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Explainability for Large Language Models: A Survey",
+      "authors": "Zhao, H., Chen, H., Yang, F., Liu, N., Deng, H., Cai, H., Wang, S., Yin, D., & Du, M.",
+      "year": 2024,
+      "journal": "ACM Transactions on Intelligent Systems and Technology",
+      "doi": "https://doi.org/10.1145/3639372",
+      "cited_by_count": 422,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3639372",
+      "apa_citation": "Zhao, H., Chen, H., Yang, F., Liu, N., Deng, H., Cai, H., Wang, S., Yin, D., & Du, M. (2024). Explainability for Large Language Models: A Survey. *ACM Transactions on Intelligent Systems and Technology*. https://doi.org/10.1145/3639372",
+      "openalex_id": "https://openalex.org/W4390490761",
+      "abstract": "Large language models (LLMs) have demonstrated impressive capabilities in natural language processing. However, their internal mechanisms are still unclear and this lack of transparency poses unwanted risks for downstream applications. Therefore, understanding and explaining these models is crucial for elucidating their behaviors, limitations, and social impacts. In this article, we introduce a taxonomy of explainability techniques and provide a structured overview of methods for explaining Tran...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.8967035412788391
+        },
+        {
+          "name": "Language model",
+          "score": 0.4575468897819519
+        },
+        {
+          "name": "Data science",
+          "score": 0.3477069139480591
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.3338547945022583
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.32770025730133057
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Structured information extraction from scientific text with large language models",
+      "authors": "Dagdelen, J., Dunn, A., Lee, S., Walker, N., Rosen, A., Ceder, G., Persson, K. A., & Jain, A.",
+      "year": 2024,
+      "journal": "Nature Communications",
+      "doi": "https://doi.org/10.1038/s41467-024-45563-x",
+      "cited_by_count": 415,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41467-024-45563-x.pdf",
+      "apa_citation": "Dagdelen, J., Dunn, A., Lee, S., Walker, N., Rosen, A., Ceder, G., Persson, K. A., & Jain, A. (2024). Structured information extraction from scientific text with large language models. *Nature Communications*. https://doi.org/10.1038/s41467-024-45563-x",
+      "openalex_id": "https://openalex.org/W4391836235",
+      "abstract": "Abstract Extracting structured knowledge from scientific text remains a challenging task for machine learning models. Here, we present a simple approach to joint named entity recognition and relation extraction and demonstrate how pretrained large language models (GPT-3, Llama-2) can be fine-tuned to extract useful records of complex scientific knowledge. We test three representative tasks in materials chemistry: linking dopants and host materials, cataloging metal-organic frameworks, and genera...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.8170351982116699
+        },
+        {
+          "name": "Relationship extraction",
+          "score": 0.6265901923179626
+        },
+        {
+          "name": "Information extraction",
+          "score": 0.5928383469581604
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.5847753882408142
+        },
+        {
+          "name": "Information retrieval",
+          "score": 0.5606008172035217
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "ChatGPT for tourism: applications, benefits and risks",
+      "authors": "Carvalho, I., & Ivanov, S.",
+      "year": 2023,
+      "journal": "Tourism Review",
+      "doi": "https://doi.org/10.1108/tr-02-2023-0088",
+      "cited_by_count": 406,
+      "is_open_access": true,
+      "oa_url": "https://www.emerald.com/insight/content/doi/10.1108/TR-02-2023-0088/full/pdf?title=chatgpt-for-tourism-applications-benefits-and-risks",
+      "apa_citation": "Carvalho, I., & Ivanov, S. (2023). ChatGPT for tourism: applications, benefits and risks. *Tourism Review*. https://doi.org/10.1108/tr-02-2023-0088",
+      "openalex_id": "https://openalex.org/W4362466759",
+      "abstract": "Purpose The rapid growth of artificial intelligence is disrupting various industries, including the tourism sector. This paper aims to outline the applications, benefits and risks of ChatGPT and large language models in general on tourism. It also aims to establish a research agenda for investigating the implications of these models in tourism. Design/methodology/approach Drawing on the available literature on ChatGPT, large language models and artificial intelligence, the paper identifies areas...",
+      "concepts": [
+        {
+          "name": "Tourism",
+          "score": 0.869751513004303
+        },
+        {
+          "name": "Originality",
+          "score": 0.7455456852912903
+        },
+        {
+          "name": "Hospitality",
+          "score": 0.6651858687400818
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.5494243502616882
+        },
+        {
+          "name": "Marketing",
+          "score": 0.5459321141242981
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Categorical Archive of ChatGPT Failures",
+      "authors": "Borji, A.",
+      "year": 2023,
+      "journal": "Research Square (Research Square)",
+      "doi": "https://doi.org/10.21203/rs.3.rs-2895792/v1",
+      "cited_by_count": 401,
+      "is_open_access": true,
+      "oa_url": "https://www.researchsquare.com/article/rs-2895792/latest.pdf",
+      "apa_citation": "Borji, A. (2023). A Categorical Archive of ChatGPT Failures. *Research Square (Research Square)*. https://doi.org/10.21203/rs.3.rs-2895792/v1",
+      "openalex_id": "https://openalex.org/W4375949262",
+      "abstract": "<title>Abstract</title> Large language models have been demonstrated to be valuable in different fields. ChatGPT, developed by OpenAI, has been trained using massive amounts of data and simulates human conversation by comprehending context and generating appropriate responses. It has garnered significant attention due to its ability to effectively answer a broad range of human inquiries, with fluent and comprehensive answers surpassing prior public chatbots in both security and usefulness. Howev...",
+      "concepts": [
+        {
+          "name": "Conversation",
+          "score": 0.7125034332275391
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6220062971115112
+        },
+        {
+          "name": "Data science",
+          "score": 0.5679953694343567
+        },
+        {
+          "name": "Categorical variable",
+          "score": 0.5570192337036133
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.555049479007721
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Augmenting large language models with chemistry tools",
+      "authors": "Bran, A. M., Cox, S., Schilter, O., Baldassari, C., White, A. D., & Schwaller, P.",
+      "year": 2024,
+      "journal": "Nature Machine Intelligence",
+      "doi": "https://doi.org/10.1038/s42256-024-00832-8",
+      "cited_by_count": 398,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s42256-024-00832-8.pdf",
+      "apa_citation": "Bran, A. M., Cox, S., Schilter, O., Baldassari, C., White, A. D., & Schwaller, P. (2024). Augmenting large language models with chemistry tools. *Nature Machine Intelligence*. https://doi.org/10.1038/s42256-024-00832-8",
+      "openalex_id": "https://openalex.org/W4396723768",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Limiting",
+          "score": 0.7584854364395142
+        },
+        {
+          "name": "Bridging (networking)",
+          "score": 0.7373164892196655
+        },
+        {
+          "name": "Computer science",
+          "score": 0.640742301940918
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.44978535175323486
+        },
+        {
+          "name": "Drug discovery",
+          "score": 0.414935439825058
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "ChatDoctor: A Medical Chat Model Fine-Tuned on a Large Language Model Meta-AI (LLaMA) Using Medical Domain Knowledge",
+      "authors": "Li, Y., Li, Z., Zhang, K., Dan, R., Jiang, S., & Zhang, Y.",
+      "year": 2023,
+      "journal": "Cureus",
+      "doi": "https://doi.org/10.7759/cureus.40895",
+      "cited_by_count": 391,
+      "is_open_access": true,
+      "oa_url": "https://assets.cureus.com/uploads/original_article/pdf/152858/20230624-18254-1clgx5t.pdf",
+      "apa_citation": "Li, Y., Li, Z., Zhang, K., Dan, R., Jiang, S., & Zhang, Y. (2023). ChatDoctor: A Medical Chat Model Fine-Tuned on a Large Language Model Meta-AI (LLaMA) Using Medical Domain Knowledge. *Cureus*. https://doi.org/10.7759/cureus.40895",
+      "openalex_id": "https://openalex.org/W4381930847",
+      "abstract": "Objective The primary aim of this research was to address the limitations observed in the medical knowledge of prevalent large language models (LLMs) such as ChatGPT, by creating a specialized language model with enhanced accuracy in medical advice. Methods We achieved this by adapting and refining the large language model meta-AI (LLaMA) using a large dataset of 100,000 patient-doctor dialogues sourced from a widely used online medical consultation platform. These conversations were cleaned and...",
+      "concepts": [
+        {
+          "name": "Language model",
+          "score": 0.6237233877182007
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5682978630065918
+        },
+        {
+          "name": "Medical advice",
+          "score": 0.5062443614006042
+        },
+        {
+          "name": "Domain (mathematical analysis)",
+          "score": 0.4727902114391327
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.4725377559661865
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond",
+      "authors": "Yang, J., Jin, H., Tang, R., Han, X., Feng, Q., Jiang, H., Zhong, S., Yin, B., & Hu, X.",
+      "year": 2024,
+      "journal": "ACM Transactions on Knowledge Discovery from Data",
+      "doi": "https://doi.org/10.1145/3649506",
+      "cited_by_count": 384,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3649506",
+      "apa_citation": "Yang, J., Jin, H., Tang, R., Han, X., Feng, Q., Jiang, H., Zhong, S., Yin, B., & Hu, X. (2024). Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond. *ACM Transactions on Knowledge Discovery from Data*. https://doi.org/10.1145/3649506",
+      "openalex_id": "https://openalex.org/W4392240262",
+      "abstract": "This article presents a comprehensive and practical guide for practitioners and end-users working with Large Language Models (LLMs) in their downstream Natural Language Processing (NLP) tasks. We provide discussions and insights into the usage of LLMs from the perspectives of models, data, and downstream tasks. First, we offer an introduction and brief summary of current language models. Then, we discuss the influence of pre-training data, training data, and test data. Most importantly, we provi...",
+      "concepts": [
+        {
+          "name": "Power (physics)",
+          "score": 0.46776077151298523
+        },
+        {
+          "name": "Data science",
+          "score": 0.3786989450454712
+        },
+        {
+          "name": "Geography",
+          "score": 0.34227561950683594
+        },
+        {
+          "name": "Political science",
+          "score": 0.32451337575912476
+        },
+        {
+          "name": "Computer science",
+          "score": 0.2608562707901001
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Toward expert-level medical question answering with large language models",
+      "authors": "Singhal, K. K., Tu, T., Gottweis, J., Sayres, R., Wulczyn, E., Amin, M., Hou, L., Clark, K., Pfohl, S., Cole-Lewis, H., Neal, D., Rashid, Q. M., Schaekermann, M., Wang, A., Dash, D., Chen, J. H., Shah, N. H., Lachgar, S., Mansfield, P., ... Prakash, S.",
+      "year": 2025,
+      "journal": "Nature Medicine",
+      "doi": "https://doi.org/10.1038/s41591-024-03423-7",
+      "cited_by_count": 384,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41591-024-03423-7.pdf",
+      "apa_citation": "Singhal, K. K., Tu, T., Gottweis, J., Sayres, R., Wulczyn, E., Amin, M., Hou, L., Clark, K., Pfohl, S., Cole-Lewis, H., Neal, D., Rashid, Q. M., Schaekermann, M., Wang, A., Dash, D., Chen, J. H., Shah, N. H., Lachgar, S., Mansfield, P., ... Prakash, S. (2025). Toward expert-level medical question answering with large language models. *Nature Medicine*. https://doi.org/10.1038/s41591-024-03423-7",
+      "openalex_id": "https://openalex.org/W4406152279",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Question answering",
+          "score": 0.7204053401947021
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4593212604522705
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.4565448760986328
+        },
+        {
+          "name": "Medicine",
+          "score": 0.3800949454307556
+        },
+        {
+          "name": "Psychology",
+          "score": 0.3362233638763428
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Accuracy and Reliability of Chatbot Responses to Physician Questions",
+      "authors": "Goodman, R., Patrinely, J. R., Stone, C. A., Zimmerman, E. E., Donald, R. R., Chang, S. S., Berkowitz, S. T., Finn, A. P., Jahangir, E., Scoville, E., Reese, T., Friedman, D. L., Bastarache, J. A., Heijden, Y. F. v. d., Wright, J. J., Ye, F., Carter, N., Alexander, M. R., Choe, J. H., ... Chastain, C. A.",
+      "year": 2023,
+      "journal": "JAMA Network Open",
+      "doi": "https://doi.org/10.1001/jamanetworkopen.2023.36483",
+      "cited_by_count": 380,
+      "is_open_access": true,
+      "oa_url": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2809975/goodman_2023_oi_231053_1695240536.8461.pdf",
+      "apa_citation": "Goodman, R., Patrinely, J. R., Stone, C. A., Zimmerman, E. E., Donald, R. R., Chang, S. S., Berkowitz, S. T., Finn, A. P., Jahangir, E., Scoville, E., Reese, T., Friedman, D. L., Bastarache, J. A., Heijden, Y. F. v. d., Wright, J. J., Ye, F., Carter, N., Alexander, M. R., Choe, J. H., ... Chastain, C. A. (2023). Accuracy and Reliability of Chatbot Responses to Physician Questions. *JAMA Network Open*. https://doi.org/10.1001/jamanetworkopen.2023.36483",
+      "openalex_id": "https://openalex.org/W4387242094",
+      "abstract": "Importance Natural language processing tools, such as ChatGPT (generative pretrained transformer, hereafter referred to as chatbot), have the potential to radically enhance the accessibility of medical information for health professionals and patients. Assessing the safety and efficacy of these tools in answering physician-generated questions is critical to determining their suitability in clinical settings, facilitating complex decision-making, and optimizing health care efficiency. Objective T...",
+      "concepts": [
+        {
+          "name": "Chatbot",
+          "score": 0.7759337425231934
+        },
+        {
+          "name": "Likert scale",
+          "score": 0.7031128406524658
+        },
+        {
+          "name": "Descriptive statistics",
+          "score": 0.5856367349624634
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.47443094849586487
+        },
+        {
+          "name": "Test (biology)",
+          "score": 0.4711141884326935
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Detecting hallucinations in large language models using semantic entropy",
+      "authors": "Farquhar, S., Kossen, J., Kuhn, L., & Gal, Y.",
+      "year": 2024,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-024-07421-0",
+      "cited_by_count": 379,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-024-07421-0.pdf",
+      "apa_citation": "Farquhar, S., Kossen, J., Kuhn, L., & Gal, Y. (2024). Detecting hallucinations in large language models using semantic entropy. *Nature*. https://doi.org/10.1038/s41586-024-07421-0",
+      "openalex_id": "https://openalex.org/W4399803256",
+      "abstract": "Abstract Large language model (LLM) systems, such as ChatGPT 1 or Gemini 2 , can show impressive reasoning and question-answering capabilities but often ‘hallucinate’ false outputs and unsubstantiated answers 3,4 . Answering unreliably or without the necessary information prevents adoption in diverse fields, with problems including fabrication of legal precedents 5 or untrue facts in news articles 6 and even posing a risk to human life in medical domains such as radiology 7 . Encouraging truthfu...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.5953117609024048
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.5451573133468628
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.45756322145462036
+        },
+        {
+          "name": "Meaning (existential)",
+          "score": 0.4131714403629303
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.38635456562042236
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "War of the chatbots: Bard, Bing Chat, ChatGPT, Ernie and beyond. The new AI gold rush and its impact on higher education",
+      "authors": "Rudolph, J., Tan, S., & Tan, S.",
+      "year": 2023,
+      "journal": "Journal of Applied Learning & Teaching",
+      "doi": "https://doi.org/10.37074/jalt.2023.6.1.23",
+      "cited_by_count": 378,
+      "is_open_access": true,
+      "oa_url": "https://journals.sfu.ca/jalt/index.php/jalt/article/download/771/577",
+      "apa_citation": "Rudolph, J., Tan, S., & Tan, S. (2023). War of the chatbots: Bard, Bing Chat, ChatGPT, Ernie and beyond. The new AI gold rush and its impact on higher education. *Journal of Applied Learning & Teaching*. https://doi.org/10.37074/jalt.2023.6.1.23",
+      "openalex_id": "https://openalex.org/W4366989878",
+      "abstract": "Developments in the chatbot space have been accelerating at breakneck speed since late November 2022. Every day, there appears to be a plethora of news. A war of competitor chatbots is raging amidst an AI arms race and gold rush. These rapid developments impact higher education, as millions of students and academics have started using bots like ChatGPT, Bing Chat, Bard, Ernie and others for a large variety of purposes. In this article, we select some of the most promising chatbots in the English...",
+      "concepts": [
+        {
+          "name": "Sensationalism",
+          "score": 0.7239500880241394
+        },
+        {
+          "name": "Gold rush",
+          "score": 0.6488425731658936
+        },
+        {
+          "name": "Higher education",
+          "score": 0.5045894384384155
+        },
+        {
+          "name": "Test (biology)",
+          "score": 0.49432802200317383
+        },
+        {
+          "name": "Media studies",
+          "score": 0.4785395562648773
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts",
+      "authors": "Wu, T., Terry, M., & Cai, C. J.",
+      "year": 2022,
+      "journal": "CHI Conference on Human Factors in Computing Systems",
+      "doi": "https://doi.org/10.1145/3491102.3517582",
+      "cited_by_count": 374,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3491102.3517582",
+      "apa_citation": "Wu, T., Terry, M., & Cai, C. J. (2022). AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts. *CHI Conference on Human Factors in Computing Systems*. https://doi.org/10.1145/3491102.3517582",
+      "openalex_id": "https://openalex.org/W3203321135",
+      "abstract": "Although large language models (LLMs) have demonstrated impressive potential on simple tasks, their breadth of scope, lack of transparency, and insufficient controllability can make them less effective when assisting humans on more complex tasks. In response, we introduce the concept of Chaining LLM steps together, where the output of one step becomes the input for the next, thus aggregating the gains per step. We first define a set of LLM primitive operations useful for Chain construction, then...",
+      "concepts": [
+        {
+          "name": "Chaining",
+          "score": 0.8692874908447266
+        },
+        {
+          "name": "Computer science",
+          "score": 0.8343533873558044
+        },
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.7652769088745117
+        },
+        {
+          "name": "Controllability",
+          "score": 0.7448439598083496
+        },
+        {
+          "name": "Modular design",
+          "score": 0.6555616855621338
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "GPT-NeoX-20B: An Open-Source Autoregressive Language Model",
+      "authors": "Black, S., Biderman, S., Hallahan, E., Anthony, Q., Gao, L., Golding, L., He, H., Leahy, C., McDonell, K., Phang, J., Pieler, M., Prashanth, U. S., Purohit, S., Reynolds, L., Tow, J., Wang, B., & Weinbach, S.",
+      "year": 2022,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.18653/v1/2022.bigscience-1.9",
+      "cited_by_count": 367,
+      "is_open_access": true,
+      "oa_url": "https://aclanthology.org/2022.bigscience-1.9.pdf",
+      "apa_citation": "Black, S., Biderman, S., Hallahan, E., Anthony, Q., Gao, L., Golding, L., He, H., Leahy, C., McDonell, K., Phang, J., Pieler, M., Prashanth, U. S., Purohit, S., Reynolds, L., Tow, J., Wang, B., & Weinbach, S. (2022). GPT-NeoX-20B: An Open-Source Autoregressive Language Model. *Unknown Source*. https://doi.org/10.18653/v1/2022.bigscience-1.9",
+      "openalex_id": "https://openalex.org/W4285225959",
+      "abstract": "Sidney Black, Stella Biderman, Eric Hallahan, Quentin Anthony, Leo Gao, Laurence Golding, Horace He, Connor Leahy, Kyle McDonell, Jason Phang, Michael Pieler, Usvsn Sai Prashanth, Shivanshu Purohit, Laria Reynolds, Jonathan Tow, Ben Wang, Samuel Weinbach. Proceedings of BigScience Episode #5 -- Workshop on Challenges & Perspectives in Creating Large Language Models. 2022.",
+      "concepts": [
+        {
+          "name": "STELLA (programming language)",
+          "score": 0.7537006139755249
+        },
+        {
+          "name": "Open source",
+          "score": 0.49323099851608276
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4116951525211334
+        },
+        {
+          "name": "Art history",
+          "score": 0.3943865895271301
+        },
+        {
+          "name": "Art",
+          "score": 0.3274282217025757
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A survey on multimodal large language models",
+      "authors": "Yin, S., Fu, C., Zhao, S., Li, K., Sun, X., Xu, T., & Chen, E.",
+      "year": 2024,
+      "journal": "National Science Review",
+      "doi": "https://doi.org/10.1093/nsr/nwae403",
+      "cited_by_count": 356,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1093/nsr/nwae403",
+      "apa_citation": "Yin, S., Fu, C., Zhao, S., Li, K., Sun, X., Xu, T., & Chen, E. (2024). A survey on multimodal large language models. *National Science Review*. https://doi.org/10.1093/nsr/nwae403",
+      "openalex_id": "https://openalex.org/W4404356490",
+      "abstract": "ABSTRACT Recently, the multimodal large language model (MLLM) represented by GPT-4V has been a new rising research hotspot, which uses powerful large language models (LLMs) as a brain to perform multimodal tasks. The surprising emergent capabilities of the MLLM, such as writing stories based on images and optical character recognition–free math reasoning, are rare in traditional multimodal methods, suggesting a potential path to artificial general intelligence. To this end, both academia and ind...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.35622793436050415
+        },
+        {
+          "name": "Linguistics",
+          "score": 0.32180124521255493
+        },
+        {
+          "name": "Philosophy",
+          "score": 0.17201367020606995
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "ChatGPT for Robotics: Design Principles and Model Abilities",
+      "authors": "Vemprala, S., Bonatti, R., Bucker, A., & Kapoor, A.",
+      "year": 2024,
+      "journal": "IEEE Access",
+      "doi": "https://doi.org/10.1109/access.2024.3387941",
+      "cited_by_count": 354,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10500490.pdf",
+      "apa_citation": "Vemprala, S., Bonatti, R., Bucker, A., & Kapoor, A. (2024). ChatGPT for Robotics: Design Principles and Model Abilities. *IEEE Access*. https://doi.org/10.1109/access.2024.3387941",
+      "openalex_id": "https://openalex.org/W4394828156",
+      "abstract": "This paper presents an experimental study regarding the use of OpenAI&#x2019;s ChatGPT for robotics applications. We outline a strategy that combines design principles for prompt engineering and the creation of a high-level function library which allows ChatGPT to adapt to different robotics tasks, simulators, and form factors. We focus our evaluations on the effectiveness of different prompt engineering techniques and dialog strategies towards the execution of various types of robotics tasks. W...",
+      "concepts": [
+        {
+          "name": "Robotics",
+          "score": 0.8520113229751587
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.7783750295639038
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7534322738647461
+        },
+        {
+          "name": "Dialog box",
+          "score": 0.5887138843536377
+        },
+        {
+          "name": "Human–computer interaction",
+          "score": 0.5488829612731934
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Multitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity",
+      "authors": "Bang, Y., Cahyawijaya, S., Lee, N., Dai, W., Su, D., Wilie, B., Lovenia, H., Ji, Z., Yu, T., Chung, W., Do, Q. V., Xu, Y., & Fung, P.",
+      "year": 2023,
+      "journal": "arXiv (Cornell University)",
+      "doi": "https://doi.org/10.48550/arxiv.2302.04023",
+      "cited_by_count": 348,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2302.04023",
+      "apa_citation": "Bang, Y., Cahyawijaya, S., Lee, N., Dai, W., Su, D., Wilie, B., Lovenia, H., Ji, Z., Yu, T., Chung, W., Do, Q. V., Xu, Y., & Fung, P. (2023). A Multitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity. *arXiv (Cornell University)*. https://doi.org/10.48550/arxiv.2302.04023",
+      "openalex_id": "https://openalex.org/W4319793302",
+      "abstract": "This paper proposes a framework for quantitatively evaluating interactive LLMs such as ChatGPT using publicly available data sets. We carry out an extensive technical evaluation of ChatGPT using 23 data sets covering 8 different common NLP application tasks. We evaluate the multitask, multilingual and multi-modal aspects of ChatGPT based on these data sets and a newly designed multimodal dataset. We find that ChatGPT outperforms LLMs with zero-shot learning on most tasks and even outperforms fin...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.8094553351402283
+        },
+        {
+          "name": "Semantic reasoner",
+          "score": 0.6032310724258423
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5381184220314026
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.527344822883606
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.4695877134799957
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+      "authors": "Mcdougal, G., Caron, Srivastava, S., Yuan, S., Chen, J., Ge, X., Xiao, Y., Yang, D., Wu, J., Hu, M., Wu, Y., Wu, B., Xie, Y., Liu, M., Cheng, R., Gpt, ;., Weng, Y., Zhu, M., Xia, F., ... Li, B.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.18653/v1/2023.findings-emnlp",
+      "cited_by_count": 348,
+      "is_open_access": true,
+      "oa_url": "https://aclanthology.org/2023.findings-emnlp.0.pdf",
+      "apa_citation": "Mcdougal, G., Caron, Srivastava, S., Yuan, S., Chen, J., Ge, X., Xiao, Y., Yang, D., Wu, J., Hu, M., Wu, Y., Wu, B., Xie, Y., Liu, M., Cheng, R., Gpt, ;., Weng, Y., Zhu, M., Xia, F., ... Li, B. (2023). Findings of the Association for Computational Linguistics: EMNLP 2023. *Unknown Source*. https://doi.org/10.18653/v1/2023.findings-emnlp",
+      "openalex_id": "https://openalex.org/W4389519153",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Association (psychology)",
+          "score": 0.6046848297119141
+        },
+        {
+          "name": "Computational linguistics",
+          "score": 0.5321661233901978
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5078046917915344
+        },
+        {
+          "name": "Linguistics",
+          "score": 0.5072324275970459
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.3752513825893402
+        }
+      ],
+      "type": "paratext"
+    },
+    {
+      "title": "Can Large Language Models Transform Computational Social Science?",
+      "authors": "Ziems, C., Held, W. A., Shaikh, O. A., Chen, J., Zhang, Z., & Yang, D.",
+      "year": 2023,
+      "journal": "Computational Linguistics",
+      "doi": "https://doi.org/10.1162/coli_a_00502",
+      "cited_by_count": 342,
+      "is_open_access": true,
+      "oa_url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/coli_a_00502/2191886/coli_a_00502.pdf",
+      "apa_citation": "Ziems, C., Held, W. A., Shaikh, O. A., Chen, J., Zhang, Z., & Yang, D. (2023). Can Large Language Models Transform Computational Social Science?. *Computational Linguistics*. https://doi.org/10.1162/coli_a_00502",
+      "openalex_id": "https://openalex.org/W4389636360",
+      "abstract": "Abstract Large language models (LLMs) are capable of successfully performing many language processing tasks zero-shot (without training data). If zero-shot LLMs can also reliably classify and explain social phenomena like persuasiveness and political ideology, then LLMs could augment the computational social science (CSS) pipeline in important ways. This work provides a road map for using LLMs as CSS tools. Towards this end, we contribute a set of prompting best practices and an extensive evalua...",
+      "concepts": [
+        {
+          "name": "Pipeline (software)",
+          "score": 0.6003254055976868
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5782772302627563
+        },
+        {
+          "name": "Bootstrapping (finance)",
+          "score": 0.5197779536247253
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.4562893509864807
+        },
+        {
+          "name": "Data science",
+          "score": 0.38253557682037354
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Video-LLaMA: An Instruction-tuned Audio-Visual Language Model for Video Understanding",
+      "authors": "Zhang, H., Li, X., & Bing, L.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.18653/v1/2023.emnlp-demo.49",
+      "cited_by_count": 340,
+      "is_open_access": true,
+      "oa_url": "https://aclanthology.org/2023.emnlp-demo.49.pdf",
+      "apa_citation": "Zhang, H., Li, X., & Bing, L. (2023). Video-LLaMA: An Instruction-tuned Audio-Visual Language Model for Video Understanding. *Unknown Source*. https://doi.org/10.18653/v1/2023.emnlp-demo.49",
+      "openalex_id": "https://openalex.org/W4389519587",
+      "abstract": "We present Video-LLaMA, a multi-modal framework that empowers Large Language Models (LLMs) with the capability of understanding both visual and auditory content in the video. Video-LLaMA bootstraps cross-modal training from the frozen pre-trained visual & audio encoders and the frozen LLMs. Unlike previous works that complement LLMs to process the visual or audio signals only, Video-LLaMA enables video comprehension by tackling two challenges: (1) capturing the temporal changes in visual scenes,...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7999204397201538
+        },
+        {
+          "name": "Encoder",
+          "score": 0.663297176361084
+        },
+        {
+          "name": "Audio visual",
+          "score": 0.5776747465133667
+        },
+        {
+          "name": "Embedding",
+          "score": 0.48124977946281433
+        },
+        {
+          "name": "Multimedia",
+          "score": 0.4802404046058655
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Assessing the Utility of ChatGPT Throughout the Entire Clinical Workflow: Development and Usability Study",
+      "authors": "Rao, A., Pang, M., Kim, J., Kamineni, M., Lie, W., Prasad, A., Landman, A., Dreyer, K. J., & Succi, M. D.",
+      "year": 2023,
+      "journal": "Journal of Medical Internet Research",
+      "doi": "https://doi.org/10.2196/48659",
+      "cited_by_count": 332,
+      "is_open_access": true,
+      "oa_url": "https://www.jmir.org/2023/1/e48659/PDF",
+      "apa_citation": "Rao, A., Pang, M., Kim, J., Kamineni, M., Lie, W., Prasad, A., Landman, A., Dreyer, K. J., & Succi, M. D. (2023). Assessing the Utility of ChatGPT Throughout the Entire Clinical Workflow: Development and Usability Study. *Journal of Medical Internet Research*. https://doi.org/10.2196/48659",
+      "openalex_id": "https://openalex.org/W4386045865",
+      "abstract": "Background Large language model (LLM)–based artificial intelligence chatbots direct the power of large training data sets toward successive, related tasks as opposed to single-ask tasks, for which artificial intelligence already achieves impressive performance. The capacity of LLMs to assist in the full scope of iterative clinical reasoning via successive prompting, in effect acting as artificial physicians, has not yet been evaluated. Objective This study aimed to evaluate ChatGPT’s capacity fo...",
+      "concepts": [
+        {
+          "name": "Medical diagnosis",
+          "score": 0.5902582406997681
+        },
+        {
+          "name": "Usability",
+          "score": 0.5818844437599182
+        },
+        {
+          "name": "Clinical decision support system",
+          "score": 0.5263855457305908
+        },
+        {
+          "name": "Workflow",
+          "score": 0.5263611078262329
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.4623934030532837
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Generative AI in Medicine and Healthcare: Promises, Opportunities and Challenges",
+      "authors": "Zhang, P., & Boulos, M. N. K.",
+      "year": 2023,
+      "journal": "Future Internet",
+      "doi": "https://doi.org/10.3390/fi15090286",
+      "cited_by_count": 332,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1999-5903/15/9/286/pdf?version=1692864615",
+      "apa_citation": "Zhang, P., & Boulos, M. N. K. (2023). Generative AI in Medicine and Healthcare: Promises, Opportunities and Challenges. *Future Internet*. https://doi.org/10.3390/fi15090286",
+      "openalex_id": "https://openalex.org/W4386141641",
+      "abstract": "Generative AI (artificial intelligence) refers to algorithms and models, such as OpenAI’s ChatGPT, that can be prompted to generate various types of content. In this narrative review, we present a selection of representative examples of generative AI applications in medicine and healthcare. We then briefly discuss some associated issues, such as trust, veracity, clinical safety and reliability, privacy, copyrights, ownership, and opportunities, e.g., AI-driven conversational user interfaces for ...",
+      "concepts": [
+        {
+          "name": "Generative grammar",
+          "score": 0.8887816071510315
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7891408205032349
+        },
+        {
+          "name": "Domain (mathematical analysis)",
+          "score": 0.6151440739631653
+        },
+        {
+          "name": "Narrative",
+          "score": 0.5548292398452759
+        },
+        {
+          "name": "Health care",
+          "score": 0.5471873879432678
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models",
+      "authors": "Fan, W., Ding, Y., Ning, L., Wang, S., Li, H., Yin, D., Chua, T., & Li, Q.",
+      "year": 2024,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3637528.3671470",
+      "cited_by_count": 328,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Fan, W., Ding, Y., Ning, L., Wang, S., Li, H., Yin, D., Chua, T., & Li, Q. (2024). A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models. *Unknown Source*. https://doi.org/10.1145/3637528.3671470",
+      "openalex_id": "https://openalex.org/W4401857375",
+      "abstract": "As one of the most advanced techniques in AI, Retrieval-Augmented Generation (RAG) can offer reliable and up-to-date external knowledge, providing huge convenience for numerous tasks. Particularly in the era of AI-Generated Content (AIGC), the powerful capacity of retrieval in providing additional knowledge enables RAG to assist existing generative AI in producing high-quality outputs. Recently, Large Language Models (LLMs) have demonstrated revolutionary abilities in language understanding and ...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.605438232421875
+        },
+        {
+          "name": "Information retrieval",
+          "score": 0.36853307485580444
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.36259862780570984
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Survey on Large Language Models: Applications, Challenges, Limitations, and Practical Usage",
+      "authors": "Hadi, M. U., tashi, q. a., Qureshi, R., Shah, A., Muneer, A., Irfan, M., Zafar, A., Shaikh, M. B., Akhtar, N., Wu, J., & Mirjalili, S.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.36227/techrxiv.23589741.v1",
+      "cited_by_count": 319,
+      "is_open_access": true,
+      "oa_url": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.23589741.v1",
+      "apa_citation": "Hadi, M. U., tashi, q. a., Qureshi, R., Shah, A., Muneer, A., Irfan, M., Zafar, A., Shaikh, M. B., Akhtar, N., Wu, J., & Mirjalili, S. (2023). A Survey on Large Language Models: Applications, Challenges, Limitations, and Practical Usage. *Unknown Source*. https://doi.org/10.36227/techrxiv.23589741.v1",
+      "openalex_id": "https://openalex.org/W4383737134",
+      "abstract": "&lt;p&gt;Within the vast expanse of computerized language processing, a revolutionary entity known as Large Language Models (LLMs) has emerged, wielding immense power in its capacity to comprehend intricate linguistic patterns and conjure coherent and contextually fitting responses. Large language models (LLMs) are a type of artificial intelligence (AI) that have emerged as powerful tools for a wide range of tasks, including natural language processing (NLP), machine translation, and question-an...",
+      "concepts": [
+        {
+          "name": "Interpretability",
+          "score": 0.5892667770385742
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4850439429283142
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.4170808792114258
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Generative AI in healthcare: an implementation science informed translational path on application, integration and governance",
+      "authors": "Reddy, S.",
+      "year": 2024,
+      "journal": "Implementation Science",
+      "doi": "https://doi.org/10.1186/s13012-024-01357-9",
+      "cited_by_count": 318,
+      "is_open_access": true,
+      "oa_url": "https://implementationscience.biomedcentral.com/counter/pdf/10.1186/s13012-024-01357-9",
+      "apa_citation": "Reddy, S. (2024). Generative AI in healthcare: an implementation science informed translational path on application, integration and governance. *Implementation Science*. https://doi.org/10.1186/s13012-024-01357-9",
+      "openalex_id": "https://openalex.org/W4392851477",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Health care",
+          "score": 0.6125190258026123
+        },
+        {
+          "name": "Health informatics",
+          "score": 0.5261696577072144
+        },
+        {
+          "name": "Generative grammar",
+          "score": 0.49598369002342224
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.45882320404052734
+        },
+        {
+          "name": "Health administration",
+          "score": 0.4449564218521118
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "A study of generative large language model for medical research and healthcare",
+      "authors": "Cheng, P., Yang, X., Chen, A., Smith, K., PourNejatian, N., Costa, A., Martin, C., Flores, M. G., Zhang, Y., Magoč, T., Lipori, G., Mitchell, D. A., Ospina, N. S., Ahmed, M. M., Hogan, W. R., Shenkman, E., Guo, Y., Bian, J., & Wu, Y.",
+      "year": 2023,
+      "journal": "npj Digital Medicine",
+      "doi": "https://doi.org/10.1038/s41746-023-00958-w",
+      "cited_by_count": 306,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41746-023-00958-w.pdf",
+      "apa_citation": "Cheng, P., Yang, X., Chen, A., Smith, K., PourNejatian, N., Costa, A., Martin, C., Flores, M. G., Zhang, Y., Magoč, T., Lipori, G., Mitchell, D. A., Ospina, N. S., Ahmed, M. M., Hogan, W. R., Shenkman, E., Guo, Y., Bian, J., & Wu, Y. (2023). A study of generative large language model for medical research and healthcare. *npj Digital Medicine*. https://doi.org/10.1038/s41746-023-00958-w",
+      "openalex_id": "https://openalex.org/W4388725043",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Readability",
+          "score": 0.7475369572639465
+        },
+        {
+          "name": "Enthusiasm",
+          "score": 0.7134647369384766
+        },
+        {
+          "name": "Health care",
+          "score": 0.5721784234046936
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5159240961074829
+        },
+        {
+          "name": "Test (biology)",
+          "score": 0.5158711671829224
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Performance of ChatGPT, GPT-4, and Google Bard on a Neurosurgery Oral Boards Preparation Question Bank",
+      "authors": "Ali, R., Tang, O. Y., Connolly, I. D., Fridley, J., Shin, J. H., Sullivan, P. L. Z., Cielo, D., Oyelese, A. A., Doberstein, C. E., Telfeian, A. E., Gokaslan, Z. L., & Asaad, W. F.",
+      "year": 2023,
+      "journal": "Neurosurgery",
+      "doi": "https://doi.org/10.1227/neu.0000000000002551",
+      "cited_by_count": 302,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Ali, R., Tang, O. Y., Connolly, I. D., Fridley, J., Shin, J. H., Sullivan, P. L. Z., Cielo, D., Oyelese, A. A., Doberstein, C. E., Telfeian, A. E., Gokaslan, Z. L., & Asaad, W. F. (2023). Performance of ChatGPT, GPT-4, and Google Bard on a Neurosurgery Oral Boards Preparation Question Bank. *Neurosurgery*. https://doi.org/10.1227/neu.0000000000002551",
+      "openalex_id": "https://openalex.org/W4380291159",
+      "abstract": "BACKGROUND AND OBJECTIVES: General large language models (LLMs), such as ChatGPT (GPT-3.5), have demonstrated the capability to pass multiple-choice medical board examinations. However, comparative accuracy of different LLMs and LLM performance on assessments of predominantly higher-order management questions is poorly understood. We aimed to assess the performance of 3 LLMs (GPT-3.5, GPT-4, and Google Bard) on a question bank designed specifically for neurosurgery oral boards examination prepar...",
+      "concepts": [
+        {
+          "name": "Neurosurgery",
+          "score": 0.734499454498291
+        },
+        {
+          "name": "Medicine",
+          "score": 0.7015066146850586
+        },
+        {
+          "name": "Odds ratio",
+          "score": 0.5851411819458008
+        },
+        {
+          "name": "Logistic regression",
+          "score": 0.4754191040992737
+        },
+        {
+          "name": "Order (exchange)",
+          "score": 0.4342520833015442
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Opportunities and challenges for ChatGPT and large language models in biomedicine and health",
+      "authors": "Tian, S., Jin, Q., Yeganova, L., Lai, P., Zhu, Q., Chen, X., Yang, Y., Chen, Q., Kim, W. B., Comeau, D. C., Islamaj, R., Kapoor, A., Gao, X., & Lu, Z.",
+      "year": 2023,
+      "journal": "Briefings in Bioinformatics",
+      "doi": "https://doi.org/10.1093/bib/bbad493",
+      "cited_by_count": 298,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/bib/article-pdf/25/1/bbad493/54942208/bbad493.pdf",
+      "apa_citation": "Tian, S., Jin, Q., Yeganova, L., Lai, P., Zhu, Q., Chen, X., Yang, Y., Chen, Q., Kim, W. B., Comeau, D. C., Islamaj, R., Kapoor, A., Gao, X., & Lu, Z. (2023). Opportunities and challenges for ChatGPT and large language models in biomedicine and health. *Briefings in Bioinformatics*. https://doi.org/10.1093/bib/bbad493",
+      "openalex_id": "https://openalex.org/W4381587418",
+      "abstract": "Abstract ChatGPT has drawn considerable attention from both the general public and domain experts with its remarkable text generation capabilities. This has subsequently led to the emergence of diverse applications in the field of biomedicine and health. In this work, we examine the diverse applications of large language models (LLMs), such as ChatGPT, in biomedicine and health. Specifically, we explore the areas of biomedical information retrieval, question answering, medical text summarization...",
+      "concepts": [
+        {
+          "name": "Biomedicine",
+          "score": 0.9517773985862732
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5744733214378357
+        },
+        {
+          "name": "Data science",
+          "score": 0.41454052925109863
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.35418087244033813
+        },
+        {
+          "name": "Bioinformatics",
+          "score": 0.11221665143966675
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Towards Reasoning in Large Language Models: A Survey",
+      "authors": "Huang, J., & Chang, K. C.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.18653/v1/2023.findings-acl.67",
+      "cited_by_count": 297,
+      "is_open_access": true,
+      "oa_url": "https://aclanthology.org/2023.findings-acl.67.pdf",
+      "apa_citation": "Huang, J., & Chang, K. C. (2023). Towards Reasoning in Large Language Models: A Survey. *Unknown Source*. https://doi.org/10.18653/v1/2023.findings-acl.67",
+      "openalex_id": "https://openalex.org/W4385571689",
+      "abstract": "Reasoning is a fundamental aspect of human intelligence that plays a crucial role in activities such as problem solving, decision making, and critical thinking. In recent years, large language models (LLMs) have made significant progress in natural language processing, and there is observation that these models may exhibit reasoning abilities when they are sufficiently large. However, it is not yet clear to what extent LLMs are capable of reasoning. This paper provides a comprehensive overview o...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.549866259098053
+        },
+        {
+          "name": "Verbal reasoning",
+          "score": 0.5280564427375793
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.43918517231941223
+        },
+        {
+          "name": "Management science",
+          "score": 0.4317507743835449
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.3333902657032013
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Generative artificial intelligence",
+      "authors": "Banh, L., & Strobel, G.",
+      "year": 2023,
+      "journal": "Electronic Markets",
+      "doi": "https://doi.org/10.1007/s12525-023-00680-1",
+      "cited_by_count": 295,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s12525-023-00680-1.pdf",
+      "apa_citation": "Banh, L., & Strobel, G. (2023). Generative artificial intelligence. *Electronic Markets*. https://doi.org/10.1007/s12525-023-00680-1",
+      "openalex_id": "https://openalex.org/W4389359039",
+      "abstract": "Abstract Recent developments in the field of artificial intelligence (AI) have enabled new paradigms of machine processing, shifting from data-driven, discriminative AI tasks toward sophisticated, creative tasks through generative AI. Leveraging deep generative models, generative AI is capable of producing novel and realistic content across a broad spectrum (e.g., texts, images, or programming code) for various domains based on basic user prompts. In this article, we offer a comprehensive overvi...",
+      "concepts": [
+        {
+          "name": "Generative grammar",
+          "score": 0.900625467300415
+        },
+        {
+          "name": "Computer science",
+          "score": 0.688219428062439
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6379608511924744
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5987844467163086
+        },
+        {
+          "name": "Generative model",
+          "score": 0.5001070499420166
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Science in the age of large language models",
+      "authors": "Birhane, A., Kasirzadeh, A., Leslie, D., & Wachter, S.",
+      "year": 2023,
+      "journal": "Nature Reviews Physics",
+      "doi": "https://doi.org/10.1038/s42254-023-00581-4",
+      "cited_by_count": 273,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s42254-023-00581-4.pdf",
+      "apa_citation": "Birhane, A., Kasirzadeh, A., Leslie, D., & Wachter, S. (2023). Science in the age of large language models. *Nature Reviews Physics*. https://doi.org/10.1038/s42254-023-00581-4",
+      "openalex_id": "https://openalex.org/W4367188881",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Engineering ethics",
+          "score": 0.4970281422138214
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4796583950519562
+        },
+        {
+          "name": "Data science",
+          "score": 0.40944355726242065
+        },
+        {
+          "name": "Management science",
+          "score": 0.3537822365760803
+        },
+        {
+          "name": "Psychology",
+          "score": 0.34700727462768555
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "ChatGPT applications in medical, dental, pharmacy, and public health education: A descriptive study highlighting the advantages and limitations",
+      "authors": "Sallam, M., Salim, N. A., Barakat, M., & Al‐Tammemi, A. B.",
+      "year": 2023,
+      "journal": "Narra J",
+      "doi": "https://doi.org/10.52225/narra.v3i1.103",
+      "cited_by_count": 272,
+      "is_open_access": true,
+      "oa_url": "https://narraj.org/main/article/download/103/98",
+      "apa_citation": "Sallam, M., Salim, N. A., Barakat, M., & Al‐Tammemi, A. B. (2023). ChatGPT applications in medical, dental, pharmacy, and public health education: A descriptive study highlighting the advantages and limitations. *Narra J*. https://doi.org/10.52225/narra.v3i1.103",
+      "openalex_id": "https://openalex.org/W4361282369",
+      "abstract": "Since its public release in November 2022, ChatGPT has gained a widespread attention and received mixed responses in the academia. Promising applications of ChatGPT in university education has been suggested; however, several concerns were raised. The aim of this descriptive study was to investigate the pros and cons of ChatGPT use in medical, dental, pharmacy, and public health education. Based on expert panel discussion and review of the existing literature, specific and concise ChatGPT prompt...",
+      "concepts": [
+        {
+          "name": "Pharmacy",
+          "score": 0.6674887537956238
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.664973258972168
+        },
+        {
+          "name": "Medical education",
+          "score": 0.62896728515625
+        },
+        {
+          "name": "Health care",
+          "score": 0.4874894618988037
+        },
+        {
+          "name": "Descriptive statistics",
+          "score": 0.4527384042739868
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Large language models and the perils of their hallucinations",
+      "authors": "Azamfirei, R., Kudchadkar, S. R., & Fackler, J. C.",
+      "year": 2023,
+      "journal": "Critical Care",
+      "doi": "https://doi.org/10.1186/s13054-023-04393-x",
+      "cited_by_count": 268,
+      "is_open_access": true,
+      "oa_url": "https://ccforum.biomedcentral.com/counter/pdf/10.1186/s13054-023-04393-x",
+      "apa_citation": "Azamfirei, R., Kudchadkar, S. R., & Fackler, J. C. (2023). Large language models and the perils of their hallucinations. *Critical Care*. https://doi.org/10.1186/s13054-023-04393-x",
+      "openalex_id": "https://openalex.org/W4353015365",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.8421738147735596
+        },
+        {
+          "name": "Visual Hallucination",
+          "score": 0.4822860062122345
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.4149421453475952
+        },
+        {
+          "name": "Intensive care medicine",
+          "score": 0.3268473744392395
+        }
+      ],
+      "type": "letter"
+    },
+    {
+      "title": "A Survey on ChatGPT: AI–Generated Contents, Challenges, and Solutions",
+      "authors": "Wang, Y., Pan, Y., Yan, M., Su, Z., & Luan, T. H.",
+      "year": 2023,
+      "journal": "IEEE Open Journal of the Computer Society",
+      "doi": "https://doi.org/10.1109/ojcs.2023.3300321",
+      "cited_by_count": 265,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/8782664/9024218/10221755.pdf",
+      "apa_citation": "Wang, Y., Pan, Y., Yan, M., Su, Z., & Luan, T. H. (2023). A Survey on ChatGPT: AI–Generated Contents, Challenges, and Solutions. *IEEE Open Journal of the Computer Society*. https://doi.org/10.1109/ojcs.2023.3300321",
+      "openalex_id": "https://openalex.org/W4385469325",
+      "abstract": "With the widespread use of large artificial intelligence (AI) models such as ChatGPT, AI-generated content (AIGC) has garnered increasing attention and is leading a paradigm shift in content creation and knowledge representation. AIGC uses generative large AI algorithms to assist or replace humans in creating massive, high-quality, and human-like content at a faster pace and lower cost, based on user-provided prompts. Despite the recent significant progress in AIGC, security, privacy, ethical, a...",
+      "concepts": [
+        {
+          "name": "Pace",
+          "score": 0.723899781703949
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6438142657279968
+        },
+        {
+          "name": "Key (lock)",
+          "score": 0.4664418697357178
+        },
+        {
+          "name": "Data science",
+          "score": 0.4625963270664215
+        },
+        {
+          "name": "Generative grammar",
+          "score": 0.4560629427433014
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Evaluating Object Hallucination in Large Vision-Language Models",
+      "authors": "Li, Y., Du, Y., Zhou, K., Wang, J., Xin, Z., & Wen, J.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.20",
+      "cited_by_count": 264,
+      "is_open_access": true,
+      "oa_url": "https://aclanthology.org/2023.emnlp-main.20.pdf",
+      "apa_citation": "Li, Y., Du, Y., Zhou, K., Wang, J., Xin, Z., & Wen, J. (2023). Evaluating Object Hallucination in Large Vision-Language Models. *Unknown Source*. https://doi.org/10.18653/v1/2023.emnlp-main.20",
+      "openalex_id": "https://openalex.org/W4389523832",
+      "abstract": "Inspired by the superior language abilities of large language models (LLM), large vision-language models (LVLM) have been recently proposed by integrating powerful LLMs for improving the performance on complex multimodal tasks. Despite the promising progress on LVLMs, we find that they suffer from object hallucinations, i.e., they tend to generate objects inconsistent with the target images in the descriptions. To investigate it, this work presents the first systematic study on object hallucinat...",
+      "concepts": [
+        {
+          "name": "Hallucinating",
+          "score": 0.960129976272583
+        },
+        {
+          "name": "Object (grammar)",
+          "score": 0.6850509643554688
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6780345439910889
+        },
+        {
+          "name": "Visual Hallucination",
+          "score": 0.619194746017456
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5836284160614014
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Large Language Models for Software Engineering: Survey and Open Problems",
+      "authors": "Fan, A., Gokkaya, B., Harman, M., Lyubarskiy, M., Sengupta, S., Yoo, S., & Zhang, J. M.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1109/icse-fose59343.2023.00008",
+      "cited_by_count": 263,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Fan, A., Gokkaya, B., Harman, M., Lyubarskiy, M., Sengupta, S., Yoo, S., & Zhang, J. M. (2023). Large Language Models for Software Engineering: Survey and Open Problems. *Unknown Source*. https://doi.org/10.1109/icse-fose59343.2023.00008",
+      "openalex_id": "https://openalex.org/W4392414327",
+      "abstract": "This paper provides a survey of the emerging area of Large Language Models (LLMs) for Software Engineering (SE). It also sets out open research challenges for the application of LLMs to technical problems faced by software engineers. LLMs' emergent properties bring novelty and creativity with applications right across the spectrum of Software Engineering activities including coding, design, requirements, repair, refactoring, performance improvement, documentation and analytics. However, these ve...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7412661910057068
+        },
+        {
+          "name": "Software engineering",
+          "score": 0.6188843250274658
+        },
+        {
+          "name": "Programming language",
+          "score": 0.5388820171356201
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A scoping review of artificial intelligence in medical education: BEME Guide No. 84",
+      "authors": "Gordon, M., Daniel, M., Ajiboye, A., Uraiby, H., Xu, N. Y., Bartlett, R., Hanson, J. L., Haas, M. R., Spadafore, M., Grafton‐Clarke, C., Gasiea, R. Y., Michie, C., Corral, J., Kwan, B., Dolmans, D., & Thammasitboon, S.",
+      "year": 2024,
+      "journal": "Medical Teacher",
+      "doi": "https://doi.org/10.1080/0142159x.2024.2314198",
+      "cited_by_count": 263,
+      "is_open_access": true,
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/0142159X.2024.2314198?needAccess=true",
+      "apa_citation": "Gordon, M., Daniel, M., Ajiboye, A., Uraiby, H., Xu, N. Y., Bartlett, R., Hanson, J. L., Haas, M. R., Spadafore, M., Grafton‐Clarke, C., Gasiea, R. Y., Michie, C., Corral, J., Kwan, B., Dolmans, D., & Thammasitboon, S. (2024). A scoping review of artificial intelligence in medical education: BEME Guide No. 84. *Medical Teacher*. https://doi.org/10.1080/0142159x.2024.2314198",
+      "openalex_id": "https://openalex.org/W4392769984",
+      "abstract": "The current literature has been charted. The findings underscore the need for ongoing research to explore uncharted areas and address potential risks associated with AI use in medical education. This work serves as a foundational resource for educators, policymakers, and researchers in navigating AI's evolving role in medical education. A framework to support future high utility reporting is proposed, the FACETS framework.",
+      "concepts": [
+        {
+          "name": "MEDLINE",
+          "score": 0.5614768862724304
+        },
+        {
+          "name": "Medical education",
+          "score": 0.5005793571472168
+        },
+        {
+          "name": "Thematic analysis",
+          "score": 0.46002617478370667
+        },
+        {
+          "name": "Systematic review",
+          "score": 0.44290992617607117
+        },
+        {
+          "name": "Psychology",
+          "score": 0.3657039999961853
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Evaluating ChatGPT as an Adjunct for Radiologic Decision-Making",
+      "authors": "Rao, A., Kim, J., Kamineni, M., Pang, M., Lie, W., & Succi, M. D.",
+      "year": 2023,
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "doi": "https://doi.org/10.1101/2023.02.02.23285399",
+      "cited_by_count": 262,
+      "is_open_access": true,
+      "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2023/02/07/2023.02.02.23285399.full.pdf",
+      "apa_citation": "Rao, A., Kim, J., Kamineni, M., Pang, M., Lie, W., & Succi, M. D. (2023). Evaluating ChatGPT as an Adjunct for Radiologic Decision-Making. *bioRxiv (Cold Spring Harbor Laboratory)*. https://doi.org/10.1101/2023.02.02.23285399",
+      "openalex_id": "https://openalex.org/W4319341091",
+      "abstract": "ABSTRACT BACKGROUND ChatGPT, a popular new large language model (LLM) built by OpenAI, has shown impressive performance in a number of specialized applications. Despite the rising popularity and performance of AI, studies evaluating the use of LLMs for clinical decision support are lacking. PURPOSE To evaluate ChatGPT’s capacity for clinical decision support in radiology via the identification of appropriate imaging services for two important clinical presentations: breast cancer screening and b...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.688532829284668
+        },
+        {
+          "name": "Modalities",
+          "score": 0.6669687032699585
+        },
+        {
+          "name": "Breast imaging",
+          "score": 0.6624071598052979
+        },
+        {
+          "name": "Breast cancer",
+          "score": 0.6330928802490234
+        },
+        {
+          "name": "Workflow",
+          "score": 0.5951621532440186
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Creating Large Language Model Applications Utilizing LangChain: A Primer on Developing LLM Apps Fast",
+      "authors": "Topsakal, O., & Akıncı, T. Ç.",
+      "year": 2023,
+      "journal": "International Conference on Applied Engineering and Natural Sciences",
+      "doi": "https://doi.org/10.59287/icaens.1127",
+      "cited_by_count": 249,
+      "is_open_access": true,
+      "oa_url": "https://as-proceeding.com/index.php/icaens/article/download/1127/1062",
+      "apa_citation": "Topsakal, O., & Akıncı, T. Ç. (2023). Creating Large Language Model Applications Utilizing LangChain: A Primer on Developing LLM Apps Fast. *International Conference on Applied Engineering and Natural Sciences*. https://doi.org/10.59287/icaens.1127",
+      "openalex_id": "https://openalex.org/W4385287322",
+      "abstract": "This study focuses on the utilization of Large Language Models (LLMs) for the rapid development of applications, with a spotlight on LangChain, an open-source software library. LLMs have been rapidly adopted due to their capabilities in a range of tasks, including essay composition, code writing, explanation, and debugging, with OpenAI’s ChatGPT popularizing their usage among millions ofusers. The crux of the study centers around LangChain, designed to expedite the development of bespoke AI appl...",
+      "concepts": [
+        {
+          "name": "Bespoke",
+          "score": 0.9155151844024658
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6808717846870422
+        },
+        {
+          "name": "Modular design",
+          "score": 0.6568437814712524
+        },
+        {
+          "name": "Debugging",
+          "score": 0.6542059779167175
+        },
+        {
+          "name": "Software engineering",
+          "score": 0.5953965187072754
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Robots Are Here: Navigating the Generative AI Revolution in Computing Education",
+      "authors": "Prather, J., Denny, P., Leinonen, J., Becker, B. A., Albluwi, I., Craig, M., Keuning, H., Kiesler, N., Kohn, T., Luxton-Reilly, A., MacNeil, S., Petersen, A., Pettit, R., Reeves, B. N., & Šavelka, J.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3623762.3633499",
+      "cited_by_count": 248,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3623762.3633499",
+      "apa_citation": "Prather, J., Denny, P., Leinonen, J., Becker, B. A., Albluwi, I., Craig, M., Keuning, H., Kiesler, N., Kohn, T., Luxton-Reilly, A., MacNeil, S., Petersen, A., Pettit, R., Reeves, B. N., & Šavelka, J. (2023). The Robots Are Here: Navigating the Generative AI Revolution in Computing Education. *Unknown Source*. https://doi.org/10.1145/3623762.3633499",
+      "openalex_id": "https://openalex.org/W4390315357",
+      "abstract": "Recent advancements in artificial intelligence (AI) and specifically generative AI (GenAI) are threatening to fundamentally reshape computing and society. Largely driven by large language models (LLMs), many tools are now able to interpret and generate both natural language instructions and source code. These capabilities have sparked urgent questions in the computing education community around how educators should adapt their pedagogy to address the challenges and to leverage the opportunities ...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6247950792312622
+        },
+        {
+          "name": "Leverage (statistics)",
+          "score": 0.5237476825714111
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.48999276757240295
+        },
+        {
+          "name": "Generative grammar",
+          "score": 0.45883601903915405
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.4359568655490875
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Mathematical discoveries from program search with large language models",
+      "authors": "Romera‐Paredes, B., Barekatain, M., Novikov, A., Balog, M., Kumar, M., Dupont, E., Ruiz, F. J. R., Ellenberg, J. S., Wang, P., Fawzi, O., Kohli, P., & Fawzi, A.",
+      "year": 2023,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-023-06924-6",
+      "cited_by_count": 246,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-023-06924-6_reference.pdf",
+      "apa_citation": "Romera‐Paredes, B., Barekatain, M., Novikov, A., Balog, M., Kumar, M., Dupont, E., Ruiz, F. J. R., Ellenberg, J. S., Wang, P., Fawzi, O., Kohli, P., & Fawzi, A. (2023). Mathematical discoveries from program search with large language models. *Nature*. https://doi.org/10.1038/s41586-023-06924-6",
+      "openalex_id": "https://openalex.org/W4389727268",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.533184289932251
+        },
+        {
+          "name": "Programming language",
+          "score": 0.37348881363868713
+        },
+        {
+          "name": "Data science",
+          "score": 0.3207654058933258
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Benchmarking Large Language Models in Retrieval-Augmented Generation",
+      "authors": "Chen, J., Lin, H., Han, X., & Sun, L.",
+      "year": 2024,
+      "journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "doi": "https://doi.org/10.1609/aaai.v38i16.29728",
+      "cited_by_count": 244,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/29728/31250",
+      "apa_citation": "Chen, J., Lin, H., Han, X., & Sun, L. (2024). Benchmarking Large Language Models in Retrieval-Augmented Generation. *Proceedings of the AAAI Conference on Artificial Intelligence*. https://doi.org/10.1609/aaai.v38i16.29728",
+      "openalex_id": "https://openalex.org/W4393147129",
+      "abstract": "Retrieval-Augmented Generation (RAG) is a promising approach for mitigating the hallucination of large language models (LLMs). However, existing research lacks rigorous evaluation of the impact of retrieval-augmented generation on different large language models, which make it challenging to identify the potential bottlenecks in the capabilities of RAG for different LLMs. In this paper, we systematically investigate the impact of Retrieval-Augmented Generation on large language models. We analyz...",
+      "concepts": [
+        {
+          "name": "Benchmarking",
+          "score": 0.868718683719635
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5984760522842407
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.5404312610626221
+        },
+        {
+          "name": "Information retrieval",
+          "score": 0.4096617102622986
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.383063942193985
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "ChatGPT is bullshit",
+      "authors": "Hicks, M. T., Humphries, J., & Slater, J.",
+      "year": 2024,
+      "journal": "Ethics and Information Technology",
+      "doi": "https://doi.org/10.1007/s10676-024-09775-5",
+      "cited_by_count": 244,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10676-024-09775-5.pdf",
+      "apa_citation": "Hicks, M. T., Humphries, J., & Slater, J. (2024). ChatGPT is bullshit. *Ethics and Information Technology*. https://doi.org/10.1007/s10676-024-09775-5",
+      "openalex_id": "https://openalex.org/W4399465031",
+      "abstract": "Abstract Recently, there has been considerable interest in large language models: machine learning systems which produce human-like text and dialogue. Applications of these systems have been plagued by persistent inaccuracies in their output; these are often called “AI hallucinations”. We argue that these falsehoods, and the overall activity of large language models, is better understood as bullshit in the sense explored by Frankfurt (On Bullshit, Princeton, 2005): the models are in an important...",
+      "concepts": [
+        {
+          "name": "Epistemology",
+          "score": 0.5848860740661621
+        },
+        {
+          "name": "Computer science",
+          "score": 0.553486168384552
+        },
+        {
+          "name": "Philosophy",
+          "score": 0.34943753480911255
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.34931421279907227
+        },
+        {
+          "name": "Psychology",
+          "score": 0.20563340187072754
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Utility of ChatGPT as an Example of Large Language Models in Healthcare Education, Research and Practice: Systematic Review on the Future Perspectives and Potential Limitations",
+      "authors": "Sallam, M.",
+      "year": 2023,
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "doi": "https://doi.org/10.1101/2023.02.19.23286155",
+      "cited_by_count": 238,
+      "is_open_access": true,
+      "oa_url": "https://www.medrxiv.org/content/medrxiv/early/2023/02/21/2023.02.19.23286155.full.pdf",
+      "apa_citation": "Sallam, M. (2023). The Utility of ChatGPT as an Example of Large Language Models in Healthcare Education, Research and Practice: Systematic Review on the Future Perspectives and Potential Limitations. *bioRxiv (Cold Spring Harbor Laboratory)*. https://doi.org/10.1101/2023.02.19.23286155",
+      "openalex_id": "https://openalex.org/W4321499561",
+      "abstract": "Abstract An artificial intelligence (AI)-based conversational large language model (LLM) was launched in November 2022 namely, “ChatGPT”. Despite the wide array of potential applications of LLMs in healthcare education, research and practice, several valid concerns were raised. The current systematic review aimed to investigate the possible utility of ChatGPT and to highlight its limitations in healthcare education, research and practice. Using the PRIMSA guidelines, a systematic search was cond...",
+      "concepts": [
+        {
+          "name": "Health care",
+          "score": 0.6643844842910767
+        },
+        {
+          "name": "Documentation",
+          "score": 0.6029016375541687
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5550336837768555
+        },
+        {
+          "name": "Systematic review",
+          "score": 0.5228605270385742
+        },
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.5056421756744385
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Generative AI in Medical Practice: In-Depth Exploration of Privacy and Security Challenges",
+      "authors": "Chen, Y., & Esmaeilzadeh, P.",
+      "year": 2024,
+      "journal": "Journal of Medical Internet Research",
+      "doi": "https://doi.org/10.2196/53008",
+      "cited_by_count": 235,
+      "is_open_access": true,
+      "oa_url": "https://www.jmir.org/2024/1/e53008/PDF",
+      "apa_citation": "Chen, Y., & Esmaeilzadeh, P. (2024). Generative AI in Medical Practice: In-Depth Exploration of Privacy and Security Challenges. *Journal of Medical Internet Research*. https://doi.org/10.2196/53008",
+      "openalex_id": "https://openalex.org/W4392599656",
+      "abstract": "As advances in artificial intelligence (AI) continue to transform and revolutionize the field of medicine, understanding the potential uses of generative AI in health care becomes increasingly important. Generative AI, including models such as generative adversarial networks and large language models, shows promise in transforming medical diagnostics, research, treatment planning, and patient care. However, these data-intensive systems pose new threats to protected health information. This Viewp...",
+      "concepts": [
+        {
+          "name": "Generative grammar",
+          "score": 0.6666494011878967
+        },
+        {
+          "name": "Health care",
+          "score": 0.6002581119537354
+        },
+        {
+          "name": "Computer science",
+          "score": 0.452465295791626
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.4312681555747986
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.35718053579330444
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Improving large language models for clinical named entity recognition via prompt engineering",
+      "authors": "Hu, Y., Chen, Q., Du, J., Peng, X., Keloth, V. K., Zuo, X., Zhou, Y., Li, Z., Jiang, X., Lu, Z., Roberts, K., & Xu, H.",
+      "year": 2024,
+      "journal": "Journal of the American Medical Informatics Association",
+      "doi": "https://doi.org/10.1093/jamia/ocad259",
+      "cited_by_count": 230,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/jamia/advance-article-pdf/doi/10.1093/jamia/ocad259/56437671/ocad259.pdf",
+      "apa_citation": "Hu, Y., Chen, Q., Du, J., Peng, X., Keloth, V. K., Zuo, X., Zhou, Y., Li, Z., Jiang, X., Lu, Z., Roberts, K., & Xu, H. (2024). Improving large language models for clinical named entity recognition via prompt engineering. *Journal of the American Medical Informatics Association*. https://doi.org/10.1093/jamia/ocad259",
+      "openalex_id": "https://openalex.org/W4391292768",
+      "abstract": "Abstract Importance The study highlights the potential of large language models, specifically GPT-3.5 and GPT-4, in processing complex clinical data and extracting meaningful information with minimal training data. By developing and refining prompt-based strategies, we can significantly enhance the models’ performance, making them viable tools for clinical NER tasks and possibly reducing the reliance on extensive annotated datasets. Objectives This study quantifies the capabilities of GPT-3.5 an...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7695245742797852
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.7011972069740295
+        },
+        {
+          "name": "Annotation",
+          "score": 0.6479517817497253
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.596562385559082
+        },
+        {
+          "name": "Baseline (sea)",
+          "score": 0.5715410113334656
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models",
+      "authors": "Zhang, Y., Li, Y., Cui, L., Cai, D., Liu, L., Fu, T., Huang, X., Zhao, E., Zhang, Y., Chen, Y., Wang, L., Luu, A. T., Bi, W., Shi, F., Shi, S., & Shuming, S.",
+      "year": 2023,
+      "journal": "arXiv (Cornell University)",
+      "doi": "https://doi.org/10.48550/arxiv.2309.01219",
+      "cited_by_count": 227,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2309.01219",
+      "apa_citation": "Zhang, Y., Li, Y., Cui, L., Cai, D., Liu, L., Fu, T., Huang, X., Zhao, E., Zhang, Y., Chen, Y., Wang, L., Luu, A. T., Bi, W., Shi, F., Shi, S., & Shuming, S. (2023). Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models. *arXiv (Cornell University)*. https://doi.org/10.48550/arxiv.2309.01219",
+      "openalex_id": "https://openalex.org/W4386501849",
+      "abstract": "While large language models (LLMs) have demonstrated remarkable capabilities across a range of downstream tasks, a significant concern revolves around their propensity to exhibit hallucinations: LLMs occasionally generate content that diverges from the user input, contradicts previously generated context, or misaligns with established world knowledge. This phenomenon poses a substantial challenge to the reliability of LLMs in real-world scenarios. In this paper, we survey recent efforts on the d...",
+      "concepts": [
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6737465858459473
+        },
+        {
+          "name": "Reliability (semiconductor)",
+          "score": 0.4370884597301483
+        },
+        {
+          "name": "Psychology",
+          "score": 0.3986862599849701
+        },
+        {
+          "name": "History",
+          "score": 0.2836933732032776
+        },
+        {
+          "name": "Archaeology",
+          "score": 0.08473649621009827
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+      "authors": "Manakul, P., Liusie, A., & Gales, M.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.557",
+      "cited_by_count": 227,
+      "is_open_access": true,
+      "oa_url": "https://aclanthology.org/2023.emnlp-main.557.pdf",
+      "apa_citation": "Manakul, P., Liusie, A., & Gales, M. (2023). SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models. *Unknown Source*. https://doi.org/10.18653/v1/2023.emnlp-main.557",
+      "openalex_id": "https://openalex.org/W4389520749",
+      "abstract": "Generative Large Language Models (LLMs) such as GPT-3 are capable of generating highly fluent responses to a wide variety of user prompts. However, LLMs are known to hallucinate facts and make non-factual statements which can undermine trust in their output. Existing fact-checking approaches either require access to the output probability distribution (which may not be available for systems such as ChatGPT) or external databases that are interfaced via separate, often complex, modules. In this w...",
+      "concepts": [
+        {
+          "name": "Hallucinating",
+          "score": 0.9820280075073242
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7362278699874878
+        },
+        {
+          "name": "Rank (graph theory)",
+          "score": 0.622717022895813
+        },
+        {
+          "name": "Sentence",
+          "score": 0.5926380157470703
+        },
+        {
+          "name": "Generative grammar",
+          "score": 0.5603088140487671
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "High Rates of Fabricated and Inaccurate References in ChatGPT-Generated Medical Content",
+      "authors": "Bhattacharyya, M., Miller, V. M., Bhattacharyya, D., & Miller, L. E.",
+      "year": 2023,
+      "journal": "Cureus",
+      "doi": "https://doi.org/10.7759/cureus.39238",
+      "cited_by_count": 214,
+      "is_open_access": true,
+      "oa_url": "https://assets.cureus.com/uploads/original_article/pdf/158289/20230618-23404-wiiz34.pdf",
+      "apa_citation": "Bhattacharyya, M., Miller, V. M., Bhattacharyya, D., & Miller, L. E. (2023). High Rates of Fabricated and Inaccurate References in ChatGPT-Generated Medical Content. *Cureus*. https://doi.org/10.7759/cureus.39238",
+      "openalex_id": "https://openalex.org/W4377115988",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Directory",
+          "score": 0.7638536691665649
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6012179255485535
+        },
+        {
+          "name": "Information retrieval",
+          "score": 0.5231841206550598
+        },
+        {
+          "name": "Medical literature",
+          "score": 0.46117863059043884
+        },
+        {
+          "name": "Computer science",
+          "score": 0.35133522748947144
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "When large language models meet personalization: perspectives of challenges and opportunities",
+      "authors": "Chen, J., Liu, Z., Huang, X., Wu, C., Liu, Q., Jiang, G., Pu, Y., Lei, Y., Chen, X., Wang, X., Zheng, K., Lian, D., & Chen, E.",
+      "year": 2024,
+      "journal": "World Wide Web",
+      "doi": "https://doi.org/10.1007/s11280-024-01276-1",
+      "cited_by_count": 213,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11280-024-01276-1.pdf",
+      "apa_citation": "Chen, J., Liu, Z., Huang, X., Wu, C., Liu, Q., Jiang, G., Pu, Y., Lei, Y., Chen, X., Wang, X., Zheng, K., Lian, D., & Chen, E. (2024). When large language models meet personalization: perspectives of challenges and opportunities. *World Wide Web*. https://doi.org/10.1007/s11280-024-01276-1",
+      "openalex_id": "https://openalex.org/W4400118952",
+      "abstract": "Abstract The advent of large language models marks a revolutionary breakthrough in artificial intelligence. With the unprecedented scale of training and model parameters, the capability of large language models has been dramatically improved, leading to human-like performances in understanding, language synthesizing, common-sense reasoning, etc. Such a major leap forward in general AI capacity will fundamentally change the pattern of how personalization is conducted. For one thing, it will refor...",
+      "concepts": [
+        {
+          "name": "Personalization",
+          "score": 0.9338502287864685
+        },
+        {
+          "name": "Computer science",
+          "score": 0.8682138919830322
+        },
+        {
+          "name": "Function (biology)",
+          "score": 0.6088907122612
+        },
+        {
+          "name": "Scope (computer science)",
+          "score": 0.6072620153427124
+        },
+        {
+          "name": "Language model",
+          "score": 0.5524003505706787
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Unraveling the Ethical Enigma: Artificial Intelligence in Healthcare",
+      "authors": "Jeyaraman, M., Balaji, S., Jeyaraman, N., & Yadav, S.",
+      "year": 2023,
+      "journal": "Cureus",
+      "doi": "https://doi.org/10.7759/cureus.43262",
+      "cited_by_count": 213,
+      "is_open_access": true,
+      "oa_url": "https://assets.cureus.com/uploads/review_article/pdf/178557/20230810-7795-1otiewn.pdf",
+      "apa_citation": "Jeyaraman, M., Balaji, S., Jeyaraman, N., & Yadav, S. (2023). Unraveling the Ethical Enigma: Artificial Intelligence in Healthcare. *Cureus*. https://doi.org/10.7759/cureus.43262",
+      "openalex_id": "https://openalex.org/W4385724150",
+      "abstract": "The integration of artificial intelligence (AI) into healthcare promises groundbreaking advancements in patient care, revolutionizing clinical diagnosis, predictive medicine, and decision-making. This transformative technology uses machine learning, natural language processing, and large language models (LLMs) to process and reason like human intelligence. OpenAI's ChatGPT, a sophisticated LLM, holds immense potential in medical practice, research, and education. However, as AI in healthcare gai...",
+      "concepts": [
+        {
+          "name": "Health care",
+          "score": 0.6381524205207825
+        },
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.6048209071159363
+        },
+        {
+          "name": "Accountability",
+          "score": 0.5679508447647095
+        },
+        {
+          "name": "Transformative learning",
+          "score": 0.5524503588676453
+        },
+        {
+          "name": "Big data",
+          "score": 0.47816166281700134
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Comparison of Ophthalmologist and Large Language Model Chatbot Responses to Online Patient Eye Care Questions",
+      "authors": "Bernstein, I. A., Zhang, Y., Govil, D., Majid, I., Chang, R. T., Sun, Y., Shue, A., Chou, J., Schehlein, E., Christopher, K. L., Groth, S. L., Ludwig, C. A., & Wang, S. Y.",
+      "year": 2023,
+      "journal": "JAMA Network Open",
+      "doi": "https://doi.org/10.1001/jamanetworkopen.2023.30320",
+      "cited_by_count": 211,
+      "is_open_access": true,
+      "oa_url": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2808557/bernstein_2023_oi_230872_1691786958.11886.pdf",
+      "apa_citation": "Bernstein, I. A., Zhang, Y., Govil, D., Majid, I., Chang, R. T., Sun, Y., Shue, A., Chou, J., Schehlein, E., Christopher, K. L., Groth, S. L., Ludwig, C. A., & Wang, S. Y. (2023). Comparison of Ophthalmologist and Large Language Model Chatbot Responses to Online Patient Eye Care Questions. *JAMA Network Open*. https://doi.org/10.1001/jamanetworkopen.2023.30320",
+      "openalex_id": "https://openalex.org/W4386046428",
+      "abstract": "Importance Large language models (LLMs) like ChatGPT appear capable of performing a variety of tasks, including answering patient eye care questions, but have not yet been evaluated in direct comparison with ophthalmologists. It remains unclear whether LLM-generated advice is accurate, appropriate, and safe for eye patients. Objective To evaluate the quality of ophthalmology advice generated by an LLM chatbot in comparison with ophthalmologist-written advice. Design, Setting, and Participants Th...",
+      "concepts": [
+        {
+          "name": "Chatbot",
+          "score": 0.7720900774002075
+        },
+        {
+          "name": "Harm",
+          "score": 0.5910325646400452
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5858867168426514
+        },
+        {
+          "name": "Eye care",
+          "score": 0.4360809326171875
+        },
+        {
+          "name": "Medical education",
+          "score": 0.42599835991859436
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "PMC-LLaMA: toward building open-source language models for medicine",
+      "authors": "Wu, C., Lin, W., Zhang, X., Zhang, Y., Xie, W., & Wang, Y.",
+      "year": 2024,
+      "journal": "Journal of the American Medical Informatics Association",
+      "doi": "https://doi.org/10.1093/jamia/ocae045",
+      "cited_by_count": 207,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/jamia/advance-article-pdf/doi/10.1093/jamia/ocae045/57229449/ocae045.pdf",
+      "apa_citation": "Wu, C., Lin, W., Zhang, X., Zhang, Y., Xie, W., & Wang, Y. (2024). PMC-LLaMA: toward building open-source language models for medicine. *Journal of the American Medical Informatics Association*. https://doi.org/10.1093/jamia/ocae045",
+      "openalex_id": "https://openalex.org/W4394782456",
+      "abstract": "Abstract Objective Recently, large language models (LLMs) have showcased remarkable capabilities in natural language understanding. While demonstrating proficiency in everyday conversations and question-answering (QA) situations, these models frequently struggle in domains that require precision, such as medical applications, due to their lack of domain-specific knowledge. In this article, we describe the procedure for building a powerful, open-source language model specifically designed for med...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.5981572270393372
+        },
+        {
+          "name": "Open source",
+          "score": 0.5824725031852722
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.3770018219947815
+        },
+        {
+          "name": "Programming language",
+          "score": 0.1588447093963623
+        },
+        {
+          "name": "Software",
+          "score": 0.08746278285980225
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+      "authors": "Huang, L., Yu, W., Ma, W., Zhong, W., Feng, Z., Wang, H., Chen, Q., Peng, W., Feng, X., Qin, B., & Liu, T.",
+      "year": 2023,
+      "journal": "arXiv (Cornell University)",
+      "doi": "https://doi.org/10.48550/arxiv.2311.05232",
+      "cited_by_count": 203,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2311.05232",
+      "apa_citation": "Huang, L., Yu, W., Ma, W., Zhong, W., Feng, Z., Wang, H., Chen, Q., Peng, W., Feng, X., Qin, B., & Liu, T. (2023). A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions. *arXiv (Cornell University)*. https://doi.org/10.48550/arxiv.2311.05232",
+      "openalex_id": "https://openalex.org/W4388585881",
+      "abstract": "The emergence of large language models (LLMs) has marked a significant breakthrough in natural language processing (NLP), fueling a paradigm shift in information acquisition. Nevertheless, LLMs are prone to hallucination, generating plausible yet nonfactual content. This phenomenon raises significant concerns over the reliability of LLMs in real-world information retrieval (IR) systems and has attracted intensive research to detect and mitigate such hallucinations. Given the open-ended general-p...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.49530091881752014
+        },
+        {
+          "name": "Software deployment",
+          "score": 0.46845412254333496
+        },
+        {
+          "name": "Data science",
+          "score": 0.4200867712497711
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.41608142852783203
+        },
+        {
+          "name": "Political science",
+          "score": 0.3374873101711273
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Leveraging Generative AI and Large Language Models: A Comprehensive Roadmap for Healthcare Integration",
+      "authors": "Yu, P., Xu, H., Hu, X., & Deng, C.",
+      "year": 2023,
+      "journal": "Healthcare",
+      "doi": "https://doi.org/10.3390/healthcare11202776",
+      "cited_by_count": 201,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2227-9032/11/20/2776/pdf?version=1697783532",
+      "apa_citation": "Yu, P., Xu, H., Hu, X., & Deng, C. (2023). Leveraging Generative AI and Large Language Models: A Comprehensive Roadmap for Healthcare Integration. *Healthcare*. https://doi.org/10.3390/healthcare11202776",
+      "openalex_id": "https://openalex.org/W4387809804",
+      "abstract": "Generative artificial intelligence (AI) and large language models (LLMs), exemplified by ChatGPT, are promising for revolutionizing data and information management in healthcare and medicine. However, there is scant literature guiding their integration for non-AI professionals. This study conducts a scoping literature review to address the critical need for guidance on integrating generative AI and LLMs into healthcare and medical practices. It elucidates the distinct mechanisms underpinning the...",
+      "concepts": [
+        {
+          "name": "Health care",
+          "score": 0.5574533939361572
+        },
+        {
+          "name": "Underpinning",
+          "score": 0.516788125038147
+        },
+        {
+          "name": "Generative grammar",
+          "score": 0.5161396265029907
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.5118257403373718
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.5077599287033081
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The use of ChatGPT in the digital era: Perspectives on chatbot implementation",
+      "authors": "Limna, P., Kraiwanit, T., Jangjarat, K., Klayklung, P., & Chocksathaporn, P.",
+      "year": 2023,
+      "journal": "Journal of Applied Learning & Teaching",
+      "doi": "https://doi.org/10.37074/jalt.2023.6.1.32",
+      "cited_by_count": 196,
+      "is_open_access": true,
+      "oa_url": "https://journals.sfu.ca/jalt/index.php/jalt/article/download/797/593",
+      "apa_citation": "Limna, P., Kraiwanit, T., Jangjarat, K., Klayklung, P., & Chocksathaporn, P. (2023). The use of ChatGPT in the digital era: Perspectives on chatbot implementation. *Journal of Applied Learning & Teaching*. https://doi.org/10.37074/jalt.2023.6.1.32",
+      "openalex_id": "https://openalex.org/W4378223984",
+      "abstract": "The rapid advancement of technology has led to the integration of ChatGPT, an artificial intelligence (AI)-powered chatbot, in various sectors, including education. This research aims to explore the perceptions of educators and students on the use of ChatGPT in education during the digital era. This study adopted a qualitative research approach, using in-depth interviews to gather data. A purposive sampling technique was used to select ten educators and 15 students from different academic instit...",
+      "concepts": [
+        {
+          "name": "Chatbot",
+          "score": 0.907921552658081
+        },
+        {
+          "name": "Nonprobability sampling",
+          "score": 0.6755008101463318
+        },
+        {
+          "name": "Workload",
+          "score": 0.5965887308120728
+        },
+        {
+          "name": "Focus group",
+          "score": 0.5512161254882812
+        },
+        {
+          "name": "Perception",
+          "score": 0.48335474729537964
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Role of Large Language Models in Medical Education: Applications and Implications",
+      "authors": "Safranek, C., Sidamon‐Eristoff, A. E., Gilson, A., & Chartash, D.",
+      "year": 2023,
+      "journal": "JMIR Medical Education",
+      "doi": "https://doi.org/10.2196/50945",
+      "cited_by_count": 196,
+      "is_open_access": true,
+      "oa_url": "https://mededu.jmir.org/2023/1/e50945/PDF",
+      "apa_citation": "Safranek, C., Sidamon‐Eristoff, A. E., Gilson, A., & Chartash, D. (2023). The Role of Large Language Models in Medical Education: Applications and Implications. *JMIR Medical Education*. https://doi.org/10.2196/50945",
+      "openalex_id": "https://openalex.org/W4385266429",
+      "abstract": "Large language models (LLMs) such as ChatGPT have sparked extensive discourse within the medical education community, spurring both excitement and apprehension. Written from the perspective of medical students, this editorial offers insights gleaned through immersive interactions with ChatGPT, contextualized by ongoing research into the imminent role of LLMs in health care. Three distinct positive use cases for ChatGPT were identified: facilitating differential diagnosis brainstorming, providing...",
+      "concepts": [
+        {
+          "name": "Apprehension",
+          "score": 0.6450111865997314
+        },
+        {
+          "name": "Psychology",
+          "score": 0.48899638652801514
+        },
+        {
+          "name": "Brainstorming",
+          "score": 0.4867968261241913
+        },
+        {
+          "name": "Interpersonal communication",
+          "score": 0.4762677848339081
+        },
+        {
+          "name": "Health care",
+          "score": 0.43806225061416626
+        }
+      ],
+      "type": "editorial"
+    },
+    {
+      "title": "Is ChatGPT a Good NLG Evaluator? A Preliminary Study",
+      "authors": "Wang, J., Liang, Y., Meng, F., Sun, Z., Shi, H., Li, Z., Xu, J., Qu, J., & Zhou, J.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.18653/v1/2023.newsum-1.1",
+      "cited_by_count": 194,
+      "is_open_access": true,
+      "oa_url": "https://aclanthology.org/2023.newsum-1.1.pdf",
+      "apa_citation": "Wang, J., Liang, Y., Meng, F., Sun, Z., Shi, H., Li, Z., Xu, J., Qu, J., & Zhou, J. (2023). Is ChatGPT a Good NLG Evaluator? A Preliminary Study. *Unknown Source*. https://doi.org/10.18653/v1/2023.newsum-1.1",
+      "openalex_id": "https://openalex.org/W4389519239",
+      "abstract": "Recently, the emergence of ChatGPT has attracted wide attention from the computational linguistics community. Many prior studies have shown that ChatGPT achieves remarkable performance on various NLP tasks in terms of automatic evaluation metrics. However, the ability of ChatGPT to serve as an evaluation metric is still underexplored. Considering assessing the quality of natural language generation (NLG) models is an arduous task and NLG metrics notoriously show their poor correlation with human...",
+      "concepts": [
+        {
+          "name": "Automatic summarization",
+          "score": 0.9384581446647644
+        },
+        {
+          "name": "Natural language generation",
+          "score": 0.8863961696624756
+        },
+        {
+          "name": "Metric (unit)",
+          "score": 0.8225455284118652
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7778893113136292
+        },
+        {
+          "name": "Relevance (law)",
+          "score": 0.6689805388450623
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Artificial intelligence, machine learning and deep learning: Potential resources for the infection clinician",
+      "authors": "Theodosiou, A. A., & Read, R. C.",
+      "year": 2023,
+      "journal": "Journal of Infection",
+      "doi": "https://doi.org/10.1016/j.jinf.2023.07.006",
+      "cited_by_count": 193,
+      "is_open_access": true,
+      "oa_url": "http://www.journalofinfection.com/article/S0163445323003791/pdf",
+      "apa_citation": "Theodosiou, A. A., & Read, R. C. (2023). Artificial intelligence, machine learning and deep learning: Potential resources for the infection clinician. *Journal of Infection*. https://doi.org/10.1016/j.jinf.2023.07.006",
+      "openalex_id": "https://openalex.org/W4384563047",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6142229437828064
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5081143379211426
+        },
+        {
+          "name": "Medicine",
+          "score": 0.4850277304649353
+        },
+        {
+          "name": "Clinical trial",
+          "score": 0.47382983565330505
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.4699449837207794
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "A Survey on Evaluation of Large Language Models",
+      "authors": "Chang, Y., Wang, X., Wang, J., Wu, Y., Zhu, K., Chen, H., Yang, L., Yi, X., Wang, C., Wang, Y., Ye, W., Zhang, Y., Chang, Y., Yu, P. S., Yang, Q., & Xie, X.",
+      "year": 2023,
+      "journal": "arXiv (Cornell University)",
+      "doi": "https://doi.org/10.48550/arxiv.2307.03109",
+      "cited_by_count": 193,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2307.03109",
+      "apa_citation": "Chang, Y., Wang, X., Wang, J., Wu, Y., Zhu, K., Chen, H., Yang, L., Yi, X., Wang, C., Wang, Y., Ye, W., Zhang, Y., Chang, Y., Yu, P. S., Yang, Q., & Xie, X. (2023). A Survey on Evaluation of Large Language Models. *arXiv (Cornell University)*. https://doi.org/10.48550/arxiv.2307.03109",
+      "openalex_id": "https://openalex.org/W4383605161",
+      "abstract": "Large language models (LLMs) are gaining increasing popularity in both academia and industry, owing to their unprecedented performance in various applications. As LLMs continue to play a vital role in both research and daily use, their evaluation becomes increasingly critical, not only at the task level, but also at the society level for better understanding of their potential risks. Over the past years, significant efforts have been made to examine LLMs from various perspectives. This paper pre...",
+      "concepts": [
+        {
+          "name": "Popularity",
+          "score": 0.7379683256149292
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.32510048151016235
+        },
+        {
+          "name": "Psychology",
+          "score": 0.3194260895252228
+        },
+        {
+          "name": "Engineering",
+          "score": 0.15527966618537903
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.14255601167678833
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Welfare-Optimized Recommender Systems",
+      "authors": "Magaud, N., Marion, D., Benjamin, L., Sébastien, R., Amélie, R., & Didier, S.",
+      "year": 2022,
+      "journal": "arXiv (Cornell University)",
+      "doi": "https://doi.org/10.1145/nnnnnnn.nnnnnnn",
+      "cited_by_count": 190,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2412.18022",
+      "apa_citation": "Magaud, N., Marion, D., Benjamin, L., Sébastien, R., Amélie, R., & Didier, S. (2022). Welfare-Optimized Recommender Systems. *arXiv (Cornell University)*. https://doi.org/10.1145/nnnnnnn.nnnnnnn",
+      "openalex_id": "https://openalex.org/W2966329817",
+      "abstract": "In the rapidly evolving AI era with large language models (LLMs) at the core,\\nmaking LLMs more trustworthy and efficient, especially in output generation\\n(inference), has gained significant attention. This is to reduce plausible but\\nfaulty LLM outputs (a.k.a hallucinations) and meet the highly increased\\ninference demands. This tutorial explores such efforts and makes them\\ntransparent to the database community. Understanding these efforts is essential\\nin harnessing LLMs in database tasks an...",
+      "concepts": [
+        {
+          "name": "Arithmetic",
+          "score": 0.6941400766372681
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6514122486114502
+        },
+        {
+          "name": "Transfer (computing)",
+          "score": 0.592528223991394
+        },
+        {
+          "name": "Theoretical computer science",
+          "score": 0.41491252183914185
+        },
+        {
+          "name": "Programming language",
+          "score": 0.3245069086551666
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Diagnostic reasoning prompts reveal the potential for large language model interpretability in medicine",
+      "authors": "Savage, T., Nayak, A., Gallo, R., Rangan, E., & Chen, J. H.",
+      "year": 2024,
+      "journal": "npj Digital Medicine",
+      "doi": "https://doi.org/10.1038/s41746-024-01010-1",
+      "cited_by_count": 190,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41746-024-01010-1.pdf",
+      "apa_citation": "Savage, T., Nayak, A., Gallo, R., Rangan, E., & Chen, J. H. (2024). Diagnostic reasoning prompts reveal the potential for large language model interpretability in medicine. *npj Digital Medicine*. https://doi.org/10.1038/s41746-024-01010-1",
+      "openalex_id": "https://openalex.org/W4391170193",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Interpretability",
+          "score": 0.7806304693222046
+        },
+        {
+          "name": "Perception",
+          "score": 0.5066138505935669
+        },
+        {
+          "name": "Cognition",
+          "score": 0.48047202825546265
+        },
+        {
+          "name": "Personalized medicine",
+          "score": 0.42217516899108887
+        },
+        {
+          "name": "Psychology",
+          "score": 0.39806294441223145
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Hallucination Rates and Reference Accuracy of ChatGPT and Bard for Systematic Reviews: Comparative Analysis",
+      "authors": "Chelli, M., Descamps, J., Lavoué, V., Trojani, C., Azar, M., Deckert, M., Raynier, J., Clowez, G., Boileau, P., & Ruetsch-Chelli, C.",
+      "year": 2024,
+      "journal": "Journal of Medical Internet Research",
+      "doi": "https://doi.org/10.2196/53164",
+      "cited_by_count": 188,
+      "is_open_access": true,
+      "oa_url": "https://www.jmir.org/2024/1/e53164/PDF",
+      "apa_citation": "Chelli, M., Descamps, J., Lavoué, V., Trojani, C., Azar, M., Deckert, M., Raynier, J., Clowez, G., Boileau, P., & Ruetsch-Chelli, C. (2024). Hallucination Rates and Reference Accuracy of ChatGPT and Bard for Systematic Reviews: Comparative Analysis. *Journal of Medical Internet Research*. https://doi.org/10.2196/53164",
+      "openalex_id": "https://openalex.org/W4398203672",
+      "abstract": "Background Large language models (LLMs) have raised both interest and concern in the academic community. They offer the potential for automating literature search and synthesis for systematic reviews but raise concerns regarding their reliability, as the tendency to generate unsupported (hallucinated) content persist. Objective The aim of the study is to assess the performance of LLMs such as ChatGPT and Bard (subsequently rebranded Gemini) to produce references in the context of scientific writ...",
+      "concepts": [
+        {
+          "name": "Systematic review",
+          "score": 0.6887614727020264
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.634835422039032
+        },
+        {
+          "name": "Hallucinating",
+          "score": 0.49410536885261536
+        },
+        {
+          "name": "Grey literature",
+          "score": 0.44066178798675537
+        },
+        {
+          "name": "Psychology",
+          "score": 0.4323676526546478
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Using ChatGPT in academic writing is (not) a form of plagiarism: What does the literature say?",
+      "authors": "Jarrah, A. M., Wardat, Y., & Fidalgo, P.",
+      "year": 2023,
+      "journal": "Online Journal of Communication and Media Technologies",
+      "doi": "https://doi.org/10.30935/ojcmt/13572",
+      "cited_by_count": 186,
+      "is_open_access": true,
+      "oa_url": "https://www.ojcmt.net/download/using-chatgpt-in-academic-writing-is-not-a-form-of-plagiarism-what-does-the-literature-say-13572.pdf",
+      "apa_citation": "Jarrah, A. M., Wardat, Y., & Fidalgo, P. (2023). Using ChatGPT in academic writing is (not) a form of plagiarism: What does the literature say?. *Online Journal of Communication and Media Technologies*. https://doi.org/10.30935/ojcmt/13572",
+      "openalex_id": "https://openalex.org/W4385757151",
+      "abstract": "This study aims to review the existing literature on using ChatGPT in academic writing and its implications regarding plagiarism. Various databases, including Scopus, Google Scholar, ScienceDirect, and ProQuest, were searched using specific keywords related to ChatGPT in academia, academic research, higher education, academic publishing, and ethical challenges. The review provides an overview of studies investigating the use of ChatGPT in academic writing and its potential association with plagi...",
+      "concepts": [
+        {
+          "name": "Academic writing",
+          "score": 0.8049038648605347
+        },
+        {
+          "name": "Scopus",
+          "score": 0.7922176122665405
+        },
+        {
+          "name": "Academic integrity",
+          "score": 0.786043107509613
+        },
+        {
+          "name": "Citation",
+          "score": 0.6697018146514893
+        },
+        {
+          "name": "Publishing",
+          "score": 0.5946261882781982
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Exploring the role of ChatGPT in patient care (diagnosis and treatment) and medical research: A systematic review",
+      "authors": "Garg, R. K., Urs, V. L., Agrawal, A. A., Chaudhary, S. K., Paliwal, V. K., & Kar, S. K.",
+      "year": 2023,
+      "journal": "Health Promotion Perspectives",
+      "doi": "https://doi.org/10.34172/hpp.2023.22",
+      "cited_by_count": 182,
+      "is_open_access": true,
+      "oa_url": "https://hpp.tbzmed.ac.ir/PDF/hpp-13-187.pdf",
+      "apa_citation": "Garg, R. K., Urs, V. L., Agrawal, A. A., Chaudhary, S. K., Paliwal, V. K., & Kar, S. K. (2023). Exploring the role of ChatGPT in patient care (diagnosis and treatment) and medical research: A systematic review. *Health Promotion Perspectives*. https://doi.org/10.34172/hpp.2023.22",
+      "openalex_id": "https://openalex.org/W4386845850",
+      "abstract": "Background: ChatGPT is an artificial intelligence based tool developed by OpenAI (California, USA). This systematic review examines the potential of ChatGPT in patient care and its role in medical research. Methods: The systematic review was done according to the PRISMA guidelines. Embase, Scopus, PubMed and Google Scholar data bases were searched. We also searched preprint data bases. Our search was aimed to identify all kinds of publications, without any restrictions, on ChatGPT and its applic...",
+      "concepts": [
+        {
+          "name": "Originality",
+          "score": 0.5785504579544067
+        },
+        {
+          "name": "Scopus",
+          "score": 0.5731234550476074
+        },
+        {
+          "name": "Publishing",
+          "score": 0.5575072765350342
+        },
+        {
+          "name": "Systematic review",
+          "score": 0.5229742527008057
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.4741867482662201
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models",
+      "authors": "Li, J., Cheng, X., Zhao, X., Nie, J., & Wen, J.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.397",
+      "cited_by_count": 181,
+      "is_open_access": true,
+      "oa_url": "https://aclanthology.org/2023.emnlp-main.397.pdf",
+      "apa_citation": "Li, J., Cheng, X., Zhao, X., Nie, J., & Wen, J. (2023). HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models. *Unknown Source*. https://doi.org/10.18653/v1/2023.emnlp-main.397",
+      "openalex_id": "https://openalex.org/W4389518784",
+      "abstract": "Large language models (LLMs), such as ChatGPT, are prone to generate hallucinations, i.e., content that conflicts with the source or cannot be verified by the factual knowledge. To understand what types of content and to which extent LLMs are apt to hallucinate, we introduce the Hallucination Evaluation for Large Language Models (HaluEval) benchmark, a large collection of generated and human-annotated hallucinated samples for evaluating the performance of LLMs in recognizing hallucination. To ge...",
+      "concepts": [
+        {
+          "name": "Hallucinating",
+          "score": 0.987247109413147
+        },
+        {
+          "name": "Benchmark (surveying)",
+          "score": 0.7932907342910767
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6449866890907288
+        },
+        {
+          "name": "Sampling (signal processing)",
+          "score": 0.5420239567756653
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.49357736110687256
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Large Language Models in Finance: A Survey",
+      "authors": "Li, Y., Wang, S., Ding, H., & Chen, H.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3604237.3626869",
+      "cited_by_count": 180,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3604237.3626869",
+      "apa_citation": "Li, Y., Wang, S., Ding, H., & Chen, H. (2023). Large Language Models in Finance: A Survey. *Unknown Source*. https://doi.org/10.1145/3604237.3626869",
+      "openalex_id": "https://openalex.org/W4388994228",
+      "abstract": "Recent advances in large language models (LLMs) have opened new possibilities for artificial intelligence applications in finance. In this paper, we provide a practical survey focused on two key aspects of utilizing LLMs for financial tasks: existing solutions and guidance for adoption.",
+      "concepts": [
+        {
+          "name": "Key (lock)",
+          "score": 0.6579488515853882
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5418089628219604
+        },
+        {
+          "name": "Finance",
+          "score": 0.3802277743816376
+        },
+        {
+          "name": "Data science",
+          "score": 0.35314297676086426
+        },
+        {
+          "name": "Business",
+          "score": 0.19867607951164246
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Overview of Early ChatGPT’s Presence in Medical Literature: Insights From a Hybrid Literature Review by ChatGPT and Human Experts",
+      "authors": "Temsah, O., Khan, S., Chaiah, Y., Senjab, A., Alhasan, K., Jamal, A., Aljamaan, F., Malki, K. H., Halwani, R., Al‐Tawfiq, J. A., Temsah, M., & Al‐Eyadhy, A.",
+      "year": 2023,
+      "journal": "Cureus",
+      "doi": "https://doi.org/10.7759/cureus.37281",
+      "cited_by_count": 178,
+      "is_open_access": true,
+      "oa_url": "https://assets.cureus.com/uploads/review_article/pdf/147971/20230408-24888-1uel16b.pdf",
+      "apa_citation": "Temsah, O., Khan, S., Chaiah, Y., Senjab, A., Alhasan, K., Jamal, A., Aljamaan, F., Malki, K. H., Halwani, R., Al‐Tawfiq, J. A., Temsah, M., & Al‐Eyadhy, A. (2023). Overview of Early ChatGPT’s Presence in Medical Literature: Insights From a Hybrid Literature Review by ChatGPT and Human Experts. *Cureus*. https://doi.org/10.7759/cureus.37281",
+      "openalex_id": "https://openalex.org/W4362716434",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.7239670753479004
+        },
+        {
+          "name": "Chatbot",
+          "score": 0.5806260704994202
+        },
+        {
+          "name": "Narrative review",
+          "score": 0.5613343119621277
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.4956752061843872
+        },
+        {
+          "name": "Narrative",
+          "score": 0.49405530095100403
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "A Systematic Review and Meta-Analysis of Artificial Intelligence Tools in Medicine and Healthcare: Applications, Considerations, Limitations, Motivation and Challenges",
+      "authors": "Younis, H. A., Eisa, T. A. E., Nasser, M., Sahib, T. M., Noor, A. A., Alyasiri, O. M., Salisu, S., Hayder, I. M., Younis, H. A., Younis, H. A., & Younis, H. A.",
+      "year": 2024,
+      "journal": "Diagnostics",
+      "doi": "https://doi.org/10.3390/diagnostics14010109",
+      "cited_by_count": 177,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2075-4418/14/1/109/pdf?version=1704340606",
+      "apa_citation": "Younis, H. A., Eisa, T. A. E., Nasser, M., Sahib, T. M., Noor, A. A., Alyasiri, O. M., Salisu, S., Hayder, I. M., Younis, H. A., Younis, H. A., & Younis, H. A. (2024). A Systematic Review and Meta-Analysis of Artificial Intelligence Tools in Medicine and Healthcare: Applications, Considerations, Limitations, Motivation and Challenges. *Diagnostics*. https://doi.org/10.3390/diagnostics14010109",
+      "openalex_id": "https://openalex.org/W4390587679",
+      "abstract": "Artificial intelligence (AI) has emerged as a transformative force in various sectors, including medicine and healthcare. Large language models like ChatGPT showcase AI’s potential by generating human-like text through prompts. ChatGPT’s adaptability holds promise for reshaping medical practices, improving patient care, and enhancing interactions among healthcare professionals, patients, and data. In pandemic management, ChatGPT rapidly disseminates vital information. It serves as a virtual assi...",
+      "concepts": [
+        {
+          "name": "Transformative learning",
+          "score": 0.8224687576293945
+        },
+        {
+          "name": "Health care",
+          "score": 0.725007951259613
+        },
+        {
+          "name": "Medical education",
+          "score": 0.44230759143829346
+        },
+        {
+          "name": "Applications of artificial intelligence",
+          "score": 0.42390909790992737
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.40874892473220825
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Generative Artificial Intelligence to Transform Inpatient Discharge Summaries to Patient-Friendly Language and Format",
+      "authors": "Zaretsky, J., Kim, J., Baskharoun, S., Zhao, Y., Austrian, J., Aphinyanaphongs, Y., Gupta, R., Blecker, S., & Feldman, J.",
+      "year": 2024,
+      "journal": "JAMA Network Open",
+      "doi": "https://doi.org/10.1001/jamanetworkopen.2024.0357",
+      "cited_by_count": 177,
+      "is_open_access": true,
+      "oa_url": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2815868/zaretsky_2024_oi_240032_1709070763.44144.pdf",
+      "apa_citation": "Zaretsky, J., Kim, J., Baskharoun, S., Zhao, Y., Austrian, J., Aphinyanaphongs, Y., Gupta, R., Blecker, S., & Feldman, J. (2024). Generative Artificial Intelligence to Transform Inpatient Discharge Summaries to Patient-Friendly Language and Format. *JAMA Network Open*. https://doi.org/10.1001/jamanetworkopen.2024.0357",
+      "openalex_id": "https://openalex.org/W4392643126",
+      "abstract": "Importance By law, patients have immediate access to discharge notes in their medical records. Technical language and abbreviations make notes difficult to read and understand for a typical patient. Large language models (LLMs [eg, GPT-4]) have the potential to transform these notes into patient-friendly language and format. Objective To determine whether an LLM can transform discharge summaries into a format that is more readable and understandable. Design, Setting, and Participants This cross-...",
+      "concepts": [
+        {
+          "name": "Readability",
+          "score": 0.9217367172241211
+        },
+        {
+          "name": "Software portability",
+          "score": 0.6155806183815002
+        },
+        {
+          "name": "Health Insurance Portability and Accountability Act",
+          "score": 0.5518131256103516
+        },
+        {
+          "name": "Medicine",
+          "score": 0.4655177593231201
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.46088433265686035
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Comprehensive Study of ChatGPT: Advancements, Limitations, and Ethical Considerations in Natural Language Processing and Cybersecurity",
+      "authors": "Alawida, M., Mejri, S., Mehmood, A., Chikhaoui, B., & Abiodun, O. I.",
+      "year": 2023,
+      "journal": "Information",
+      "doi": "https://doi.org/10.3390/info14080462",
+      "cited_by_count": 175,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2078-2489/14/8/462/pdf?version=1692171422",
+      "apa_citation": "Alawida, M., Mejri, S., Mehmood, A., Chikhaoui, B., & Abiodun, O. I. (2023). A Comprehensive Study of ChatGPT: Advancements, Limitations, and Ethical Considerations in Natural Language Processing and Cybersecurity. *Information*. https://doi.org/10.3390/info14080462",
+      "openalex_id": "https://openalex.org/W4385878021",
+      "abstract": "This paper presents an in-depth study of ChatGPT, a state-of-the-art language model that is revolutionizing generative text. We provide a comprehensive analysis of its architecture, training data, and evaluation metrics and explore its advancements and enhancements over time. Additionally, we examine the capabilities and limitations of ChatGPT in natural language processing (NLP) tasks, including language translation, text summarization, and dialogue generation. Furthermore, we compare ChatGPT t...",
+      "concepts": [
+        {
+          "name": "Automatic summarization",
+          "score": 0.8280256986618042
+        },
+        {
+          "name": "Computer science",
+          "score": 0.8070782423019409
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5859739184379578
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5295394659042358
+        },
+        {
+          "name": "Machine translation",
+          "score": 0.517734944820404
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Large language models in radiology: fundamentals, applications, ethical considerations, risks, and future directions",
+      "authors": "D’Antonoli, T. A., Stanzione, A., Bluethgen, C., Vernuccio, F., Ugga, L., Klontzas, M. E., Cuocolo, R., Cannella, R., & Koçak, B.",
+      "year": 2023,
+      "journal": "Diagnostic and Interventional Radiology",
+      "doi": "https://doi.org/10.4274/dir.2023.232417",
+      "cited_by_count": 171,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.4274/dir.2023.232417",
+      "apa_citation": "D’Antonoli, T. A., Stanzione, A., Bluethgen, C., Vernuccio, F., Ugga, L., Klontzas, M. E., Cuocolo, R., Cannella, R., & Koçak, B. (2023). Large language models in radiology: fundamentals, applications, ethical considerations, risks, and future directions. *Diagnostic and Interventional Radiology*. https://doi.org/10.4274/dir.2023.232417",
+      "openalex_id": "https://openalex.org/W4387327030",
+      "abstract": "With the advent of large language models (LLMs), the artificial intelligence revolution in medicine and radiology is now more tangible than ever. Every day, an increasingly large number of articles are published that utilize LLMs in radiology. To adopt and safely implement this new technology in the field, radiologists should be familiar with its key concepts, understand at least the technical basics, and be aware of the potential risks and ethical considerations that come with it. In this revie...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.7380321621894836
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.4989151954650879
+        },
+        {
+          "name": "Ethical issues",
+          "score": 0.4252833127975464
+        },
+        {
+          "name": "Radiology",
+          "score": 0.3321688771247864
+        },
+        {
+          "name": "Engineering",
+          "score": 0.06544634699821472
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Generative AI and ChatGPT in School Children’s Education: Evidence from a School Lesson",
+      "authors": "Jauhiainen, J. S., & Guerra, A. G.",
+      "year": 2023,
+      "journal": "Sustainability",
+      "doi": "https://doi.org/10.3390/su151814025",
+      "cited_by_count": 170,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2071-1050/15/18/14025/pdf?version=1695347129",
+      "apa_citation": "Jauhiainen, J. S., & Guerra, A. G. (2023). Generative AI and ChatGPT in School Children’s Education: Evidence from a School Lesson. *Sustainability*. https://doi.org/10.3390/su151814025",
+      "openalex_id": "https://openalex.org/W4386913199",
+      "abstract": "In 2023, the global use of generative AI, particularly ChatGPT-3.5 and -4, witnessed a significant surge, sparking discussions on its sustainable implementation across various domains, including education from primary schools to universities. However, practical testing and evaluation in school education are still relatively unexplored. This article examines the utilization of generative AI in primary school education. The study involved 110 pupils, aged 8–14 years old, studying in the 4th–6th gr...",
+      "concepts": [
+        {
+          "name": "Generative grammar",
+          "score": 0.7841910719871521
+        },
+        {
+          "name": "Mathematics education",
+          "score": 0.5649396777153015
+        },
+        {
+          "name": "Test (biology)",
+          "score": 0.49513354897499084
+        },
+        {
+          "name": "Generative model",
+          "score": 0.48174241185188293
+        },
+        {
+          "name": "Adaptation (eye)",
+          "score": 0.4742671251296997
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Putting ChatGPT’s Medical Advice to the (Turing) Test: Survey Study",
+      "authors": "Nov, O., Singh, N., & Mann, D.",
+      "year": 2023,
+      "journal": "JMIR Medical Education",
+      "doi": "https://doi.org/10.2196/46939",
+      "cited_by_count": 165,
+      "is_open_access": true,
+      "oa_url": "https://mededu.jmir.org/2023/1/e46939/PDF",
+      "apa_citation": "Nov, O., Singh, N., & Mann, D. (2023). Putting ChatGPT’s Medical Advice to the (Turing) Test: Survey Study. *JMIR Medical Education*. https://doi.org/10.2196/46939",
+      "openalex_id": "https://openalex.org/W4380575774",
+      "abstract": "Background Chatbots are being piloted to draft responses to patient questions, but patients’ ability to distinguish between provider and chatbot responses and patients’ trust in chatbots’ functions are not well established. Objective This study aimed to assess the feasibility of using ChatGPT (Chat Generative Pre-trained Transformer) or a similar artificial intelligence–based chatbot for patient-provider communication. Methods A survey study was conducted in January 2023. Ten representative, non...",
+      "concepts": [
+        {
+          "name": "Chatbot",
+          "score": 0.9585883617401123
+        },
+        {
+          "name": "Advice (programming)",
+          "score": 0.7915534973144531
+        },
+        {
+          "name": "Test (biology)",
+          "score": 0.5955180525779724
+        },
+        {
+          "name": "Turing",
+          "score": 0.5583495497703552
+        },
+        {
+          "name": "Turing test",
+          "score": 0.513929545879364
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Generative AI for Customizable Learning Experiences",
+      "authors": "Pesovski, I., Santos, R., Henriques, R., & Trajkovik, V.",
+      "year": 2024,
+      "journal": "Sustainability",
+      "doi": "https://doi.org/10.3390/su16073034",
+      "cited_by_count": 165,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2071-1050/16/7/3034/pdf?version=1712310661",
+      "apa_citation": "Pesovski, I., Santos, R., Henriques, R., & Trajkovik, V. (2024). Generative AI for Customizable Learning Experiences. *Sustainability*. https://doi.org/10.3390/su16073034",
+      "openalex_id": "https://openalex.org/W4393993191",
+      "abstract": "The introduction of accessible generative artificial intelligence opens promising opportunities for the implementation of personalized learning methods in any educational environment. Personalized learning has been conceptualized for a long time, but it has only recently become realistic and truly achievable. In this paper, we propose an affordable and sustainable approach toward personalizing learning materials as part of the complete educational process. We have created a tool within a pre-exi...",
+      "concepts": [
+        {
+          "name": "Generative grammar",
+          "score": 0.7299832105636597
+        },
+        {
+          "name": "Generative Design",
+          "score": 0.5487422347068787
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4904737174510956
+        },
+        {
+          "name": "Generative model",
+          "score": 0.4511156380176544
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.4170924723148346
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Factors affecting performance expectancy and intentions to use ChatGPT: Using SmartPLS to advance an information technology acceptance framework",
+      "authors": "Camilleri, M. A.",
+      "year": 2024,
+      "journal": "Technological Forecasting and Social Change",
+      "doi": "https://doi.org/10.1016/j.techfore.2024.123247",
+      "cited_by_count": 164,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1016/j.techfore.2024.123247",
+      "apa_citation": "Camilleri, M. A. (2024). Factors affecting performance expectancy and intentions to use ChatGPT: Using SmartPLS to advance an information technology acceptance framework. *Technological Forecasting and Social Change*. https://doi.org/10.1016/j.techfore.2024.123247",
+      "openalex_id": "https://openalex.org/W4391589803",
+      "abstract": "Few studies have explored the use of artificial intelligence-enabled (AI-enabled) large language models (LLMs). This research addresses this knowledge gap. It investigates perceptions and intentional behaviors to utilize AI dialogue systems like Chat Generative Pre-Trained Transformer (ChatGPT). A survey questionnaire comprising measures from key information technology adoption models, was used to capture quantitative data from a sample of 654 respondents. A partial least squares (PLS) approach ...",
+      "concepts": [
+        {
+          "name": "Expectancy theory",
+          "score": 0.6717065572738647
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6008207201957703
+        },
+        {
+          "name": "Misinformation",
+          "score": 0.5191187858581543
+        },
+        {
+          "name": "Empirical evidence",
+          "score": 0.4436514973640442
+        },
+        {
+          "name": "Perception",
+          "score": 0.4123358130455017
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Evaluation of the Performance of Generative AI Large Language Models ChatGPT, Google Bard, and Microsoft Bing Chat in Supporting Evidence-Based Dentistry: Comparative Mixed Methods Study",
+      "authors": "Giannakopoulos, K., Kavadella, A., Salim, A. A., Stamatopoulos, V., & Kaklamanos, E. G.",
+      "year": 2023,
+      "journal": "Journal of Medical Internet Research",
+      "doi": "https://doi.org/10.2196/51580",
+      "cited_by_count": 163,
+      "is_open_access": true,
+      "oa_url": "https://www.jmir.org/2023/1/e51580/PDF",
+      "apa_citation": "Giannakopoulos, K., Kavadella, A., Salim, A. A., Stamatopoulos, V., & Kaklamanos, E. G. (2023). Evaluation of the Performance of Generative AI Large Language Models ChatGPT, Google Bard, and Microsoft Bing Chat in Supporting Evidence-Based Dentistry: Comparative Mixed Methods Study. *Journal of Medical Internet Research*. https://doi.org/10.2196/51580",
+      "openalex_id": "https://openalex.org/W4388823522",
+      "abstract": "Background The increasing application of generative artificial intelligence large language models (LLMs) in various fields, including dentistry, raises questions about their accuracy. Objective This study aims to comparatively evaluate the answers provided by 4 LLMs, namely Bard (Google LLC), ChatGPT-3.5 and ChatGPT-4 (OpenAI), and Bing Chat (Microsoft Corp), to clinically relevant questions from the field of dentistry. Methods The LLMs were queried with 20 open-type, clinical dentistry–related ...",
+      "concepts": [
+        {
+          "name": "Rubric",
+          "score": 0.48917558789253235
+        },
+        {
+          "name": "CLARITY",
+          "score": 0.4301976263523102
+        },
+        {
+          "name": "Psychology",
+          "score": 0.409196138381958
+        },
+        {
+          "name": "Medical education",
+          "score": 0.36131349205970764
+        },
+        {
+          "name": "Medicine",
+          "score": 0.2977546453475952
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+      "authors": "Gao, L., Ma, X., Lin, J., & Callan, J.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.18653/v1/2023.acl-long.99",
+      "cited_by_count": 162,
+      "is_open_access": true,
+      "oa_url": "https://aclanthology.org/2023.acl-long.99.pdf",
+      "apa_citation": "Gao, L., Ma, X., Lin, J., & Callan, J. (2023). Precise Zero-Shot Dense Retrieval without Relevance Labels. *Unknown Source*. https://doi.org/10.18653/v1/2023.acl-long.99",
+      "openalex_id": "https://openalex.org/W4385565351",
+      "abstract": "While dense retrieval has been shown to be effective and efficient across tasks and languages, it remains difficult to create effective fully zero-shot dense retrieval systems when no relevance labels are available. In this paper, we recognize the difficulty of zero-shot learning and encoding relevance. Instead, we propose to pivot through Hypothetical Document Embeddings (HyDE). Given a query, HyDE first zero-shot prompts an instruction-following language model (e.g., InstructGPT) to generate a...",
+      "concepts": [
+        {
+          "name": "Relevance (law)",
+          "score": 0.814260721206665
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7555469870567322
+        },
+        {
+          "name": "Similarity (geometry)",
+          "score": 0.6476069092750549
+        },
+        {
+          "name": "Relevance feedback",
+          "score": 0.6228581666946411
+        },
+        {
+          "name": "Embedding",
+          "score": 0.6176925897598267
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Artificial intelligence prompt engineering as a new digital competence: Analysis of generative AI technologies such as ChatGPT",
+      "authors": "Korzyński, P., Mazurek, G., Krzypkowska, P., & Kurasiński, A.",
+      "year": 2023,
+      "journal": "Entrepreneurial Business and Economics Review",
+      "doi": "https://doi.org/10.15678/eber.2023.110302",
+      "cited_by_count": 162,
+      "is_open_access": true,
+      "oa_url": "https://eber.uek.krakow.pl/index.php/eber/article/view/2142/863",
+      "apa_citation": "Korzyński, P., Mazurek, G., Krzypkowska, P., & Kurasiński, A. (2023). Artificial intelligence prompt engineering as a new digital competence: Analysis of generative AI technologies such as ChatGPT. *Entrepreneurial Business and Economics Review*. https://doi.org/10.15678/eber.2023.110302",
+      "openalex_id": "https://openalex.org/W4387495024",
+      "abstract": "Objective: The article aims to offer a thorough examination and comprehension of the challenges and prospects connected with artificial intelligence (AI) prompt engineering. Our research aimed to create a theoretical framework that would highlight optimal approaches in the field of AI prompt engineering. Research Design & Methods: This research utilized a narrative and critical literature review and established a conceptual framework derived from existing literature taking into account both acad...",
+      "concepts": [
+        {
+          "name": "Generative grammar",
+          "score": 0.7883267402648926
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5664966106414795
+        },
+        {
+          "name": "Competence (human resources)",
+          "score": 0.5474430322647095
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.48124194145202637
+        },
+        {
+          "name": "Psychology",
+          "score": 0.22486311197280884
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Breakthrough of Large Language Models Release for Medical Applications: 1-Year Timeline and Perspectives",
+      "authors": "Cascella, M., Semeraro, F., Montomoli, J., Bellini, V., Piazza, O., & Bignami, E.",
+      "year": 2024,
+      "journal": "Journal of Medical Systems",
+      "doi": "https://doi.org/10.1007/s10916-024-02045-3",
+      "cited_by_count": 161,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10916-024-02045-3.pdf",
+      "apa_citation": "Cascella, M., Semeraro, F., Montomoli, J., Bellini, V., Piazza, O., & Bignami, E. (2024). The Breakthrough of Large Language Models Release for Medical Applications: 1-Year Timeline and Perspectives. *Journal of Medical Systems*. https://doi.org/10.1007/s10916-024-02045-3",
+      "openalex_id": "https://openalex.org/W4392782765",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Timeline",
+          "score": 0.9338208436965942
+        },
+        {
+          "name": "Health informatics",
+          "score": 0.6987178325653076
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5594329833984375
+        },
+        {
+          "name": "Data science",
+          "score": 0.3961640000343323
+        },
+        {
+          "name": "Medicine",
+          "score": 0.2471579909324646
+        }
+      ],
+      "type": "review"
+    }
+  ]
+}

@@ -1,0 +1,892 @@
+{
+  "query": "heuristics and biases judgment",
+  "total_count": 44,
+  "offset": 0,
+  "limit": 100,
+  "search_date": "2026-01-17T13:15:23.761669",
+  "filters": {
+    "field": null,
+    "year": null,
+    "min_citations": 200,
+    "open_access": false
+  },
+  "results": [
+    {
+      "title": "Judgment under Uncertainty: Heuristics and Biases",
+      "authors": "Tversky, A., & Kahneman, D.",
+      "year": 1974,
+      "journal": "Science",
+      "doi": "https://doi.org/10.1126/science.185.4157.1124",
+      "cited_by_count": 29467,
+      "influential_citations": 946,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Tversky, A., & Kahneman, D. (1974). Judgment under Uncertainty: Heuristics and Biases. *Science*. https://doi.org/10.1126/science.185.4157.1124",
+      "semantic_scholar_id": "dbdb10f066b857baa6e129f49b8d832c3f6267ae",
+      "url": "https://www.semanticscholar.org/paper/dbdb10f066b857baa6e129f49b8d832c3f6267ae",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Medicine",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Judgment Under Uncertainty: Heuristics and Biases.",
+      "authors": "Shafer, G., Kahnerman, D., Slovic, P., & Tversky, A.",
+      "year": 1984,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.2307/2288362",
+      "cited_by_count": 12094,
+      "influential_citations": 393,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Shafer, G., Kahnerman, D., Slovic, P., & Tversky, A. (1984). Judgment Under Uncertainty: Heuristics and Biases.. *Unknown Source*. https://doi.org/10.2307/2288362",
+      "semantic_scholar_id": "a15e5d4aaca9378ca89da1e0098cdcb19fa8bbcb",
+      "url": "https://www.semanticscholar.org/paper/a15e5d4aaca9378ca89da1e0098cdcb19fa8bbcb",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Heuristics and Biases: The Psychology of Intuitive Judgment",
+      "authors": "Gilovich, T., Griffin, D., & Kahneman, D.",
+      "year": 2002,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 3867,
+      "influential_citations": 94,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gilovich, T., Griffin, D., & Kahneman, D. (2002). Heuristics and Biases: The Psychology of Intuitive Judgment. *Unknown Source*.",
+      "semantic_scholar_id": "60ca329f5b29348267baac6c8bb53e61b8ac8e30",
+      "url": "https://www.semanticscholar.org/paper/60ca329f5b29348267baac6c8bb53e61b8ac8e30",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Heuristics and Biases: Clinical versus Actuarial Judgment",
+      "authors": "Dawes, R., Faust, D. I., & Meehl, P.",
+      "year": 2002,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1017/CBO9780511808098.042",
+      "cited_by_count": 1616,
+      "influential_citations": 39,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Dawes, R., Faust, D. I., & Meehl, P. (2002). Heuristics and Biases: Clinical versus Actuarial Judgment. *Unknown Source*. https://doi.org/10.1017/CBO9780511808098.042",
+      "semantic_scholar_id": "eb8123adc3b1830d055702b16e80e2cb16a37ca0",
+      "url": "https://www.semanticscholar.org/paper/eb8123adc3b1830d055702b16e80e2cb16a37ca0",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Business",
+        "Medicine"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Judgment under uncertainty: For those condemned to study the past: Heuristics and biases in hindsight",
+      "authors": "Fischhoff, B.",
+      "year": 1982,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1017/CBO9780511809477.024",
+      "cited_by_count": 372,
+      "influential_citations": 15,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Fischhoff, B. (1982). Judgment under uncertainty: For those condemned to study the past: Heuristics and biases in hindsight. *Unknown Source*. https://doi.org/10.1017/CBO9780511809477.024",
+      "semantic_scholar_id": "b524a9ae65e3b677b89d17bfb73279037fdcf646",
+      "url": "https://www.semanticscholar.org/paper/b524a9ae65e3b677b89d17bfb73279037fdcf646",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Heuristics and biases: selected errors in clinical reasoning.",
+      "authors": "Elstein, A.",
+      "year": 1999,
+      "journal": "Academic medicine : journal of the Association of American Medical Colleges",
+      "doi": "https://doi.org/10.1097/00001888-199907000-00012",
+      "cited_by_count": 295,
+      "influential_citations": 9,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1097/00001888-199907000-00012",
+      "apa_citation": "Elstein, A. (1999). Heuristics and biases: selected errors in clinical reasoning.. *Academic medicine : journal of the Association of American Medical Colleges*. https://doi.org/10.1097/00001888-199907000-00012",
+      "semantic_scholar_id": "3c2a8a25de567e251234bfbbbd7809717530d97b",
+      "url": "https://www.semanticscholar.org/paper/3c2a8a25de567e251234bfbbbd7809717530d97b",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Representativeness revisited: Attribute substitution in intuitive judgment.",
+      "authors": "Kahneman, D., & Frederick, S.",
+      "year": 2002,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1017/CBO9780511808098.004",
+      "cited_by_count": 3171,
+      "influential_citations": 206,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kahneman, D., & Frederick, S. (2002). Representativeness revisited: Attribute substitution in intuitive judgment.. *Unknown Source*. https://doi.org/10.1017/CBO9780511808098.004",
+      "semantic_scholar_id": "4069615a36c33e61ca309b8ceaeb628a10d441b5",
+      "url": "https://www.semanticscholar.org/paper/4069615a36c33e61ca309b8ceaeb628a10d441b5",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Probability",
+      "authors": "Davies, T.",
+      "year": 2019,
+      "journal": "Social Science Research Network",
+      "doi": "https://doi.org/10.2139/ssrn.3649241",
+      "cited_by_count": 1838,
+      "influential_citations": 188,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Davies, T. (2019). Probability. *Social Science Research Network*. https://doi.org/10.2139/ssrn.3649241",
+      "semantic_scholar_id": "75bf2fcfb823d8fa22e82e26d9e2d313c038354c",
+      "url": "https://www.semanticscholar.org/paper/75bf2fcfb823d8fa22e82e26d9e2d313c038354c",
+      "abstract": "This is an edited and enhanced transcript (with notes and references added) from a lecture on \"Probability\", prepared as background material for the Minds and Machines course (SYMSYS 1/PSYCH 35/LINGUIST 35/PHIL 99) at Stanford University. From a video recorded July 30, 2019, as part of a series of lectures funded by a Vice Provost for Teaching and Learning Innovation and Implementation Grant to the Symbolic Systems Program at Stanford, with post-production work by Eva Wallack. Topics include Bas...",
+      "fields": [
+        "Philosophy",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Conditions for intuitive expertise: a failure to disagree.",
+      "authors": "Kahneman, D., & Klein, G.",
+      "year": 2009,
+      "journal": "American Psychologist",
+      "doi": "https://doi.org/10.1037/a0016755",
+      "cited_by_count": 2095,
+      "influential_citations": 168,
+      "is_open_access": true,
+      "oa_url": "http://nas.psych.uidaho.edu/~ad.uidaho.edu%5Cbdyre/psyc562/readings/Decision_Making/Kahneman_and_Klein(2009).pdf",
+      "apa_citation": "Kahneman, D., & Klein, G. (2009). Conditions for intuitive expertise: a failure to disagree.. *American Psychologist*. https://doi.org/10.1037/a0016755",
+      "semantic_scholar_id": "f1a5fb0c4b9703b3213bc3bd2dfe1f79ee35d511",
+      "url": "https://www.semanticscholar.org/paper/f1a5fb0c4b9703b3213bc3bd2dfe1f79ee35d511",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Medicine",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Journal of Personality and Social Psychology Error Management Theory: a New Perspective on Biases in Cross-sex Mind Reading",
+      "authors": "Haselton, M., Buss, D., Bleske, A., Brown, R., Diehl, R., We, L. K., Isaia, A., Moliski, L., Semmelroth, J., Shackelford, T., & Strother, L.",
+      "year": null,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 935,
+      "influential_citations": 66,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Haselton, M., Buss, D., Bleske, A., Brown, R., Diehl, R., We, L. K., Isaia, A., Moliski, L., Semmelroth, J., Shackelford, T., & Strother, L. (None). Journal of Personality and Social Psychology Error Management Theory: a New Perspective on Biases in Cross-sex Mind Reading. *Unknown Source*.",
+      "semantic_scholar_id": "a1af39a6164c5512325b3587299848045e849f44",
+      "url": "https://www.semanticscholar.org/paper/a1af39a6164c5512325b3587299848045e849f44",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Path Dependence of Organizational Reputation: How Social Judgment Influences Assessments of Capability and Character",
+      "authors": "Mishina, Y., Block, E. S., & Mannor, M. J.",
+      "year": 2012,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1002/SMJ.958",
+      "cited_by_count": 345,
+      "influential_citations": 40,
+      "is_open_access": true,
+      "oa_url": "http://spiral.imperial.ac.uk/bitstream/10044/1/15612/2/Strategic%20Management%20Journal_33_5_2012.pdf",
+      "apa_citation": "Mishina, Y., Block, E. S., & Mannor, M. J. (2012). The Path Dependence of Organizational Reputation: How Social Judgment Influences Assessments of Capability and Character. *Unknown Source*. https://doi.org/10.1002/SMJ.958",
+      "semantic_scholar_id": "88904edf711c5aeb6d61fcbc8b2a774de1fc6d9f",
+      "url": "https://www.semanticscholar.org/paper/88904edf711c5aeb6d61fcbc8b2a774de1fc6d9f",
+      "abstract": "Drawing upon theory on social judgments and impression formation from social psychology, this paper explores the socio-cognitive processes that shape the formation of favorable and unfavorable organizational reputations. Specifically, we suggest that stakeholders make distinctions between an organization’s capabilities and its character. We explain the nature and function of each and articulate the manner in which judgment heuristics and biases manifest in the development of capability and chara...",
+      "fields": [
+        "Medicine",
+        "Business",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Thinking About Entrepreneurial Decision Making",
+      "authors": "Shepherd, D., Williams, T., & Patzelt, H.",
+      "year": 2015,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1177/0149206314541153",
+      "cited_by_count": 481,
+      "influential_citations": 16,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Shepherd, D., Williams, T., & Patzelt, H. (2015). Thinking About Entrepreneurial Decision Making. *Unknown Source*. https://doi.org/10.1177/0149206314541153",
+      "semantic_scholar_id": "b25a103039326ced063c67ae6dd099ff176bde96",
+      "url": "https://www.semanticscholar.org/paper/b25a103039326ced063c67ae6dd099ff176bde96",
+      "abstract": "",
+      "fields": [
+        "Sociology",
+        "Business",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Individual differences in rational thought.",
+      "authors": "Stanovich, K., & West, R. F.",
+      "year": 1998,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1037/0096-3445.127.2.161",
+      "cited_by_count": 800,
+      "influential_citations": 42,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Stanovich, K., & West, R. F. (1998). Individual differences in rational thought.. *Unknown Source*. https://doi.org/10.1037/0096-3445.127.2.161",
+      "semantic_scholar_id": "8b1124ed1a0d1c66d254c847cf26052ed90fe9c5",
+      "url": "https://www.semanticscholar.org/paper/8b1124ed1a0d1c66d254c847cf26052ed90fe9c5",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bias and error in human judgment",
+      "authors": "Kruglanski, A., & Ajzen, I.",
+      "year": 1983,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1002/EJSP.2420130102",
+      "cited_by_count": 338,
+      "influential_citations": 10,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kruglanski, A., & Ajzen, I. (1983). Bias and error in human judgment. *Unknown Source*. https://doi.org/10.1002/EJSP.2420130102",
+      "semantic_scholar_id": "aff04484842b1b7839099b514353cc61423616e6",
+      "url": "https://www.semanticscholar.org/paper/aff04484842b1b7839099b514353cc61423616e6",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "A new intuitionism: Meaning, memory, and development in Fuzzy-Trace Theory.",
+      "authors": "Reyna, V.",
+      "year": 2012,
+      "journal": "Judgment and Decision Making",
+      "doi": "https://doi.org/10.1017/s1930297500002291",
+      "cited_by_count": 297,
+      "influential_citations": 27,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1017/s1930297500002291",
+      "apa_citation": "Reyna, V. (2012). A new intuitionism: Meaning, memory, and development in Fuzzy-Trace Theory.. *Judgment and Decision Making*. https://doi.org/10.1017/s1930297500002291",
+      "semantic_scholar_id": "6e79ec5d40a1d1a2e4405869044ee671f21415f2",
+      "url": "https://www.semanticscholar.org/paper/6e79ec5d40a1d1a2e4405869044ee671f21415f2",
+      "abstract": "Combining meaning, memory, and development, the perennially popular topic of intuition can be approached in a new way. Fuzzy-trace theory integrates these topics by distinguishing between meaning-based gist representations, which support fuzzy (yet advanced) intuition, and superficial verbatim representations of information, which support precise analysis. Here, I review the counterintuitive findings that led to the development of the theory and its most recent extensions to the neuroscience of ...",
+      "fields": [
+        "Psychology",
+        "Medicine"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "What Comes to Mind",
+      "authors": "Gennaioli, N., & Shleifer, A.",
+      "year": 2009,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1162/QJEC.2010.125.4.1399",
+      "cited_by_count": 434,
+      "influential_citations": 20,
+      "is_open_access": true,
+      "oa_url": "https://dash.harvard.edu/bitstream/1/27867129/1/w15084.pdf",
+      "apa_citation": "Gennaioli, N., & Shleifer, A. (2009). What Comes to Mind. *Unknown Source*. https://doi.org/10.1162/QJEC.2010.125.4.1399",
+      "semantic_scholar_id": "e57600f638e636f5fca16adfb00d90335c574240",
+      "url": "https://www.semanticscholar.org/paper/e57600f638e636f5fca16adfb00d90335c574240",
+      "abstract": "We present a model of judgment under uncertainty, in which an agent combines data received from the external world with information retrieved from memory to evaluate a hypothesis. We focus on what comes to mind immediately, as the agent makes quick, intuitive evaluations. Because the automatic retrieval of data from memory is both limited and selected, the agent's evaluations may be severely biased. This framework can account for some of the evidence on heuristics and biases presented by Kahnema...",
+      "fields": [
+        "Computer Science",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Two systems of reasoning.",
+      "authors": "Sloman, S.",
+      "year": 2002,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1017/CBO9780511808098.024",
+      "cited_by_count": 427,
+      "influential_citations": 20,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Sloman, S. (2002). Two systems of reasoning.. *Unknown Source*. https://doi.org/10.1017/CBO9780511808098.024",
+      "semantic_scholar_id": "2547ae39c16bd6da1d83e7a18ccce58b70f21d67",
+      "url": "https://www.semanticscholar.org/paper/2547ae39c16bd6da1d83e7a18ccce58b70f21d67",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "“I Know, you Know”: Epistemic Egocentrism in Children and Adults",
+      "authors": "Royzman, E. B., Cassidy, K., & Baron, J.",
+      "year": 2003,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1037/1089-2680.7.1.38",
+      "cited_by_count": 262,
+      "influential_citations": 6,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Royzman, E. B., Cassidy, K., & Baron, J. (2003). “I Know, you Know”: Epistemic Egocentrism in Children and Adults. *Unknown Source*. https://doi.org/10.1037/1089-2680.7.1.38",
+      "semantic_scholar_id": "c143ea65f43aa8fd5bd145e9db6a03685ade9a1e",
+      "url": "https://www.semanticscholar.org/paper/c143ea65f43aa8fd5bd145e9db6a03685ade9a1e",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Rhetoric of Irrationality",
+      "authors": "Lopes, L. L.",
+      "year": 1991,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1177/0959354391011005",
+      "cited_by_count": 268,
+      "influential_citations": 8,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Lopes, L. L. (1991). The Rhetoric of Irrationality. *Unknown Source*. https://doi.org/10.1177/0959354391011005",
+      "semantic_scholar_id": "3df7b0128777d324fa74b4caafa5894144cb7bfd",
+      "url": "https://www.semanticscholar.org/paper/3df7b0128777d324fa74b4caafa5894144cb7bfd",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Straight Choices: The Psychology of Decision Making",
+      "authors": "Newell, B., Lagnado, D., & Shanks, D.",
+      "year": 2007,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.4324/9781315727080",
+      "cited_by_count": 206,
+      "influential_citations": 8,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Newell, B., Lagnado, D., & Shanks, D. (2007). Straight Choices: The Psychology of Decision Making. *Unknown Source*. https://doi.org/10.4324/9781315727080",
+      "semantic_scholar_id": "4901cebaebfa3d021f40fd3968f5051322e0845c",
+      "url": "https://www.semanticscholar.org/paper/4901cebaebfa3d021f40fd3968f5051322e0845c",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Heuristics and Biases",
+      "authors": "Daniel, K.",
+      "year": 2016,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1017/CBO9781316422250.038",
+      "cited_by_count": 303,
+      "influential_citations": 11,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Daniel, K. (2016). Heuristics and Biases. *Unknown Source*. https://doi.org/10.1017/CBO9781316422250.038",
+      "semantic_scholar_id": "3363d5fd50a1577fc00f7e69e0c73d721c2170ba",
+      "url": "https://www.semanticscholar.org/paper/3363d5fd50a1577fc00f7e69e0c73d721c2170ba",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Mathematics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Heuristics and biases",
+      "authors": "Fiedler, K., & Sydow, M.",
+      "year": 2015,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 319,
+      "influential_citations": 8,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Fiedler, K., & Sydow, M. (2015). Heuristics and biases. *Unknown Source*.",
+      "semantic_scholar_id": "1198fca2588fa18cab928d03fde2740050333db3",
+      "url": "https://www.semanticscholar.org/paper/1198fca2588fa18cab928d03fde2740050333db3",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "How to Make Cognitive Illusions Disappear: Beyond “Heuristics and Biases”",
+      "authors": "Gigerenzer, G.",
+      "year": 1991,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1080/14792779143000033",
+      "cited_by_count": 991,
+      "influential_citations": 60,
+      "is_open_access": true,
+      "oa_url": "http://library.mpib-berlin.mpg.de/ft/gg/gg_how_1991.pdf",
+      "apa_citation": "Gigerenzer, G. (1991). How to Make Cognitive Illusions Disappear: Beyond “Heuristics and Biases”. *Unknown Source*. https://doi.org/10.1080/14792779143000033",
+      "semantic_scholar_id": "98ac08e8055a04c8ec629b2887bc9b46d645e9b4",
+      "url": "https://www.semanticscholar.org/paper/98ac08e8055a04c8ec629b2887bc9b46d645e9b4",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Heuristics and biases: Expertise and task realism in auditing.",
+      "authors": "Smith, J. F., & Kida, T.",
+      "year": 1991,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1037/0033-2909.109.3.472",
+      "cited_by_count": 443,
+      "influential_citations": 9,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Smith, J. F., & Kida, T. (1991). Heuristics and biases: Expertise and task realism in auditing.. *Unknown Source*. https://doi.org/10.1037/0033-2909.109.3.472",
+      "semantic_scholar_id": "2081ec24596bdd86da99cb03d714edddf22cca29",
+      "url": "https://www.semanticscholar.org/paper/2081ec24596bdd86da99cb03d714edddf22cca29",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Beyond discrete biases: Functional and dysfunctional aspects of judgmental heuristics.",
+      "authors": "Hogarth, R.",
+      "year": 1981,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1037/0033-2909.90.2.197",
+      "cited_by_count": 653,
+      "influential_citations": 30,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Hogarth, R. (1981). Beyond discrete biases: Functional and dysfunctional aspects of judgmental heuristics.. *Unknown Source*. https://doi.org/10.1037/0033-2909.90.2.197",
+      "semantic_scholar_id": "6d7f286d1b1cd75ae79a83a0bad54ec9068adaa9",
+      "url": "https://www.semanticscholar.org/paper/6d7f286d1b1cd75ae79a83a0bad54ec9068adaa9",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "On Narrow Norms and Vague Heuristics: A Reply to Kahneman and Tversky (1996)",
+      "authors": "Gigerenzer, G.",
+      "year": 1996,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1037/0033-295X.103.3.592",
+      "cited_by_count": 917,
+      "influential_citations": 51,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_2547850_4/component/file_2561571/GG_On%2520Narrow_1996.pdf",
+      "apa_citation": "Gigerenzer, G. (1996). On Narrow Norms and Vague Heuristics: A Reply to Kahneman and Tversky (1996). *Unknown Source*. https://doi.org/10.1037/0033-295X.103.3.592",
+      "semantic_scholar_id": "0c9dc36cbeb65ff767847f1ac4d190f00e656253",
+      "url": "https://www.semanticscholar.org/paper/0c9dc36cbeb65ff767847f1ac4d190f00e656253",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Artificial Intelligence and Surgical Decision-Making.",
+      "authors": "Loftus, T., Tighe, P., Filiberto, A. C., Efron, P., Brakenridge, S., Mohr, A., Rashidi, P., Upchurch, G., & Bihorac, A.",
+      "year": 2019,
+      "journal": "JAMA Surgery",
+      "doi": "https://doi.org/10.1001/jamasurg.2019.4917",
+      "cited_by_count": 398,
+      "influential_citations": 9,
+      "is_open_access": true,
+      "oa_url": "https://europepmc.org/articles/pmc7286802?pdf=render",
+      "apa_citation": "Loftus, T., Tighe, P., Filiberto, A. C., Efron, P., Brakenridge, S., Mohr, A., Rashidi, P., Upchurch, G., & Bihorac, A. (2019). Artificial Intelligence and Surgical Decision-Making.. *JAMA Surgery*. https://doi.org/10.1001/jamasurg.2019.4917",
+      "semantic_scholar_id": "383dc22d1d6ca1310626ec56a63cd578273c2f93",
+      "url": "https://www.semanticscholar.org/paper/383dc22d1d6ca1310626ec56a63cd578273c2f93",
+      "abstract": "Importance\nSurgeons make complex, high-stakes decisions under time constraints and uncertainty, with significant effect on patient outcomes. This review describes the weaknesses of traditional clinical decision-support systems and proposes that artificial intelligence should be used to augment surgical decision-making.\n\n\nObservations\nSurgical decision-making is dominated by hypothetical-deductive reasoning, individual judgment, and heuristics. These factors can lead to bias, error, and preventab...",
+      "fields": [
+        "Medicine",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "On the reality of cognitive illusions.",
+      "authors": "Kahneman, D., & Tversky, A.",
+      "year": 1996,
+      "journal": "Psychology Review",
+      "doi": "https://doi.org/10.1037/0033-295X.103.3.582",
+      "cited_by_count": 1271,
+      "influential_citations": 61,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kahneman, D., & Tversky, A. (1996). On the reality of cognitive illusions.. *Psychology Review*. https://doi.org/10.1037/0033-295X.103.3.582",
+      "semantic_scholar_id": "92ceff77ba7386572c02e31f75ce0b937efe23ed",
+      "url": "https://www.semanticscholar.org/paper/92ceff77ba7386572c02e31f75ce0b937efe23ed",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Medicine"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Stereotypes as Judgmental Heuristics: Evidence of Circadian Variations in Discrimination",
+      "authors": "Bodenhausen, G.",
+      "year": 1990,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1111/j.1467-9280.1990.tb00226.x",
+      "cited_by_count": 598,
+      "influential_citations": 35,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Bodenhausen, G. (1990). Stereotypes as Judgmental Heuristics: Evidence of Circadian Variations in Discrimination. *Unknown Source*. https://doi.org/10.1111/j.1467-9280.1990.tb00226.x",
+      "semantic_scholar_id": "c3b0031d685b24d6abf504b5d30040926a37f186",
+      "url": "https://www.semanticscholar.org/paper/c3b0031d685b24d6abf504b5d30040926a37f186",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Architecture of Entrepreneurial Learning: Exploring the Link among Heuristics, Knowledge, and Action",
+      "authors": "Holcomb, T. R., Ireland, R., Jr., R. M. H., & Hitt, M.",
+      "year": 2009,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1111/j.1540-6520.2008.00285.x",
+      "cited_by_count": 422,
+      "influential_citations": 39,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Holcomb, T. R., Ireland, R., Jr., R. M. H., & Hitt, M. (2009). Architecture of Entrepreneurial Learning: Exploring the Link among Heuristics, Knowledge, and Action. *Unknown Source*. https://doi.org/10.1111/j.1540-6520.2008.00285.x",
+      "semantic_scholar_id": "ffd782cc5189d5886b7443e09b5c35d41fc2ebf6",
+      "url": "https://www.semanticscholar.org/paper/ffd782cc5189d5886b7443e09b5c35d41fc2ebf6",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Business",
+        "Education"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Cognitive sophistication does not attenuate the bias blind spot.",
+      "authors": "West, R. F., Meserve, R. J., & Stanovich, K.",
+      "year": 2012,
+      "journal": "Journal of Personality and Social Psychology",
+      "doi": "https://doi.org/10.1037/a0028857",
+      "cited_by_count": 289,
+      "influential_citations": 24,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "West, R. F., Meserve, R. J., & Stanovich, K. (2012). Cognitive sophistication does not attenuate the bias blind spot.. *Journal of Personality and Social Psychology*. https://doi.org/10.1037/a0028857",
+      "semantic_scholar_id": "ed32e5b2e2a4585927efd1bb55f4ec0914a6bbf5",
+      "url": "https://www.semanticscholar.org/paper/ed32e5b2e2a4585927efd1bb55f4ec0914a6bbf5",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Plea Bargaining Outside the Shadow of Trial",
+      "authors": "Bibas, S.",
+      "year": 2004,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.2139/SSRN.464880",
+      "cited_by_count": 358,
+      "influential_citations": 42,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Bibas, S. (2004). Plea Bargaining Outside the Shadow of Trial. *Unknown Source*. https://doi.org/10.2139/SSRN.464880",
+      "semantic_scholar_id": "9ba76c79b7c8942510a134052f959ff45cf30521",
+      "url": "https://www.semanticscholar.org/paper/9ba76c79b7c8942510a134052f959ff45cf30521",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Law"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Cognitive debiasing 1: origins of bias and theory of debiasing",
+      "authors": "Croskerry, P., Singhal, G. R., & Mamede, S.",
+      "year": 2013,
+      "journal": "BMJ Quality & Safety",
+      "doi": "https://doi.org/10.1136/bmjqs-2012-001712",
+      "cited_by_count": 521,
+      "influential_citations": 37,
+      "is_open_access": true,
+      "oa_url": "https://qualitysafety.bmj.com/content/qhc/22/Suppl_2/ii58.full.pdf",
+      "apa_citation": "Croskerry, P., Singhal, G. R., & Mamede, S. (2013). Cognitive debiasing 1: origins of bias and theory of debiasing. *BMJ Quality & Safety*. https://doi.org/10.1136/bmjqs-2012-001712",
+      "semantic_scholar_id": "50125528fcbc5fd37819d21d5ee8ad9e4ae0a37e",
+      "url": "https://www.semanticscholar.org/paper/50125528fcbc5fd37819d21d5ee8ad9e4ae0a37e",
+      "abstract": "Numerous studies have shown that diagnostic failure depends upon a variety of factors. Psychological factors are fundamental in influencing the cognitive performance of the decision maker. In this first of two papers, we discuss the basics of reasoning and the Dual Process Theory (DPT) of decision making. The general properties of the DPT model, as it applies to diagnostic reasoning, are reviewed. A variety of cognitive and affective biases are known to compromise the decision-making process. Th...",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Five pitfalls in decisions about diagnosis and prescribing",
+      "authors": "Klein, J.",
+      "year": 2005,
+      "journal": "British medical journal",
+      "doi": "https://doi.org/10.1136/bmj.330.7494.781",
+      "cited_by_count": 234,
+      "influential_citations": 7,
+      "is_open_access": true,
+      "oa_url": "https://europepmc.org/articles/pmc555888?pdf=render",
+      "apa_citation": "Klein, J. (2005). Five pitfalls in decisions about diagnosis and prescribing. *British medical journal*. https://doi.org/10.1136/bmj.330.7494.781",
+      "semantic_scholar_id": "7b59881a64054c8099382c75f5b731193d5dfec3",
+      "url": "https://www.semanticscholar.org/paper/7b59881a64054c8099382c75f5b731193d5dfec3",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Attributing Blame: The Public's Response to Hurricane Katrina",
+      "authors": "Malhotra, N., & Kuo, A.",
+      "year": 2008,
+      "journal": "Journal of Politics",
+      "doi": "https://doi.org/10.1017/S0022381607080097",
+      "cited_by_count": 479,
+      "influential_citations": 12,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Malhotra, N., & Kuo, A. (2008). Attributing Blame: The Public's Response to Hurricane Katrina. *Journal of Politics*. https://doi.org/10.1017/S0022381607080097",
+      "semantic_scholar_id": "3f7bd2d34826c300fac6d56e220103447eff0b2e",
+      "url": "https://www.semanticscholar.org/paper/3f7bd2d34826c300fac6d56e220103447eff0b2e",
+      "abstract": "",
+      "fields": [
+        "Political Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Relation between Systematic Reviews and Practice Guidelines",
+      "authors": "Cook, D., Greengold, N., Ellrodt, A., & Weingarten, S.",
+      "year": 1997,
+      "journal": "Annals of Internal Medicine",
+      "doi": "https://doi.org/10.7326/0003-4819-127-3-199708010-00006",
+      "cited_by_count": 448,
+      "influential_citations": 13,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Cook, D., Greengold, N., Ellrodt, A., & Weingarten, S. (1997). The Relation between Systematic Reviews and Practice Guidelines. *Annals of Internal Medicine*. https://doi.org/10.7326/0003-4819-127-3-199708010-00006",
+      "semantic_scholar_id": "fb7b1eaeed7520a6f6a33ca9acf34af42dc0ee10",
+      "url": "https://www.semanticscholar.org/paper/fb7b1eaeed7520a6f6a33ca9acf34af42dc0ee10",
+      "abstract": "",
+      "fields": [
+        "Medicine"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "A measurement feedback system (MFS) is necessary to improve mental health outcomes.",
+      "authors": "Bickman, L.",
+      "year": 2008,
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+      "doi": "https://doi.org/10.1097/CHI.0b013e3181825af8",
+      "cited_by_count": 254,
+      "influential_citations": 14,
+      "is_open_access": true,
+      "oa_url": "https://europepmc.org/articles/pmc2893344?pdf=render",
+      "apa_citation": "Bickman, L. (2008). A measurement feedback system (MFS) is necessary to improve mental health outcomes.. *Journal of the American Academy of Child and Adolescent Psychiatry*. https://doi.org/10.1097/CHI.0b013e3181825af8",
+      "semantic_scholar_id": "ced49af00bd877e3efec77579314aee70c48e137",
+      "url": "https://www.semanticscholar.org/paper/ced49af00bd877e3efec77579314aee70c48e137",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Probability Versus Certainty Equivalence Methods in Utility Measurement: Are they Equivalent?",
+      "authors": "Hershey, J., & Schoemaker, P.",
+      "year": 1985,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1287/MNSC.31.10.1213",
+      "cited_by_count": 432,
+      "influential_citations": 25,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Hershey, J., & Schoemaker, P. (1985). Probability Versus Certainty Equivalence Methods in Utility Measurement: Are they Equivalent?. *Unknown Source*. https://doi.org/10.1287/MNSC.31.10.1213",
+      "semantic_scholar_id": "6b90285b0b9bd3f15a42d0670f33485325cdf8ae",
+      "url": "https://www.semanticscholar.org/paper/6b90285b0b9bd3f15a42d0670f33485325cdf8ae",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Probabilistic reasoning",
+      "authors": "Tversky, A., & Kahneman, D.",
+      "year": 1993,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 326,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Tversky, A., & Kahneman, D. (1993). Probabilistic reasoning. *Unknown Source*.",
+      "semantic_scholar_id": "75f8a9976bcee53ebd10714de7a4220266cfcc33",
+      "url": "https://www.semanticscholar.org/paper/75f8a9976bcee53ebd10714de7a4220266cfcc33",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Social Cognition, from Brains to Culture",
+      "authors": "Fiske, S., & Taylor, S. E.",
+      "year": 1984,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 1696,
+      "influential_citations": 103,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Fiske, S., & Taylor, S. E. (1984). Social Cognition, from Brains to Culture. *Unknown Source*.",
+      "semantic_scholar_id": "f929120f093c312783e388b6a8b6b27f5c7d28e3",
+      "url": "https://www.semanticscholar.org/paper/f929120f093c312783e388b6a8b6b27f5c7d28e3",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Statistical Methods for Eliciting Probability Distributions",
+      "authors": "Garthwaite, P., Kadane, J., & O’Hagan, A.",
+      "year": 2005,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1198/016214505000000105",
+      "cited_by_count": 857,
+      "influential_citations": 67,
+      "is_open_access": true,
+      "oa_url": "https://figshare.com/articles/journal_contribution/Statistical_Methods_for_Eliciting_Probability_Distributions/6586934/1/files/12073934.pdf",
+      "apa_citation": "Garthwaite, P., Kadane, J., & O’Hagan, A. (2005). Statistical Methods for Eliciting Probability Distributions. *Unknown Source*. https://doi.org/10.1198/016214505000000105",
+      "semantic_scholar_id": "a54fa610535b1cec2a0582e699d31e281ad8eb4f",
+      "url": "https://www.semanticscholar.org/paper/a54fa610535b1cec2a0582e699d31e281ad8eb4f",
+      "abstract": "Elicitation is a key task for subjectivist Bayesians. Although skeptics hold that elicitation cannot (or perhaps should not) be done, in practice it brings statisticians closer to their clients and subject-matter expert colleagues. This article reviews the state of the art, reflecting the experience of statisticians informed by the fruits of a long line of psychological research into how people represent uncertain information cognitively and how they respond to questions about that information. ...",
+      "fields": [
+        "Mathematics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Foundations of Behavioral Economic Analysis",
+      "authors": "Dhami, S.",
+      "year": 2017,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 247,
+      "influential_citations": 16,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Dhami, S. (2017). The Foundations of Behavioral Economic Analysis. *Unknown Source*.",
+      "semantic_scholar_id": "bbbd81e18f9dce0b82c2c31eb738bd0afd5d4d96",
+      "url": "https://www.semanticscholar.org/paper/bbbd81e18f9dce0b82c2c31eb738bd0afd5d4d96",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "A theory of heuristic and systematic information processing.",
+      "authors": "Chaiken, S., & Ledgerwood, A.",
+      "year": 2012,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.4135/9781446249215.N13",
+      "cited_by_count": 275,
+      "influential_citations": 29,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Chaiken, S., & Ledgerwood, A. (2012). A theory of heuristic and systematic information processing.. *Unknown Source*. https://doi.org/10.4135/9781446249215.N13",
+      "semantic_scholar_id": "337d351cb78fd01ff475a9f763d77434218f1fd9",
+      "url": "https://www.semanticscholar.org/paper/337d351cb78fd01ff475a9f763d77434218f1fd9",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Creating the Evidence Base for Quality Improvement Collaboratives",
+      "authors": "Mittman, B.",
+      "year": 2004,
+      "journal": "Annals of Internal Medicine",
+      "doi": "https://doi.org/10.7326/0003-4819-140-11-200406010-00011",
+      "cited_by_count": 302,
+      "influential_citations": 10,
+      "is_open_access": true,
+      "oa_url": "http://annals.org/data/journals/aim/20066/0000605-200406010-00011.pdf",
+      "apa_citation": "Mittman, B. (2004). Creating the Evidence Base for Quality Improvement Collaboratives. *Annals of Internal Medicine*. https://doi.org/10.7326/0003-4819-140-11-200406010-00011",
+      "semantic_scholar_id": "196ae893a9ac532a5fb8722e3157d062fc6533b2",
+      "url": "https://www.semanticscholar.org/paper/196ae893a9ac532a5fb8722e3157d062fc6533b2",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    }
+  ]
+}

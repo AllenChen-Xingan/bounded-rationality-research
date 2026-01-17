@@ -1,0 +1,3544 @@
+{
+  "query": "language model decision making",
+  "total_count": 55646,
+  "page": 1,
+  "per_page": 100,
+  "total_pages": 557,
+  "search_date": "2026-01-17T13:24:24.916210",
+  "filters": {
+    "concept": null,
+    "concepts": null,
+    "from_year": 2022,
+    "to_year": null,
+    "cited_by_count": ">10",
+    "open_access": false,
+    "peer_reviewed": false,
+    "type": null
+  },
+  "results": [
+    {
+      "title": "4 Research Methods: Quantitative and Qualitative Approaches",
+      "authors": "Mugenda, O. M., & Cenoz, J.",
+      "year": 2023,
+      "journal": "Multilingual Matters eBooks",
+      "doi": "https://doi.org/10.21832/9781800417151-006",
+      "cited_by_count": 5005,
+      "is_open_access": true,
+      "oa_url": "https://www.degruyter.com/document/doi/10.21832/9781800417151-006/pdf",
+      "apa_citation": "Mugenda, O. M., & Cenoz, J. (2023). 4 Research Methods: Quantitative and Qualitative Approaches. *Multilingual Matters eBooks*. https://doi.org/10.21832/9781800417151-006",
+      "openalex_id": "https://openalex.org/W2136893259",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.4244786202907562
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "Global incidence, prevalence, years lived with disability (YLDs), disability-adjusted life-years (DALYs), and healthy life expectancy (HALE) for 371 diseases and injuries in 204 countries and territories and 811 subnational locations, 1990–2021: a systematic analysis for the Global Burden of Disease Study 2021",
+      "authors": "Ferrari, A. J., Santomauro, D., Aali, A., Abate, Y. H., Abbafati, C., Abbastabar, H., ElHafeez, S. A., Abdelmasseh, M., Abd‐Elsalam, S., Abdollahi, A., Abdullahi, A., Abegaz, K. H., Zúñiga, R. A. A., Aboagye, R. G., Abolhassani, H., Abreu, L. G., Abualruz, H., Abu‐Gharbieh, E., Abu-Rmeileh, N. M., ... Ackerman, I. N.",
+      "year": 2024,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(24)00757-8",
+      "cited_by_count": 3368,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673624007578/pdf",
+      "apa_citation": "Ferrari, A. J., Santomauro, D., Aali, A., Abate, Y. H., Abbafati, C., Abbastabar, H., ElHafeez, S. A., Abdelmasseh, M., Abd‐Elsalam, S., Abdollahi, A., Abdullahi, A., Abegaz, K. H., Zúñiga, R. A. A., Aboagye, R. G., Abolhassani, H., Abreu, L. G., Abualruz, H., Abu‐Gharbieh, E., Abu-Rmeileh, N. M., ... Ackerman, I. N. (2024). Global incidence, prevalence, years lived with disability (YLDs), disability-adjusted life-years (DALYs), and healthy life expectancy (HALE) for 371 diseases and injuries in 204 countries and territories and 811 subnational locations, 1990–2021: a systematic analysis for the Global Burden of Disease Study 2021. *The Lancet*. https://doi.org/10.1016/s0140-6736(24)00757-8",
+      "openalex_id": "https://openalex.org/W4394894573",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Life expectancy",
+          "score": 0.8074691295623779
+        },
+        {
+          "name": "Incidence (geometry)",
+          "score": 0.6134575009346008
+        },
+        {
+          "name": "Medicine",
+          "score": 0.536513090133667
+        },
+        {
+          "name": "Demography",
+          "score": 0.505312979221344
+        },
+        {
+          "name": "Years of potential life lost",
+          "score": 0.460105299949646
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing",
+      "authors": "Liu, P., Yuan, W., Fu, J., Jiang, Z., Hayashi, H., & Neubig, G.",
+      "year": 2022,
+      "journal": "ACM Computing Surveys",
+      "doi": "https://doi.org/10.1145/3560815",
+      "cited_by_count": 3227,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3560815",
+      "apa_citation": "Liu, P., Yuan, W., Fu, J., Jiang, Z., Hayashi, H., & Neubig, G. (2022). Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing. *ACM Computing Surveys*. https://doi.org/10.1145/3560815",
+      "openalex_id": "https://openalex.org/W3185341429",
+      "abstract": "This article surveys and organizes research works in a new paradigm in natural language processing, which we dub “prompt-based learning.” Unlike traditional supervised learning, which trains a model to take in an input x and predict an output y as P ( y|x ), prompt-based learning is based on language models that model the probability of text directly. To use these models to perform prediction tasks, the original input x is modified using a template into a textual string prompt x′ that has some u...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.8658277988433838
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.5902861952781677
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5378922820091248
+        },
+        {
+          "name": "Notation",
+          "score": 0.5344952940940857
+        },
+        {
+          "name": "Cover (algebra)",
+          "score": 0.5327544212341309
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Performance of ChatGPT on USMLE: Potential for AI-assisted medical education using large language models",
+      "authors": "Kung, T. H., Cheatham, M., Medenilla, A., Sillos, C., Leon, L. D., Elepaño, C., Madriaga, M., Aggabao, R., Diaz-Candido, G., Maningo, J., & Tseng, V.",
+      "year": 2023,
+      "journal": "PLOS Digital Health",
+      "doi": "https://doi.org/10.1371/journal.pdig.0000198",
+      "cited_by_count": 3161,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/digitalhealth/article/file?id=10.1371/journal.pdig.0000198&type=printable",
+      "apa_citation": "Kung, T. H., Cheatham, M., Medenilla, A., Sillos, C., Leon, L. D., Elepaño, C., Madriaga, M., Aggabao, R., Diaz-Candido, G., Maningo, J., & Tseng, V. (2023). Performance of ChatGPT on USMLE: Potential for AI-assisted medical education using large language models. *PLOS Digital Health*. https://doi.org/10.1371/journal.pdig.0000198",
+      "openalex_id": "https://openalex.org/W4319662928",
+      "abstract": "We evaluated the performance of a large language model called ChatGPT on the United States Medical Licensing Exam (USMLE), which consists of three exams: Step 1, Step 2CK, and Step 3. ChatGPT performed at or near the passing threshold for all three exams without any specialized training or reinforcement. Additionally, ChatGPT demonstrated a high level of concordance and insight in its explanations. These results suggest that large language models may have the potential to assist with medical edu...",
+      "concepts": [
+        {
+          "name": "Concordance",
+          "score": 0.7044477462768555
+        },
+        {
+          "name": "United States Medical Licensing Examination",
+          "score": 0.5638146996498108
+        },
+        {
+          "name": "Medical education",
+          "score": 0.5349031686782837
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5161944031715393
+        },
+        {
+          "name": "Licensure",
+          "score": 0.44704511761665344
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",
+      "authors": "Dwivedi, Y. K., Kshetri, N., Hughes, L., Slade, E., Jeyaraj, A., Kar, A. K., Baabdullah, A. M., Koohang, A., Raghavan, V., Ahuja, M., Albanna, H., Albashrawi, M. A., Al-Busaidi, A. S., Balakrishnan, J., Barlette, Y., Basu, S., Bose, I., Brooks, L., Buhalis, D., ... Carter, L.",
+      "year": 2023,
+      "journal": "International Journal of Information Management",
+      "doi": "https://doi.org/10.1016/j.ijinfomgt.2023.102642",
+      "cited_by_count": 3089,
+      "is_open_access": true,
+      "oa_url": "https://linkinghub.elsevier.com/science/article/pii/S0268401223000233/pdfft?md5=492895056a2fa29b1cb81876a1c57544&pid=1-s2.0-S0268401223000233-main.pdf",
+      "apa_citation": "Dwivedi, Y. K., Kshetri, N., Hughes, L., Slade, E., Jeyaraj, A., Kar, A. K., Baabdullah, A. M., Koohang, A., Raghavan, V., Ahuja, M., Albanna, H., Albashrawi, M. A., Al-Busaidi, A. S., Balakrishnan, J., Barlette, Y., Basu, S., Bose, I., Brooks, L., Buhalis, D., ... Carter, L. (2023). Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy. *International Journal of Information Management*. https://doi.org/10.1016/j.ijinfomgt.2023.102642",
+      "openalex_id": "https://openalex.org/W4360620450",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Transformative learning",
+          "score": 0.5683612823486328
+        },
+        {
+          "name": "Generative grammar",
+          "score": 0.5672178268432617
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.5133361220359802
+        },
+        {
+          "name": "Hospitality",
+          "score": 0.4980478286743164
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.42870399355888367
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The updated Consolidated Framework for Implementation Research based on user feedback",
+      "authors": "Damschroder, L. J., Reardon, C. M., Widerquist, M. A. O., & Lowery, J. C.",
+      "year": 2022,
+      "journal": "Implementation Science",
+      "doi": "https://doi.org/10.1186/s13012-022-01245-0",
+      "cited_by_count": 3088,
+      "is_open_access": true,
+      "oa_url": "https://implementationscience.biomedcentral.com/counter/pdf/10.1186/s13012-022-01245-0",
+      "apa_citation": "Damschroder, L. J., Reardon, C. M., Widerquist, M. A. O., & Lowery, J. C. (2022). The updated Consolidated Framework for Implementation Research based on user feedback. *Implementation Science*. https://doi.org/10.1186/s13012-022-01245-0",
+      "openalex_id": "https://openalex.org/W4307846395",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Implementation research",
+          "score": 0.9202986359596252
+        },
+        {
+          "name": "Health informatics",
+          "score": 0.6562480926513672
+        },
+        {
+          "name": "Usability",
+          "score": 0.5167711973190308
+        },
+        {
+          "name": "Health administration",
+          "score": 0.4880896806716919
+        },
+        {
+          "name": "Health services research",
+          "score": 0.4509985148906708
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "2023 Alzheimer's disease facts and figures",
+      "authors": "Villemagne, V., Burnham, S., Bourgeat, P., Reiman, E., Quiroz, Y., Fleisher, A., Jack, C., Lowe, V., Weigand, S., Bateman, R., Xiong, C., Benzinger, T., Gordon, B., Blazey, T., Su, Y., Braak, H., Thal, D., Ghebremedhin, E., Tredici, D., ... K",
+      "year": 2023,
+      "journal": "Alzheimer s & Dementia",
+      "doi": "https://doi.org/10.1002/alz.13016",
+      "cited_by_count": 2798,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.13016",
+      "apa_citation": "Villemagne, V., Burnham, S., Bourgeat, P., Reiman, E., Quiroz, Y., Fleisher, A., Jack, C., Lowe, V., Weigand, S., Bateman, R., Xiong, C., Benzinger, T., Gordon, B., Blazey, T., Su, Y., Braak, H., Thal, D., Ghebremedhin, E., Tredici, D., ... K (2023). 2023 Alzheimer's disease facts and figures. *Alzheimer s & Dementia*. https://doi.org/10.1002/alz.13016",
+      "openalex_id": "https://openalex.org/W4324309277",
+      "abstract": "Abstract This article describes the public health impact of Alzheimer's disease, including prevalence and incidence, mortality and morbidity, use and costs of care, and the overall impact on family caregivers, the dementia workforce and society. The Special Report examines the patient journey from awareness of cognitive changes to potential treatment with drugs that change the underlying biology of Alzheimer's. An estimated 6.7 million Americans age 65 and older are living with Alzheimer's demen...",
+      "concepts": [
+        {
+          "name": "Dementia",
+          "score": 0.7530980110168457
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6350609064102173
+        },
+        {
+          "name": "Disease",
+          "score": 0.6166423559188843
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.6070543527603149
+        },
+        {
+          "name": "Gerontology",
+          "score": 0.5736744403839111
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Minimal information for studies of extracellular vesicles (MISEV2023): From basic to advanced approaches",
+      "authors": "Welsh, J. A., Goberdhan, D. C. I., O’Driscoll, L., Buzás, E. I., Blenkiron, C., Bussolati, B., Cai, H., Vizio, D. D., Driedonks, T. A. P., Erdbrügger, U., Falcón‐Pérez, J. M., Fu, Q., Hill, A. F., Lenassi, M., Lim, S. K., Mahoney, M. G., Mohanty, S., Möller, A., Nieuwland, R., ... Ochiya, T.",
+      "year": 2024,
+      "journal": "Journal of Extracellular Vesicles",
+      "doi": "https://doi.org/10.1002/jev2.12404",
+      "cited_by_count": 2691,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1002/jev2.12404",
+      "apa_citation": "Welsh, J. A., Goberdhan, D. C. I., O’Driscoll, L., Buzás, E. I., Blenkiron, C., Bussolati, B., Cai, H., Vizio, D. D., Driedonks, T. A. P., Erdbrügger, U., Falcón‐Pérez, J. M., Fu, Q., Hill, A. F., Lenassi, M., Lim, S. K., Mahoney, M. G., Mohanty, S., Möller, A., Nieuwland, R., ... Ochiya, T. (2024). Minimal information for studies of extracellular vesicles (MISEV2023): From basic to advanced approaches. *Journal of Extracellular Vesicles*. https://doi.org/10.1002/jev2.12404",
+      "openalex_id": "https://openalex.org/W4391649568",
+      "abstract": "Abstract Extracellular vesicles (EVs), through their complex cargo, can reflect the state of their cell of origin and change the functions and phenotypes of other cells. These features indicate strong biomarker and therapeutic potential and have generated broad interest, as evidenced by the steady year‐on‐year increase in the numbers of scientific publications about EVs. Important advances have been made in EV metrology and in understanding and applying EV biology. However, hurdles remain to rea...",
+      "concepts": [
+        {
+          "name": "Extracellular vesicles",
+          "score": 0.8833555579185486
+        },
+        {
+          "name": "Extracellular vesicle",
+          "score": 0.6403387188911438
+        },
+        {
+          "name": "Computer science",
+          "score": 0.501293420791626
+        },
+        {
+          "name": "Nanotechnology",
+          "score": 0.47521334886550903
+        },
+        {
+          "name": "Snapshot (computer storage)",
+          "score": 0.47472915053367615
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Arctic has warmed nearly four times faster than the globe since 1979",
+      "authors": "Rantanen, M., Karpechko, A. Y., Lipponen, A., Nordling, K., Hyvärinen, O., Ruosteenoja, K., Vihma, T., & Laaksonen, A.",
+      "year": 2022,
+      "journal": "Communications Earth & Environment",
+      "doi": "https://doi.org/10.1038/s43247-022-00498-3",
+      "cited_by_count": 2553,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s43247-022-00498-3.pdf",
+      "apa_citation": "Rantanen, M., Karpechko, A. Y., Lipponen, A., Nordling, K., Hyvärinen, O., Ruosteenoja, K., Vihma, T., & Laaksonen, A. (2022). The Arctic has warmed nearly four times faster than the globe since 1979. *Communications Earth & Environment*. https://doi.org/10.1038/s43247-022-00498-3",
+      "openalex_id": "https://openalex.org/W4292865744",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Arctic",
+          "score": 0.8176407814025879
+        },
+        {
+          "name": "The arctic",
+          "score": 0.7286772131919861
+        },
+        {
+          "name": "Climatology",
+          "score": 0.7285056114196777
+        },
+        {
+          "name": "Environmental science",
+          "score": 0.6316968202590942
+        },
+        {
+          "name": "Global warming",
+          "score": 0.6037125587463379
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "ChatGPT Utility in Healthcare Education, Research, and Practice: Systematic Review on the Promising Perspectives and Valid Concerns",
+      "authors": "Sallam, M.",
+      "year": 2023,
+      "journal": "Healthcare",
+      "doi": "https://doi.org/10.3390/healthcare11060887",
+      "cited_by_count": 2445,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2227-9032/11/6/887/pdf?version=1679359384",
+      "apa_citation": "Sallam, M. (2023). ChatGPT Utility in Healthcare Education, Research, and Practice: Systematic Review on the Promising Perspectives and Valid Concerns. *Healthcare*. https://doi.org/10.3390/healthcare11060887",
+      "openalex_id": "https://openalex.org/W4327946446",
+      "abstract": "ChatGPT is an artificial intelligence (AI)-based conversational large language model (LLM). The potential applications of LLMs in health care education, research, and practice could be promising if the associated valid concerns are proactively examined and addressed. The current systematic review aimed to investigate the utility of ChatGPT in health care education, research, and practice and to highlight its potential limitations. Using the PRIMSA guidelines, a systematic search was conducted to...",
+      "concepts": [
+        {
+          "name": "Health care",
+          "score": 0.6327419281005859
+        },
+        {
+          "name": "Documentation",
+          "score": 0.49680617451667786
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.4834097623825073
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.46689853072166443
+        },
+        {
+          "name": "Medical education",
+          "score": 0.45745033025741577
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Large language models encode clinical knowledge",
+      "authors": "Singhal, K., Azizi, S., Tu, T., Mahdavi, S. S., Lee, J., Chung, H. W., Scales, N., Tanwani, A. K., Cole-Lewis, H., Pfohl, S., Payne, P. W., Seneviratne, M., Gamble, P., Kelly, C., Babiker, A., Schärli, N., Chowdhery, A., Mansfield, P., Demner‐Fushman, D., ... Arcas, B. A. y.",
+      "year": 2023,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-023-06291-2",
+      "cited_by_count": 2399,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-023-06291-2.pdf",
+      "apa_citation": "Singhal, K., Azizi, S., Tu, T., Mahdavi, S. S., Lee, J., Chung, H. W., Scales, N., Tanwani, A. K., Cole-Lewis, H., Pfohl, S., Payne, P. W., Seneviratne, M., Gamble, P., Kelly, C., Babiker, A., Schärli, N., Chowdhery, A., Mansfield, P., Demner‐Fushman, D., ... Arcas, B. A. y. (2023). Large language models encode clinical knowledge. *Nature*. https://doi.org/10.1038/s41586-023-06291-2",
+      "openalex_id": "https://openalex.org/W4384071683",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7156330347061157
+        },
+        {
+          "name": "Benchmark (surveying)",
+          "score": 0.5696850419044495
+        },
+        {
+          "name": "Language model",
+          "score": 0.5208899974822998
+        },
+        {
+          "name": "Comprehension",
+          "score": 0.5193799138069153
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5067122578620911
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "IPCC, 2023: Climate Change 2023: Synthesis Report. Contribution of Working Groups I, II and III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change [Core Writing Team, H. Lee and J. Romero (eds.)]. IPCC, Geneva, Switzerland.",
+      "authors": "Calvin, K., Dasgupta, D., Krinner, G., Mukherji, A., Thorne, P., Trisos, C. H., Romero, J., Aldunce, P., Barrett, K., Blanco, G., Cheung, W. W. L., Connors, S., Denton, F., Diongue‐Niang, A., Dodman, D., Garschagen, M., Geden, O., Hayward, B., Jones, C., ... Jotzo, F.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.59327/ipcc/ar6-9789291691647",
+      "cited_by_count": 2369,
+      "is_open_access": true,
+      "oa_url": "https://openresearch-repository.anu.edu.au/bitstreams/95eb5ece-a734-44d7-86b3-bec919268af8/download",
+      "apa_citation": "Calvin, K., Dasgupta, D., Krinner, G., Mukherji, A., Thorne, P., Trisos, C. H., Romero, J., Aldunce, P., Barrett, K., Blanco, G., Cheung, W. W. L., Connors, S., Denton, F., Diongue‐Niang, A., Dodman, D., Garschagen, M., Geden, O., Hayward, B., Jones, C., ... Jotzo, F. (2023). IPCC, 2023: Climate Change 2023: Synthesis Report. Contribution of Working Groups I, II and III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change [Core Writing Team, H. Lee and J. Romero (eds.)]. IPCC, Geneva, Switzerland.. *Unknown Source*. https://doi.org/10.59327/ipcc/ar6-9789291691647",
+      "openalex_id": "https://openalex.org/W4385118605",
+      "abstract": "The Synthesis Report (SYR) is a stand-alone synthesis of the most policy-relevant evidence from the scientific, technical, and socio-economic literature assessed in the Sixth Assessment Report (AR6) of the Intergovernmental Panel on Climate Change (IPCC). The SYR distils and integrates the main findings of the three reports of the Working Groups of the IPCC during the AR6, and the three AR6 Special Reports into a concise document. It consists of a Summary for Policymakers and a longer report.",
+      "concepts": [
+        {
+          "name": "Climate change",
+          "score": 0.7199298739433289
+        },
+        {
+          "name": "Political science",
+          "score": 0.44228148460388184
+        },
+        {
+          "name": "Regional science",
+          "score": 0.433917760848999
+        },
+        {
+          "name": "Climatology",
+          "score": 0.3712419271469116
+        },
+        {
+          "name": "Geography",
+          "score": 0.34373533725738525
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Revolutionizing healthcare: the role of artificial intelligence in clinical practice",
+      "authors": "Alowais, S. A., Alghamdi, S. S., Alsuhebany, N., Alqahtani, T., Alshaya, A., Almohareb, S. N., Aldairem, A., Alrashed, M., Saleh, K. B., Badreldin, H. A., Yami, M. S. A., Harbi, S. A., & Albekairy, A.",
+      "year": 2023,
+      "journal": "BMC Medical Education",
+      "doi": "https://doi.org/10.1186/s12909-023-04698-z",
+      "cited_by_count": 2319,
+      "is_open_access": true,
+      "oa_url": "https://bmcmededuc.biomedcentral.com/counter/pdf/10.1186/s12909-023-04698-z",
+      "apa_citation": "Alowais, S. A., Alghamdi, S. S., Alsuhebany, N., Alqahtani, T., Alshaya, A., Almohareb, S. N., Aldairem, A., Alrashed, M., Saleh, K. B., Badreldin, H. A., Yami, M. S. A., Harbi, S. A., & Albekairy, A. (2023). Revolutionizing healthcare: the role of artificial intelligence in clinical practice. *BMC Medical Education*. https://doi.org/10.1186/s12909-023-04698-z",
+      "openalex_id": "https://openalex.org/W4386958277",
+      "abstract": "Abstract Introduction Healthcare systems are complex and challenging for all stakeholders, but artificial intelligence (AI) has transformed various fields, including healthcare, with the potential to improve patient care and quality of life. Rapid AI advancements can revolutionize healthcare by integrating it into clinical practice. Reporting AI’s role in clinical practice is crucial for successful implementation by equipping healthcare providers with essential knowledge and tools. Research Sign...",
+      "concepts": [
+        {
+          "name": "Health care",
+          "score": 0.7640427947044373
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.49577197432518005
+        },
+        {
+          "name": "Applications of artificial intelligence",
+          "score": 0.48470258712768555
+        },
+        {
+          "name": "Medicine",
+          "score": 0.43311747908592224
+        },
+        {
+          "name": "Leverage (statistics)",
+          "score": 0.419842392206192
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Ensemble deep learning: A review",
+      "authors": "Ganaie, M. A., Hu, M., Malik, A. K., Tanveer, M., & Suganthan, P. N.",
+      "year": 2022,
+      "journal": "Engineering Applications of Artificial Intelligence",
+      "doi": "https://doi.org/10.1016/j.engappai.2022.105151",
+      "cited_by_count": 1792,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S095219762200269X",
+      "apa_citation": "Ganaie, M. A., Hu, M., Malik, A. K., Tanveer, M., & Suganthan, P. N. (2022). Ensemble deep learning: A review. *Engineering Applications of Artificial Intelligence*. https://doi.org/10.1016/j.engappai.2022.105151",
+      "openalex_id": "https://openalex.org/W3149839747",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Ensemble learning",
+          "score": 0.8854025602340698
+        },
+        {
+          "name": "Computer science",
+          "score": 0.8255807161331177
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.7569458484649658
+        },
+        {
+          "name": "Boosting (machine learning)",
+          "score": 0.7449641227722168
+        },
+        {
+          "name": "Deep learning",
+          "score": 0.7195678353309631
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Global impact of the first year of COVID-19 vaccination: a mathematical modelling study",
+      "authors": "Watson, O. J., Barnsley, G., Toor, J., Hogan, A. B., Winskill, P., & Ghani, A. C.",
+      "year": 2022,
+      "journal": "The Lancet Infectious Diseases",
+      "doi": "https://doi.org/10.1016/s1473-3099(22)00320-6",
+      "cited_by_count": 1746,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S1473309922003206/pdf",
+      "apa_citation": "Watson, O. J., Barnsley, G., Toor, J., Hogan, A. B., Winskill, P., & Ghani, A. C. (2022). Global impact of the first year of COVID-19 vaccination: a mathematical modelling study. *The Lancet Infectious Diseases*. https://doi.org/10.1016/s1473-3099(22)00320-6",
+      "openalex_id": "https://openalex.org/W4283395367",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Vaccination",
+          "score": 0.8563005924224854
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.7267842292785645
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.6634839177131653
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5847200155258179
+        },
+        {
+          "name": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)",
+          "score": 0.49260956048965454
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Metaverse: Taxonomy, Components, Applications, and Open Challenges",
+      "authors": "Park, S., & Kim, Y.",
+      "year": 2022,
+      "journal": "IEEE Access",
+      "doi": "https://doi.org/10.1109/access.2021.3140175",
+      "cited_by_count": 1649,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/9668973/09667507.pdf",
+      "apa_citation": "Park, S., & Kim, Y. (2022). A Metaverse: Taxonomy, Components, Applications, and Open Challenges. *IEEE Access*. https://doi.org/10.1109/access.2021.3140175",
+      "openalex_id": "https://openalex.org/W4206484811",
+      "abstract": "Unlike previous studies on the Metaverse based on Second Life, the current Metaverse is based on the social value of Generation Z that online and offline selves are not different. With the technological development of deep learning-based high-precision recognition models and natural generation models, Metaverse is being strengthened with various factors, from mobile-based always-on access to connectivity with reality using virtual currency. The integration of enhanced social activities and neura...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6771726012229919
+        },
+        {
+          "name": "Taxonomy (biology)",
+          "score": 0.6302847862243652
+        },
+        {
+          "name": "Metaverse",
+          "score": 0.5762350559234619
+        },
+        {
+          "name": "Data science",
+          "score": 0.3779013454914093
+        },
+        {
+          "name": "World Wide Web",
+          "score": 0.32210272550582886
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Natural language processing: state of the art, current trends and challenges",
+      "authors": "Khurana, D., Koli, A., Khatter, K., & Singh, S.",
+      "year": 2022,
+      "journal": "Multimedia Tools and Applications",
+      "doi": "https://doi.org/10.1007/s11042-022-13428-4",
+      "cited_by_count": 1564,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11042-022-13428-4.pdf",
+      "apa_citation": "Khurana, D., Koli, A., Khatter, K., & Singh, S. (2022). Natural language processing: state of the art, current trends and challenges. *Multimedia Tools and Applications*. https://doi.org/10.1007/s11042-022-13428-4",
+      "openalex_id": "https://openalex.org/W2747680751",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Automatic summarization",
+          "score": 0.9348819255828857
+        },
+        {
+          "name": "Computer science",
+          "score": 0.9244873523712158
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.7600528001785278
+        },
+        {
+          "name": "Machine translation",
+          "score": 0.7408267259597778
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.7295196056365967
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Particle Swarm Optimization Algorithm and Its Applications: A Systematic Review",
+      "authors": "Gad, A. G.",
+      "year": 2022,
+      "journal": "Archives of Computational Methods in Engineering",
+      "doi": "https://doi.org/10.1007/s11831-021-09694-4",
+      "cited_by_count": 1454,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11831-021-09694-4.pdf",
+      "apa_citation": "Gad, A. G. (2022). Particle Swarm Optimization Algorithm and Its Applications: A Systematic Review. *Archives of Computational Methods in Engineering*. https://doi.org/10.1007/s11831-021-09694-4",
+      "openalex_id": "https://openalex.org/W4224300633",
+      "abstract": "Abstract Throughout the centuries, nature has been a source of inspiration, with much still to learn from and discover about. Among many others, Swarm Intelligence (SI), a substantial branch of Artificial Intelligence, is built on the intelligent collective behavior of social swarms in nature. One of the most popular SI paradigms, the Particle Swarm Optimization algorithm (PSO), is presented in this work. Many changes have been made to PSO since its inception in the mid 1990s. Since their learni...",
+      "concepts": [
+        {
+          "name": "Particle swarm optimization",
+          "score": 0.7941871881484985
+        },
+        {
+          "name": "Swarm intelligence",
+          "score": 0.6880894899368286
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6632766723632812
+        },
+        {
+          "name": "Systematic review",
+          "score": 0.5128143429756165
+        },
+        {
+          "name": "Swarm behaviour",
+          "score": 0.5103148818016052
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "ARTIFICIAL INTELLIGENCE FOR THE REAL WORLD",
+      "authors": "Unknown Author",
+      "year": 2023,
+      "journal": "International Research Journal of Modernization in Engineering Technology and Science",
+      "doi": "https://doi.org/10.56726/irjmets42512",
+      "cited_by_count": 1447,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.56726/irjmets42512",
+      "apa_citation": "Unknown Author (2023). ARTIFICIAL INTELLIGENCE FOR THE REAL WORLD. *International Research Journal of Modernization in Engineering Technology and Science*. https://doi.org/10.56726/irjmets42512",
+      "openalex_id": "https://openalex.org/W4382987554",
+      "abstract": "Artificial intelligence (A.I.) is a multidisciplinary field aimed at automating tasks that currently need human intelligence.Despite its lack of general familiarity, artificial intelligence (AI) is a technology that is revolutionizing every aspect of life.This article aims to educate laypeople about AI and encourage them to utilize it as a tool in many disciplines to rethink how we combine data, analyze it, and make choices.We quickly covered what artificial intelligence (AI) is, how it works, a...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.36997196078300476
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.3418131470680237
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Ultrafast one‐pass FASTQ data preprocessing, quality control, and deduplication using fastp",
+      "authors": "Chen, S.",
+      "year": 2023,
+      "journal": "iMeta",
+      "doi": "https://doi.org/10.1002/imt2.107",
+      "cited_by_count": 1433,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/imt2.107",
+      "apa_citation": "Chen, S. (2023). Ultrafast one‐pass FASTQ data preprocessing, quality control, and deduplication using fastp. *iMeta*. https://doi.org/10.1002/imt2.107",
+      "openalex_id": "https://openalex.org/W4375863320",
+      "abstract": "Abstract A large amount of sequencing data is generated and processed every day with the continuous evolution of sequencing technology and the expansion of sequencing applications. One consequence of such sequencing data explosion is the increasing cost and complexity of data processing. The preprocessing of FASTQ data, which means removing adapter contamination, filtering low‐quality reads, and correcting wrongly represented bases, is an indispensable but resource intensive part of sequencing d...",
+      "concepts": [
+        {
+          "name": "Data deduplication",
+          "score": 0.9182677268981934
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7812551856040955
+        },
+        {
+          "name": "Preprocessor",
+          "score": 0.7022208571434021
+        },
+        {
+          "name": "Data mining",
+          "score": 0.6165516972541809
+        },
+        {
+          "name": "Software",
+          "score": 0.604080319404602
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Noisy intermediate-scale quantum algorithms",
+      "authors": "Bharti, K., Cervera-Lierta, A., Kyaw, T. H., Haug, T., Alperin-Lea, S., Anand, A., Degroote, M., Heimonen, H., Kottmann, J. S., Menke, T., Mok, W., Sim, S., Kwek, L. C., & Aspuru‐Guzik, A.",
+      "year": 2022,
+      "journal": "Reviews of Modern Physics",
+      "doi": "https://doi.org/10.1103/revmodphys.94.015004",
+      "cited_by_count": 1429,
+      "is_open_access": true,
+      "oa_url": "http://link.aps.org/pdf/10.1103/RevModPhys.94.015004",
+      "apa_citation": "Bharti, K., Cervera-Lierta, A., Kyaw, T. H., Haug, T., Alperin-Lea, S., Anand, A., Degroote, M., Heimonen, H., Kottmann, J. S., Menke, T., Mok, W., Sim, S., Kwek, L. C., & Aspuru‐Guzik, A. (2022). Noisy intermediate-scale quantum algorithms. *Reviews of Modern Physics*. https://doi.org/10.1103/revmodphys.94.015004",
+      "openalex_id": "https://openalex.org/W4213212652",
+      "abstract": "A universal fault-tolerant quantum computer that can efficiently solve problems such as integer factorization and unstructured database search requires millions of qubits with low error rates and long coherence times. While the experimental advancement toward realizing such devices will potentially take decades of research, noisy intermediate-scale quantum (NISQ) computers already exist. These computers are composed of hundreds of noisy qubits, i.e., qubits that are not error corrected, and ther...",
+      "concepts": [
+        {
+          "name": "Quantum computer",
+          "score": 0.7598391771316528
+        },
+        {
+          "name": "Computation",
+          "score": 0.616544246673584
+        },
+        {
+          "name": "Scalability",
+          "score": 0.5884662866592407
+        },
+        {
+          "name": "Scale (ratio)",
+          "score": 0.5635194182395935
+        },
+        {
+          "name": "Quantum",
+          "score": 0.5456075072288513
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "CDC Clinical Practice Guideline for Prescribing Opioids for Pain<b>—</b>United States, 2022",
+      "authors": "Dowell, D., Ragan, K., Jones, C. M., Baldwin, G., & Chou, R.",
+      "year": 2022,
+      "journal": "MMWR Recommendations and Reports",
+      "doi": "https://doi.org/10.15585/mmwr.rr7103a1",
+      "cited_by_count": 1424,
+      "is_open_access": true,
+      "oa_url": "https://www.cdc.gov/mmwr/volumes/71/rr/pdfs/rr7103a1-H.pdf",
+      "apa_citation": "Dowell, D., Ragan, K., Jones, C. M., Baldwin, G., & Chou, R. (2022). CDC Clinical Practice Guideline for Prescribing Opioids for Pain<b>—</b>United States, 2022. *MMWR Recommendations and Reports*. https://doi.org/10.15585/mmwr.rr7103a1",
+      "openalex_id": "https://openalex.org/W4308369850",
+      "abstract": "This guideline provides recommendations for clinicians providing pain care, including those prescribing opioids, for outpatients aged ≥18 years. It updates the CDC Guideline for Prescribing Opioids for Chronic Pain - United States, 2016 (MMWR Recomm Rep 2016;65[No. RR-1]:1-49) and includes recommendations for managing acute (duration of <1 month), subacute (duration of 1-3 months), and chronic (duration of >3 months) pain. The recommendations do not apply to pain related to sickle cell disease o...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9039969444274902
+        },
+        {
+          "name": "Guideline",
+          "score": 0.867327094078064
+        },
+        {
+          "name": "Chronic pain",
+          "score": 0.5883464217185974
+        },
+        {
+          "name": "Medical prescription",
+          "score": 0.5304837822914124
+        },
+        {
+          "name": "Family medicine",
+          "score": 0.4912659525871277
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Reporting reliability, convergent and discriminant validity with structural equation modeling: A review and best-practice recommendations",
+      "authors": "Cheung, G. W., Cooper–Thomas, H. D., Lau, R. S., & Wang, L. C.",
+      "year": 2023,
+      "journal": "Asia Pacific Journal of Management",
+      "doi": "https://doi.org/10.1007/s10490-023-09871-y",
+      "cited_by_count": 1342,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10490-023-09871-y.pdf",
+      "apa_citation": "Cheung, G. W., Cooper–Thomas, H. D., Lau, R. S., & Wang, L. C. (2023). Reporting reliability, convergent and discriminant validity with structural equation modeling: A review and best-practice recommendations. *Asia Pacific Journal of Management*. https://doi.org/10.1007/s10490-023-09871-y",
+      "openalex_id": "https://openalex.org/W4318457133",
+      "abstract": "Abstract Many constructs in management studies, such as perceptions, personalities, attitudes, and behavioral intentions, are not directly observable. Typically, empirical studies measure such constructs using established scales with multiple indicators. When the scales are used in a different population, the items are translated into other languages or revised to adapt to other populations, it is essential for researchers to report the quality of measurement scales before using them to test hyp...",
+      "concepts": [
+        {
+          "name": "Reliability (semiconductor)",
+          "score": 0.6525483131408691
+        },
+        {
+          "name": "Structural equation modeling",
+          "score": 0.636743426322937
+        },
+        {
+          "name": "Cronbach's alpha",
+          "score": 0.6157972812652588
+        },
+        {
+          "name": "Discriminant validity",
+          "score": 0.5986360311508179
+        },
+        {
+          "name": "Confirmatory factor analysis",
+          "score": 0.5726833343505859
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Students’ voices on generative AI: perceptions, benefits, and challenges in higher education",
+      "authors": "Chan, C. K. Y., & Hu, W.",
+      "year": 2023,
+      "journal": "International Journal of Educational Technology in Higher Education",
+      "doi": "https://doi.org/10.1186/s41239-023-00411-8",
+      "cited_by_count": 1312,
+      "is_open_access": true,
+      "oa_url": "https://educationaltechnologyjournal.springeropen.com/counter/pdf/10.1186/s41239-023-00411-8",
+      "apa_citation": "Chan, C. K. Y., & Hu, W. (2023). Students’ voices on generative AI: perceptions, benefits, and challenges in higher education. *International Journal of Educational Technology in Higher Education*. https://doi.org/10.1186/s41239-023-00411-8",
+      "openalex_id": "https://openalex.org/W4384464487",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Brainstorming",
+          "score": 0.7661911249160767
+        },
+        {
+          "name": "Higher education",
+          "score": 0.6488595008850098
+        },
+        {
+          "name": "Perception",
+          "score": 0.6339616775512695
+        },
+        {
+          "name": "Psychology",
+          "score": 0.484944611787796
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.36670470237731934
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Deliberative Democracy or Agonistic Pluralism?",
+      "authors": "Mouffe, C.",
+      "year": 2026,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.4324/9781003763987-14",
+      "cited_by_count": 1298,
+      "is_open_access": true,
+      "oa_url": "http://www.ssoar.info/ssoar/handle/document/24654",
+      "apa_citation": "Mouffe, C. (2026). Deliberative Democracy or Agonistic Pluralism?. *Unknown Source*. https://doi.org/10.4324/9781003763987-14",
+      "openalex_id": "https://openalex.org/W1968920975",
+      "abstract": "'This article examines the current debate about the nature of democracy and discusses the main theses of the approach called 'deliberative democracy' in its two main versions, the one put forward by John Rawls, and the other one put forward by Juergen Habermas. While agreeing with them as regards to the need to develop a more of democracy than the one offered by the 'aggregative' model, I submit that they do not provide an adequate understanding of the main task of democracy. No doubt, by statin...",
+      "concepts": [
+        {
+          "name": "Democracy",
+          "score": 0.824528694152832
+        },
+        {
+          "name": "Deliberative democracy",
+          "score": 0.6816698312759399
+        },
+        {
+          "name": "Pluralism (philosophy)",
+          "score": 0.6551533341407776
+        },
+        {
+          "name": "Politics",
+          "score": 0.5921595096588135
+        },
+        {
+          "name": "Agonism",
+          "score": 0.5894768238067627
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "World guidelines for falls prevention and management for older adults: a global initiative",
+      "authors": "Montero‐Odasso, M., Velde, N. v. d., Martin, F. C., Petrović, M., Tan, M. P., Ryg, J., Aguilar-Navarro, S. G., Alexander, N. B., Becker, C., Blain, H., Bourke, R., Cameron, I. D., Camicioli, R., Clemson, L., Close, J., Delbaere, K., Duan, L., Duque, G., Dyer, S. M., ... Freiberger, E.",
+      "year": 2022,
+      "journal": "Age and Ageing",
+      "doi": "https://doi.org/10.1093/ageing/afac205",
+      "cited_by_count": 1263,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/ageing/article-pdf/51/9/afac205/47819177/afac205.pdf",
+      "apa_citation": "Montero‐Odasso, M., Velde, N. v. d., Martin, F. C., Petrović, M., Tan, M. P., Ryg, J., Aguilar-Navarro, S. G., Alexander, N. B., Becker, C., Blain, H., Bourke, R., Cameron, I. D., Camicioli, R., Clemson, L., Close, J., Delbaere, K., Duan, L., Duque, G., Dyer, S. M., ... Freiberger, E. (2022). World guidelines for falls prevention and management for older adults: a global initiative. *Age and Ageing*. https://doi.org/10.1093/ageing/afac205",
+      "openalex_id": "https://openalex.org/W4298086991",
+      "abstract": "Abstract Background falls and fall-related injuries are common in older adults, have negative effects on functional independence and quality of life and are associated with increased morbidity, mortality and health related costs. Current guidelines are inconsistent, with no up-to-date, globally applicable ones present. Objectives to create a set of evidence- and expert consensus-based falls prevention and management recommendations applicable to older adults for use by healthcare and other profe...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.8728240728378296
+        },
+        {
+          "name": "Fall prevention",
+          "score": 0.7534420490264893
+        },
+        {
+          "name": "Falls in older adults",
+          "score": 0.6218705773353577
+        },
+        {
+          "name": "Gerontology",
+          "score": 0.5582994818687439
+        },
+        {
+          "name": "Injury prevention",
+          "score": 0.3809496760368347
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Foundation models for generalist medical artificial intelligence",
+      "authors": "Moor, M., Banerjee, O., Abad, Z. S. H., Krumholz, H. M., Leskovec, J., Topol, E. J., & Rajpurkar, P.",
+      "year": 2023,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-023-05881-4",
+      "cited_by_count": 1262,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-023-05881-4.pdf",
+      "apa_citation": "Moor, M., Banerjee, O., Abad, Z. S. H., Krumholz, H. M., Leskovec, J., Topol, E. J., & Rajpurkar, P. (2023). Foundation models for generalist medical artificial intelligence. *Nature*. https://doi.org/10.1038/s41586-023-05881-4",
+      "openalex_id": "https://openalex.org/W4365143687",
+      "abstract": "The exceptionally rapid development of highly flexible, reusable artificial intelligence (AI) models is likely to usher in newfound capabilities in medicine. We propose a new paradigm for medical AI, which we refer to as generalist medical AI (GMAI). GMAI models will be capable of carrying out a diverse set of tasks using very little or no task-specific labelled data. Built through self-supervision on large, diverse datasets, GMAI will flexibly interpret different combinations of medical modalit...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7242749333381653
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.6443000435829163
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5892834067344666
+        },
+        {
+          "name": "Modalities",
+          "score": 0.5366494059562683
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.5251462459564209
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "NF-κB in biology and targeted therapy: new insights and translational implications",
+      "authors": "Guo, Q., Jin, Y., Chen, X., Ye, X., Shen, X., Lin, M., Zeng, C., Zhou, T., & Zhang, J.",
+      "year": 2024,
+      "journal": "Signal Transduction and Targeted Therapy",
+      "doi": "https://doi.org/10.1038/s41392-024-01757-9",
+      "cited_by_count": 1250,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41392-024-01757-9.pdf",
+      "apa_citation": "Guo, Q., Jin, Y., Chen, X., Ye, X., Shen, X., Lin, M., Zeng, C., Zhou, T., & Zhang, J. (2024). NF-κB in biology and targeted therapy: new insights and translational implications. *Signal Transduction and Targeted Therapy*. https://doi.org/10.1038/s41392-024-01757-9",
+      "openalex_id": "https://openalex.org/W4392343318",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Signal transduction",
+          "score": 0.6648013591766357
+        },
+        {
+          "name": "Wnt signaling pathway",
+          "score": 0.6590628027915955
+        },
+        {
+          "name": "Biology",
+          "score": 0.6005681753158569
+        },
+        {
+          "name": "NF-κB",
+          "score": 0.5571776032447815
+        },
+        {
+          "name": "Cancer research",
+          "score": 0.482757031917572
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Step-by-Step Process of Thematic Analysis to Develop a Conceptual Model in Qualitative Research",
+      "authors": "Naeem, M., Ozuem, W., Howell, K. E., & Ranfagni, S.",
+      "year": 2023,
+      "journal": "International Journal of Qualitative Methods",
+      "doi": "https://doi.org/10.1177/16094069231205789",
+      "cited_by_count": 1242,
+      "is_open_access": true,
+      "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/16094069231205789",
+      "apa_citation": "Naeem, M., Ozuem, W., Howell, K. E., & Ranfagni, S. (2023). A Step-by-Step Process of Thematic Analysis to Develop a Conceptual Model in Qualitative Research. *International Journal of Qualitative Methods*. https://doi.org/10.1177/16094069231205789",
+      "openalex_id": "https://openalex.org/W4388503650",
+      "abstract": "Thematic analysis is a highly popular technique among qualitative researchers for analyzing qualitative data, which usually comprises thick descriptive data. However, the application and use of thematic analysis has also involved complications due to confusion regarding the final outcome’s presentation as a conceptual model. This paper develops a systematic thematic analysis process for creating a conceptual model from qualitative research findings. It explores the adaptability of the proposed p...",
+      "concepts": [
+        {
+          "name": "Thematic analysis",
+          "score": 0.7215050458908081
+        },
+        {
+          "name": "Conceptualization",
+          "score": 0.6972231268882751
+        },
+        {
+          "name": "Grounded theory",
+          "score": 0.6363736391067505
+        },
+        {
+          "name": "Qualitative research",
+          "score": 0.5901812314987183
+        },
+        {
+          "name": "Management science",
+          "score": 0.5033280253410339
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A survey on sentiment analysis methods, applications, and challenges",
+      "authors": "Wankhade, M., Rao, A. C. S., & Kulkarni, C.",
+      "year": 2022,
+      "journal": "Artificial Intelligence Review",
+      "doi": "https://doi.org/10.1007/s10462-022-10144-1",
+      "cited_by_count": 1231,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10462-022-10144-1.pdf",
+      "apa_citation": "Wankhade, M., Rao, A. C. S., & Kulkarni, C. (2022). A survey on sentiment analysis methods, applications, and challenges. *Artificial Intelligence Review*. https://doi.org/10.1007/s10462-022-10144-1",
+      "openalex_id": "https://openalex.org/W4210827551",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7701624035835266
+        },
+        {
+          "name": "Sentiment analysis",
+          "score": 0.7473263144493103
+        },
+        {
+          "name": "Data science",
+          "score": 0.4399104118347168
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.3141236901283264
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Receiver operating characteristic curve: overview and practical use for clinicians",
+      "authors": "Nahm, F. S.",
+      "year": 2022,
+      "journal": "Korean journal of anesthesiology",
+      "doi": "https://doi.org/10.4097/kja.21209",
+      "cited_by_count": 1225,
+      "is_open_access": true,
+      "oa_url": "https://ekja.org/upload/pdf/kja-21209.pdf",
+      "apa_citation": "Nahm, F. S. (2022). Receiver operating characteristic curve: overview and practical use for clinicians. *Korean journal of anesthesiology*. https://doi.org/10.4097/kja.21209",
+      "openalex_id": "https://openalex.org/W4205134630",
+      "abstract": "Using diagnostic testing to determine the presence or absence of a disease is essential in clinical practice. In many cases, test results are obtained as continuous values and require a process of conversion and interpretation and into a dichotomous form to determine the presence of a disease. The primary method used for this process is the receiver operating characteristic (ROC) curve. The ROC curve is used to assess the overall diagnostic performance of a test and to compare the performance of...",
+      "concepts": [
+        {
+          "name": "Receiver operating characteristic",
+          "score": 0.9411864280700684
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6279883980751038
+        },
+        {
+          "name": "Interpretation (philosophy)",
+          "score": 0.5236708521842957
+        },
+        {
+          "name": "Nonparametric statistics",
+          "score": 0.49854469299316406
+        },
+        {
+          "name": "Statistics",
+          "score": 0.4966743588447571
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Interpreting Black-Box Models: A Review on Explainable Artificial Intelligence",
+      "authors": "Hassija, V., Chamola, V., Mahapatra, A., Singal, A., Goel, D., Huang, K., Scardapane, S., Spinelli, I., Mahmud, M., & Hussain, A.",
+      "year": 2023,
+      "journal": "Cognitive Computation",
+      "doi": "https://doi.org/10.1007/s12559-023-10179-8",
+      "cited_by_count": 1194,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s12559-023-10179-8.pdf",
+      "apa_citation": "Hassija, V., Chamola, V., Mahapatra, A., Singal, A., Goel, D., Huang, K., Scardapane, S., Spinelli, I., Mahmud, M., & Hussain, A. (2023). Interpreting Black-Box Models: A Review on Explainable Artificial Intelligence. *Cognitive Computation*. https://doi.org/10.1007/s12559-023-10179-8",
+      "openalex_id": "https://openalex.org/W4386142022",
+      "abstract": "Abstract Recent years have seen a tremendous growth in Artificial Intelligence (AI)-based methodological development in a broad range of domains. In this rapidly evolving field, large number of methods are being reported using machine learning (ML) and Deep Learning (DL) models. Majority of these models are inherently complex and lacks explanations of the decision making process causing these models to be termed as 'Black-Box'. One of the major bottlenecks to adopt such models in mission-critica...",
+      "concepts": [
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.7820814847946167
+        },
+        {
+          "name": "Computer science",
+          "score": 0.723825991153717
+        },
+        {
+          "name": "Black box",
+          "score": 0.6362476348876953
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.5611530542373657
+        },
+        {
+          "name": "Predictability",
+          "score": 0.5551158785820007
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+      "authors": "Collins, G. S., Moons, K. G., Dhiman, P., Riley, R. D., Beam, A. L., Calster, B. V., Ghassemi, M., Liu, X., Reitsma, J. B., Smeden, M. v., Boulesteix, A., Camaradou, J., Celi, L. A., Denaxas, S., Denniston, A. K., Glocker, B., Golub, R., Harvey, H., Heinze, G., ... Hoffman, M. M.",
+      "year": 2024,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj-2023-078378",
+      "cited_by_count": 1139,
+      "is_open_access": true,
+      "oa_url": "https://www.bmj.com/content/bmj/385/bmj-2023-078378.full.pdf",
+      "apa_citation": "Collins, G. S., Moons, K. G., Dhiman, P., Riley, R. D., Beam, A. L., Calster, B. V., Ghassemi, M., Liu, X., Reitsma, J. B., Smeden, M. v., Boulesteix, A., Camaradou, J., Celi, L. A., Denaxas, S., Denniston, A. K., Glocker, B., Golub, R., Harvey, H., Heinze, G., ... Hoffman, M. M. (2024). TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. *BMJ*. https://doi.org/10.1136/bmj-2023-078378",
+      "openalex_id": "https://openalex.org/W4394857110",
+      "abstract": "The TRIPOD (Transparent Reporting of a multivariable prediction model for Individual Prognosis Or Diagnosis) statement was published in 2015 to provide the minimum reporting recommendations for studies developing or evaluating the performance of a prediction model. Methodological advances in the field of prediction have since included the widespread use of artificial intelligence (AI) powered by machine learning methods to develop prediction models. An update to the TRIPOD statement is thus need...",
+      "concepts": [
+        {
+          "name": "Tripod (photography)",
+          "score": 0.8945297002792358
+        },
+        {
+          "name": "Checklist",
+          "score": 0.7687699794769287
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.6459711790084839
+        },
+        {
+          "name": "Computer science",
+          "score": 0.638056218624115
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6196646094322205
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "DrugBank 6.0: the DrugBank Knowledgebase for 2024",
+      "authors": "Knox, C., Wilson, M., Klinger, C. M., Franklin, M., Oler, E., Wilson, A. E., Pon, A., Cox, J. J., Chin, N. E., Strawbridge, S. A., García-Patiño, M., Kruger, R., Sivakumaran, A., Sanford, S., Doshi, R., Khetarpal, N., Fatokun, O., Doucet, D., Zubkowski, A., ... Rayat, D. Y.",
+      "year": 2023,
+      "journal": "Nucleic Acids Research",
+      "doi": "https://doi.org/10.1093/nar/gkad976",
+      "cited_by_count": 1127,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/nar/advance-article-pdf/doi/10.1093/nar/gkad976/53343438/gkad976.pdf",
+      "apa_citation": "Knox, C., Wilson, M., Klinger, C. M., Franklin, M., Oler, E., Wilson, A. E., Pon, A., Cox, J. J., Chin, N. E., Strawbridge, S. A., García-Patiño, M., Kruger, R., Sivakumaran, A., Sanford, S., Doshi, R., Khetarpal, N., Fatokun, O., Doucet, D., Zubkowski, A., ... Rayat, D. Y. (2023). DrugBank 6.0: the DrugBank Knowledgebase for 2024. *Nucleic Acids Research*. https://doi.org/10.1093/nar/gkad976",
+      "openalex_id": "https://openalex.org/W4388615774",
+      "abstract": "Abstract First released in 2006, DrugBank (https://go.drugbank.com) has grown to become the ‘gold standard’ knowledge resource for drug, drug–target and related pharmaceutical information. DrugBank is widely used across many diverse biomedical research and clinical applications, and averages more than 30 million views/year. Since its last update in 2018, we have been actively enhancing the quantity and quality of the drug data in this knowledgebase. In this latest release (DrugBank 6.0), the num...",
+      "concepts": [
+        {
+          "name": "DrugBank",
+          "score": 0.9607982039451599
+        },
+        {
+          "name": "Biology",
+          "score": 0.8441812992095947
+        },
+        {
+          "name": "Bioinformatics",
+          "score": 0.4074828326702118
+        },
+        {
+          "name": "Computational biology",
+          "score": 0.36256930232048035
+        },
+        {
+          "name": "Pharmacology",
+          "score": 0.29063236713409424
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The psychological drivers of misinformation belief and its resistance to correction",
+      "authors": "Ecker, U. K. H., Lewandowsky, S., Cook, J., Schmid, P., Fazio, L. K., Brashier, N. M., Kendeou, P., Vraga, E. K., & Amazeen, M. A.",
+      "year": 2022,
+      "journal": "Nature Reviews Psychology",
+      "doi": "https://doi.org/10.1038/s44159-021-00006-y",
+      "cited_by_count": 1119,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Ecker, U. K. H., Lewandowsky, S., Cook, J., Schmid, P., Fazio, L. K., Brashier, N. M., Kendeou, P., Vraga, E. K., & Amazeen, M. A. (2022). The psychological drivers of misinformation belief and its resistance to correction. *Nature Reviews Psychology*. https://doi.org/10.1038/s44159-021-00006-y",
+      "openalex_id": "https://openalex.org/W4206236567",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Misinformation",
+          "score": 0.9878683090209961
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.6368964910507202
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5994070172309875
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.49063840508461
+        },
+        {
+          "name": "Cognition",
+          "score": 0.4877532124519348
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "ChatGPT in medicine: an overview of its applications, advantages, limitations, future prospects, and ethical considerations",
+      "authors": "Dave, T., Athaluri, S. A., & Singh, S.",
+      "year": 2023,
+      "journal": "Frontiers in Artificial Intelligence",
+      "doi": "https://doi.org/10.3389/frai.2023.1169595",
+      "cited_by_count": 1090,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/frai.2023.1169595/pdf",
+      "apa_citation": "Dave, T., Athaluri, S. A., & Singh, S. (2023). ChatGPT in medicine: an overview of its applications, advantages, limitations, future prospects, and ethical considerations. *Frontiers in Artificial Intelligence*. https://doi.org/10.3389/frai.2023.1169595",
+      "openalex_id": "https://openalex.org/W4368367885",
+      "abstract": "This paper presents an analysis of the advantages, limitations, ethical considerations, future prospects, and practical applications of ChatGPT and artificial intelligence (AI) in the healthcare and medical domains. ChatGPT is an advanced language model that uses deep learning techniques to produce human-like responses to natural language inputs. It is part of the family of generative pre-training transformer (GPT) models developed by OpenAI and is currently one of the largest publicly available...",
+      "concepts": [
+        {
+          "name": "Engineering ethics",
+          "score": 0.5679202079772949
+        },
+        {
+          "name": "Health care",
+          "score": 0.5172796249389648
+        },
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.5035397410392761
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4433619976043701
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.4212820827960968
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines",
+      "authors": "Virani, S. S., Newby, L. K., Arnold, S. V., Bittner, V., Brewer, L. C., Demeter, S. H., Dixon, D. L., Fearon, W. F., Hess, B., Johnson, H. M., Kazi, D. S., Kolte, D., Kumbhani, D. J., LoFaso, J., Mahtta, D., Mark, D. B., Minissian, M., Návar, A. M., Patel, A. R., ... Piano, M. R.",
+      "year": 2023,
+      "journal": "Circulation",
+      "doi": "https://doi.org/10.1161/cir.0000000000001168",
+      "cited_by_count": 1089,
+      "is_open_access": true,
+      "oa_url": "https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001168",
+      "apa_citation": "Virani, S. S., Newby, L. K., Arnold, S. V., Bittner, V., Brewer, L. C., Demeter, S. H., Dixon, D. L., Fearon, W. F., Hess, B., Johnson, H. M., Kazi, D. S., Kolte, D., Kumbhani, D. J., LoFaso, J., Mahtta, D., Mark, D. B., Minissian, M., Návar, A. M., Patel, A. R., ... Piano, M. R. (2023). 2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines. *Circulation*. https://doi.org/10.1161/cir.0000000000001168",
+      "openalex_id": "https://openalex.org/W4384922756",
+      "abstract": "AIM: The “2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary Disease” provides an update to and consolidates new evidence since the “2012 ACCF/AHA/ACP/AATS/PCNA/SCAI/STS Guideline for the Diagnosis and Management of Patients With Stable Ischemic Heart Disease” and the corresponding “2014 ACC/AHA/AATS/PCNA/SCAI/STS Focused Update of the Guideline for the Diagnosis and Management of Patients With Stable Ischemic Heart Disease.” METHODS: A comprehensive l...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9133000373840332
+        },
+        {
+          "name": "Guideline",
+          "score": 0.841368556022644
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.5594726800918579
+        },
+        {
+          "name": "Disease management",
+          "score": 0.5376530885696411
+        },
+        {
+          "name": "Intensive care medicine",
+          "score": 0.5238682627677917
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Traumatic brain injury: progress and challenges in prevention, clinical care, and research",
+      "authors": "Maas, A. I., Menon, D., Manley, G. T., Abrams, M., Åkerlund, C., Anđelić, N., Aries, M., Bashford, T., Bell, M. J., Bodien, Y. G., Brett, B. L., Büki, A., Chesnut, R. M., Citerio, G., Clark, D., Clasby, B., Cooper, D. J., Czeiter, E., Czosnyka, M., ... Dams-O’Connor, K.",
+      "year": 2022,
+      "journal": "The Lancet Neurology",
+      "doi": "https://doi.org/10.1016/s1474-4422(22)00309-x",
+      "cited_by_count": 1071,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S147444222200309X/pdf",
+      "apa_citation": "Maas, A. I., Menon, D., Manley, G. T., Abrams, M., Åkerlund, C., Anđelić, N., Aries, M., Bashford, T., Bell, M. J., Bodien, Y. G., Brett, B. L., Büki, A., Chesnut, R. M., Citerio, G., Clark, D., Clasby, B., Cooper, D. J., Czeiter, E., Czosnyka, M., ... Dams-O’Connor, K. (2022). Traumatic brain injury: progress and challenges in prevention, clinical care, and research. *The Lancet Neurology*. https://doi.org/10.1016/s1474-4422(22)00309-x",
+      "openalex_id": "https://openalex.org/W4297983178",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Traumatic brain injury",
+          "score": 0.7151278257369995
+        },
+        {
+          "name": "Medicine",
+          "score": 0.597057580947876
+        },
+        {
+          "name": "Public health",
+          "score": 0.4466530978679657
+        },
+        {
+          "name": "Societal impact of nanotechnology",
+          "score": 0.4445402920246124
+        },
+        {
+          "name": "Health care",
+          "score": 0.4185258448123932
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "authors": "Park, J. S., O’Brien, J., Cai, C. J., Morris, M. R., Liang, P., & Bernstein, M. S.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3586183.3606763",
+      "cited_by_count": 1020,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3586183.3606763",
+      "apa_citation": "Park, J. S., O’Brien, J., Cai, C. J., Morris, M. R., Liang, P., & Bernstein, M. S. (2023). Generative Agents: Interactive Simulacra of Human Behavior. *Unknown Source*. https://doi.org/10.1145/3586183.3606763",
+      "openalex_id": "https://openalex.org/W4387835442",
+      "abstract": "Believable proxies of human behavior can empower interactive applications ranging from immersive environments to rehearsal spaces for interpersonal communication to prototyping tools. In this paper, we introduce generative agents: computational software agents that simulate believable human behavior. Generative agents wake up, cook breakfast, and head to work; artists paint, while authors write; they form opinions, notice each other, and initiate conversations; they remember and reflect on days ...",
+      "concepts": [
+        {
+          "name": "Generative grammar",
+          "score": 0.7204207181930542
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6495731472969055
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.4358443021774292
+        },
+        {
+          "name": "Human–computer interaction",
+          "score": 0.4219900071620941
+        },
+        {
+          "name": "Generative model",
+          "score": 0.411064475774765
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Artificial intelligence in higher education: the state of the field",
+      "authors": "Crompton, H., & Burke, D.",
+      "year": 2023,
+      "journal": "International Journal of Educational Technology in Higher Education",
+      "doi": "https://doi.org/10.1186/s41239-023-00392-8",
+      "cited_by_count": 1019,
+      "is_open_access": true,
+      "oa_url": "https://educationaltechnologyjournal.springeropen.com/counter/pdf/10.1186/s41239-023-00392-8",
+      "apa_citation": "Crompton, H., & Burke, D. (2023). Artificial intelligence in higher education: the state of the field. *International Journal of Educational Technology in Higher Education*. https://doi.org/10.1186/s41239-023-00392-8",
+      "openalex_id": "https://openalex.org/W4366783381",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Vocabulary",
+          "score": 0.6085638403892517
+        },
+        {
+          "name": "Reading (process)",
+          "score": 0.5723908543586731
+        },
+        {
+          "name": "Higher education",
+          "score": 0.5548560619354248
+        },
+        {
+          "name": "Coding (social sciences)",
+          "score": 0.5016412734985352
+        },
+        {
+          "name": "Mathematics education",
+          "score": 0.4457992911338806
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Examining Science Education in ChatGPT: An Exploratory Study of Generative Artificial Intelligence",
+      "authors": "Cooper, G.",
+      "year": 2023,
+      "journal": "Journal of Science Education and Technology",
+      "doi": "https://doi.org/10.1007/s10956-023-10039-y",
+      "cited_by_count": 1011,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10956-023-10039-y.pdf",
+      "apa_citation": "Cooper, G. (2023). Examining Science Education in ChatGPT: An Exploratory Study of Generative Artificial Intelligence. *Journal of Science Education and Technology*. https://doi.org/10.1007/s10956-023-10039-y",
+      "openalex_id": "https://openalex.org/W4360980141",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Transformative learning",
+          "score": 0.7060904502868652
+        },
+        {
+          "name": "Science education",
+          "score": 0.6181536912918091
+        },
+        {
+          "name": "Rubric",
+          "score": 0.4974956810474396
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.4553954005241394
+        },
+        {
+          "name": "Narrative",
+          "score": 0.44254568219184875
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Climate change impacts on plant pathogens, food security and paths forward",
+      "authors": "Singh, B. K., Delgado‐Baquerizo, M., Egidi, E., Guirado, E., Leach, J. E., Liu, H., & Trivedi, P.",
+      "year": 2023,
+      "journal": "Nature Reviews Microbiology",
+      "doi": "https://doi.org/10.1038/s41579-023-00900-7",
+      "cited_by_count": 990,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41579-023-00900-7.pdf",
+      "apa_citation": "Singh, B. K., Delgado‐Baquerizo, M., Egidi, E., Guirado, E., Leach, J. E., Liu, H., & Trivedi, P. (2023). Climate change impacts on plant pathogens, food security and paths forward. *Nature Reviews Microbiology*. https://doi.org/10.1038/s41579-023-00900-7",
+      "openalex_id": "https://openalex.org/W4367676036",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Food security",
+          "score": 0.7581304311752319
+        },
+        {
+          "name": "Sustainability",
+          "score": 0.64431232213974
+        },
+        {
+          "name": "Climate change",
+          "score": 0.6348464488983154
+        },
+        {
+          "name": "Biology",
+          "score": 0.5894888043403625
+        },
+        {
+          "name": "Agriculture",
+          "score": 0.5667237639427185
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Summary for Policymakers",
+      "authors": "IPCC",
+      "year": 2022,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1017/9781009157940.001",
+      "cited_by_count": 974,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/31C38E590392F74C7341928B681FF668/9781009157957prf2_1-24.pdf/summary-for-policymakers.pdf",
+      "apa_citation": "IPCC (2022). Summary for Policymakers. *Unknown Source*. https://doi.org/10.1017/9781009157940.001",
+      "openalex_id": "https://openalex.org/W4281385918",
+      "abstract": "A summary is not available for this content so a preview has been provided. As you have access to this content, a full PDF is available via the 'Save PDF' action button.",
+      "concepts": [
+        {
+          "name": "Action (physics)",
+          "score": 0.548293948173523
+        },
+        {
+          "name": "Computer science",
+          "score": 0.45065000653266907
+        },
+        {
+          "name": "Business",
+          "score": 0.39519253373146057
+        },
+        {
+          "name": "Internet privacy",
+          "score": 0.32493436336517334
+        },
+        {
+          "name": "Computer security",
+          "score": 0.3204924464225769
+        }
+      ],
+      "type": "other"
+    },
+    {
+      "title": "AI-Based Modeling: Techniques, Applications and Research Issues Towards Automation, Intelligent and Smart Systems",
+      "authors": "Sarker, I. H.",
+      "year": 2022,
+      "journal": "SN Computer Science",
+      "doi": "https://doi.org/10.1007/s42979-022-01043-x",
+      "cited_by_count": 948,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s42979-022-01043-x.pdf",
+      "apa_citation": "Sarker, I. H. (2022). AI-Based Modeling: Techniques, Applications and Research Issues Towards Automation, Intelligent and Smart Systems. *SN Computer Science*. https://doi.org/10.1007/s42979-022-01043-x",
+      "openalex_id": "https://openalex.org/W4225716729",
+      "abstract": "Abstract Artificial intelligence (AI) is a leading technology of the current age of the Fourth Industrial Revolution (Industry 4.0 or 4IR), with the capability of incorporating human behavior and intelligence into machines or systems. Thus, AI-based modeling is the key to build automated, intelligent, and smart systems according to today’s needs. To solve real-world issues, various types of AI such as analytical, functional, interactive, textual, and visual AI can be applied to enhance the intel...",
+      "concepts": [
+        {
+          "name": "Scope (computer science)",
+          "score": 0.696558952331543
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6713739633560181
+        },
+        {
+          "name": "Automation",
+          "score": 0.6446885466575623
+        },
+        {
+          "name": "Intelligent decision support system",
+          "score": 0.5306077599525452
+        },
+        {
+          "name": "Data science",
+          "score": 0.49845051765441895
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "A comprehensive AI policy education framework for university teaching and learning",
+      "authors": "Chan, C. K. Y.",
+      "year": 2023,
+      "journal": "International Journal of Educational Technology in Higher Education",
+      "doi": "https://doi.org/10.1186/s41239-023-00408-3",
+      "cited_by_count": 943,
+      "is_open_access": true,
+      "oa_url": "https://educationaltechnologyjournal.springeropen.com/counter/pdf/10.1186/s41239-023-00408-3",
+      "apa_citation": "Chan, C. K. Y. (2023). A comprehensive AI policy education framework for university teaching and learning. *International Journal of Educational Technology in Higher Education*. https://doi.org/10.1186/s41239-023-00408-3",
+      "openalex_id": "https://openalex.org/W4383312437",
+      "abstract": "Abstract This study aims to develop an AI education policy for higher education by examining the perceptions and implications of text generative AI technologies. Data was collected from 457 students and 180 teachers and staff across various disciplines in Hong Kong universities, using both quantitative and qualitative research methods. Based on the findings, the study proposes an AI Ecological Education Policy Framework to address the multifaceted implications of AI integration in university tea...",
+      "concepts": [
+        {
+          "name": "Dimension (graph theory)",
+          "score": 0.7103096842765808
+        },
+        {
+          "name": "Accountability",
+          "score": 0.6856709718704224
+        },
+        {
+          "name": "Corporate governance",
+          "score": 0.6347014307975769
+        },
+        {
+          "name": "Higher education",
+          "score": 0.6065739989280701
+        },
+        {
+          "name": "Sociology",
+          "score": 0.42960813641548157
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Survey of Ensemble Learning: Concepts, Algorithms, Applications, and Prospects",
+      "authors": "Mienye, I. D., & Sun, Y.",
+      "year": 2022,
+      "journal": "IEEE Access",
+      "doi": "https://doi.org/10.1109/access.2022.3207287",
+      "cited_by_count": 940,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/09893798.pdf",
+      "apa_citation": "Mienye, I. D., & Sun, Y. (2022). A Survey of Ensemble Learning: Concepts, Algorithms, Applications, and Prospects. *IEEE Access*. https://doi.org/10.1109/access.2022.3207287",
+      "openalex_id": "https://openalex.org/W4296079469",
+      "abstract": "Ensemble learning techniques have achieved state-of-the-art performance in diverse machine learning applications by combining the predictions from two or more base models. This paper presents a concise overview of ensemble learning, covering the three main ensemble methods: bagging, boosting, and stacking, their early development to the recent state-of-the-art algorithms. The study focuses on the widely used ensemble algorithms, including random forest, adaptive boosting (AdaBoost), gradient boo...",
+      "concepts": [
+        {
+          "name": "Boosting (machine learning)",
+          "score": 0.9310293197631836
+        },
+        {
+          "name": "Gradient boosting",
+          "score": 0.8430882692337036
+        },
+        {
+          "name": "AdaBoost",
+          "score": 0.809380292892456
+        },
+        {
+          "name": "Ensemble learning",
+          "score": 0.7934353351593018
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.7561808824539185
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Recent advances and applications of deep learning methods in materials science",
+      "authors": "Choudhary, K., DeCost, B., Chen, C., Jain, A., Tavazza, F., Cohn, R., Park, C. W., Choudhary, A., Agrawal, A., Billinge, S. J. L., Holm, E. A., Ong, S. P., & Wolverton, C.",
+      "year": 2022,
+      "journal": "npj Computational Materials",
+      "doi": "https://doi.org/10.1038/s41524-022-00734-6",
+      "cited_by_count": 916,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41524-022-00734-6.pdf",
+      "apa_citation": "Choudhary, K., DeCost, B., Chen, C., Jain, A., Tavazza, F., Cohn, R., Park, C. W., Choudhary, A., Agrawal, A., Billinge, S. J. L., Holm, E. A., Ong, S. P., & Wolverton, C. (2022). Recent advances and applications of deep learning methods in materials science. *npj Computational Materials*. https://doi.org/10.1038/s41524-022-00734-6",
+      "openalex_id": "https://openalex.org/W3208687975",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Deep learning",
+          "score": 0.6734337210655212
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6625661849975586
+        },
+        {
+          "name": "Data science",
+          "score": 0.5800352096557617
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.509173572063446
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5038647055625916
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Survey of Quantization Methods for Efficient Neural Network Inference",
+      "authors": "Gholami, A., Kim, S., Dong, Z., Yao, Z., Mahoney, M. W., & Keutzer, K.",
+      "year": 2022,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1201/9781003162810-13",
+      "cited_by_count": 912,
+      "is_open_access": true,
+      "oa_url": "https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.1201/9781003162810-13&type=chapterpdf",
+      "apa_citation": "Gholami, A., Kim, S., Dong, Z., Yao, Z., Mahoney, M. W., & Keutzer, K. (2022). A Survey of Quantization Methods for Efficient Neural Network Inference. *Unknown Source*. https://doi.org/10.1201/9781003162810-13",
+      "openalex_id": "https://openalex.org/W3137147200",
+      "abstract": "As soon as abstract mathematical computations were adapted to computation on digital computers, the problem of efficient representation, manipulation, and communication of the numerical values in those computations arose.Strongly related to the problem of numerical representation is the problem of quantization: in what manner should a set of continuous real-valued numbers be distributed over a fixed discrete set of numbers to minimize the number of bits required and also to maximize the accuracy...",
+      "concepts": [
+        {
+          "name": "Artificial neural network",
+          "score": 0.6412742733955383
+        },
+        {
+          "name": "Inference",
+          "score": 0.6386726498603821
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5472825765609741
+        },
+        {
+          "name": "Quantization (signal processing)",
+          "score": 0.5394400358200073
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.42277202010154724
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "Multimodal biomedical AI",
+      "authors": "Acosta, J., Falcone, G. J., Rajpurkar, P., & Topol, E. J.",
+      "year": 2022,
+      "journal": "Nature Medicine",
+      "doi": "https://doi.org/10.1038/s41591-022-01981-2",
+      "cited_by_count": 901,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41591-022-01981-2.pdf",
+      "apa_citation": "Acosta, J., Falcone, G. J., Rajpurkar, P., & Topol, E. J. (2022). Multimodal biomedical AI. *Nature Medicine*. https://doi.org/10.1038/s41591-022-01981-2",
+      "openalex_id": "https://openalex.org/W4295951577",
+      "abstract": "The increasing availability of biomedical data from large biobanks, electronic health records, medical imaging, wearable and ambient biosensors, and the lower cost of genome and microbiome sequencing have set the stage for the development of multimodal artificial intelligence solutions that capture the complexity of human health and disease. In this Review, we outline the key applications enabled, along with the technical and analytical challenges. We explore opportunities in personalized medici...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6056309342384338
+        },
+        {
+          "name": "Digital health",
+          "score": 0.5962930917739868
+        },
+        {
+          "name": "Biobank",
+          "score": 0.5927948355674744
+        },
+        {
+          "name": "Data science",
+          "score": 0.5037252306938171
+        },
+        {
+          "name": "Wearable computer",
+          "score": 0.4682615399360657
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Management of hyperglycaemia in type 2 diabetes, 2022. A consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)",
+      "authors": "Davies, M. J., Aroda, V. R., Collins, B. S., Gabbay, R. A., Green, J., Maruthur, N. M., Rosas, S. E., Prato, S. D., Mathieu, C., Mingrone, G., Rossing, P., Tankova, T., Τσάπας, Α., & Buse, J. B.",
+      "year": 2022,
+      "journal": "Diabetologia",
+      "doi": "https://doi.org/10.1007/s00125-022-05787-2",
+      "cited_by_count": 886,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00125-022-05787-2.pdf",
+      "apa_citation": "Davies, M. J., Aroda, V. R., Collins, B. S., Gabbay, R. A., Green, J., Maruthur, N. M., Rosas, S. E., Prato, S. D., Mathieu, C., Mingrone, G., Rossing, P., Tankova, T., Τσάπας, Α., & Buse, J. B. (2022). Management of hyperglycaemia in type 2 diabetes, 2022. A consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD). *Diabetologia*. https://doi.org/10.1007/s00125-022-05787-2",
+      "openalex_id": "https://openalex.org/W4297021616",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Diabetes mellitus",
+          "score": 0.7322264313697815
+        },
+        {
+          "name": "Medicine",
+          "score": 0.7246823310852051
+        },
+        {
+          "name": "Type 2 diabetes",
+          "score": 0.668817937374115
+        },
+        {
+          "name": "Human physiology",
+          "score": 0.6489624977111816
+        },
+        {
+          "name": "Association (psychology)",
+          "score": 0.5975509881973267
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport–Amsterdam, October 2022",
+      "authors": "Patricios, J., Schneider, K., Dvořák, J., Ahmed, O. H., Blauwet, C., Cantu, R. C., Davis, G. A., Echemendía, R. J., Makdissi, M., McNamee, M., Broglio, S. P., Emery, C. A., Feddermann‐Demont, N., Fuller, G., Giza, C. C., Guskiewicz, K. M., Hainline, B., Iverson, G. L., Kutcher, J. S., ... Leddy, J. J.",
+      "year": 2023,
+      "journal": "British Journal of Sports Medicine",
+      "doi": "https://doi.org/10.1136/bjsports-2023-106898",
+      "cited_by_count": 878,
+      "is_open_access": true,
+      "oa_url": "https://bjsm.bmj.com/content/bjsports/57/11/695.full.pdf",
+      "apa_citation": "Patricios, J., Schneider, K., Dvořák, J., Ahmed, O. H., Blauwet, C., Cantu, R. C., Davis, G. A., Echemendía, R. J., Makdissi, M., McNamee, M., Broglio, S. P., Emery, C. A., Feddermann‐Demont, N., Fuller, G., Giza, C. C., Guskiewicz, K. M., Hainline, B., Iverson, G. L., Kutcher, J. S., ... Leddy, J. J. (2023). Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport–Amsterdam, October 2022. *British Journal of Sports Medicine*. https://doi.org/10.1136/bjsports-2023-106898",
+      "openalex_id": "https://openalex.org/W4380574892",
+      "abstract": "For over two decades, the Concussion in Sport Group has held meetings and developed five international statements on concussion in sport. This 6th statement summarises the processes and outcomes of the 6th International Conference on Concussion in Sport held in Amsterdam on 27–30 October 2022 and should be read in conjunction with the (1) methodology paper that outlines the consensus process in detail and (2) 10 systematic reviews that informed the conference outcomes. Over 3½ years, author grou...",
+      "concepts": [
+        {
+          "name": "Concussion",
+          "score": 0.9229377508163452
+        },
+        {
+          "name": "Statement (logic)",
+          "score": 0.64979088306427
+        },
+        {
+          "name": "Medicine",
+          "score": 0.4601929485797882
+        },
+        {
+          "name": "Physical therapy",
+          "score": 0.3856484889984131
+        },
+        {
+          "name": "Injury prevention",
+          "score": 0.3776334822177887
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Comprehensive evidence implies a higher social cost of CO2",
+      "authors": "Rennert, K., Errickson, F., Prest, B., Rennels, L., Newell, R. G., Pizer, W. A., Kingdon, C., Wingenroth, J., Cooke, R., Parthum, B., Smith, D. J., Cromar, K., Diaz, D., Moore, F. C., Müller, U. K., Plevin, R. J., Raftery, A. E., Ševčíková, H., Sheets, H., ... Stock, J. H.",
+      "year": 2022,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-022-05224-9",
+      "cited_by_count": 867,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-022-05224-9.pdf",
+      "apa_citation": "Rennert, K., Errickson, F., Prest, B., Rennels, L., Newell, R. G., Pizer, W. A., Kingdon, C., Wingenroth, J., Cooke, R., Parthum, B., Smith, D. J., Cromar, K., Diaz, D., Moore, F. C., Müller, U. K., Plevin, R. J., Raftery, A. E., Ševčíková, H., Sheets, H., ... Stock, J. H. (2022). Comprehensive evidence implies a higher social cost of CO2. *Nature*. https://doi.org/10.1038/s41586-022-05224-9",
+      "openalex_id": "https://openalex.org/W4294052458",
+      "abstract": "Abstract The social cost of carbon dioxide (SC-CO 2 ) measures the monetized value of the damages to society caused by an incremental metric tonne of CO 2 emissions and is a key metric informing climate policy. Used by governments and other decision-makers in benefit–cost analysis for over a decade, SC-CO 2 estimates draw on climate science, economics, demography and other disciplines. However, a 2017 report by the US National Academies of Sciences, Engineering, and Medicine 1 (NASEM) highlighte...",
+      "concepts": [
+        {
+          "name": "MEDLINE",
+          "score": 0.3259786367416382
+        },
+        {
+          "name": "Chemistry",
+          "score": 0.30711302161216736
+        },
+        {
+          "name": "Biochemistry",
+          "score": 0.08591851592063904
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The ITensor Software Library for Tensor Network Calculations",
+      "authors": "Fishman, M., White, S. R., & Stoudenmire, E. M.",
+      "year": 2022,
+      "journal": "SciPost Physics Codebases",
+      "doi": "https://doi.org/10.21468/scipostphyscodeb.4",
+      "cited_by_count": 850,
+      "is_open_access": true,
+      "oa_url": "https://scipost.org/10.21468/SciPostPhysCodeb.4/pdf",
+      "apa_citation": "Fishman, M., White, S. R., & Stoudenmire, E. M. (2022). The ITensor Software Library for Tensor Network Calculations. *SciPost Physics Codebases*. https://doi.org/10.21468/scipostphyscodeb.4",
+      "openalex_id": "https://openalex.org/W3045710579",
+      "abstract": "ITensor is a system for programming tensor network calculations with an interface modeled on tensor diagrams, allowing users to focus on the connectivity of a tensor network without manually bookkeeping tensor indices. The ITensor interface rules out common programming errors and enables rapid prototyping of algorithms. After discussing the philosophy behind the ITensor approach, we show examples of each part of the interface including Index objects, the ITensor product operator, tensor factoriz...",
+      "concepts": [
+        {
+          "name": "Tensor (intrinsic definition)",
+          "score": 0.7259642481803894
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5823637247085571
+        },
+        {
+          "name": "Interface (matter)",
+          "score": 0.5435622930526733
+        },
+        {
+          "name": "Tensor contraction",
+          "score": 0.5140548944473267
+        },
+        {
+          "name": "Matrix multiplication",
+          "score": 0.5037326216697693
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Progress in partial least squares structural equation modeling use in marketing research in the last decade",
+      "authors": "Sarstedt, M., Hair, J. F., Pick, M., Liengaard, B. D., Radomir, L., & Ringle, C. M.",
+      "year": 2022,
+      "journal": "Psychology and Marketing",
+      "doi": "https://doi.org/10.1002/mar.21640",
+      "cited_by_count": 848,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mar.21640",
+      "apa_citation": "Sarstedt, M., Hair, J. F., Pick, M., Liengaard, B. D., Radomir, L., & Ringle, C. M. (2022). Progress in partial least squares structural equation modeling use in marketing research in the last decade. *Psychology and Marketing*. https://doi.org/10.1002/mar.21640",
+      "openalex_id": "https://openalex.org/W4210542665",
+      "abstract": "Abstract Partial least squares structural equation modeling (PLS‐SEM) is an essential element of marketing researchers' methodological toolbox. During the last decade, the PLS‐SEM field has undergone massive developments, raising the question of whether the method's users are following the most recent best practice guidelines. Extending prior research in the field, this paper presents the results of a new analysis of PLS‐SEM use in marketing research, focusing on articles published between 2011 ...",
+      "concepts": [
+        {
+          "name": "Structural equation modeling",
+          "score": 0.814711332321167
+        },
+        {
+          "name": "Partial least squares regression",
+          "score": 0.7268173694610596
+        },
+        {
+          "name": "Econometrics",
+          "score": 0.5044292211532593
+        },
+        {
+          "name": "Statistics",
+          "score": 0.3456251621246338
+        },
+        {
+          "name": "Mathematics",
+          "score": 0.33546459674835205
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Ethical principles for artificial intelligence in education",
+      "authors": "Nguyen, A., Ngo, H. N., Hong, Y., Dang, B., & Nguyen, B. T.",
+      "year": 2022,
+      "journal": "Education and Information Technologies",
+      "doi": "https://doi.org/10.1007/s10639-022-11316-w",
+      "cited_by_count": 844,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10639-022-11316-w.pdf",
+      "apa_citation": "Nguyen, A., Ngo, H. N., Hong, Y., Dang, B., & Nguyen, B. T. (2022). Ethical principles for artificial intelligence in education. *Education and Information Technologies*. https://doi.org/10.1007/s10639-022-11316-w",
+      "openalex_id": "https://openalex.org/W4304943299",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Autonomy",
+          "score": 0.61925208568573
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.6134943962097168
+        },
+        {
+          "name": "Underpinning",
+          "score": 0.4659038186073303
+        },
+        {
+          "name": "Trustworthiness",
+          "score": 0.4458697438240051
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.4442920982837677
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Literature reviews as independent studies: guidelines for academic practice",
+      "authors": "Kraus, S., Breier, M., Lim, W. M., Dabić, M., Kumar, S., Kanbach, D. K., Mukherjee, D., Corvello, V., Chousa, J. P., Liguori, E. W., Palacios-Marqués, D., Schiavone, F., Ferraris, A., Fernandes, C., & Ferreira, J. J.",
+      "year": 2022,
+      "journal": "Review of Managerial Science",
+      "doi": "https://doi.org/10.1007/s11846-022-00588-8",
+      "cited_by_count": 841,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11846-022-00588-8.pdf",
+      "apa_citation": "Kraus, S., Breier, M., Lim, W. M., Dabić, M., Kumar, S., Kanbach, D. K., Mukherjee, D., Corvello, V., Chousa, J. P., Liguori, E. W., Palacios-Marqués, D., Schiavone, F., Ferraris, A., Fernandes, C., & Ferreira, J. J. (2022). Literature reviews as independent studies: guidelines for academic practice. *Review of Managerial Science*. https://doi.org/10.1007/s11846-022-00588-8",
+      "openalex_id": "https://openalex.org/W4306178549",
+      "abstract": "Abstract Review articles or literature reviews are a critical part of scientific research. While numerous guides on literature reviews exist, these are often limited to the philosophy of review procedures, protocols, and nomenclatures, triggering non-parsimonious reporting and confusion due to overlapping similarities. To address the aforementioned limitations, we adopt a pragmatic approach to demystify and shape the academic practice of conducting literature reviews. We concentrate on the types...",
+      "concepts": [
+        {
+          "name": "Confusion",
+          "score": 0.6974056959152222
+        },
+        {
+          "name": "Systematic review",
+          "score": 0.5527030825614929
+        },
+        {
+          "name": "Epistemology",
+          "score": 0.5105167627334595
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.45124951004981995
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4259897470474243
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Consolidated Health Economic Evaluation Reporting Standards 2022 (CHEERS 2022) Statement: Updated Reporting Guidance for Health Economic Evaluations",
+      "authors": "Husereau, D., Drummond, M., Augustovski, F., Bekker‐Grob, E. W. d., Briggs, A., Carswell, C., Caulley, L., Chaiyakunapruk, N., Greenberg, D., Loder, E., Mauskopf, J., Mullins, C. D., Petrou, S., Pwu, R., & Staniszewska, S.",
+      "year": 2022,
+      "journal": "Value in Health",
+      "doi": "https://doi.org/10.1016/j.jval.2021.11.1351",
+      "cited_by_count": 827,
+      "is_open_access": true,
+      "oa_url": "http://www.valueinhealthjournal.com/article/S1098301521031466/pdf",
+      "apa_citation": "Husereau, D., Drummond, M., Augustovski, F., Bekker‐Grob, E. W. d., Briggs, A., Carswell, C., Caulley, L., Chaiyakunapruk, N., Greenberg, D., Loder, E., Mauskopf, J., Mullins, C. D., Petrou, S., Pwu, R., & Staniszewska, S. (2022). Consolidated Health Economic Evaluation Reporting Standards 2022 (CHEERS 2022) Statement: Updated Reporting Guidance for Health Economic Evaluations. *Value in Health*. https://doi.org/10.1016/j.jval.2021.11.1351",
+      "openalex_id": "https://openalex.org/W4206608028",
+      "abstract": "Health economic evaluations are comparative analyses of alternative courses of action in terms of their costs and consequences. The Consolidated Health Economic Evaluation Reporting Standards (CHEERS) statement, published in 2013, was created to ensure health economic evaluations are identifiable, interpretable, and useful for decision making. It was intended as guidance to help authors report accurately which health interventions were being compared and in what context, how the evaluation was u...",
+      "concepts": [
+        {
+          "name": "Checklist",
+          "score": 0.69791579246521
+        },
+        {
+          "name": "Economic evaluation",
+          "score": 0.6383281350135803
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5446485877037048
+        },
+        {
+          "name": "Health care",
+          "score": 0.5007343292236328
+        },
+        {
+          "name": "Public health",
+          "score": 0.48676609992980957
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Common Method Bias: It's Bad, It's Complex, It's Widespread, and It's Not Easy to Fix",
+      "authors": "Podsakoff, P. M., Podsakoff, N. P., Williams, L. J., Huang, C., & Yang, J.",
+      "year": 2023,
+      "journal": "Annual Review of Organizational Psychology and Organizational Behavior",
+      "doi": "https://doi.org/10.1146/annurev-orgpsych-110721-040030",
+      "cited_by_count": 810,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-orgpsych-110721-040030",
+      "apa_citation": "Podsakoff, P. M., Podsakoff, N. P., Williams, L. J., Huang, C., & Yang, J. (2023). Common Method Bias: It's Bad, It's Complex, It's Widespread, and It's Not Easy to Fix. *Annual Review of Organizational Psychology and Organizational Behavior*. https://doi.org/10.1146/annurev-orgpsych-110721-040030",
+      "openalex_id": "https://openalex.org/W4389121120",
+      "abstract": "Despite recognition of the harmful effects of common method bias (CMB), its causes, consequences, and remedies are still not well understood. Therefore, the purpose of this article is to review our current knowledge of CMB and provide recommendations on how to control it. We organize our review into five main sections. First, we explain the harmful effects of CMB (why it is bad). Second, we discuss the complexity caused by the fact that there are multiple sources of CMB, several of which are lik...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.3664329946041107
+        },
+        {
+          "name": "Psychology",
+          "score": 0.33224397897720337
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "ChatGPT for Education and Research: Opportunities, Threats, and Strategies",
+      "authors": "Rahman, M. M., & Watanobe, Y.",
+      "year": 2023,
+      "journal": "Applied Sciences",
+      "doi": "https://doi.org/10.3390/app13095783",
+      "cited_by_count": 802,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2076-3417/13/9/5783/pdf?version=1683532719",
+      "apa_citation": "Rahman, M. M., & Watanobe, Y. (2023). ChatGPT for Education and Research: Opportunities, Threats, and Strategies. *Applied Sciences*. https://doi.org/10.3390/app13095783",
+      "openalex_id": "https://openalex.org/W4381982883",
+      "abstract": "In recent years, the rise of advanced artificial intelligence technologies has had a profound impact on many fields, including education and research. One such technology is ChatGPT, a powerful large language model developed by OpenAI. This technology offers exciting opportunities for students and educators, including personalized feedback, increased accessibility, interactive conversations, lesson preparation, evaluation, and new ways to teach complex concepts. However, ChatGPT poses different ...",
+      "concepts": [
+        {
+          "name": "Cheating",
+          "score": 0.7803161144256592
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6399136185646057
+        },
+        {
+          "name": "Coding (social sciences)",
+          "score": 0.4732438027858734
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.4728527367115021
+        },
+        {
+          "name": "Mathematics education",
+          "score": 0.4312478005886078
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The serotonin theory of depression: a systematic umbrella review of the evidence",
+      "authors": "Moncrieff, J., Cooper, R., Stockmann, T., Amendola, S., Hengartner, M. P., & Horowitz, M.",
+      "year": 2022,
+      "journal": "Molecular Psychiatry",
+      "doi": "https://doi.org/10.1038/s41380-022-01661-0",
+      "cited_by_count": 802,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41380-022-01661-0.pdf",
+      "apa_citation": "Moncrieff, J., Cooper, R., Stockmann, T., Amendola, S., Hengartner, M. P., & Horowitz, M. (2022). The serotonin theory of depression: a systematic umbrella review of the evidence. *Molecular Psychiatry*. https://doi.org/10.1038/s41380-022-01661-0",
+      "openalex_id": "https://openalex.org/W4285891880",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Serotonin transporter",
+          "score": 0.8065998554229736
+        },
+        {
+          "name": "Meta-analysis",
+          "score": 0.6585463881492615
+        },
+        {
+          "name": "PsycINFO",
+          "score": 0.5280253291130066
+        },
+        {
+          "name": "Systematic review",
+          "score": 0.514674961566925
+        },
+        {
+          "name": "Serotonin",
+          "score": 0.4970763027667999
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Artificial intelligence and smart vision for building and construction 4.0: Machine and deep learning methods and applications",
+      "authors": "Baduge, S. K., Thilakarathna, S., Perera, J. S., Arashpour, M., Sharafi, P., Teodosio, B., Shringi, A., & Mendis, P.",
+      "year": 2022,
+      "journal": "Automation in Construction",
+      "doi": "https://doi.org/10.1016/j.autcon.2022.104440",
+      "cited_by_count": 788,
+      "is_open_access": true,
+      "oa_url": "https://ars.els-cdn.com/content/image/1-s2.0-S0926580522003132-ga1_lrg.jpg",
+      "apa_citation": "Baduge, S. K., Thilakarathna, S., Perera, J. S., Arashpour, M., Sharafi, P., Teodosio, B., Shringi, A., & Mendis, P. (2022). Artificial intelligence and smart vision for building and construction 4.0: Machine and deep learning methods and applications. *Automation in Construction*. https://doi.org/10.1016/j.autcon.2022.104440",
+      "openalex_id": "https://openalex.org/W4283392904",
+      "abstract": "This article presents a state-of-the-art review of the applications of Artificial Intelligence (AI), Machine Learning (ML), and Deep Learning (DL) in building and construction industry 4.0 in the facets of architectural design and visualization; material design and optimization; structural design and analysis; offsite manufacturing and automation; construction management, progress monitoring, and safety; smart operation, building management and health monitoring; and durability, life cycle analy...",
+      "concepts": [
+        {
+          "name": "Automation",
+          "score": 0.6294463276863098
+        },
+        {
+          "name": "Building automation",
+          "score": 0.5925641655921936
+        },
+        {
+          "name": "Systems engineering",
+          "score": 0.5504860877990723
+        },
+        {
+          "name": "Engineering",
+          "score": 0.5349271297454834
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.47291097044944763
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Deep Residual Learning for Image Recognition: A Survey",
+      "authors": "Shafiq, M., & Gu, Z.",
+      "year": 2022,
+      "journal": "Applied Sciences",
+      "doi": "https://doi.org/10.3390/app12188972",
+      "cited_by_count": 781,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2076-3417/12/18/8972/pdf?version=1662547655",
+      "apa_citation": "Shafiq, M., & Gu, Z. (2022). Deep Residual Learning for Image Recognition: A Survey. *Applied Sciences*. https://doi.org/10.3390/app12188972",
+      "openalex_id": "https://openalex.org/W4295122555",
+      "abstract": "Deep Residual Networks have recently been shown to significantly improve the performance of neural networks trained on ImageNet, with results beating all previous methods on this dataset by large margins in the image classification task. However, the meaning of these impressive numbers and their implications for future research are not fully understood yet. In this survey, we will try to explain what Deep Residual Networks are, how they achieve their excellent results, and why their successful i...",
+      "concepts": [
+        {
+          "name": "Residual",
+          "score": 0.8647363781929016
+        },
+        {
+          "name": "Deep learning",
+          "score": 0.7668755054473877
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6896661520004272
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6426432132720947
+        },
+        {
+          "name": "Deep neural networks",
+          "score": 0.512071430683136
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The future landscape of large language models in medicine",
+      "authors": "Clusmann, J., Kolbinger, F. R., Muti, H. S., Carrero, Z. I., Eckardt, J., Laleh, N. G., Löffler, C. M. L., Schwarzkopf, S., Unger, M., Veldhuizen, G. P., Wagner, S. J., & Kather, J. N.",
+      "year": 2023,
+      "journal": "Communications Medicine",
+      "doi": "https://doi.org/10.1038/s43856-023-00370-1",
+      "cited_by_count": 779,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s43856-023-00370-1.pdf",
+      "apa_citation": "Clusmann, J., Kolbinger, F. R., Muti, H. S., Carrero, Z. I., Eckardt, J., Laleh, N. G., Löffler, C. M. L., Schwarzkopf, S., Unger, M., Veldhuizen, G. P., Wagner, S. J., & Kather, J. N. (2023). The future landscape of large language models in medicine. *Communications Medicine*. https://doi.org/10.1038/s43856-023-00370-1",
+      "openalex_id": "https://openalex.org/W4387500346",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.6071803569793701
+        },
+        {
+          "name": "Misinformation",
+          "score": 0.5799887180328369
+        },
+        {
+          "name": "Accountability",
+          "score": 0.4871756434440613
+        },
+        {
+          "name": "Misconduct",
+          "score": 0.4350014925003052
+        },
+        {
+          "name": "Political science",
+          "score": 0.3267452120780945
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The imperative for regulatory oversight of large language models (or generative AI) in healthcare",
+      "authors": "Meskó, B., & Topol, E. J.",
+      "year": 2023,
+      "journal": "npj Digital Medicine",
+      "doi": "https://doi.org/10.1038/s41746-023-00873-0",
+      "cited_by_count": 777,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41746-023-00873-0.pdf",
+      "apa_citation": "Meskó, B., & Topol, E. J. (2023). The imperative for regulatory oversight of large language models (or generative AI) in healthcare. *npj Digital Medicine*. https://doi.org/10.1038/s41746-023-00873-0",
+      "openalex_id": "https://openalex.org/W4383346782",
+      "abstract": "Abstract The rapid advancements in artificial intelligence (AI) have led to the development of sophisticated large language models (LLMs) such as GPT-4 and Bard. The potential implementation of LLMs in healthcare settings has already garnered considerable attention because of their diverse applications that include facilitating clinical documentation, obtaining insurance pre-authorization, summarizing research papers, or working as a chatbot to answer questions for patients about their specific ...",
+      "concepts": [
+        {
+          "name": "Transformative learning",
+          "score": 0.7725517749786377
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6280862092971802
+        },
+        {
+          "name": "Health care",
+          "score": 0.5561794638633728
+        },
+        {
+          "name": "Harm",
+          "score": 0.49747684597969055
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.4356248378753662
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Role of ChatGPT, Generative Language Models, and Artificial Intelligence in Medical Education: A Conversation With ChatGPT and a Call for Papers",
+      "authors": "Eysenbach, G.",
+      "year": 2023,
+      "journal": "JMIR Medical Education",
+      "doi": "https://doi.org/10.2196/46885",
+      "cited_by_count": 767,
+      "is_open_access": true,
+      "oa_url": "https://mededu.jmir.org/2023/1/e46885/PDF",
+      "apa_citation": "Eysenbach, G. (2023). The Role of ChatGPT, Generative Language Models, and Artificial Intelligence in Medical Education: A Conversation With ChatGPT and a Call for Papers. *JMIR Medical Education*. https://doi.org/10.2196/46885",
+      "openalex_id": "https://openalex.org/W4322761615",
+      "abstract": "ChatGPT is a generative language model tool launched by OpenAI on November 30, 2022, enabling the public to converse with a machine on a broad range of topics. In January 2023, ChatGPT reached over 100 million users, making it the fastest-growing consumer application to date. This interview with ChatGPT is part 2 of a larger interview with ChatGPT. It provides a snapshot of the current capabilities of ChatGPT and illustrates the vast potential for medical education, research, and practice but al...",
+      "concepts": [
+        {
+          "name": "Conversation",
+          "score": 0.8029027581214905
+        },
+        {
+          "name": "Generative grammar",
+          "score": 0.4769245982170105
+        },
+        {
+          "name": "Curriculum",
+          "score": 0.4283324182033539
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4283205270767212
+        },
+        {
+          "name": "Snapshot (computer storage)",
+          "score": 0.4161641597747803
+        }
+      ],
+      "type": "paratext"
+    },
+    {
+      "title": "Interpretable machine learning: Fundamental principles and 10 grand challenges",
+      "authors": "Rudin, C., Chen, C., Chen, Z., Huang, H., Semenova, L., & Zhong, C.",
+      "year": 2022,
+      "journal": "Statistics Surveys",
+      "doi": "https://doi.org/10.1214/21-ss133",
+      "cited_by_count": 760,
+      "is_open_access": true,
+      "oa_url": "https://projecteuclid.org/journals/statistics-surveys/volume-16/issue-none/Interpretable-machine-learning-Fundamental-principles-and-10-grand-challenges/10.1214/21-SS133.pdf",
+      "apa_citation": "Rudin, C., Chen, C., Chen, Z., Huang, H., Semenova, L., & Zhong, C. (2022). Interpretable machine learning: Fundamental principles and 10 grand challenges. *Statistics Surveys*. https://doi.org/10.1214/21-ss133",
+      "openalex_id": "https://openalex.org/W3137125108",
+      "abstract": "Interpretability in machine learning (ML) is crucial for high stakes decisions and troubleshooting. In this work, we provide fundamental principles for interpretable ML, and dispel common misunderstandings that dilute the importance of this crucial topic. We also identify 10 technical challenge areas in interpretable machine learning and provide history and background on each problem. Some of these problems are classically important, and some are recent problems that have arisen in the last few ...",
+      "concepts": [
+        {
+          "name": "Interpretability",
+          "score": 0.8657548427581787
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.7896154522895813
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.7626779079437256
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6156826019287109
+        },
+        {
+          "name": "Artificial neural network",
+          "score": 0.5190930366516113
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Edge-IIoTset: A New Comprehensive Realistic Cyber Security Dataset of IoT and IIoT Applications for Centralized and Federated Learning",
+      "authors": "Ferrag, M. A., Friha, O., Hamouda, D., Μαγλαράς, Λ., & Janicke, H.",
+      "year": 2022,
+      "journal": "IEEE Access",
+      "doi": "https://doi.org/10.1109/access.2022.3165809",
+      "cited_by_count": 757,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/9668973/09751703.pdf",
+      "apa_citation": "Ferrag, M. A., Friha, O., Hamouda, D., Μαγλαράς, Λ., & Janicke, H. (2022). Edge-IIoTset: A New Comprehensive Realistic Cyber Security Dataset of IoT and IIoT Applications for Centralized and Federated Learning. *IEEE Access*. https://doi.org/10.1109/access.2022.3165809",
+      "openalex_id": "https://openalex.org/W4226319939",
+      "abstract": "In this paper, we propose a new comprehensive realistic cyber security dataset of IoT and IIoT applications, called Edge-IIoTset, which can be used by machine learning-based intrusion detection systems in two different modes, namely, centralized and federated learning. Specifically, the dataset has been generated using a purpose-built IoT/IIoT testbed with a large representative set of devices, sensors, protocols and cloud/edge configurations. The IoT data are generated from various IoT devices ...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.8602442741394043
+        },
+        {
+          "name": "Testbed",
+          "score": 0.7339569926261902
+        },
+        {
+          "name": "Enhanced Data Rates for GSM Evolution",
+          "score": 0.585103452205658
+        },
+        {
+          "name": "Edge computing",
+          "score": 0.5844402313232422
+        },
+        {
+          "name": "Malware",
+          "score": 0.5826663374900818
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Metaverse marketing: How the metaverse will shape the future of consumer research and practice",
+      "authors": "Dwivedi, Y. K., Hughes, L., Wang, Y., Alalwan, A. A., Ahn, S. J., Balakrishnan, J., Barta, S., Belk, R. W., Buhalis, D., Dutot, V., Felix, R., Filieri, R., Flavián, C., Gustafsson, A., Hinsch, C., Hollensen, S., Jain, V., Kim, J., Krishen, A. S., ... Lartey, J. O.",
+      "year": 2022,
+      "journal": "Psychology and Marketing",
+      "doi": "https://doi.org/10.1002/mar.21767",
+      "cited_by_count": 750,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mar.21767",
+      "apa_citation": "Dwivedi, Y. K., Hughes, L., Wang, Y., Alalwan, A. A., Ahn, S. J., Balakrishnan, J., Barta, S., Belk, R. W., Buhalis, D., Dutot, V., Felix, R., Filieri, R., Flavián, C., Gustafsson, A., Hinsch, C., Hollensen, S., Jain, V., Kim, J., Krishen, A. S., ... Lartey, J. O. (2022). Metaverse marketing: How the metaverse will shape the future of consumer research and practice. *Psychology and Marketing*. https://doi.org/10.1002/mar.21767",
+      "openalex_id": "https://openalex.org/W4313310852",
+      "abstract": "Abstract The initial hype and fanfare from the Meta Platforms view of how the metaverse could be brought to life has evolved into an ongoing discussion of not only the metaverse's impact on users and organizations but also the societal and cultural implications of widespread usage. The potential of consumer interaction with brands within the metaverse has engendered significant debate within the marketing‐focused discourse on the key challenges and transformative opportunities for marketers. Dra...",
+      "concepts": [
+        {
+          "name": "Metaverse",
+          "score": 0.6673727631568909
+        },
+        {
+          "name": "Transformative learning",
+          "score": 0.6405385732650757
+        },
+        {
+          "name": "Marketing",
+          "score": 0.41902074217796326
+        },
+        {
+          "name": "Sociology",
+          "score": 0.41086962819099426
+        },
+        {
+          "name": "Public relations",
+          "score": 0.32073551416397095
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "New Era of Artificial Intelligence in Education: Towards a Sustainable Multifaceted Revolution",
+      "authors": "Kamalov, F., Calonge, D. S., & Gurrib, I.",
+      "year": 2023,
+      "journal": "Sustainability",
+      "doi": "https://doi.org/10.3390/su151612451",
+      "cited_by_count": 750,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2071-1050/15/16/12451/pdf?version=1692181759",
+      "apa_citation": "Kamalov, F., Calonge, D. S., & Gurrib, I. (2023). New Era of Artificial Intelligence in Education: Towards a Sustainable Multifaceted Revolution. *Sustainability*. https://doi.org/10.3390/su151612451",
+      "openalex_id": "https://openalex.org/W4385878593",
+      "abstract": "The recent high performance of ChatGPT on several standardized academic tests has thrust the topic of artificial intelligence (AI) into the mainstream conversation about the future of education. As deep learning is poised to shift the teaching paradigm, it is essential to have a clear understanding of its effects on the current education system to ensure sustainable development and deployment of AI-driven technologies at schools and universities. This research aims to investigate the potential i...",
+      "concepts": [
+        {
+          "name": "Mainstream",
+          "score": 0.6709909439086914
+        },
+        {
+          "name": "Software deployment",
+          "score": 0.6402715444564819
+        },
+        {
+          "name": "Applications of artificial intelligence",
+          "score": 0.5153052806854248
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4808443486690521
+        },
+        {
+          "name": "Conversation",
+          "score": 0.4613198935985565
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Topic Modeling Comparison Between LDA, NMF, Top2Vec, and BERTopic to Demystify Twitter Posts",
+      "authors": "Egger, R., & Yu, J.",
+      "year": 2022,
+      "journal": "Frontiers in Sociology",
+      "doi": "https://doi.org/10.3389/fsoc.2022.886498",
+      "cited_by_count": 741,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fsoc.2022.886498/pdf",
+      "apa_citation": "Egger, R., & Yu, J. (2022). A Topic Modeling Comparison Between LDA, NMF, Top2Vec, and BERTopic to Demystify Twitter Posts. *Frontiers in Sociology*. https://doi.org/10.3389/fsoc.2022.886498",
+      "openalex_id": "https://openalex.org/W4229011615",
+      "abstract": "The richness of social media data has opened a new avenue for social science research to gain insights into human behaviors and experiences. In particular, emerging data-driven approaches relying on topic models provide entirely new perspectives on interpreting social phenomena. However, the short, text-heavy, and unstructured nature of social media content often leads to methodological challenges in both data collection and analysis. In order to bridge the developing field of computational scie...",
+      "concepts": [
+        {
+          "name": "Latent Dirichlet allocation",
+          "score": 0.8220903873443604
+        },
+        {
+          "name": "Social media",
+          "score": 0.7573906779289246
+        },
+        {
+          "name": "Topic model",
+          "score": 0.6830078959465027
+        },
+        {
+          "name": "Data science",
+          "score": 0.6596304178237915
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5638960599899292
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Consolidated Health Economic Evaluation Reporting Standards (CHEERS) 2022 Explanation and Elaboration: A Report of the ISPOR CHEERS II Good Practices Task Force",
+      "authors": "Husereau, D., Drummond, M., Augustovski, F., Bekker‐Grob, E. W. d., Briggs, A., Carswell, C., Caulley, L., Chaiyakunapruk, N., Greenberg, D., Loder, E., Mauskopf, J., Mullins, C. D., Petrou, S., Pwu, R., & Staniszewska, S.",
+      "year": 2022,
+      "journal": "Value in Health",
+      "doi": "https://doi.org/10.1016/j.jval.2021.10.008",
+      "cited_by_count": 741,
+      "is_open_access": true,
+      "oa_url": "http://www.valueinhealthjournal.com/article/S1098301521017952/pdf",
+      "apa_citation": "Husereau, D., Drummond, M., Augustovski, F., Bekker‐Grob, E. W. d., Briggs, A., Carswell, C., Caulley, L., Chaiyakunapruk, N., Greenberg, D., Loder, E., Mauskopf, J., Mullins, C. D., Petrou, S., Pwu, R., & Staniszewska, S. (2022). Consolidated Health Economic Evaluation Reporting Standards (CHEERS) 2022 Explanation and Elaboration: A Report of the ISPOR CHEERS II Good Practices Task Force. *Value in Health*. https://doi.org/10.1016/j.jval.2021.10.008",
+      "openalex_id": "https://openalex.org/W4206006624",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Checklist",
+          "score": 0.6358568668365479
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5701887607574463
+        },
+        {
+          "name": "Health care",
+          "score": 0.5201418995857239
+        },
+        {
+          "name": "Stakeholder",
+          "score": 0.5196874737739563
+        },
+        {
+          "name": "Economic evaluation",
+          "score": 0.48952803015708923
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Rectal Cancer, Version 2.2022, NCCN Clinical Practice Guidelines in Oncology",
+      "authors": "Benson, A. B., Venook, A. P., Al-Hawary, M. M., Azad, N., Chen, Y., Ciombor, K. K., Cohen, S. A., Cooper, H. S., Deming, D. A., Garrido‐Laguna, I., Grem, J. L., Gunn, A. J., Hecht, J. R., Hoffe, S. E., Hubbard, J. M., Hunt, S. R., Jeck, W. R., Johung, K. L., Kirilcuk, N., ... Krishnamurthi, S.",
+      "year": 2022,
+      "journal": "Journal of the National Comprehensive Cancer Network",
+      "doi": "https://doi.org/10.6004/jnccn.2022.0051",
+      "cited_by_count": 739,
+      "is_open_access": true,
+      "oa_url": "https://jnccn.org/downloadpdf/journals/jnccn/20/10/article-p1139.pdf",
+      "apa_citation": "Benson, A. B., Venook, A. P., Al-Hawary, M. M., Azad, N., Chen, Y., Ciombor, K. K., Cohen, S. A., Cooper, H. S., Deming, D. A., Garrido‐Laguna, I., Grem, J. L., Gunn, A. J., Hecht, J. R., Hoffe, S. E., Hubbard, J. M., Hunt, S. R., Jeck, W. R., Johung, K. L., Kirilcuk, N., ... Krishnamurthi, S. (2022). Rectal Cancer, Version 2.2022, NCCN Clinical Practice Guidelines in Oncology. *Journal of the National Comprehensive Cancer Network*. https://doi.org/10.6004/jnccn.2022.0051",
+      "openalex_id": "https://openalex.org/W4306250770",
+      "abstract": "This selection from the NCCN Guidelines for Rectal Cancer focuses on management of malignant polyps and resectable nonmetastatic rectal cancer because important updates have been made to these guidelines. These recent updates include redrawing the algorithms for stage II and III disease to reflect new data supporting the increasingly prominent role of total neoadjuvant therapy, expanded recommendations for short-course radiation therapy techniques, and new recommendations for a “watch-and-wait” ...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.952564001083374
+        },
+        {
+          "name": "Colorectal cancer",
+          "score": 0.7052702903747559
+        },
+        {
+          "name": "Neoadjuvant therapy",
+          "score": 0.5823804140090942
+        },
+        {
+          "name": "Radiation therapy",
+          "score": 0.554146945476532
+        },
+        {
+          "name": "Disease",
+          "score": 0.5464918613433838
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Understanding O-RAN: Architecture, Interfaces, Algorithms, Security, and Research Challenges",
+      "authors": "Polese, M., Bonati, L., D’Oro, S., Basagni, S., & Melodia, T.",
+      "year": 2023,
+      "journal": "IEEE Communications Surveys & Tutorials",
+      "doi": "https://doi.org/10.1109/comst.2023.3239220",
+      "cited_by_count": 737,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/9739/5451756/10024837.pdf",
+      "apa_citation": "Polese, M., Bonati, L., D’Oro, S., Basagni, S., & Melodia, T. (2023). Understanding O-RAN: Architecture, Interfaces, Algorithms, Security, and Research Challenges. *IEEE Communications Surveys & Tutorials*. https://doi.org/10.1109/comst.2023.3239220",
+      "openalex_id": "https://openalex.org/W4317796310",
+      "abstract": "The Open Radio Access Network (RAN) and its embodiment through the O-RAN Alliance specifications are poised to revolutionize the telecom ecosystem. O-RAN promotes virtualized RANs where disaggregated components are connected via open interfaces and optimized by intelligent controllers. The result is a new paradigm for the RAN design, deployment, and operations: O-RAN networks can be built with multivendor, interoperable components, and can be programmatically optimized through a centralized abst...",
+      "concepts": [
+        {
+          "name": "Ran",
+          "score": 0.9149187803268433
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6842578649520874
+        },
+        {
+          "name": "Workflow",
+          "score": 0.6352928876876831
+        },
+        {
+          "name": "Interoperability",
+          "score": 0.5801048874855042
+        },
+        {
+          "name": "Standardization",
+          "score": 0.47687989473342896
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Revolutionizing education with AI: Exploring the transformative potential of ChatGPT",
+      "authors": "Adıgüzel, T., Kaya, M. H., & Cansu, F. K.",
+      "year": 2023,
+      "journal": "Contemporary Educational Technology",
+      "doi": "https://doi.org/10.30935/cedtech/13152",
+      "cited_by_count": 736,
+      "is_open_access": true,
+      "oa_url": "https://www.cedtech.net/download/revolutionizing-education-with-ai-exploring-the-transformative-potential-of-chatgpt-13152.pdf",
+      "apa_citation": "Adıgüzel, T., Kaya, M. H., & Cansu, F. K. (2023). Revolutionizing education with AI: Exploring the transformative potential of ChatGPT. *Contemporary Educational Technology*. https://doi.org/10.30935/cedtech/13152",
+      "openalex_id": "https://openalex.org/W4362581834",
+      "abstract": "Artificial intelligence (AI) introduces new tools to the educational environment with the potential to transform conventional teaching and learning processes. This study offers a comprehensive overview of AI technologies, their potential applications in education, and the difficulties involved. Chatbots and related algorithms that can simulate human interactions and generate human-like text based on input from natural language are discussed. In addition to the advantages of cutting-edge chatbots...",
+      "concepts": [
+        {
+          "name": "Transformative learning",
+          "score": 0.9024409055709839
+        },
+        {
+          "name": "Computer science",
+          "score": 0.533301830291748
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.3941752314567566
+        },
+        {
+          "name": "Psychology",
+          "score": 0.27303194999694824
+        },
+        {
+          "name": "Pedagogy",
+          "score": 0.21350988745689392
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Can artificial intelligence help for scientific writing?",
+      "authors": "Salvagno, M., Taccone, F. S., & Gerli, A. G.",
+      "year": 2023,
+      "journal": "Critical Care",
+      "doi": "https://doi.org/10.1186/s13054-023-04380-2",
+      "cited_by_count": 731,
+      "is_open_access": true,
+      "oa_url": "https://ccforum.biomedcentral.com/counter/pdf/10.1186/s13054-023-04380-2",
+      "apa_citation": "Salvagno, M., Taccone, F. S., & Gerli, A. G. (2023). Can artificial intelligence help for scientific writing?. *Critical Care*. https://doi.org/10.1186/s13054-023-04380-2",
+      "openalex_id": "https://openalex.org/W4322008312",
+      "abstract": "Abstract This paper discusses the use of Artificial Intelligence Chatbot in scientific writing. ChatGPT is a type of chatbot, developed by OpenAI, that uses the Generative Pre-trained Transformer (GPT) language model to understand and respond to natural language inputs. AI chatbot and ChatGPT in particular appear to be useful tools in scientific writing, assisting researchers and scientists in organizing material, generating an initial draft and/or in proofreading. There is no publication in the...",
+      "concepts": [
+        {
+          "name": "Chatbot",
+          "score": 0.9082338213920593
+        },
+        {
+          "name": "Generative grammar",
+          "score": 0.5250535011291504
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.48861271142959595
+        },
+        {
+          "name": "Computer science",
+          "score": 0.46568313241004944
+        },
+        {
+          "name": "Scientific writing",
+          "score": 0.44903162121772766
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "A survey on large language model based autonomous agents",
+      "authors": "Wang, L., Ma, C., Feng, X., Zhang, Z., Yang, H., Zhang, J., Chen, Z., Tang, J., Chen, X., Lin, Y., Zhao, W. X., Wei, Z., & Wen, J.",
+      "year": 2024,
+      "journal": "Frontiers of Computer Science",
+      "doi": "https://doi.org/10.1007/s11704-024-40231-1",
+      "cited_by_count": 721,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11704-024-40231-1.pdf",
+      "apa_citation": "Wang, L., Ma, C., Feng, X., Zhang, Z., Yang, H., Zhang, J., Chen, Z., Tang, J., Chen, X., Lin, Y., Zhao, W. X., Wei, Z., & Wen, J. (2024). A survey on large language model based autonomous agents. *Frontiers of Computer Science*. https://doi.org/10.1007/s11704-024-40231-1",
+      "openalex_id": "https://openalex.org/W4393065402",
+      "abstract": "Abstract Autonomous agents have long been a research focus in academic and industry communities. Previous research often focuses on training agents with limited knowledge within isolated environments, which diverges significantly from human learning processes, and makes the agents hard to achieve human-like decisions. Recently, through the acquisition of vast amounts of Web knowledge, large language models (LLMs) have shown potential in human-level intelligence, leading to a surge in research on...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.9063363075256348
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.33282819390296936
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A large language model for electronic health records",
+      "authors": "Yang, X., Chen, A., PourNejatian, N., Shin, H. C., Smith, K. E., Parisien, C., Compas, C. B., Martin, C., Costa, A., Flores, M. G., Zhang, Y., Magoč, T., Harle, C. A., Lipori, G., Mitchell, D. A., Hogan, W. R., Shenkman, E., Bian, J., & Wu, Y.",
+      "year": 2022,
+      "journal": "npj Digital Medicine",
+      "doi": "https://doi.org/10.1038/s41746-022-00742-2",
+      "cited_by_count": 721,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41746-022-00742-2.pdf",
+      "apa_citation": "Yang, X., Chen, A., PourNejatian, N., Shin, H. C., Smith, K. E., Parisien, C., Compas, C. B., Martin, C., Costa, A., Flores, M. G., Zhang, Y., Magoč, T., Harle, C. A., Lipori, G., Mitchell, D. A., Hogan, W. R., Shenkman, E., Bian, J., & Wu, Y. (2022). A large language model for electronic health records. *npj Digital Medicine*. https://doi.org/10.1038/s41746-022-00742-2",
+      "openalex_id": "https://openalex.org/W4312220150",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.787964940071106
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.7205971479415894
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.7125694155693054
+        },
+        {
+          "name": "Relationship extraction",
+          "score": 0.5655110478401184
+        },
+        {
+          "name": "Domain (mathematical analysis)",
+          "score": 0.4924086332321167
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Sixth Mass Extinction: fact, fiction or speculation?",
+      "authors": "Cowie, R. H., Bouchet, P., & Fontaine, B.",
+      "year": 2022,
+      "journal": "Biological reviews/Biological reviews of the Cambridge Philosophical Society",
+      "doi": "https://doi.org/10.1111/brv.12816",
+      "cited_by_count": 717,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/brv.12816",
+      "apa_citation": "Cowie, R. H., Bouchet, P., & Fontaine, B. (2022). The Sixth Mass Extinction: fact, fiction or speculation?. *Biological reviews/Biological reviews of the Cambridge Philosophical Society*. https://doi.org/10.1111/brv.12816",
+      "openalex_id": "https://openalex.org/W4206582439",
+      "abstract": "ABSTRACT There have been five Mass Extinction events in the history of Earth's biodiversity, all caused by dramatic but natural phenomena. It has been claimed that the Sixth Mass Extinction may be underway, this time caused entirely by humans. Although considerable evidence indicates that there is a biodiversity crisis of increasing extinctions and plummeting abundances, some do not accept that this amounts to a Sixth Mass Extinction. Often, they use the IUCN Red List to support their stance, ar...",
+      "concepts": [
+        {
+          "name": "Extinction event",
+          "score": 0.9095762968063354
+        },
+        {
+          "name": "IUCN Red List",
+          "score": 0.8420184850692749
+        },
+        {
+          "name": "Extinction (optical mineralogy)",
+          "score": 0.818699836730957
+        },
+        {
+          "name": "Biodiversity",
+          "score": 0.6880382895469666
+        },
+        {
+          "name": "Marine invertebrates",
+          "score": 0.6521416902542114
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "EULAR recommendations for the management of systemic lupus erythematosus: 2023 update",
+      "authors": "Fanouriakis, A., Kostopoulou, M., Andersen, J., Aringer, M., Arnaud, L., Bae, S., Boletis, J., Bruce, I. N., Cervera, R., Doria, A., Dörner, T., Furie, R., Gladman, D. D., Houssiau, F., Inês, L., Jayne, D., Kouloumas, M., Kovács, L., Mok, C. C., ... Morand, E. F.",
+      "year": 2023,
+      "journal": "Annals of the Rheumatic Diseases",
+      "doi": "https://doi.org/10.1136/ard-2023-224762",
+      "cited_by_count": 716,
+      "is_open_access": true,
+      "oa_url": "https://ard.bmj.com/content/annrheumdis/early/2023/10/11/ard-2023-224762.full.pdf",
+      "apa_citation": "Fanouriakis, A., Kostopoulou, M., Andersen, J., Aringer, M., Arnaud, L., Bae, S., Boletis, J., Bruce, I. N., Cervera, R., Doria, A., Dörner, T., Furie, R., Gladman, D. D., Houssiau, F., Inês, L., Jayne, D., Kouloumas, M., Kovács, L., Mok, C. C., ... Morand, E. F. (2023). EULAR recommendations for the management of systemic lupus erythematosus: 2023 update. *Annals of the Rheumatic Diseases*. https://doi.org/10.1136/ard-2023-224762",
+      "openalex_id": "https://openalex.org/W4387569385",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9429213404655457
+        },
+        {
+          "name": "Belimumab",
+          "score": 0.8877243399620056
+        },
+        {
+          "name": "Azathioprine",
+          "score": 0.8291818499565125
+        },
+        {
+          "name": "Rituximab",
+          "score": 0.7496902346611023
+        },
+        {
+          "name": "Hydroxychloroquine",
+          "score": 0.6715443730354309
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The <i>CCP</i>4 suite: integrative software for macromolecular crystallography",
+      "authors": "Agirre, J., Atanasova, M., Bagdonas, H., Ballard, C. B., Baslé, A., Beilsten‐Edmands, J., Borges, R. J., Brown, D., Burgos-Mármol, J. J., Berrisford, J. M., Bond, P. S., Caballero, I., Catapano, L., Chojnowski, G., Cook, A. G., Cowtan, K., Croll, T. I., Debreczeni, J., Devenish, N. E., ... Dodson, E.",
+      "year": 2023,
+      "journal": "Acta Crystallographica Section D Structural Biology",
+      "doi": "https://doi.org/10.1107/s2059798323003595",
+      "cited_by_count": 715,
+      "is_open_access": true,
+      "oa_url": "https://journals.iucr.org/d/issues/2023/06/00/ai5011/ai5011.pdf",
+      "apa_citation": "Agirre, J., Atanasova, M., Bagdonas, H., Ballard, C. B., Baslé, A., Beilsten‐Edmands, J., Borges, R. J., Brown, D., Burgos-Mármol, J. J., Berrisford, J. M., Bond, P. S., Caballero, I., Catapano, L., Chojnowski, G., Cook, A. G., Cowtan, K., Croll, T. I., Debreczeni, J., Devenish, N. E., ... Dodson, E. (2023). The <i>CCP</i>4 suite: integrative software for macromolecular crystallography. *Acta Crystallographica Section D Structural Biology*. https://doi.org/10.1107/s2059798323003595",
+      "openalex_id": "https://openalex.org/W4378952892",
+      "abstract": "The Collaborative Computational Project No. 4 (CCP4) is a UK-led international collective with a mission to develop, test, distribute and promote software for macromolecular crystallography. The CCP 4 suite is a multiplatform collection of programs brought together by familiar execution routines, a set of common libraries and graphical interfaces. The CCP 4 suite has experienced several considerable changes since its last reference article, involving new infrastructure, original programs and gra...",
+      "concepts": [
+        {
+          "name": "Suite",
+          "score": 0.9136238694190979
+        },
+        {
+          "name": "Software",
+          "score": 0.6426646709442139
+        },
+        {
+          "name": "Computer science",
+          "score": 0.640770435333252
+        },
+        {
+          "name": "Software engineering",
+          "score": 0.5725085139274597
+        },
+        {
+          "name": "Software suite",
+          "score": 0.550402045249939
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Tackling Climate Change with Machine Learning",
+      "authors": "Rolnick, D., Donti, P. L., Kaack, L. H., Kochanski, K., Lacoste, A., Sankaran, K., Ross, A. S., Milojevic-Dupont, N., Jaques, N., Waldman‐Brown, A., Luccioni, A. S., Maharaj, T., Sherwin, E. D., Mukkavilli, S. K., Körding, K. P., Gomes, C. P., Ng, A. Y., Hassabis, D., Platt, J., ... Creutzig, F.",
+      "year": 2022,
+      "journal": "OPUS 4 (Zuse Institute Berlin)",
+      "doi": "https://doi.org/10.1145/3485128",
+      "cited_by_count": 712,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Rolnick, D., Donti, P. L., Kaack, L. H., Kochanski, K., Lacoste, A., Sankaran, K., Ross, A. S., Milojevic-Dupont, N., Jaques, N., Waldman‐Brown, A., Luccioni, A. S., Maharaj, T., Sherwin, E. D., Mukkavilli, S. K., Körding, K. P., Gomes, C. P., Ng, A. Y., Hassabis, D., Platt, J., ... Creutzig, F. (2022). Tackling Climate Change with Machine Learning. *OPUS 4 (Zuse Institute Berlin)*. https://doi.org/10.1145/3485128",
+      "openalex_id": "https://openalex.org/W4210916416",
+      "abstract": "Climate change is one of the greatest challenges facing humanity, and we, as machine learning experts, may wonder how we can help. Here we describe how machine learning can be a powerful tool in reducing greenhouse gas emissions and helping society adapt to a changing climate. From smart grids to disaster management, we identify high impact problems where existing gaps can be filled by machine learning, in collaboration with other fields. Our recommendations encompass exciting research questions...",
+      "concepts": [
+        {
+          "name": "Climate change",
+          "score": 0.7638237476348877
+        },
+        {
+          "name": "Wonder",
+          "score": 0.7591725587844849
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7443105578422546
+        },
+        {
+          "name": "Greenhouse gas",
+          "score": 0.4967256188392639
+        },
+        {
+          "name": "Join (topology)",
+          "score": 0.4795543849468231
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Future of industry 5.0 in society: human-centric solutions, challenges and prospective research areas",
+      "authors": "Adel, A.",
+      "year": 2022,
+      "journal": "Journal of Cloud Computing Advances Systems and Applications",
+      "doi": "https://doi.org/10.1186/s13677-022-00314-5",
+      "cited_by_count": 711,
+      "is_open_access": true,
+      "oa_url": "https://journalofcloudcomputing.springeropen.com/counter/pdf/10.1186/s13677-022-00314-5",
+      "apa_citation": "Adel, A. (2022). Future of industry 5.0 in society: human-centric solutions, challenges and prospective research areas. *Journal of Cloud Computing Advances Systems and Applications*. https://doi.org/10.1186/s13677-022-00314-5",
+      "openalex_id": "https://openalex.org/W4294955982",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Industry 4.0",
+          "score": 0.690780520439148
+        },
+        {
+          "name": "Productivity",
+          "score": 0.5910791158676147
+        },
+        {
+          "name": "Cloud computing",
+          "score": 0.5683877468109131
+        },
+        {
+          "name": "Big data",
+          "score": 0.5679386854171753
+        },
+        {
+          "name": "Industrial Revolution",
+          "score": 0.5555852055549622
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Deep learning modelling techniques: current progress, applications, advantages, and challenges",
+      "authors": "Ahmed, S. F., Alam, M. S. B., Hassan, M., Rozbu, M. R., Ishtiak, T., Rafa, N., Mofijur, M., Ali, A. B. M. S., & Gandomi, A. H.",
+      "year": 2023,
+      "journal": "Artificial Intelligence Review",
+      "doi": "https://doi.org/10.1007/s10462-023-10466-8",
+      "cited_by_count": 706,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10462-023-10466-8.pdf",
+      "apa_citation": "Ahmed, S. F., Alam, M. S. B., Hassan, M., Rozbu, M. R., Ishtiak, T., Rafa, N., Mofijur, M., Ali, A. B. M. S., & Gandomi, A. H. (2023). Deep learning modelling techniques: current progress, applications, advantages, and challenges. *Artificial Intelligence Review*. https://doi.org/10.1007/s10462-023-10466-8",
+      "openalex_id": "https://openalex.org/W4366091323",
+      "abstract": "Abstract Deep learning (DL) is revolutionizing evidence-based decision-making techniques that can be applied across various sectors. Specifically, it possesses the ability to utilize two or more levels of non-linear feature transformation of the given data via representation learning in order to overcome limitations posed by large datasets. As a multidisciplinary field that is still in its nascent phase, articles that survey DL architectures encompassing the full scope of the field are rather li...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.800098717212677
+        },
+        {
+          "name": "Deep learning",
+          "score": 0.685570240020752
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6676303148269653
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.5749367475509644
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5483050346374512
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Generative AI at Work",
+      "authors": "Brynjolfsson, E., Li, D., & Raymond, L.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w31161",
+      "cited_by_count": 705,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w31161",
+      "apa_citation": "Brynjolfsson, E., Li, D., & Raymond, L. (2023). Generative AI at Work. *Unknown Source*. https://doi.org/10.3386/w31161",
+      "openalex_id": "https://openalex.org/W4366817968",
+      "abstract": "We study the staggered introduction of a generative AI-based conversational assistant using data from 5,179 customer support agents.Access to the tool increases productivity, as measured by issues resolved per hour, by 14 percent on average, with the greatest impact on novice and lowskilled workers, and minimal impact on experienced and highly skilled workers.We provide suggestive evidence that the AI model disseminates the potentially tacit knowledge of more able workers and helps newer workers...",
+      "concepts": [
+        {
+          "name": "Generative grammar",
+          "score": 0.771654486656189
+        },
+        {
+          "name": "Work (physics)",
+          "score": 0.5552279949188232
+        },
+        {
+          "name": "Computer science",
+          "score": 0.43360060453414917
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.38678178191185
+        },
+        {
+          "name": "Engineering",
+          "score": 0.19853082299232483
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Multimodal Learning With Transformers: A Survey",
+      "authors": "Xu, P., Zhu, X., & Clifton, D. A.",
+      "year": 2023,
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "doi": "https://doi.org/10.1109/tpami.2023.3275156",
+      "cited_by_count": 701,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/34/4359286/10123038.pdf",
+      "apa_citation": "Xu, P., Zhu, X., & Clifton, D. A. (2023). Multimodal Learning With Transformers: A Survey. *IEEE Transactions on Pattern Analysis and Machine Intelligence*. https://doi.org/10.1109/tpami.2023.3275156",
+      "openalex_id": "https://openalex.org/W4376226279",
+      "abstract": "Transformer is a promising neural network learner, and has achieved great success in various machine learning tasks. Thanks to the recent prevalence of multimodal applications and Big Data, Transformer-based multimodal learning has become a hot topic in AI research. This paper presents a comprehensive survey of Transformer techniques oriented at multimodal data. The main contents of this survey include: (1) a background of multimodal learning, Transformer ecosystem, and the multimodal Big Data e...",
+      "concepts": [
+        {
+          "name": "Transformer",
+          "score": 0.6961554288864136
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5974668264389038
+        },
+        {
+          "name": "Multimodal learning",
+          "score": 0.5429809093475342
+        },
+        {
+          "name": "Multimodal therapy",
+          "score": 0.45866361260414124
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.45149677991867065
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A comprehensive guide to the physics and usage of PYTHIA 8.3",
+      "authors": "Bierlich, C., Chakraborty, S., Desai, N., Gellersen, L., Helenius, I., Ilten, P., Lönnblad, L., Mrenna, S., Prestel, S., Preuss, C. T., Sjöstrand, T., Skands, P., Utheim, M., & Verheyen, R.",
+      "year": 2022,
+      "journal": "SciPost Physics Codebases",
+      "doi": "https://doi.org/10.21468/scipostphyscodeb.8",
+      "cited_by_count": 688,
+      "is_open_access": true,
+      "oa_url": "https://scipost.org/10.21468/SciPostPhysCodeb.8/pdf",
+      "apa_citation": "Bierlich, C., Chakraborty, S., Desai, N., Gellersen, L., Helenius, I., Ilten, P., Lönnblad, L., Mrenna, S., Prestel, S., Preuss, C. T., Sjöstrand, T., Skands, P., Utheim, M., & Verheyen, R. (2022). A comprehensive guide to the physics and usage of PYTHIA 8.3. *SciPost Physics Codebases*. https://doi.org/10.21468/scipostphyscodeb.8",
+      "openalex_id": "https://openalex.org/W4308821586",
+      "abstract": "This manual describes the Pythia event generator, the most recent version of an evolving physics tool used to answer fundamental questions in particle physics. The program is most often used to generate high-energy-physics collision “events”, i.e. sets of particles produced in association with the collision of two incoming high-energy particles, but has several uses beyond that. The guiding philosophy is to produce and re-produce properties of experimentally obtained collisions as accurately as ...",
+      "concepts": [
+        {
+          "name": "Physics engine",
+          "score": 0.5449856519699097
+        },
+        {
+          "name": "Generator (circuit theory)",
+          "score": 0.53969806432724
+        },
+        {
+          "name": "Physics beyond the Standard Model",
+          "score": 0.528164803981781
+        },
+        {
+          "name": "Collision",
+          "score": 0.5271978974342346
+        },
+        {
+          "name": "Computer science",
+          "score": 0.48756521940231323
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Medical image segmentation using deep learning: A survey",
+      "authors": "Wang, R., Lei, T., Cui, R., Zhang, B., Meng, H., & Nandi, A. K.",
+      "year": 2022,
+      "journal": "IET Image Processing",
+      "doi": "https://doi.org/10.1049/ipr2.12419",
+      "cited_by_count": 686,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/ipr2.12419",
+      "apa_citation": "Wang, R., Lei, T., Cui, R., Zhang, B., Meng, H., & Nandi, A. K. (2022). Medical image segmentation using deep learning: A survey. *IET Image Processing*. https://doi.org/10.1049/ipr2.12419",
+      "openalex_id": "https://openalex.org/W4206693420",
+      "abstract": "Abstract Deep learning has been widely used for medical image segmentation and a large number of papers has been presented recording the success of deep learning in the field. A comprehensive thematic survey on medical image segmentation using deep learning techniques is presented. This paper makes two original contributions. Firstly, compared to traditional surveys that directly divide literatures of deep learning on medical image segmentation into many groups and introduce literatures in detai...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7329363822937012
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6817368865013123
+        },
+        {
+          "name": "Image segmentation",
+          "score": 0.674396276473999
+        },
+        {
+          "name": "Segmentation",
+          "score": 0.5810196399688721
+        },
+        {
+          "name": "Computer vision",
+          "score": 0.5506977438926697
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Reporting guideline for overviews of reviews of healthcare interventions: development of the PRIOR statement",
+      "authors": "Gates, M., Gates, A., Pieper, D., Fernandes, R. M., Tricco, A. C., Moher, D., Brennan, S., Li, T., Pollock, M., Lunny, C., Sepúlveda, D., McKenzie, J. E., Scott, S. D., Robinson, K. A., Matthias, K., Bougioukas, K. I., Fusar‐Poli, P., Whiting, P., Moss, S. J., & Hartling, L.",
+      "year": 2022,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj-2022-070849",
+      "cited_by_count": 679,
+      "is_open_access": true,
+      "oa_url": "https://www.bmj.com/content/bmj/378/bmj-2022-070849.full.pdf",
+      "apa_citation": "Gates, M., Gates, A., Pieper, D., Fernandes, R. M., Tricco, A. C., Moher, D., Brennan, S., Li, T., Pollock, M., Lunny, C., Sepúlveda, D., McKenzie, J. E., Scott, S. D., Robinson, K. A., Matthias, K., Bougioukas, K. I., Fusar‐Poli, P., Whiting, P., Moss, S. J., & Hartling, L. (2022). Reporting guideline for overviews of reviews of healthcare interventions: development of the PRIOR statement. *BMJ*. https://doi.org/10.1136/bmj-2022-070849",
+      "openalex_id": "https://openalex.org/W4290769249",
+      "abstract": "Abstract Objective To develop a reporting guideline for overviews of reviews of healthcare interventions. Design Development of the preferred reporting items for overviews of reviews (PRIOR) statement. Participants Core team (seven individuals) led day-to-day operations, and an expert advisory group (three individuals) provided methodological advice. A panel of 100 experts (authors, editors, readers including members of the public or patients) was invited to participate in a modified Delphi exer...",
+      "concepts": [
+        {
+          "name": "Delphi method",
+          "score": 0.7082245945930481
+        },
+        {
+          "name": "Checklist",
+          "score": 0.703162670135498
+        },
+        {
+          "name": "Delphi",
+          "score": 0.5730679035186768
+        },
+        {
+          "name": "Guideline",
+          "score": 0.563942551612854
+        },
+        {
+          "name": "Medical education",
+          "score": 0.5380517840385437
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "PyMC: a modern, and comprehensive probabilistic programming framework in Python",
+      "authors": "Abril, O., Andreani, V., Carroll, C., Dong, L., Fonnesbeck, C., Kochurov, M., Kumar, R., Lao, J., Luhmann, C. C., Martin, O. A., Osthege, M., Vieira, R., Wiecki, T. V., & Zinkov, R.",
+      "year": 2023,
+      "journal": "PeerJ Computer Science",
+      "doi": "https://doi.org/10.7717/peerj-cs.1516",
+      "cited_by_count": 666,
+      "is_open_access": true,
+      "oa_url": "https://peerj.com/articles/cs-1516.pdf",
+      "apa_citation": "Abril, O., Andreani, V., Carroll, C., Dong, L., Fonnesbeck, C., Kochurov, M., Kumar, R., Lao, J., Luhmann, C. C., Martin, O. A., Osthege, M., Vieira, R., Wiecki, T. V., & Zinkov, R. (2023). PyMC: a modern, and comprehensive probabilistic programming framework in Python. *PeerJ Computer Science*. https://doi.org/10.7717/peerj-cs.1516",
+      "openalex_id": "https://openalex.org/W4386373863",
+      "abstract": "PyMC is a probabilistic programming library for Python that provides tools for constructing and fitting Bayesian models. It offers an intuitive, readable syntax that is close to the natural syntax statisticians use to describe models. PyMC leverages the symbolic computation library PyTensor, allowing it to be compiled into a variety of computational backends, such as C, JAX, and Numba, which in turn offer access to different computational architectures including CPU, GPU, and TPU. Being a genera...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7727454304695129
+        },
+        {
+          "name": "Python (programming language)",
+          "score": 0.7234577536582947
+        },
+        {
+          "name": "Probabilistic logic",
+          "score": 0.6229864954948425
+        },
+        {
+          "name": "Programming language",
+          "score": 0.5295748710632324
+        },
+        {
+          "name": "Syntax",
+          "score": 0.4600394368171692
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+      "authors": "Kwon, W., Li, Z., Zhuang, S., Sheng, Y., Zheng, L., Yu, C. H., Gonzalez, J. E., Zhang, H., & Stoica, I.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3600006.3613165",
+      "cited_by_count": 662,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3600006.3613165",
+      "apa_citation": "Kwon, W., Li, Z., Zhuang, S., Sheng, Y., Zheng, L., Yu, C. H., Gonzalez, J. E., Zhang, H., & Stoica, I. (2023). Efficient Memory Management for Large Language Model Serving with PagedAttention. *Unknown Source*. https://doi.org/10.1145/3600006.3613165",
+      "openalex_id": "https://openalex.org/W4387321091",
+      "abstract": "High throughput serving of large language models (LLMs) requires batching sufficiently many requests at a time. However, existing systems struggle because the key-value cache (KV cache) memory for each request is huge and grows and shrinks dynamically. When managed inefficiently, this memory can be significantly wasted by fragmentation and redundant duplication, limiting the batch size. To address this problem, we propose PagedAttention, an attention algorithm inspired by the classical virtual m...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.8598029613494873
+        },
+        {
+          "name": "Paging",
+          "score": 0.7440685033798218
+        },
+        {
+          "name": "Cache",
+          "score": 0.6487390995025635
+        },
+        {
+          "name": "Demand paging",
+          "score": 0.6292343139648438
+        },
+        {
+          "name": "Parallel computing",
+          "score": 0.5352877378463745
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Review of the Role of Artificial Intelligence in Healthcare",
+      "authors": "Kuwaiti, A. A., Nazer, K., Alreedy, A. H., AlShehri, S. D., Almuhanna, A., Subbarayalu, A. V., Muhanna, D. A., & Al‐Muhanna, F.",
+      "year": 2023,
+      "journal": "Journal of Personalized Medicine",
+      "doi": "https://doi.org/10.3390/jpm13060951",
+      "cited_by_count": 656,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2075-4426/13/6/951/pdf?version=1685933257",
+      "apa_citation": "Kuwaiti, A. A., Nazer, K., Alreedy, A. H., AlShehri, S. D., Almuhanna, A., Subbarayalu, A. V., Muhanna, D. A., & Al‐Muhanna, F. (2023). A Review of the Role of Artificial Intelligence in Healthcare. *Journal of Personalized Medicine*. https://doi.org/10.3390/jpm13060951",
+      "openalex_id": "https://openalex.org/W4379470483",
+      "abstract": "Artificial intelligence (AI) applications have transformed healthcare. This study is based on a general literature review uncovering the role of AI in healthcare and focuses on the following key aspects: (i) medical imaging and diagnostics, (ii) virtual patient care, (iii) medical research and drug discovery, (iv) patient engagement and compliance, (v) rehabilitation, and (vi) other administrative applications. The impact of AI is observed in detecting clinical conditions in medical imaging and ...",
+      "concepts": [
+        {
+          "name": "Health care",
+          "score": 0.7100725769996643
+        },
+        {
+          "name": "Corporate governance",
+          "score": 0.44168710708618164
+        },
+        {
+          "name": "Medicine",
+          "score": 0.43177440762519836
+        },
+        {
+          "name": "Accountability",
+          "score": 0.42319634556770325
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.33050286769866943
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Promises and Challenges of Artificial Intelligence for Teachers: a Systematic Review of Research",
+      "authors": "Çelik, İ., Dindar, M., Muukkonen, H., & Järvelä, S.",
+      "year": 2022,
+      "journal": "TechTrends",
+      "doi": "https://doi.org/10.1007/s11528-022-00715-y",
+      "cited_by_count": 654,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11528-022-00715-y.pdf",
+      "apa_citation": "Çelik, İ., Dindar, M., Muukkonen, H., & Järvelä, S. (2022). The Promises and Challenges of Artificial Intelligence for Teachers: a Systematic Review of Research. *TechTrends*. https://doi.org/10.1007/s11528-022-00715-y",
+      "openalex_id": "https://openalex.org/W4229056760",
+      "abstract": "Abstract This study provides an overview of research on teachers’ use of artificial intelligence (AI) applications and machine learning methods to analyze teachers’ data. Our analysis showed that AI offers teachers several opportunities for improved planning (e.g., by defining students’ needs and familiarizing teachers with such needs), implementation (e.g., through immediate feedback and teacher intervention), and assessment (e.g., through automated essay scoring) of their teaching. We also fou...",
+      "concepts": [
+        {
+          "name": "Field (mathematics)",
+          "score": 0.6286494731903076
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6193345785140991
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5086318254470825
+        },
+        {
+          "name": "Applications of artificial intelligence",
+          "score": 0.4838191866874695
+        },
+        {
+          "name": "Intervention (counseling)",
+          "score": 0.43045103549957275
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Why Johnny Can’t Prompt: How Non-AI Experts Try (and Fail) to Design LLM Prompts",
+      "authors": "Zamfirescu-Pereira, J., Wong, R. Y., Hartmann, B., & Yang, Q.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3544548.3581388",
+      "cited_by_count": 650,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3544548.3581388",
+      "apa_citation": "Zamfirescu-Pereira, J., Wong, R. Y., Hartmann, B., & Yang, Q. (2023). Why Johnny Can’t Prompt: How Non-AI Experts Try (and Fail) to Design LLM Prompts. *Unknown Source*. https://doi.org/10.1145/3544548.3581388",
+      "openalex_id": "https://openalex.org/W4366548330",
+      "abstract": "Pre-trained large language models (\"LLMs\") like GPT-3 can engage in fluent, multi-turn instruction-taking out-of-the-box, making them attractive materials for designing natural language interactions. Using natural language to steer LLM outputs (\"prompting\") has emerged as an important design technique potentially accessible to non-AI-experts. Crafting effective prompts can be challenging, however, and prompt-based interactions are brittle. Here, we explore whether non-AI-experts can successfully...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6555313467979431
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.32346946001052856
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "From human writing to artificial intelligence generated text: examining the prospects and potential threats of ChatGPT in academic writing",
+      "authors": "Dergaa, I., Chamari, K., Żmijewski, P., & Saad, H. B.",
+      "year": 2023,
+      "journal": "Biology of Sport",
+      "doi": "https://doi.org/10.5114/biolsport.2023.125623",
+      "cited_by_count": 648,
+      "is_open_access": true,
+      "oa_url": "https://www.termedia.pl/Journal/-78/pdf-50268-10?filename=30_03292_Article.pdf",
+      "apa_citation": "Dergaa, I., Chamari, K., Żmijewski, P., & Saad, H. B. (2023). From human writing to artificial intelligence generated text: examining the prospects and potential threats of ChatGPT in academic writing. *Biology of Sport*. https://doi.org/10.5114/biolsport.2023.125623",
+      "openalex_id": "https://openalex.org/W4327518740",
+      "abstract": "Natural language processing (NLP) has been studied in computing for decades. Recent technological advancements have led to the development of sophisticated artificial intelligence (AI) models, such as Chat Generative Pre-trained Transformer (ChatGPT). These models can perform a range of language tasks and generate human-like responses, which offers exciting prospects for academic efficiency. This manuscript aims at (i) exploring the potential benefits and threats of ChatGPT and other NLP technol...",
+      "concepts": [
+        {
+          "name": "Academic writing",
+          "score": 0.4953214228153229
+        },
+        {
+          "name": "Computer science",
+          "score": 0.44327443838119507
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.36292600631713867
+        },
+        {
+          "name": "Psychology",
+          "score": 0.34010130167007446
+        },
+        {
+          "name": "Mathematics education",
+          "score": 0.2579488456249237
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Alzheimer's disease drug development pipeline: 2022",
+      "authors": "Cummings, J. L., Lee, G., Nahed, P., Kambar, M. E. Z. N., Zhong, K., Cacho, J. R. F., & Taghva, K.",
+      "year": 2022,
+      "journal": "Alzheimer s & Dementia Translational Research & Clinical Interventions",
+      "doi": "https://doi.org/10.1002/trc2.12295",
+      "cited_by_count": 646,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/trc2.12295",
+      "apa_citation": "Cummings, J. L., Lee, G., Nahed, P., Kambar, M. E. Z. N., Zhong, K., Cacho, J. R. F., & Taghva, K. (2022). Alzheimer's disease drug development pipeline: 2022. *Alzheimer s & Dementia Translational Research & Clinical Interventions*. https://doi.org/10.1002/trc2.12295",
+      "openalex_id": "https://openalex.org/W4285132881",
+      "abstract": "Abstract Introduction Alzheimer's disease (AD) represents a global health crisis. Treatments are needed to prevent, delay the onset, slow the progression, improve cognition, and reduce behavioral disturbances of AD. We review the current clinical trials and drugs in development for the treatment of AD. Methods We searched the governmental website clinicaltrials.gov where are all clinical trials conducted in the United States must be registered. We used artificial intelligence (AI) and machine le...",
+      "concepts": [
+        {
+          "name": "Drug development",
+          "score": 0.6398277282714844
+        },
+        {
+          "name": "Pipeline (software)",
+          "score": 0.5900418758392334
+        },
+        {
+          "name": "Disease",
+          "score": 0.5897493362426758
+        },
+        {
+          "name": "Drug",
+          "score": 0.547194242477417
+        },
+        {
+          "name": "Medicine",
+          "score": 0.44940468668937683
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Human-in-the-loop machine learning: a state of the art",
+      "authors": "Mosqueira-Rey, E., Hernández-Pereira, E., Alonso-Ríos, D., Bobes-Bascarán, J., & Fernández-Leal, Á.",
+      "year": 2022,
+      "journal": "Artificial Intelligence Review",
+      "doi": "https://doi.org/10.1007/s10462-022-10246-w",
+      "cited_by_count": 643,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10462-022-10246-w.pdf",
+      "apa_citation": "Mosqueira-Rey, E., Hernández-Pereira, E., Alonso-Ríos, D., Bobes-Bascarán, J., & Fernández-Leal, Á. (2022). Human-in-the-loop machine learning: a state of the art. *Artificial Intelligence Review*. https://doi.org/10.1007/s10462-022-10246-w",
+      "openalex_id": "https://openalex.org/W4292289324",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7767884731292725
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.7538565397262573
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.6845564842224121
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.6048744916915894
+        },
+        {
+          "name": "Active learning (machine learning)",
+          "score": 0.5491795539855957
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Human resource management in the age of generative artificial intelligence: Perspectives and research directions on ChatGPT",
+      "authors": "Budhwar, P., Chowdhury, S., Wood, G., Aguinis, H., Bamber, G. J., Beltran, J. R., Boselie, P., Cooke, F. L., Decker, S., DeNisi, A. S., Dey, P. K., Guest, D., Knoblich, A. J., Malik, A., Paauwe, J., Papagiannidis, S., Patel, C., Pereira, V., Ren, S., ... Rogelberg, S. G.",
+      "year": 2023,
+      "journal": "Human Resource Management Journal",
+      "doi": "https://doi.org/10.1111/1748-8583.12524",
+      "cited_by_count": 637,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1748-8583.12524",
+      "apa_citation": "Budhwar, P., Chowdhury, S., Wood, G., Aguinis, H., Bamber, G. J., Beltran, J. R., Boselie, P., Cooke, F. L., Decker, S., DeNisi, A. S., Dey, P. K., Guest, D., Knoblich, A. J., Malik, A., Paauwe, J., Papagiannidis, S., Patel, C., Pereira, V., Ren, S., ... Rogelberg, S. G. (2023). Human resource management in the age of generative artificial intelligence: Perspectives and research directions on ChatGPT. *Human Resource Management Journal*. https://doi.org/10.1111/1748-8583.12524",
+      "openalex_id": "https://openalex.org/W4383913712",
+      "abstract": "Abstract ChatGPT and its variants that use generative artificial intelligence (AI) models have rapidly become a focal point in academic and media discussions about their potential benefits and drawbacks across various sectors of the economy, democracy, society, and environment. It remains unclear whether these technologies result in job displacement or creation, or if they merely shift human labour by generating new, potentially trivial or practically irrelevant, information and decisions. Accor...",
+      "concepts": [
+        {
+          "name": "Generative grammar",
+          "score": 0.7403106093406677
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.548534631729126
+        },
+        {
+          "name": "Stakeholder",
+          "score": 0.4932634234428406
+        },
+        {
+          "name": "Scholarship",
+          "score": 0.48708227276802063
+        },
+        {
+          "name": "Realm",
+          "score": 0.4745520055294037
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A survey on deep learning tools dealing with data scarcity: definitions, challenges, solutions, tips, and applications",
+      "authors": "Alzubaidi, L., Bai, J., Al-Sabaawi, A., Santamaría, J., Albahri, A. S., Al-dabbagh, B. S. N., Fadhel, M. A., Manoufali, M., Zhang, J., Al‐Timemy, A. H., Duan, Y., Abdullah, A., Farhan, L., Lu, Y., Gupta, A., Albu, F., Abbosh, A., & Gu, Y.",
+      "year": 2023,
+      "journal": "Journal Of Big Data",
+      "doi": "https://doi.org/10.1186/s40537-023-00727-2",
+      "cited_by_count": 636,
+      "is_open_access": true,
+      "oa_url": "https://journalofbigdata.springeropen.com/counter/pdf/10.1186/s40537-023-00727-2",
+      "apa_citation": "Alzubaidi, L., Bai, J., Al-Sabaawi, A., Santamaría, J., Albahri, A. S., Al-dabbagh, B. S. N., Fadhel, M. A., Manoufali, M., Zhang, J., Al‐Timemy, A. H., Duan, Y., Abdullah, A., Farhan, L., Lu, Y., Gupta, A., Albu, F., Abbosh, A., & Gu, Y. (2023). A survey on deep learning tools dealing with data scarcity: definitions, challenges, solutions, tips, and applications. *Journal Of Big Data*. https://doi.org/10.1186/s40537-023-00727-2",
+      "openalex_id": "https://openalex.org/W4365504037",
+      "abstract": "Abstract Data scarcity is a major challenge when training deep learning (DL) models. DL demands a large amount of data to achieve exceptional performance. Unfortunately, many applications have small or inadequate data to train DL frameworks. Usually, manual labeling is needed to provide labeled data, which typically involves human annotators with a vast background of knowledge. This annotation process is costly, time-consuming, and error-prone. Usually, every DL framework is fed by a significant...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.8201981782913208
+        },
+        {
+          "name": "Deep learning",
+          "score": 0.6687391400337219
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6542463302612305
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.553928554058075
+        },
+        {
+          "name": "Generalization",
+          "score": 0.5381330847740173
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A foundation model for generalizable disease detection from retinal images",
+      "authors": "Zhou, Y., Chia, M. A., Wagner, S. K., Ayhan, M. S., Williamson, D. J., Struyven, R., Liu, T., Xu, M., Gende, M., Woodward-Court, P., Kihara, Y., Allen, N. E., Gallacher, J., Littlejohns, T. J., Aslam, T., Unwin, R. D., Black, G. C., Sergouniotis, P. I., Atan, D., ... Dick, A. D.",
+      "year": 2023,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-023-06555-x",
+      "cited_by_count": 636,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-023-06555-x.pdf",
+      "apa_citation": "Zhou, Y., Chia, M. A., Wagner, S. K., Ayhan, M. S., Williamson, D. J., Struyven, R., Liu, T., Xu, M., Gende, M., Woodward-Court, P., Kihara, Y., Allen, N. E., Gallacher, J., Littlejohns, T. J., Aslam, T., Unwin, R. D., Black, G. C., Sergouniotis, P. I., Atan, D., ... Dick, A. D. (2023). A foundation model for generalizable disease detection from retinal images. *Nature*. https://doi.org/10.1038/s41586-023-06555-x",
+      "openalex_id": "https://openalex.org/W4386697749",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7455974221229553
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6729507446289062
+        },
+        {
+          "name": "Generalizability theory",
+          "score": 0.5476067662239075
+        },
+        {
+          "name": "Retinal",
+          "score": 0.49594125151634216
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.48499175906181335
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Editor's Choice – European Society for Vascular Surgery (ESVS) 2022 Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs",
+      "authors": "Maeseneer, M. D., Kakkos, S. K., Aherne, T., Bækgaard, N., Black, S., Blomgren, L., Giannoukas, A., Gohel, M., Graaf, R. d., Hamel-Desnos, C., Jawień, A., Jaworucka-Kaczorowska, A., Lattimer, C. R., Mosti, G., Noppeney, T., Rijn, M. J. v., Stansby, G., Committee, E. G., Lindholt, J. S., ... Chakfé, N.",
+      "year": 2022,
+      "journal": "European Journal of Vascular and Endovascular Surgery",
+      "doi": "https://doi.org/10.1016/j.ejvs.2021.12.024",
+      "cited_by_count": 633,
+      "is_open_access": true,
+      "oa_url": "http://www.ejves.com/article/S1078588421009795/pdf",
+      "apa_citation": "Maeseneer, M. D., Kakkos, S. K., Aherne, T., Bækgaard, N., Black, S., Blomgren, L., Giannoukas, A., Gohel, M., Graaf, R. d., Hamel-Desnos, C., Jawień, A., Jaworucka-Kaczorowska, A., Lattimer, C. R., Mosti, G., Noppeney, T., Rijn, M. J. v., Stansby, G., Committee, E. G., Lindholt, J. S., ... Chakfé, N. (2022). Editor's Choice – European Society for Vascular Surgery (ESVS) 2022 Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs. *European Journal of Vascular and Endovascular Surgery*. https://doi.org/10.1016/j.ejvs.2021.12.024",
+      "openalex_id": "https://openalex.org/W4206813711",
+      "abstract": "Errata: Marianne G. De Maeseneer et al., Corrigendum to “European Society for Vascular Surgery (ESVS) 2022 Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs. [Eur J Vasc Endovasc Surg (2022) 63, 184-267]”, European Journal of Vascular and Endovascular Surgery,Volume 64, Issues 2–3,2022, Pages 284-285. ISSN 1078-5884. DOI: 10.1016/j.ejvs.2022.05.044",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9641735553741455
+        },
+        {
+          "name": "Varicose veins",
+          "score": 0.7275107502937317
+        },
+        {
+          "name": "Popliteal vein",
+          "score": 0.6275511980056763
+        },
+        {
+          "name": "Lower limbs venous ultrasonography",
+          "score": 0.5951189994812012
+        },
+        {
+          "name": "Surgery",
+          "score": 0.5923596620559692
+        }
+      ],
+      "type": "article"
+    }
+  ]
+}

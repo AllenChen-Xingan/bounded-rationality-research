@@ -1,0 +1,3575 @@
+{
+  "query": "Kahneman Tversky judgment decision",
+  "total_count": 19414,
+  "page": 1,
+  "per_page": 100,
+  "total_pages": 195,
+  "search_date": "2026-01-17T13:23:03.780742",
+  "filters": {
+    "concept": null,
+    "concepts": null,
+    "from_year": 1970,
+    "to_year": null,
+    "cited_by_count": null,
+    "open_access": false,
+    "peer_reviewed": false,
+    "type": null
+  },
+  "results": [
+    {
+      "title": "Does the chimpanzee have a theory of mind?",
+      "authors": "Premack, D., & Woodruff, G.",
+      "year": 1978,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/s0140525x00076512",
+      "cited_by_count": 8383,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1E96B02CD9850016B7C93BC6D2FEF1D0/S0140525X00076512a.pdf/div-class-title-does-the-chimpanzee-have-a-theory-of-mind-div.pdf",
+      "apa_citation": "Premack, D., & Woodruff, G. (1978). Does the chimpanzee have a theory of mind?. *Behavioral and Brain Sciences*. https://doi.org/10.1017/s0140525x00076512",
+      "openalex_id": "https://openalex.org/W2141538250",
+      "abstract": "Abstract An individual has a theory of mind if he imputes mental states to himself and others. A system of inferences of this kind is properly viewed as a theory because such states are not directly observable, and the system can be used to make predictions about the behavior of others. As to the mental states the chimpanzee may infer, consider those inferred by our own species, for example, purpose or intention , as well as knowledge, belief, thinking, doubt, guessing, pretending, liking , and ...",
+      "concepts": [
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.6749371886253357
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6295771598815918
+        },
+        {
+          "name": "Simple (philosophy)",
+          "score": 0.5497720837593079
+        },
+        {
+          "name": "Animal cognition",
+          "score": 0.513046145439148
+        },
+        {
+          "name": "Theory of mind",
+          "score": 0.4986441135406494
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Investor Psychology and Security Market Under‐ and Overreactions",
+      "authors": "Daniel, K., Hirshleifer, D., & Subrahmanyam, A.",
+      "year": 1998,
+      "journal": "The Journal of Finance",
+      "doi": "https://doi.org/10.1111/0022-1082.00077",
+      "cited_by_count": 5633,
+      "is_open_access": true,
+      "oa_url": "http://deepblue.lib.umich.edu/bitstream/2027.42/73431/1/0022-1082.00077.pdf",
+      "apa_citation": "Daniel, K., Hirshleifer, D., & Subrahmanyam, A. (1998). Investor Psychology and Security Market Under‐ and Overreactions. *The Journal of Finance*. https://doi.org/10.1111/0022-1082.00077",
+      "openalex_id": "https://openalex.org/W2128633294",
+      "abstract": "ABSTRACT We propose a theory of securities market under‐ and overreactions based on two well‐known psychological biases: investor overconfidence about the precision of private information; and biased self‐attribution, which causes asymmetric shifts in investors' confidence as a function of their investment outcomes. We show that overconfidence implies negative long‐lag autocorrelations, excess volatility, and, when managerial actions are correlated with stock mispricing, public‐event‐based retur...",
+      "concepts": [
+        {
+          "name": "Overconfidence effect",
+          "score": 0.8954295516014099
+        },
+        {
+          "name": "Economics",
+          "score": 0.6268904805183411
+        },
+        {
+          "name": "Predictability",
+          "score": 0.6211004257202148
+        },
+        {
+          "name": "Financial economics",
+          "score": 0.5493466854095459
+        },
+        {
+          "name": "Volatility (finance)",
+          "score": 0.49694326519966125
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Evaluating Online Labor Markets for Experimental Research: Amazon.com's Mechanical Turk",
+      "authors": "Berinsky, A. J., Huber, G. A., & Lenz, G.",
+      "year": 2012,
+      "journal": "Political Analysis",
+      "doi": "https://doi.org/10.1093/pan/mpr057",
+      "cited_by_count": 4002,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/348F95C0FBCF21C3B37D66EB432F3BA5/S1047198700013875a.pdf/div-class-title-evaluating-online-labor-markets-for-experimental-research-amazon-com-s-mechanical-turk-div.pdf",
+      "apa_citation": "Berinsky, A. J., Huber, G. A., & Lenz, G. (2012). Evaluating Online Labor Markets for Experimental Research: Amazon.com's Mechanical Turk. *Political Analysis*. https://doi.org/10.1093/pan/mpr057",
+      "openalex_id": "https://openalex.org/W2119298903",
+      "abstract": "We examine the trade-offs associated with using Amazon.com 's Mechanical Turk (MTurk) interface for subject recruitment. We first describe MTurk and its promise as a vehicle for performing low-cost and easy-to-field experiments. We then assess the internal and external validity of experiments performed using MTurk, employing a framework that can be used to evaluate other subject pools. We first investigate the characteristics of samples drawn from the MTurk population. We show that respondents r...",
+      "concepts": [
+        {
+          "name": "Replicate",
+          "score": 0.9060401916503906
+        },
+        {
+          "name": "Amazon rainforest",
+          "score": 0.8371427059173584
+        },
+        {
+          "name": "Sample (material)",
+          "score": 0.6133012175559998
+        },
+        {
+          "name": "Population",
+          "score": 0.5616734027862549
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5235081315040588
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",
+      "authors": "Dwivedi, Y. K., Hughes, L., Ismagilova, E., Aarts, G., Coombs, C., Crick, T., Duan, Y., Dwivedi, R., Edwards, J. S., Eirug, A., Galanos, V., Ilavarasan, P. V., Janssen, M., Jones, P., Kar, A. K., Kizgin, H., Kronemann, B., Lal, B., Lucini, B., ... Medaglia, R.",
+      "year": 2019,
+      "journal": "International Journal of Information Management",
+      "doi": "https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
+      "cited_by_count": 3558,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S026840121930917X",
+      "apa_citation": "Dwivedi, Y. K., Hughes, L., Ismagilova, E., Aarts, G., Coombs, C., Crick, T., Duan, Y., Dwivedi, R., Edwards, J. S., Eirug, A., Galanos, V., Ilavarasan, P. V., Janssen, M., Jones, P., Kar, A. K., Kizgin, H., Kronemann, B., Lal, B., Lucini, B., ... Medaglia, R. (2019). Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy. *International Journal of Information Management*. https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
+      "openalex_id": "https://openalex.org/W2969625533",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Pace",
+          "score": 0.8688945770263672
+        },
+        {
+          "name": "Transformative learning",
+          "score": 0.711154580116272
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.5423853993415833
+        },
+        {
+          "name": "Multidisciplinary approach",
+          "score": 0.5423179268836975
+        },
+        {
+          "name": "Supply chain",
+          "score": 0.44495099782943726
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The dominant logic: A new linkage between diversity and performance",
+      "authors": "Prahalad, C. K., & Bettis, R. A.",
+      "year": 1986,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/smj.4250070602",
+      "cited_by_count": 2819,
+      "is_open_access": true,
+      "oa_url": "http://deepblue.lib.umich.edu/bitstream/2027.42/106722/1/4250070602_ftp.pdf",
+      "apa_citation": "Prahalad, C. K., & Bettis, R. A. (1986). The dominant logic: A new linkage between diversity and performance. *Strategic Management Journal*. https://doi.org/10.1002/smj.4250070602",
+      "openalex_id": "https://openalex.org/W2034908742",
+      "abstract": "Abstract Current research offers alternative explanations to the ‘linkage’ between the pattern of diversification and performance. At least four streams of research can be identified. None of these can be considered to be a reliable, predictive theory of successful diversification. They are, at best, partial explanations. The purpose of this paper is to propose an additional ‘linkage’, conceptual at this stage, that might help our understanding of the crucial connection between diversity and per...",
+      "concepts": [
+        {
+          "name": "Linkage (software)",
+          "score": 0.7948951125144958
+        },
+        {
+          "name": "Diversification (marketing strategy)",
+          "score": 0.7849375009536743
+        },
+        {
+          "name": "Argument (complex analysis)",
+          "score": 0.5695110559463501
+        },
+        {
+          "name": "Diversity (politics)",
+          "score": 0.539205014705658
+        },
+        {
+          "name": "Conceptual framework",
+          "score": 0.4271122217178345
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Beyond the Turk: Alternative platforms for crowdsourcing behavioral research",
+      "authors": "Peer, E., Brandimarte, L., Samat, S., & Acquisti, A.",
+      "year": 2017,
+      "journal": "Journal of Experimental Social Psychology",
+      "doi": "https://doi.org/10.1016/j.jesp.2017.01.006",
+      "cited_by_count": 2768,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0022103116303201",
+      "apa_citation": "Peer, E., Brandimarte, L., Samat, S., & Acquisti, A. (2017). Beyond the Turk: Alternative platforms for crowdsourcing behavioral research. *Journal of Experimental Social Psychology*. https://doi.org/10.1016/j.jesp.2017.01.006",
+      "openalex_id": "https://openalex.org/W2585292421",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Crowdsourcing",
+          "score": 0.8366889953613281
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7223684787750244
+        },
+        {
+          "name": "Population",
+          "score": 0.5420267581939697
+        },
+        {
+          "name": "Quality (philosophy)",
+          "score": 0.44632479548454285
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.41481274366378784
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "All Frames Are Not Created Equal: A Typology and Critical Analysis of Framing Effects",
+      "authors": "Levin, I. P., Schneider, S. L., & Gaeth, G. J.",
+      "year": 1998,
+      "journal": "Organizational Behavior and Human Decision Processes",
+      "doi": "https://doi.org/10.1006/obhd.1998.2804",
+      "cited_by_count": 2514,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Levin, I. P., Schneider, S. L., & Gaeth, G. J. (1998). All Frames Are Not Created Equal: A Typology and Critical Analysis of Framing Effects. *Organizational Behavior and Human Decision Processes*. https://doi.org/10.1006/obhd.1998.2804",
+      "openalex_id": "https://openalex.org/W2080612551",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Framing (construction)",
+          "score": 0.8125759959220886
+        },
+        {
+          "name": "Typology",
+          "score": 0.715199887752533
+        },
+        {
+          "name": "Framing effect",
+          "score": 0.6988493204116821
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5975647568702698
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.5294237732887268
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Social Norms and Economic Theory",
+      "authors": "Elster, J.",
+      "year": 1989,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.3.4.99",
+      "cited_by_count": 2010,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.3.4.99",
+      "apa_citation": "Elster, J. (1989). Social Norms and Economic Theory. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.3.4.99",
+      "openalex_id": "https://openalex.org/W2081314276",
+      "abstract": "One of the most persistent cleavages in the social sciences is the opposition between two lines of thought conveniently associated with Adam Smith and Emile Durkheim, between homo economicus and homo sociologicus. Of these, the former is supposed to be guided by instrumental rationality, while the behavior of the latter is dictated by social norms. In this paper I characterize this contrast more fully, and discuss attempts by economists to reduce normoriented action to some type of optimizing be...",
+      "concepts": [
+        {
+          "name": "Homo economicus",
+          "score": 0.8492187857627869
+        },
+        {
+          "name": "Rationality",
+          "score": 0.7463430166244507
+        },
+        {
+          "name": "Opposition (politics)",
+          "score": 0.7021504640579224
+        },
+        {
+          "name": "Self-interest",
+          "score": 0.6457674503326416
+        },
+        {
+          "name": "Action (physics)",
+          "score": 0.5269121527671814
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "“Economic man” in cross-cultural perspective: Behavioral experiments in 15 small-scale societies",
+      "authors": "Henrich, J., Boyd, R., Bowles, S., Camerer, C. F., Fehr, E., Gintis, H., McElreath, R., Alvard, M., Barr, A., Ensminger, J., Henrich, N., Hill, K., Gil-White, F., Gurven, M., Marlowe, F. W., Patton, J. Q., & Tracer, D. P.",
+      "year": 2005,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/s0140525x05000142",
+      "cited_by_count": 1884,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6EFFD9263D9A5F2FE5DE9DE8FBBA4988/S0140525X05000142a.pdf/div-class-title-economic-man-in-cross-cultural-perspective-behavioral-experiments-in-15-small-scale-societies-div.pdf",
+      "apa_citation": "Henrich, J., Boyd, R., Bowles, S., Camerer, C. F., Fehr, E., Gintis, H., McElreath, R., Alvard, M., Barr, A., Ensminger, J., Henrich, N., Hill, K., Gil-White, F., Gurven, M., Marlowe, F. W., Patton, J. Q., & Tracer, D. P. (2005). “Economic man” in cross-cultural perspective: Behavioral experiments in 15 small-scale societies. *Behavioral and Brain Sciences*. https://doi.org/10.1017/s0140525x05000142",
+      "openalex_id": "https://openalex.org/W2125976408",
+      "abstract": "Researchers from across the social sciences have found consistent deviations from the predictions of the canonical model of self-interest in hundreds of experiments from around the world. This research, however, cannot determine whether the uniformity results from universal patterns of human behavior or from the limited cultural variation available among the university students used in virtually all prior experimental work. To address this, we undertook a cross-cultural study of behavior in ulti...",
+      "concepts": [
+        {
+          "name": "Variation (astronomy)",
+          "score": 0.694875955581665
+        },
+        {
+          "name": "Ultimatum game",
+          "score": 0.6766480803489685
+        },
+        {
+          "name": "Dictator game",
+          "score": 0.6396021842956543
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.5947790741920471
+        },
+        {
+          "name": "Everyday life",
+          "score": 0.589974045753479
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Consensus development methods, and their use in clinical guideline development.",
+      "authors": "Murphy, M., Black, J., Lamping, McKee, M., Sanderson, Askham, & Marteau",
+      "year": 1998,
+      "journal": "Health Technology Assessment",
+      "doi": "https://doi.org/10.3310/hta2030",
+      "cited_by_count": 1793,
+      "is_open_access": true,
+      "oa_url": "https://njl-admin.nihr.ac.uk/document/download/2003171",
+      "apa_citation": "Murphy, M., Black, J., Lamping, McKee, M., Sanderson, Askham, & Marteau (1998). Consensus development methods, and their use in clinical guideline development.. *Health Technology Assessment*. https://doi.org/10.3310/hta2030",
+      "openalex_id": "https://openalex.org/W3139553455",
+      "abstract": "T he overall aim of the NHS R&D Health Technology Assessment (HTA) programme is to ensure that high-quality research information on the costs, effectiveness and broader impact of health technologies is produced in the most efficient way for those who use, manage",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.665963888168335
+        },
+        {
+          "name": "Guideline",
+          "score": 0.6351269483566284
+        },
+        {
+          "name": "Health technology",
+          "score": 0.5432970523834229
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.4166925549507141
+        },
+        {
+          "name": "Health care",
+          "score": 0.4027409851551056
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Homo Heuristicus: Why Biased Minds Make Better Inferences",
+      "authors": "Gigerenzer, G., & Brighton, H.",
+      "year": 2009,
+      "journal": "Topics in Cognitive Science",
+      "doi": "https://doi.org/10.1111/j.1756-8765.2008.01006.x",
+      "cited_by_count": 1754,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1756-8765.2008.01006.x",
+      "apa_citation": "Gigerenzer, G., & Brighton, H. (2009). Homo Heuristicus: Why Biased Minds Make Better Inferences. *Topics in Cognitive Science*. https://doi.org/10.1111/j.1756-8765.2008.01006.x",
+      "openalex_id": "https://openalex.org/W2157581667",
+      "abstract": "Abstract Heuristics are efficient cognitive processes that ignore information. In contrast to the widely held view that less processing reduces accuracy, the study of heuristics shows that less information, computation, and time can in fact improve accuracy. We review the major progress made so far: (a) the discovery of less‐is‐more effects; (b) the study of the ecological rationality of heuristics, which examines in which environments a given strategy succeeds or fails, and why; (c) an advancem...",
+      "concepts": [
+        {
+          "name": "Heuristics",
+          "score": 0.9267294406890869
+        },
+        {
+          "name": "Exploit",
+          "score": 0.6826470494270325
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6625975966453552
+        },
+        {
+          "name": "Toolbox",
+          "score": 0.6198055148124695
+        },
+        {
+          "name": "Social heuristics",
+          "score": 0.6071785688400269
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "From Efficient Markets Theory to Behavioral Finance",
+      "authors": "Shiller, R. J.",
+      "year": 2003,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/089533003321164967",
+      "cited_by_count": 1686,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/089533003321164967",
+      "apa_citation": "Shiller, R. J. (2003). From Efficient Markets Theory to Behavioral Finance. *The Journal of Economic Perspectives*. https://doi.org/10.1257/089533003321164967",
+      "openalex_id": "https://openalex.org/W2975308768",
+      "abstract": "The efficient markets theory reached the height of its dominance in academic circles around the 1970s. Faith in this theory was eroded by a succession of discoveries of anomalies, many in the 1980s, and of evidence of excess volatility of returns. Finance literature in this decade and after suggests a more nuanced view of the value of the efficient markets theory, and, starting in the 1990s, a blossoming of research on behavioral finance. Some important developments since 1990 include feedback t...",
+      "concepts": [
+        {
+          "name": "Behavioral economics",
+          "score": 0.6930139660835266
+        },
+        {
+          "name": "Economics",
+          "score": 0.6382042169570923
+        },
+        {
+          "name": "Dominance (genetics)",
+          "score": 0.5940295457839966
+        },
+        {
+          "name": "Volatility (finance)",
+          "score": 0.5772340297698975
+        },
+        {
+          "name": "Financial economics",
+          "score": 0.5722422003746033
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Bayesian inference for psychology. Part I: Theoretical advantages and practical ramifications",
+      "authors": "Wagenmakers, E., Marsman, M., Jamil, T., Ly, A., Verhagen, J., Love, J., Selker, R., Gronau, Q. F., Šmíra, M., Epskamp, S., Matzke, D., Rouder, J. N., & Morey, R. D.",
+      "year": 2017,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/s13423-017-1343-3",
+      "cited_by_count": 1618,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/s13423-017-1343-3.pdf",
+      "apa_citation": "Wagenmakers, E., Marsman, M., Jamil, T., Ly, A., Verhagen, J., Love, J., Selker, R., Gronau, Q. F., Šmíra, M., Epskamp, S., Matzke, D., Rouder, J. N., & Morey, R. D. (2017). Bayesian inference for psychology. Part I: Theoretical advantages and practical ramifications. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/s13423-017-1343-3",
+      "openalex_id": "https://openalex.org/W2742569683",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Bayesian probability",
+          "score": 0.728711724281311
+        },
+        {
+          "name": "Bayesian statistics",
+          "score": 0.679722249507904
+        },
+        {
+          "name": "Bayesian inference",
+          "score": 0.6388046741485596
+        },
+        {
+          "name": "Inference",
+          "score": 0.6344190239906311
+        },
+        {
+          "name": "Bayesian experimental design",
+          "score": 0.5881004333496094
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Strategy research: governance and competence perspectives",
+      "authors": "Williamson, O. E.",
+      "year": 1999,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/(sici)1097-0266(199912)20:12<1087::aid-smj71>3.0.co;2-z",
+      "cited_by_count": 1566,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/%28SICI%291097-0266%28199912%2920%3A12%3C1087%3A%3AAID-SMJ71%3E3.0.CO%3B2-Z",
+      "apa_citation": "Williamson, O. E. (1999). Strategy research: governance and competence perspectives. *Strategic Management Journal*. https://doi.org/10.1002/(sici)1097-0266(199912)20:12<1087::aid-smj71>3.0.co;2-z",
+      "openalex_id": "https://openalex.org/W2097273566",
+      "abstract": "Business strategy is a complex subject and is usefully examined from several perspectives. This paper applies the lenses of governance and competence to the study of strategy. Both the governance and the competence perspectives have had the benefit of distinguished antecedents. They have also had to deal with tautological reputations. I begin with the governance perspective, with emphasis on the six key moves through which it has been operationalized. I then examine the competence perspective in...",
+      "concepts": [
+        {
+          "name": "Operationalization",
+          "score": 0.9178880453109741
+        },
+        {
+          "name": "Competence (human resources)",
+          "score": 0.8508138656616211
+        },
+        {
+          "name": "Corporate governance",
+          "score": 0.7444393634796143
+        },
+        {
+          "name": "Transaction cost",
+          "score": 0.604253888130188
+        },
+        {
+          "name": "Database transaction",
+          "score": 0.56783527135849
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Driven to Distraction: Extraneous Events and Underreaction to Earnings News",
+      "authors": "Hirshleifer, D., Lim, S. S., & Teoh, S. H.",
+      "year": 2009,
+      "journal": "The Journal of Finance",
+      "doi": "https://doi.org/10.1111/j.1540-6261.2009.01501.x",
+      "cited_by_count": 1515,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.2009.01501.x",
+      "apa_citation": "Hirshleifer, D., Lim, S. S., & Teoh, S. H. (2009). Driven to Distraction: Extraneous Events and Underreaction to Earnings News. *The Journal of Finance*. https://doi.org/10.1111/j.1540-6261.2009.01501.x",
+      "openalex_id": "https://openalex.org/W3122186295",
+      "abstract": "ABSTRACT Recent studies propose that limited investor attention causes market underreactions. This paper directly tests this explanation by measuring the information load faced by investors. The investor distraction hypothesis holds that extraneous news inhibits market reactions to relevant news. We find that the immediate price and volume reaction to a firm's earnings surprise is much weaker, and post‐announcement drift much stronger, when a greater number of same‐day earnings announcements are...",
+      "concepts": [
+        {
+          "name": "Distraction",
+          "score": 0.9377438426017761
+        },
+        {
+          "name": "Earnings",
+          "score": 0.8904619216918945
+        },
+        {
+          "name": "Earnings surprise",
+          "score": 0.8539000749588013
+        },
+        {
+          "name": "Surprise",
+          "score": 0.7402808666229248
+        },
+        {
+          "name": "Post-earnings-announcement drift",
+          "score": 0.6649825572967529
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The impact of online reviews on hotel booking intentions and perception of trust",
+      "authors": "Sparks, B., & Browning, V.",
+      "year": 2011,
+      "journal": "Tourism Management",
+      "doi": "https://doi.org/10.1016/j.tourman.2010.12.011",
+      "cited_by_count": 1504,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Sparks, B., & Browning, V. (2011). The impact of online reviews on hotel booking intentions and perception of trust. *Tourism Management*. https://doi.org/10.1016/j.tourman.2010.12.011",
+      "openalex_id": "https://openalex.org/W1991622328",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Interpersonal communication",
+          "score": 0.6778631210327148
+        },
+        {
+          "name": "Perception",
+          "score": 0.6009833216667175
+        },
+        {
+          "name": "Framing (construction)",
+          "score": 0.597381055355072
+        },
+        {
+          "name": "Tourism",
+          "score": 0.5280562043190002
+        },
+        {
+          "name": "Advertising",
+          "score": 0.5070736408233643
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Employee Voice and Silence",
+      "authors": "Morrison, E. W.",
+      "year": 2014,
+      "journal": "Annual Review of Organizational Psychology and Organizational Behavior",
+      "doi": "https://doi.org/10.1146/annurev-orgpsych-031413-091328",
+      "cited_by_count": 1363,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-orgpsych-031413-091328",
+      "apa_citation": "Morrison, E. W. (2014). Employee Voice and Silence. *Annual Review of Organizational Psychology and Organizational Behavior*. https://doi.org/10.1146/annurev-orgpsych-031413-091328",
+      "openalex_id": "https://openalex.org/W2022669491",
+      "abstract": "When employees voluntarily communicate suggestions, concerns, information about problems, or work-related opinions to someone in a higher organizational position, they are engaging in upward voice. When they withhold such input, they are displaying silence and depriving their organization of potentially useful information. In this article, I review the current state of knowledge about the factors and motivational processes that affect whether employees engage in upward voice or remain silent whe...",
+      "concepts": [
+        {
+          "name": "Silence",
+          "score": 0.9072489738464355
+        },
+        {
+          "name": "Employee voice",
+          "score": 0.802071213722229
+        },
+        {
+          "name": "Affect (linguistics)",
+          "score": 0.70801842212677
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5463535785675049
+        },
+        {
+          "name": "Public relations",
+          "score": 0.43697088956832886
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Role of Affect in Decision Making",
+      "authors": "Loewenstein, G., & Lerner, J. S.",
+      "year": 2002,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1093/oso/9780195126013.003.0031",
+      "cited_by_count": 1323,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Loewenstein, G., & Lerner, J. S. (2002). The Role of Affect in Decision Making. *Unknown Source*. https://doi.org/10.1093/oso/9780195126013.003.0031",
+      "openalex_id": "https://openalex.org/W2942761823",
+      "abstract": "Abstract Until recently, emotions attracted little attention from decision researchers. Decision making was viewed as a cognitive process—a matter of estimating which of various alternative actions would yield the most positive consequences. Decision makers were assumed to evaluate the potential consequences of their decisions dispassionately and to choose actions that maximized the “utility” of those consequences. Once chosen, it was assumed that the utility-maximizing course of action would be...",
+      "concepts": [
+        {
+          "name": "Affect (linguistics)",
+          "score": 0.692188024520874
+        },
+        {
+          "name": "Decision field theory",
+          "score": 0.6589322686195374
+        },
+        {
+          "name": "Cognition",
+          "score": 0.5349314212799072
+        },
+        {
+          "name": "Heuristics",
+          "score": 0.5175135135650635
+        },
+        {
+          "name": "Decision theory",
+          "score": 0.4991297721862793
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "Innovation objectives, knowledge sources, and the benefits of breadth",
+      "authors": "Leiponen, A., & Helfat, C. E.",
+      "year": 2009,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/smj.807",
+      "cited_by_count": 1305,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.807",
+      "apa_citation": "Leiponen, A., & Helfat, C. E. (2009). Innovation objectives, knowledge sources, and the benefits of breadth. *Strategic Management Journal*. https://doi.org/10.1002/smj.807",
+      "openalex_id": "https://openalex.org/W2059804181",
+      "abstract": "Abstract Given the inherent risk of innovative activity, firms can improve the odds of success by pursuing multiple parallel objectives. Because innovation draws on many sources of ideas, firms also may improve their odds of successful innovation by accessing a large number of knowledge sources. In this study, we conduct one of the first firm‐level statistical analyses of the impact on innovation of breadth in both innovation objectives and knowledge sources. The empirical results suggest that b...",
+      "concepts": [
+        {
+          "name": "Odds",
+          "score": 0.8700801134109497
+        },
+        {
+          "name": "Business",
+          "score": 0.5081512928009033
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.45943304896354675
+        },
+        {
+          "name": "Marketing",
+          "score": 0.4384322464466095
+        },
+        {
+          "name": "Cognition",
+          "score": 0.4245147407054901
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Metacognitive Experiences in Consumer Judgment and Decision Making",
+      "authors": "Schwarz, N.",
+      "year": 2004,
+      "journal": "Journal of Consumer Psychology",
+      "doi": "https://doi.org/10.1207/s15327663jcp1404_2",
+      "cited_by_count": 1288,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1207/s15327663jcp1404_2",
+      "apa_citation": "Schwarz, N. (2004). Metacognitive Experiences in Consumer Judgment and Decision Making. *Journal of Consumer Psychology*. https://doi.org/10.1207/s15327663jcp1404_2",
+      "openalex_id": "https://openalex.org/W2059052306",
+      "abstract": "Human reasoning is accompanied by metacognitive experiences, most notably the ease or difficulty of recall and thought generation and the fluency with which new information can be processed. These experiences are informative in their own right. They can serve as a basis of judgment in addition to, or at the expense of, declarative information and can qualify the conclusions drawn from recalled content. What exactly people conclude from a given metacognitive experience depends on the naive theory...",
+      "concepts": [
+        {
+          "name": "Metacognition",
+          "score": 0.7871547937393188
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7250142097473145
+        },
+        {
+          "name": "Recall",
+          "score": 0.6324357986450195
+        },
+        {
+          "name": "Experiential learning",
+          "score": 0.553359866142273
+        },
+        {
+          "name": "Fluency",
+          "score": 0.5410816073417664
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Market Efficiency, Long-Term Returns, and Behavioral Finance",
+      "authors": "Fama, E. F.",
+      "year": 1997,
+      "journal": "SSRN Electronic Journal",
+      "doi": "https://doi.org/10.2139/ssrn.15108",
+      "cited_by_count": 1279,
+      "is_open_access": true,
+      "oa_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=15108",
+      "apa_citation": "Fama, E. F. (1997). Market Efficiency, Long-Term Returns, and Behavioral Finance. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.15108",
+      "openalex_id": "https://openalex.org/W4205384207",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Term (time)",
+          "score": 0.7670383453369141
+        },
+        {
+          "name": "Economics",
+          "score": 0.46137604117393494
+        },
+        {
+          "name": "Finance",
+          "score": 0.42805758118629456
+        },
+        {
+          "name": "Business",
+          "score": 0.4269300103187561
+        },
+        {
+          "name": "Market efficiency",
+          "score": 0.4260694980621338
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Physicians and Implicit Bias: How Doctors May Unwittingly Perpetuate Health Care Disparities",
+      "authors": "Chapman, E. N., Kaatz, A., & Carnes, M.",
+      "year": 2013,
+      "journal": "Journal of General Internal Medicine",
+      "doi": "https://doi.org/10.1007/s11606-013-2441-1",
+      "cited_by_count": 1258,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11606-013-2441-1.pdf",
+      "apa_citation": "Chapman, E. N., Kaatz, A., & Carnes, M. (2013). Physicians and Implicit Bias: How Doctors May Unwittingly Perpetuate Health Care Disparities. *Journal of General Internal Medicine*. https://doi.org/10.1007/s11606-013-2441-1",
+      "openalex_id": "https://openalex.org/W1985892520",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Implicit bias",
+          "score": 0.9097466468811035
+        },
+        {
+          "name": "Race (biology)",
+          "score": 0.6868982315063477
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6321510672569275
+        },
+        {
+          "name": "Health care",
+          "score": 0.6181782484054565
+        },
+        {
+          "name": "Ethnic group",
+          "score": 0.5977596640586853
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Salience Theory of Choice Under Risk",
+      "authors": "Bordalo, P., Gennaioli, N., & Shleifer, A.",
+      "year": 2012,
+      "journal": "The Quarterly Journal of Economics",
+      "doi": "https://doi.org/10.1093/qje/qjs018",
+      "cited_by_count": 1248,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/qje/article-pdf/127/3/1243/30456683/qjs018.pdf",
+      "apa_citation": "Bordalo, P., Gennaioli, N., & Shleifer, A. (2012). Salience Theory of Choice Under Risk. *The Quarterly Journal of Economics*. https://doi.org/10.1093/qje/qjs018",
+      "openalex_id": "https://openalex.org/W2140619986",
+      "abstract": "Abstract We present a theory of choice among lotteries in which the decision maker's attention is drawn to (precisely defined) salient payoffs. This leads the decision maker to a context-dependent representation of lotteries in which true probabilities are replaced by decision weights distorted in favor of salient payoffs. By specifying decision weights as a function of payoffs, our model provides a novel and unified account of many empirical phenomena, including frequent risk-seeking behavior, ...",
+      "concepts": [
+        {
+          "name": "Salience (neuroscience)",
+          "score": 0.8265518546104431
+        },
+        {
+          "name": "Salient",
+          "score": 0.7589576840400696
+        },
+        {
+          "name": "Prospect theory",
+          "score": 0.6497615575790405
+        },
+        {
+          "name": "Mathematical economics",
+          "score": 0.6205475330352783
+        },
+        {
+          "name": "Subjective expected utility",
+          "score": 0.5699466466903687
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Shaping the Next One Hundred Years: New Methods for Quantitative, Long-Term Policy Analysis",
+      "authors": "Lempert, R. J., Popper, S. W., & Bankes, S. C.",
+      "year": 2003,
+      "journal": "RAND Corporation eBooks",
+      "doi": "https://doi.org/10.7249/mr1626",
+      "cited_by_count": 1183,
+      "is_open_access": true,
+      "oa_url": "https://www.rand.org/content/dam/rand/pubs/monograph_reports/2007/MR1626.pdf",
+      "apa_citation": "Lempert, R. J., Popper, S. W., & Bankes, S. C. (2003). Shaping the Next One Hundred Years: New Methods for Quantitative, Long-Term Policy Analysis. *RAND Corporation eBooks*. https://doi.org/10.7249/mr1626",
+      "openalex_id": "https://openalex.org/W607674676",
+      "abstract": "The checkered history of predicting the future — e.g., “Man will never fly” — has dissuaded policymakers from considering the long-term effects of decisions. New analytic methods, enabled by modern computers, transform our ability to reason about the future. The authors here demonstrate a quantitative approach to long-term policy analysis (LTPA). Robust methods enable decisionmakers to examine a vast range of futures and design adaptive strategies to be robust across them. Using sustainable deve...",
+      "concepts": [
+        {
+          "name": "Futures contract",
+          "score": 0.7079792022705078
+        },
+        {
+          "name": "Term (time)",
+          "score": 0.6853025555610657
+        },
+        {
+          "name": "Computer science",
+          "score": 0.47090888023376465
+        },
+        {
+          "name": "Range (aeronautics)",
+          "score": 0.46674591302871704
+        },
+        {
+          "name": "Operations research",
+          "score": 0.44151052832603455
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Toward a Rational and Mechanistic Account of Mental Effort",
+      "authors": "Shenhav, A., Musslick, S., Lieder, F., Kool, W., Griffiths, T. L., Cohen, J. D., & Botvinick, M.",
+      "year": 2017,
+      "journal": "Annual Review of Neuroscience",
+      "doi": "https://doi.org/10.1146/annurev-neuro-072116-031526",
+      "cited_by_count": 1069,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-neuro-072116-031526",
+      "apa_citation": "Shenhav, A., Musslick, S., Lieder, F., Kool, W., Griffiths, T. L., Cohen, J. D., & Botvinick, M. (2017). Toward a Rational and Mechanistic Account of Mental Effort. *Annual Review of Neuroscience*. https://doi.org/10.1146/annurev-neuro-072116-031526",
+      "openalex_id": "https://openalex.org/W2600886565",
+      "abstract": "In spite of its familiar phenomenology, the mechanistic basis for mental effort remains poorly understood. Although most researchers agree that mental effort is aversive and stems from limitations in our capacity to exercise cognitive control, it is unclear what gives rise to those limitations and why they result in an experience of control as costly. The presence of these control costs also raises further questions regarding how best to allocate mental effort to minimize those costs and maximiz...",
+      "concepts": [
+        {
+          "name": "Cognition",
+          "score": 0.628386914730072
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6107609272003174
+        },
+        {
+          "name": "Mental effort",
+          "score": 0.5743327140808105
+        },
+        {
+          "name": "Mechanism (biology)",
+          "score": 0.5352082848548889
+        },
+        {
+          "name": "Control (management)",
+          "score": 0.5043078660964966
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Metaphors We Think With: The Role of Metaphor in Reasoning",
+      "authors": "Thibodeau, P. H., & Boroditsky, L.",
+      "year": 2011,
+      "journal": "PLoS ONE",
+      "doi": "https://doi.org/10.1371/journal.pone.0016782",
+      "cited_by_count": 1053,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0016782&type=printable",
+      "apa_citation": "Thibodeau, P. H., & Boroditsky, L. (2011). Metaphors We Think With: The Role of Metaphor in Reasoning. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0016782",
+      "openalex_id": "https://openalex.org/W2033778615",
+      "abstract": "The way we talk about complex and abstract ideas is suffused with metaphor. In five experiments, we explore how these metaphors influence the way that we reason about complex issues and forage for further information about them. We find that even the subtlest instantiation of a metaphor (via a single word) can have a powerful influence over how people attempt to solve social problems like crime and how they gather information to make \"well-informed\" decisions. Interestingly, we find that the inf...",
+      "concepts": [
+        {
+          "name": "Metaphor",
+          "score": 0.7584869861602783
+        },
+        {
+          "name": "Epistemology",
+          "score": 0.4480232000350952
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.42502784729003906
+        },
+        {
+          "name": "Psychology",
+          "score": 0.30212441086769104
+        },
+        {
+          "name": "Philosophy",
+          "score": 0.21198564767837524
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Cognitive Reflection Test as a predictor of performance on heuristics-and-biases tasks",
+      "authors": "Toplak, M. E., West, R. F., & Stanovich, K. E.",
+      "year": 2011,
+      "journal": "Memory & Cognition",
+      "doi": "https://doi.org/10.3758/s13421-011-0104-1",
+      "cited_by_count": 1024,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/s13421-011-0104-1.pdf",
+      "apa_citation": "Toplak, M. E., West, R. F., & Stanovich, K. E. (2011). The Cognitive Reflection Test as a predictor of performance on heuristics-and-biases tasks. *Memory & Cognition*. https://doi.org/10.3758/s13421-011-0104-1",
+      "openalex_id": "https://openalex.org/W2081056419",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.8665956258773804
+        },
+        {
+          "name": "Heuristics",
+          "score": 0.8069068193435669
+        },
+        {
+          "name": "Cognition",
+          "score": 0.6406589150428772
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.6377173662185669
+        },
+        {
+          "name": "Variance (accounting)",
+          "score": 0.5885090231895447
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Consumer Perceptions of Price (Un)Fairness",
+      "authors": "Bolton, L. E., Warlop, L., & Alba, J. W.",
+      "year": 2003,
+      "journal": "Journal of Consumer Research",
+      "doi": "https://doi.org/10.1086/346244",
+      "cited_by_count": 1015,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/jcr/article-pdf/29/4/474/17927713/29-4-474.pdf",
+      "apa_citation": "Bolton, L. E., Warlop, L., & Alba, J. W. (2003). Consumer Perceptions of Price (Un)Fairness. *Journal of Consumer Research*. https://doi.org/10.1086/346244",
+      "openalex_id": "https://openalex.org/W2170500788",
+      "abstract": "A series of studies demonstrates that consumers are inclined to believe that the selling price of a good or service is substantially higher than its fair price. Consumers appear sensitive to several reference points--including past prices, competitor prices, and cost of goods sold--but underestimate the effects of inflation, overattribute price differences to profit, and fail to take into account the full range of vendor costs. Potential corrective interventions--such as providing historical pri...",
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.6176628470420837
+        },
+        {
+          "name": "Vendor",
+          "score": 0.5908967852592468
+        },
+        {
+          "name": "Microeconomics",
+          "score": 0.534464955329895
+        },
+        {
+          "name": "Profit (economics)",
+          "score": 0.49662667512893677
+        },
+        {
+          "name": "Transaction cost",
+          "score": 0.4796888530254364
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Portrait of the angry decision maker: how appraisal tendencies shape anger's influence on cognition",
+      "authors": "Lerner, J. S., & Tiedens, L. Z.",
+      "year": 2006,
+      "journal": "Journal of Behavioral Decision Making",
+      "doi": "https://doi.org/10.1002/bdm.515",
+      "cited_by_count": 976,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/bdm.515",
+      "apa_citation": "Lerner, J. S., & Tiedens, L. Z. (2006). Portrait of the angry decision maker: how appraisal tendencies shape anger's influence on cognition. *Journal of Behavioral Decision Making*. https://doi.org/10.1002/bdm.515",
+      "openalex_id": "https://openalex.org/W2125980682",
+      "abstract": "Abstract This paper reviews the impact of anger on judgment and decision making. Section I proposes that anger merits special attention in the study of judgment and decision making because the effects of anger often diverge from those of other negative emotions. Section II presents an Appraisal‐Tendency Framework for predicting and organizing such effects. Section III reviews empirical evidence for the uniqueness of anger's relations to judgment and decision making. Section IV connects the Appra...",
+      "concepts": [
+        {
+          "name": "Anger",
+          "score": 0.9405513405799866
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7428770065307617
+        },
+        {
+          "name": "Section (typography)",
+          "score": 0.6396076679229736
+        },
+        {
+          "name": "Appraisal theory",
+          "score": 0.5861888527870178
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.538436233997345
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The economics and psychology of personality traits",
+      "authors": "Borghans, L., Duckworth, A., Heckman, J. J., & Weel, B. t.",
+      "year": 2008,
+      "journal": "Data Archiving and Networked Services (DANS)",
+      "doi": "https://doi.org/10.26481/umaror.2008001",
+      "cited_by_count": 975,
+      "is_open_access": true,
+      "oa_url": "https://cris.maastrichtuniversity.nl/en/publications/00ee4c7d-33eb-4792-a610-75f9a02a89c6",
+      "apa_citation": "Borghans, L., Duckworth, A., Heckman, J. J., & Weel, B. t. (2008). The economics and psychology of personality traits. *Data Archiving and Networked Services (DANS)*. https://doi.org/10.26481/umaror.2008001",
+      "openalex_id": "https://openalex.org/W3123344346",
+      "abstract": "This paper explores the interface between personality psychology and economics. We examine the predictive power of personality and the stability of personality traits over the life cycle. We develop simple analytical frameworks for interpreting the evidence in personality psychology and suggest promising avenues for future research.",
+      "concepts": [
+        {
+          "name": "Personality",
+          "score": 0.7338107824325562
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6410493850708008
+        },
+        {
+          "name": "Predictive power",
+          "score": 0.6021310091018677
+        },
+        {
+          "name": "Big Five personality traits",
+          "score": 0.5477133393287659
+        },
+        {
+          "name": "Big Five personality traits and culture",
+          "score": 0.5392303466796875
+        }
+      ],
+      "type": "paratext"
+    },
+    {
+      "title": "Distributed Neural Representation of Expected Value",
+      "authors": "Knutson, B., Taylor, J., Kaufman, M. T., Peterson, R., & Glover, G. H.",
+      "year": 2005,
+      "journal": "Journal of Neuroscience",
+      "doi": "https://doi.org/10.1523/jneurosci.0642-05.2005",
+      "cited_by_count": 953,
+      "is_open_access": true,
+      "oa_url": "https://www.jneurosci.org/content/jneuro/25/19/4806.full.pdf",
+      "apa_citation": "Knutson, B., Taylor, J., Kaufman, M. T., Peterson, R., & Glover, G. H. (2005). Distributed Neural Representation of Expected Value. *Journal of Neuroscience*. https://doi.org/10.1523/jneurosci.0642-05.2005",
+      "openalex_id": "https://openalex.org/W2163979049",
+      "abstract": "Anticipated reward magnitude and probability comprise dual components of expected value (EV), a cornerstone of economic and psychological theory. However, the neural mechanisms that compute EV have not been characterized. Using event-related functional magnetic resonance imaging, we examined neural activation as subjects anticipated monetary gains and losses that varied in magnitude and probability. Group analyses indicated that, although the subcortical nucleus accumbens (NAcc) activated propor...",
+      "concepts": [
+        {
+          "name": "Nucleus accumbens",
+          "score": 0.6909709572792053
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.6029349565505981
+        },
+        {
+          "name": "Psychology",
+          "score": 0.577265202999115
+        },
+        {
+          "name": "Functional magnetic resonance imaging",
+          "score": 0.545123279094696
+        },
+        {
+          "name": "Prefrontal cortex",
+          "score": 0.5270445942878723
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Anomalies: Risk Aversion",
+      "authors": "Rabin, M., & Thaler, R. H.",
+      "year": 2001,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.15.1.219",
+      "cited_by_count": 953,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.15.1.219",
+      "apa_citation": "Rabin, M., & Thaler, R. H. (2001). Anomalies: Risk Aversion. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.15.1.219",
+      "openalex_id": "https://openalex.org/W1989005086",
+      "abstract": "Economists ubiquitously employ a simple and elegant explanation for risk aversion: It derives from the concavity of the utility-of-wealth function within the expected-utility framework. We show that this explanation is not plausible in most applications, since anything more than economically negligible risk aversion over moderate stakes requires a utility-of-wealth function that is so concave that it predicts absurdly severe risk aversion over very large stakes. We present examples of how the ex...",
+      "concepts": [
+        {
+          "name": "Risk aversion (psychology)",
+          "score": 0.8328973650932312
+        },
+        {
+          "name": "Economics",
+          "score": 0.7563401460647583
+        },
+        {
+          "name": "Loss aversion",
+          "score": 0.6467162370681763
+        },
+        {
+          "name": "Isoelastic utility",
+          "score": 0.630621612071991
+        },
+        {
+          "name": "Expected utility hypothesis",
+          "score": 0.6203215718269348
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The description–experience gap in risky choice",
+      "authors": "Hertwig, R., & Erev, I.",
+      "year": 2009,
+      "journal": "Trends in Cognitive Sciences",
+      "doi": "https://doi.org/10.1016/j.tics.2009.09.004",
+      "cited_by_count": 933,
+      "is_open_access": true,
+      "oa_url": "http://www.cell.com/article/S1364661309002125/pdf",
+      "apa_citation": "Hertwig, R., & Erev, I. (2009). The description–experience gap in risky choice. *Trends in Cognitive Sciences*. https://doi.org/10.1016/j.tics.2009.09.004",
+      "openalex_id": "https://openalex.org/W2120492617",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.8493630886077881
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.4995908737182617
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.3224918246269226
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Imaginary Relish and Exquisite Torture: The Elaborated Intrusion Theory of Desire.",
+      "authors": "Kavanagh, D. J., Andrade, J., & May, J.",
+      "year": 2005,
+      "journal": "Psychological Review",
+      "doi": "https://doi.org/10.1037/0033-295x.112.2.446",
+      "cited_by_count": 933,
+      "is_open_access": true,
+      "oa_url": "http://hdl.handle.net/10026.1/988",
+      "apa_citation": "Kavanagh, D. J., Andrade, J., & May, J. (2005). Imaginary Relish and Exquisite Torture: The Elaborated Intrusion Theory of Desire.. *Psychological Review*. https://doi.org/10.1037/0033-295x.112.2.446",
+      "openalex_id": "https://openalex.org/W2141738416",
+      "abstract": "The authors argue that human desire involves conscious cognition that has strong affective connotation and is potentially involved in the determination of appetitive behavior rather than being epiphenomenal to it. Intrusive thoughts about appetitive targets are triggered automatically by external or physiological cues and by cognitive associates. When intrusions elicit significant pleasure or relief, cognitive elaboration usually ensues. Elaboration competes with concurrent cognitive tasks throu...",
+      "concepts": [
+        {
+          "name": "The Imaginary",
+          "score": 0.8594790697097778
+        },
+        {
+          "name": "Torture",
+          "score": 0.7519470453262329
+        },
+        {
+          "name": "Intrusion",
+          "score": 0.6471915245056152
+        },
+        {
+          "name": "Psychology",
+          "score": 0.526769757270813
+        },
+        {
+          "name": "Computer security",
+          "score": 0.38513749837875366
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Persuasion Bias, Social Influence, and Unidimensional Opinions",
+      "authors": "DeMarzo, P. M., Vayanos, D., & Zwiebel, J.",
+      "year": 2003,
+      "journal": "The Quarterly Journal of Economics",
+      "doi": "https://doi.org/10.1162/00335530360698469",
+      "cited_by_count": 926,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/qje/article-pdf/118/3/909/5472964/118-3-909.pdf",
+      "apa_citation": "DeMarzo, P. M., Vayanos, D., & Zwiebel, J. (2003). Persuasion Bias, Social Influence, and Unidimensional Opinions. *The Quarterly Journal of Economics*. https://doi.org/10.1162/00335530360698469",
+      "openalex_id": "https://openalex.org/W3125863268",
+      "abstract": "We propose a boundedly rational model of opinion formation in which individuals are subject to persuasion bias; that is, they fail to account for possible repetition in the information they receive. We show that persuasion bias implies the phenomenon of social influence, whereby one's influence on group opinions depends not only on accuracy, but also on how well-connected one is in the social network that determines communication. Persuasion bias also implies the phenomenon of unidimensional opi...",
+      "concepts": [
+        {
+          "name": "Persuasion",
+          "score": 0.9651972055435181
+        },
+        {
+          "name": "Phenomenon",
+          "score": 0.6327711343765259
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5869594216346741
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.5581454038619995
+        },
+        {
+          "name": "Natural (archaeology)",
+          "score": 0.5031208395957947
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Information systems and organizational change",
+      "authors": "Keen, P. G. W.",
+      "year": 1981,
+      "journal": "Communications of the ACM",
+      "doi": "https://doi.org/10.1145/358527.358543",
+      "cited_by_count": 908,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/358527.358543",
+      "apa_citation": "Keen, P. G. W. (1981). Information systems and organizational change. *Communications of the ACM*. https://doi.org/10.1145/358527.358543",
+      "openalex_id": "https://openalex.org/W1982272301",
+      "abstract": "article Free Access Share on Information systems and organizational change Author: Peter G. W. Keen Massachusetts Institute of Technology, Cambridge Massachusetts Institute of Technology, CambridgeView Profile Authors Info & Claims Communications of the ACMVolume 24Issue 1Jan. 1981 pp 24–33https://doi.org/10.1145/358527.358543Published:01 January 1981Publication History 542citation16,363DownloadsMetricsTotal Citations542Total Downloads16,363Last 12 Months627Last 6 weeks129 Get Citation AlertsNew...",
+      "concepts": [
+        {
+          "name": "Citation",
+          "score": 0.7767908573150635
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5566493272781372
+        },
+        {
+          "name": "Organizational change",
+          "score": 0.4745888411998749
+        },
+        {
+          "name": "Information system",
+          "score": 0.44092270731925964
+        },
+        {
+          "name": "Information technology",
+          "score": 0.4262159466743469
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "From Homo Economicus to Homo Sapiens",
+      "authors": "Thaler, R. H.",
+      "year": 2000,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.14.1.133",
+      "cited_by_count": 900,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.14.1.133",
+      "apa_citation": "Thaler, R. H. (2000). From Homo Economicus to Homo Sapiens. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.14.1.133",
+      "openalex_id": "https://openalex.org/W2117398432",
+      "abstract": "In responding to a request for predictions about the future of economics, I predict that Homo Economicus will evolve into Homo Sapiens, or, more simply put, economics will become more related to human behavior. My specific predictions are that Homo Economicus will start to lose IQ, will become a slower learner, will start interacting with other species, and that economists will start to study human cognition, human emotion, and will distinguish more clearly between normative and descriptive theo...",
+      "concepts": [
+        {
+          "name": "Homo economicus",
+          "score": 0.9961303472518921
+        },
+        {
+          "name": "Homo sapiens",
+          "score": 0.8989616632461548
+        },
+        {
+          "name": "Normative",
+          "score": 0.7467808127403259
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.5756716728210449
+        },
+        {
+          "name": "Economics",
+          "score": 0.462236225605011
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Cognitive biases associated with medical decisions: a systematic review",
+      "authors": "Saposnik, G., Redelmeier, D. A., Ruff, C. C., & Tobler, P. N.",
+      "year": 2016,
+      "journal": "BMC Medical Informatics and Decision Making",
+      "doi": "https://doi.org/10.1186/s12911-016-0377-1",
+      "cited_by_count": 897,
+      "is_open_access": true,
+      "oa_url": "https://bmcmedinformdecismak.biomedcentral.com/counter/pdf/10.1186/s12911-016-0377-1",
+      "apa_citation": "Saposnik, G., Redelmeier, D. A., Ruff, C. C., & Tobler, P. N. (2016). Cognitive biases associated with medical decisions: a systematic review. *BMC Medical Informatics and Decision Making*. https://doi.org/10.1186/s12911-016-0377-1",
+      "openalex_id": "https://openalex.org/W2548421507",
+      "abstract": "Overconfidence, the anchoring effect, information and availability bias, and tolerance to risk may be associated with diagnostic inaccuracies or suboptimal management. More comprehensive studies are needed to determine the prevalence of cognitive biases and personality traits and their potential impact on physicians' decisions, medical errors, and patient outcomes.",
+      "concepts": [
+        {
+          "name": "Cognitive bias",
+          "score": 0.6924301385879517
+        },
+        {
+          "name": "Overconfidence effect",
+          "score": 0.6393256187438965
+        },
+        {
+          "name": "Cognition",
+          "score": 0.6356693506240845
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.5428204536437988
+        },
+        {
+          "name": "Clinical psychology",
+          "score": 0.5374027490615845
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "A framework for comparing customer satisfaction across individuals and product categories",
+      "authors": "Johnson, M. D., & Fornell, C.",
+      "year": 1991,
+      "journal": "Journal of Economic Psychology",
+      "doi": "https://doi.org/10.1016/0167-4870(91)90016-m",
+      "cited_by_count": 894,
+      "is_open_access": true,
+      "oa_url": "https://hdl.handle.net/2027.42/29302",
+      "apa_citation": "Johnson, M. D., & Fornell, C. (1991). A framework for comparing customer satisfaction across individuals and product categories. *Journal of Economic Psychology*. https://doi.org/10.1016/0167-4870(91)90016-m",
+      "openalex_id": "https://openalex.org/W2138411682",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Customer satisfaction",
+          "score": 0.8038933277130127
+        },
+        {
+          "name": "Product (mathematics)",
+          "score": 0.6479378938674927
+        },
+        {
+          "name": "Marketing",
+          "score": 0.6377456188201904
+        },
+        {
+          "name": "Index (typography)",
+          "score": 0.6291471123695374
+        },
+        {
+          "name": "Order (exchange)",
+          "score": 0.5747780203819275
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Survey on the Explainability of Supervised Machine Learning",
+      "authors": "Burkart, N., & Huber, M. F.",
+      "year": 2021,
+      "journal": "Journal of Artificial Intelligence Research",
+      "doi": "https://doi.org/10.1613/jair.1.12228",
+      "cited_by_count": 889,
+      "is_open_access": true,
+      "oa_url": "https://jair.org/index.php/jair/article/download/12228/26647",
+      "apa_citation": "Burkart, N., & Huber, M. F. (2021). A Survey on the Explainability of Supervised Machine Learning. *Journal of Artificial Intelligence Research*. https://doi.org/10.1613/jair.1.12228",
+      "openalex_id": "https://openalex.org/W3101981467",
+      "abstract": "Predictions obtained by, e.g., artificial neural networks have a high accuracy but humans often perceive the models as black boxes. Insights about the decision making are mostly opaque for humans. Particularly understanding the decision making in highly sensitive areas such as healthcare or finance, is of paramount importance. The decision-making behind the black boxes requires it to be more transparent, accountable, and understandable for humans. This survey paper provides essential definitions...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6030358672142029
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.59412682056427
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5334349870681763
+        },
+        {
+          "name": "Supervised learning",
+          "score": 0.45920684933662415
+        },
+        {
+          "name": "Artificial neural network",
+          "score": 0.114848792552948
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "MAPS OF BOUNDED RATIONALITY: A PERSPECTIVE ON INTUITIVE JUDGMENT AND CHOICE",
+      "authors": "Kahneman, D.",
+      "year": 2003,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 867,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kahneman, D. (2003). MAPS OF BOUNDED RATIONALITY: A PERSPECTIVE ON INTUITIVE JUDGMENT AND CHOICE. *Unknown Source*.",
+      "openalex_id": "https://openalex.org/W2097839080",
+      "abstract": "The work cited by the Nobel committee was done jointly with the late Amos Tversky (1937‐1996) during a long and unusually close collaboration. Together, we explored the psychology of intuitive beliefs and choices and examined their bounded rationality. This essay presents a current perspective on the three major topics of our joint work: heuristics of judgment, risky choice, and framing effects. In all three domains we studied intuitions ‐ thoughts and preferences that come to mind quickly and w...",
+      "concepts": [
+        {
+          "name": "Heuristics",
+          "score": 0.6644035577774048
+        },
+        {
+          "name": "Bounded rationality",
+          "score": 0.6357044577598572
+        },
+        {
+          "name": "Framing (construction)",
+          "score": 0.5801796913146973
+        },
+        {
+          "name": "Epistemology",
+          "score": 0.5198850631713867
+        },
+        {
+          "name": "Psychology",
+          "score": 0.4977143108844757
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Anomalies: Intertemporal Choice",
+      "authors": "Loewenstein, G., & Thaler, R. H.",
+      "year": 1989,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.3.4.181",
+      "cited_by_count": 862,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.3.4.181",
+      "apa_citation": "Loewenstein, G., & Thaler, R. H. (1989). Anomalies: Intertemporal Choice. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.3.4.181",
+      "openalex_id": "https://openalex.org/W2090540065",
+      "abstract": "We examine a number of situations in which people do not appear to discount money flows at the market rate of interest or any other single discount rate. Discount rates observed in both laboratory and field decision-making environments are shown to depend on the magnitude and sign of what is being discounted, on the time delay, on whether the choice is cast in terms of speed-up or delay, on the way in which a choice is framed, and on whether future benefits or costs induce savoring or dread.",
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.737350583076477
+        },
+        {
+          "name": "Intertemporal choice",
+          "score": 0.6511393189430237
+        },
+        {
+          "name": "Sign (mathematics)",
+          "score": 0.6442511081695557
+        },
+        {
+          "name": "Interest rate",
+          "score": 0.49487799406051636
+        },
+        {
+          "name": "Microeconomics",
+          "score": 0.46053576469421387
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior",
+      "authors": "Madrian, B. C., & Shea, D. F.",
+      "year": 2000,
+      "journal": "SSRN Electronic Journal",
+      "doi": "https://doi.org/10.2139/ssrn.223635",
+      "cited_by_count": 813,
+      "is_open_access": true,
+      "oa_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=223635",
+      "apa_citation": "Madrian, B. C., & Shea, D. F. (2000). The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.223635",
+      "openalex_id": "https://openalex.org/W2164751117",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Inertia",
+          "score": 0.8280057907104492
+        },
+        {
+          "name": "Power (physics)",
+          "score": 0.5236891508102417
+        },
+        {
+          "name": "Economics",
+          "score": 0.4085850715637207
+        },
+        {
+          "name": "Psychology",
+          "score": 0.4000720977783203
+        },
+        {
+          "name": "Physics",
+          "score": 0.2150273323059082
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Anomalies: The Ultimatum Game",
+      "authors": "Thaler, R. H.",
+      "year": 1988,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.2.4.195",
+      "cited_by_count": 810,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.2.4.195",
+      "apa_citation": "Thaler, R. H. (1988). Anomalies: The Ultimatum Game. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.2.4.195",
+      "openalex_id": "https://openalex.org/W2046167847",
+      "abstract": "This paper discusses simple ultimatum games, two-stage bargaining ultimatum games, and multistage ultimatum games. Finally, I discuss ultimatums in the market. Any time a monopolist (or monopsonist) sets a price (or wage), it has the quality of an ultimatum.",
+      "concepts": [
+        {
+          "name": "Ultimatum game",
+          "score": 0.9334571361541748
+        },
+        {
+          "name": "Economics",
+          "score": 0.6456137895584106
+        },
+        {
+          "name": "Microeconomics",
+          "score": 0.5427002310752869
+        },
+        {
+          "name": "Wage",
+          "score": 0.4778137505054474
+        },
+        {
+          "name": "Quality (philosophy)",
+          "score": 0.42475706338882446
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Statistical Methods for Eliciting Probability Distributions",
+      "authors": "Garthwaite, P. H., Kadane, J. B., & O’Hagan, A.",
+      "year": 2005,
+      "journal": "Journal of the American Statistical Association",
+      "doi": "https://doi.org/10.1198/016214505000000105",
+      "cited_by_count": 807,
+      "is_open_access": true,
+      "oa_url": "https://figshare.com/articles/Statistical_Methods_for_Eliciting_Probability_Distributions/6586934",
+      "apa_citation": "Garthwaite, P. H., Kadane, J. B., & O’Hagan, A. (2005). Statistical Methods for Eliciting Probability Distributions. *Journal of the American Statistical Association*. https://doi.org/10.1198/016214505000000105",
+      "openalex_id": "https://openalex.org/W2079025608",
+      "abstract": "Elicitation is a key task for subjectivist Bayesians. While skeptics hold that it cannot (or perhaps should not) be done, in practice it brings statisticians closer to their clients and subject-matter-expert colleagues. This paper reviews the state-of-the-art, reflecting the experience of statisticians informed by the fruits of a long line of psychological research into how people represent uncertain information cognitively, and how they respond to questions about that information. In a discussi...",
+      "concepts": [
+        {
+          "name": "Expert elicitation",
+          "score": 0.700884222984314
+        },
+        {
+          "name": "Subjectivism",
+          "score": 0.618046760559082
+        },
+        {
+          "name": "Heuristics",
+          "score": 0.6172143220901489
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.49848175048828125
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.4915686547756195
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Benchmarks as Limits to Arbitrage: Understanding the Low Volatility Anomaly",
+      "authors": "Baker, M., Bradley, B., & Wurgler, J.",
+      "year": 2010,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 806,
+      "is_open_access": true,
+      "oa_url": "http://archive.nyu.edu/bitstream/2451/29593/2/Benchmarks15.pdf",
+      "apa_citation": "Baker, M., Bradley, B., & Wurgler, J. (2010). Benchmarks as Limits to Arbitrage: Understanding the Low Volatility Anomaly. *Unknown Source*.",
+      "openalex_id": "https://openalex.org/W3122942322",
+      "abstract": "Over the past 41 years, high volatility and high beta stocks have substantially underperformed low volatility and low beta stocks in U.S. markets. We propose an explanation that combines the average investor's preference for risk and the typical institutional investor&rsquo;s mandate to maximize the ratio of excess returns and tracking error relative to a fixed benchmark (the information ratio) without resorting to leverage. Models of delegated asset management show that such mandates discourage...",
+      "concepts": [
+        {
+          "name": "Arbitrage",
+          "score": 0.6499160528182983
+        },
+        {
+          "name": "Volatility (finance)",
+          "score": 0.620985746383667
+        },
+        {
+          "name": "Financial economics",
+          "score": 0.5532426834106445
+        },
+        {
+          "name": "Limits to arbitrage",
+          "score": 0.5226390361785889
+        },
+        {
+          "name": "BETA (programming language)",
+          "score": 0.5151168704032898
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "DELAY OR PROBABILITY DISCOUNTING IN A MODEL OF IMPULSIVE BEHAVIOR: EFFECT OF ALCOHOL",
+      "authors": "Richards, J. B., Zhang, L., Mitchell, S. H., & Wit, H. d.",
+      "year": 1999,
+      "journal": "Journal of the Experimental Analysis of Behavior",
+      "doi": "https://doi.org/10.1901/jeab.1999.71-121",
+      "cited_by_count": 793,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1901/jeab.1999.71-121",
+      "apa_citation": "Richards, J. B., Zhang, L., Mitchell, S. H., & Wit, H. d. (1999). DELAY OR PROBABILITY DISCOUNTING IN A MODEL OF IMPULSIVE BEHAVIOR: EFFECT OF ALCOHOL. *Journal of the Experimental Analysis of Behavior*. https://doi.org/10.1901/jeab.1999.71-121",
+      "openalex_id": "https://openalex.org/W2130450501",
+      "abstract": "Little is known about the acute effects of drugs of abuse on impulsivity and self‐control. In this study, impulsivity was assessed in humans using a computer task that measured delay and probability discounting. Discounting describes how much the value of a reward (or punisher) is decreased when its occurrence is either delayed or uncertain. Twenty‐four healthy adult volunteers ingested a moderate dose of ethanol (0.5 or 0.8 g/kg ethanol; n = 12 at each dose) or placebo before completing the dis...",
+      "concepts": [
+        {
+          "name": "Impulsivity",
+          "score": 0.9358526468276978
+        },
+        {
+          "name": "Delay discounting",
+          "score": 0.8018582463264465
+        },
+        {
+          "name": "Discounting",
+          "score": 0.7949448823928833
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6575747132301331
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.5145847201347351
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Stock Prices and Social Dynamics",
+      "authors": "Shiller, R. J.",
+      "year": 1984,
+      "journal": "RePEc: Research Papers in Economics",
+      "doi": "",
+      "cited_by_count": 787,
+      "is_open_access": true,
+      "oa_url": "https://www.brookings.edu/wp-content/uploads/1984/06/1984b_bpea_shiller_fischer_friedman.pdf",
+      "apa_citation": "Shiller, R. J. (1984). Stock Prices and Social Dynamics. *RePEc: Research Papers in Economics*.",
+      "openalex_id": "https://openalex.org/W3122885231",
+      "abstract": "macroeconomics, stock prices, assets, social movements, investments",
+      "concepts": [
+        {
+          "name": "Stock (firearms)",
+          "score": 0.7079034447669983
+        },
+        {
+          "name": "Financial economics",
+          "score": 0.6384320259094238
+        },
+        {
+          "name": "Stock market",
+          "score": 0.6171016693115234
+        },
+        {
+          "name": "Economics",
+          "score": 0.6016923189163208
+        },
+        {
+          "name": "Financial market",
+          "score": 0.539142906665802
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Hot Spots and Blind Spots: Geographical Clusters of Firms and Innovation",
+      "authors": "Pouder, R. W., & John, C. H. S.",
+      "year": 1996,
+      "journal": "Academy of Management Review",
+      "doi": "https://doi.org/10.5465/amr.1996.9704071867",
+      "cited_by_count": 763,
+      "is_open_access": true,
+      "oa_url": "http://libres.uncg.edu/ir/asu/f/Pouder_Richard_1996_Hot Spots Blind Spots.pdf",
+      "apa_citation": "Pouder, R. W., & John, C. H. S. (1996). Hot Spots and Blind Spots: Geographical Clusters of Firms and Innovation. *Academy of Management Review*. https://doi.org/10.5465/amr.1996.9704071867",
+      "openalex_id": "https://openalex.org/W1964597650",
+      "abstract": "Hot spots are fast-growing geographic clusters of competing firms. Drawing on several literature streams, we develop an evolutionary model that contrasts hot spot and non-hot spot competitors within the same industry. Initially, economies of agglomeration, institutional forces, and managers' mental models create an innovative environment within the hot spot. Over time those same forces create a homogeneous macroculture that suppresses innovation, making hot spot competitors more susceptible than...",
+      "concepts": [
+        {
+          "name": "Blind spot",
+          "score": 0.893012523651123
+        },
+        {
+          "name": "Spots",
+          "score": 0.7331149578094482
+        },
+        {
+          "name": "Economic geography",
+          "score": 0.47325068712234497
+        },
+        {
+          "name": "Business",
+          "score": 0.340665340423584
+        },
+        {
+          "name": "Geography",
+          "score": 0.25550833344459534
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The propositional nature of human associative learning",
+      "authors": "Mitchell, C. J., Houwer, J. D., & Lovibond, P. F.",
+      "year": 2009,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/s0140525x09000855",
+      "cited_by_count": 752,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/48DF6833A66CE5AF0BAEEFC6BA51DAC2/S0140525X09000855a.pdf/div-class-title-the-propositional-nature-of-human-associative-learning-div.pdf",
+      "apa_citation": "Mitchell, C. J., Houwer, J. D., & Lovibond, P. F. (2009). The propositional nature of human associative learning. *Behavioral and Brain Sciences*. https://doi.org/10.1017/s0140525x09000855",
+      "openalex_id": "https://openalex.org/W2152857807",
+      "abstract": "Abstract The past 50 years have seen an accumulation of evidence suggesting that associative learning depends on high-level cognitive processes that give rise to propositional knowledge. Yet, many learning theorists maintain a belief in a learning mechanism in which links between mental representations are formed automatically. We characterize and highlight the differences between the propositional and link approaches, and review the relevant empirical evidence. We conclude that learning is the ...",
+      "concepts": [
+        {
+          "name": "Associative property",
+          "score": 0.7076817750930786
+        },
+        {
+          "name": "Psychology",
+          "score": 0.44637924432754517
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.4380629360675812
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4086991548538208
+        },
+        {
+          "name": "Mathematics",
+          "score": 0.1376001238822937
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Intuition in insight and noninsight problem solving",
+      "authors": "Metcalfe, J., & Wiebe, D.",
+      "year": 1987,
+      "journal": "Memory & Cognition",
+      "doi": "https://doi.org/10.3758/bf03197722",
+      "cited_by_count": 740,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/BF03197722.pdf",
+      "apa_citation": "Metcalfe, J., & Wiebe, D. (1987). Intuition in insight and noninsight problem solving. *Memory & Cognition*. https://doi.org/10.3758/bf03197722",
+      "openalex_id": "https://openalex.org/W2103818390",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.7216054797172546
+        },
+        {
+          "name": "Intuition",
+          "score": 0.7198638916015625
+        },
+        {
+          "name": "Normative",
+          "score": 0.7026944160461426
+        },
+        {
+          "name": "Feeling",
+          "score": 0.6318975687026978
+        },
+        {
+          "name": "Cognition",
+          "score": 0.5948015451431274
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Behavioral Economics: Past, Present, Future",
+      "authors": "Camerer, C. F., & Loewenstein, G.",
+      "year": 2003,
+      "journal": "The Caltech Institute Archives (California Institute of Technology)",
+      "doi": "",
+      "cited_by_count": 738,
+      "is_open_access": true,
+      "oa_url": "https://resolver.caltech.edu/CaltechAUTHORS:20110204-152338626",
+      "apa_citation": "Camerer, C. F., & Loewenstein, G. (2003). Behavioral Economics: Past, Present, Future. *The Caltech Institute Archives (California Institute of Technology)*.",
+      "openalex_id": "https://openalex.org/W1789388849",
+      "abstract": "Behavioral economics increases the explanatory power of economics by providing it with more realistic psychological foundations. This book consists of representative recent articles in behavioral economics. This chapter is intended to provide an introduction to the approach and methods of behavioral economics, and to some of its major findings, applications, and promising new directions. It also seeks to fill some unavoidable gaps in the chapters’ coverage of topics.",
+      "concepts": [
+        {
+          "name": "Behavioral economics",
+          "score": 0.7553383708000183
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.5510936379432678
+        },
+        {
+          "name": "Behavioural economics",
+          "score": 0.5393419861793518
+        },
+        {
+          "name": "Explanatory power",
+          "score": 0.504833996295929
+        },
+        {
+          "name": "Economics",
+          "score": 0.4770452380180359
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "Do Women Shy Away From Competition? Do Men Compete Too Much?",
+      "authors": "Niederle, M., & Vesterlund, L.",
+      "year": 2005,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w11474",
+      "cited_by_count": 734,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w11474",
+      "apa_citation": "Niederle, M., & Vesterlund, L. (2005). Do Women Shy Away From Competition? Do Men Compete Too Much?. *Unknown Source*. https://doi.org/10.3386/w11474",
+      "openalex_id": "https://openalex.org/W2106943945",
+      "abstract": "Competitive high ranking positions are largely occupied by men, and women remain scarce in engineering and sciences.Explanations for these occupational differences focus on discrimination and preferences for work hours and fields of study.We examine if absent these factors gender differences in occupations may still occur.Specifically we explore whether women and men, on a leveled playing field, differ in their selection into competitive environments.Men and women in a laboratory experiment perf...",
+      "concepts": [
+        {
+          "name": "Competition (biology)",
+          "score": 0.6570352911949158
+        },
+        {
+          "name": "Business",
+          "score": 0.3759785294532776
+        },
+        {
+          "name": "Biology",
+          "score": 0.09449416399002075
+        },
+        {
+          "name": "Ecology",
+          "score": 0.0
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Too Much of a Good Thing? The Relationship Between Number of Friends and Interpersonal Impressions on Facebook",
+      "authors": "Tong, S. T., Heide, B. V. D., Langwell, L., & Walther, J. B.",
+      "year": 2008,
+      "journal": "Journal of Computer-Mediated Communication",
+      "doi": "https://doi.org/10.1111/j.1083-6101.2008.00409.x",
+      "cited_by_count": 729,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/jcmc/article-pdf/13/3/531/21489632/jjcmcom0531.pdf",
+      "apa_citation": "Tong, S. T., Heide, B. V. D., Langwell, L., & Walther, J. B. (2008). Too Much of a Good Thing? The Relationship Between Number of Friends and Interpersonal Impressions on Facebook. *Journal of Computer-Mediated Communication*. https://doi.org/10.1111/j.1083-6101.2008.00409.x",
+      "openalex_id": "https://openalex.org/W2151274814",
+      "abstract": "A central feature of the online social networking system, Facebook, is the connection to and links among friends. The sum of the number of one's friends is a feature displayed on users' profiles as a vestige of the friend connections a user has accrued. In contrast to offline social networks, individuals in online network systems frequently accrue friends numbering several hundred. The uncertain meaning of friend status in these systems raises questions about whether and how sociometric populari...",
+      "concepts": [
+        {
+          "name": "Popularity",
+          "score": 0.8771322965621948
+        },
+        {
+          "name": "Attractiveness",
+          "score": 0.7043344974517822
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.6529194116592407
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6313650608062744
+        },
+        {
+          "name": "Extraversion and introversion",
+          "score": 0.551561713218689
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Nudge and the Manipulation of Choice",
+      "authors": "Hansen, P. G., & Jespersen, A. M.",
+      "year": 2013,
+      "journal": "European Journal of Risk Regulation",
+      "doi": "https://doi.org/10.1017/s1867299x00002762",
+      "cited_by_count": 728,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D1ED64479FF868BD79FFE90E76A4AB54/S1867299X00002762a.pdf/div-class-title-nudge-and-the-manipulation-of-choice-div.pdf",
+      "apa_citation": "Hansen, P. G., & Jespersen, A. M. (2013). Nudge and the Manipulation of Choice. *European Journal of Risk Regulation*. https://doi.org/10.1017/s1867299x00002762",
+      "openalex_id": "https://openalex.org/W3123463080",
+      "abstract": "In Nudge (2008) Richard Thaler and Cass Sunstein suggested that public policy–makers arrange decision–making contexts in ways to promote behaviour change in the interest of individual citizens as well as that of society. However, in the public sphere and Academia alike widespread discussions have appeared concerning the public acceptability of nudgebased behavioural policy. Thaler and Sunstein's own position is that the anti–nudge position is a literal non–starter, because citizens are always in...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.8984081745147705
+        },
+        {
+          "name": "Publicity",
+          "score": 0.7207590341567993
+        },
+        {
+          "name": "Normative",
+          "score": 0.634093165397644
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5313176512718201
+        },
+        {
+          "name": "Behavioural economics",
+          "score": 0.529437780380249
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on Consistent Treatment of Uncertainties",
+      "authors": "Mastrandrea, M. D., Field, C. B., Stocker, T. F., Edenhofer, O., Ebi, K. L., Frame, D. J., Held, H., Kriegler, E., Mach, K. J., Matschoss, P., Plattner, G., Yohe, G., & Zwiers, F. W.",
+      "year": 2010,
+      "journal": "MPG.PuRe (Max Planck Society)",
+      "doi": "",
+      "cited_by_count": 722,
+      "is_open_access": true,
+      "oa_url": "http://hdl.handle.net/11858/00-001M-0000-0026-B98D-7",
+      "apa_citation": "Mastrandrea, M. D., Field, C. B., Stocker, T. F., Edenhofer, O., Ebi, K. L., Frame, D. J., Held, H., Kriegler, E., Mach, K. J., Matschoss, P., Plattner, G., Yohe, G., & Zwiers, F. W. (2010). Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on Consistent Treatment of Uncertainties. *MPG.PuRe (Max Planck Society)*.",
+      "openalex_id": "https://openalex.org/W1557166578",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Lead (geology)",
+          "score": 0.7268843650817871
+        },
+        {
+          "name": "Risk analysis (engineering)",
+          "score": 0.4064910411834717
+        },
+        {
+          "name": "Environmental science",
+          "score": 0.39169904589653015
+        },
+        {
+          "name": "Medicine",
+          "score": 0.15516984462738037
+        },
+        {
+          "name": "Geology",
+          "score": 0.09497398138046265
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Biased perceptions of income distribution and preferences for redistribution: Evidence from a survey experiment",
+      "authors": "Cruces, G., Pérez-Truglia, R., & Tetaz, M.",
+      "year": 2012,
+      "journal": "Journal of Public Economics",
+      "doi": "https://doi.org/10.1016/j.jpubeco.2012.10.009",
+      "cited_by_count": 719,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S004727271200117X",
+      "apa_citation": "Cruces, G., Pérez-Truglia, R., & Tetaz, M. (2012). Biased perceptions of income distribution and preferences for redistribution: Evidence from a survey experiment. *Journal of Public Economics*. https://doi.org/10.1016/j.jpubeco.2012.10.009",
+      "openalex_id": "https://openalex.org/W3122013459",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Redistribution (election)",
+          "score": 0.7711666226387024
+        },
+        {
+          "name": "Economics",
+          "score": 0.7192873358726501
+        },
+        {
+          "name": "Perception",
+          "score": 0.5870112180709839
+        },
+        {
+          "name": "Survey data collection",
+          "score": 0.5653960108757019
+        },
+        {
+          "name": "Income distribution",
+          "score": 0.5520895719528198
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The behavioralist as tax collector: Using natural field experiments to enhance tax compliance",
+      "authors": "Hallsworth, M., List, J. A., Metcalfe, R., & Vlaev, I.",
+      "year": 2017,
+      "journal": "Journal of Public Economics",
+      "doi": "https://doi.org/10.1016/j.jpubeco.2017.02.003",
+      "cited_by_count": 716,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0047272717300166",
+      "apa_citation": "Hallsworth, M., List, J. A., Metcalfe, R., & Vlaev, I. (2017). The behavioralist as tax collector: Using natural field experiments to enhance tax compliance. *Journal of Public Economics*. https://doi.org/10.1016/j.jpubeco.2017.02.003",
+      "openalex_id": "https://openalex.org/W2148440443",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Framing (construction)",
+          "score": 0.6843363046646118
+        },
+        {
+          "name": "Payment",
+          "score": 0.5961121916770935
+        },
+        {
+          "name": "Revenue",
+          "score": 0.5867476463317871
+        },
+        {
+          "name": "Public economics",
+          "score": 0.5756289958953857
+        },
+        {
+          "name": "Economics",
+          "score": 0.5116296410560608
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Psychological foundations of dynamic capabilities: reflexion and reflection in strategic management",
+      "authors": "Hodgkinson, G. P., & Healey, M. P.",
+      "year": 2011,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/smj.964",
+      "cited_by_count": 709,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.964",
+      "apa_citation": "Hodgkinson, G. P., & Healey, M. P. (2011). Psychological foundations of dynamic capabilities: reflexion and reflection in strategic management. *Strategic Management Journal*. https://doi.org/10.1002/smj.964",
+      "openalex_id": "https://openalex.org/W1980259745",
+      "abstract": "Abstract In recent years, there has been a move to identify the behavioral foundations underpinning the evolutionary and economic fitness of the enterprise. Indeed, the dynamic capabilities project now occupies center stage in the field of strategic management. Yet the accounts developed thus far—like much of the field's theory and research more generally—are predicated upon a cold cognition logic that downplays the significance of emotional/affective and nonconscious cognitive processes for str...",
+      "concepts": [
+        {
+          "name": "Neuroeconomics",
+          "score": 0.6877129077911377
+        },
+        {
+          "name": "Underpinning",
+          "score": 0.6723942756652832
+        },
+        {
+          "name": "Cognition",
+          "score": 0.6440497636795044
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5762490630149841
+        },
+        {
+          "name": "Adaptation (eye)",
+          "score": 0.5206283926963806
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Who Makes Acquisitions? CEO Overconfidence and the Market's Reaction",
+      "authors": "Malmendier, U., & Tate, G. A.",
+      "year": 2003,
+      "journal": "SSRN Electronic Journal",
+      "doi": "https://doi.org/10.2139/ssrn.470788",
+      "cited_by_count": 698,
+      "is_open_access": true,
+      "oa_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=470788",
+      "apa_citation": "Malmendier, U., & Tate, G. A. (2003). Who Makes Acquisitions? CEO Overconfidence and the Market's Reaction. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.470788",
+      "openalex_id": "https://openalex.org/W104671870",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Overconfidence effect",
+          "score": 0.9802964329719543
+        },
+        {
+          "name": "Mergers and acquisitions",
+          "score": 0.7158567905426025
+        },
+        {
+          "name": "Diversification (marketing strategy)",
+          "score": 0.620378851890564
+        },
+        {
+          "name": "Business",
+          "score": 0.5711350440979004
+        },
+        {
+          "name": "Margin (machine learning)",
+          "score": 0.5666577219963074
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Rumors and Health Care Reform: Experiments in Political Misinformation",
+      "authors": "Berinsky, A. J.",
+      "year": 2015,
+      "journal": "British Journal of Political Science",
+      "doi": "https://doi.org/10.1017/s0007123415000186",
+      "cited_by_count": 695,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8B88568CD057242D2D97649300215CF2/S0007123415000186a.pdf/div-class-title-rumors-and-health-care-reform-experiments-in-political-misinformation-div.pdf",
+      "apa_citation": "Berinsky, A. J. (2015). Rumors and Health Care Reform: Experiments in Political Misinformation. *British Journal of Political Science*. https://doi.org/10.1017/s0007123415000186",
+      "openalex_id": "https://openalex.org/W1428768901",
+      "abstract": "This article explores belief in political rumors surrounding the health care reforms enacted by Congress in 2010. Refuting rumors with statements from unlikely sources can, under certain circumstances, increase the willingness of citizens to reject rumors regardless of their own political predilections. Such source credibility effects, while well known in the political persuasion literature, have not been applied to the study of rumor. Though source credibility appears to be an effective tool fo...",
+      "concepts": [
+        {
+          "name": "Rumor",
+          "score": 0.8828287124633789
+        },
+        {
+          "name": "Persuasion",
+          "score": 0.8110610842704773
+        },
+        {
+          "name": "Misinformation",
+          "score": 0.7974573373794556
+        },
+        {
+          "name": "Credibility",
+          "score": 0.7217164039611816
+        },
+        {
+          "name": "Politics",
+          "score": 0.7008990049362183
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Clinical problem solving and diagnostic decision making: selective review of the cognitive literature",
+      "authors": "Elstein, A. S., & Schwarz, A.",
+      "year": 2002,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj.324.7339.729",
+      "cited_by_count": 692,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Elstein, A. S., & Schwarz, A. (2002). Clinical problem solving and diagnostic decision making: selective review of the cognitive literature. *BMJ*. https://doi.org/10.1136/bmj.324.7339.729",
+      "openalex_id": "https://openalex.org/W1582530249",
+      "abstract": "can be expertly administered. 18 Ideally, as many patients as possible would be treated within 90 or 120 minutes of onset, when benefit is maximal.The time has come for proponents of thrombolysis and reformed thrombolytic contrarians to join together to improve systems of acute stroke care worldwide so that more properly evaluated, properly selected, and properly informed stroke patients can be treated with intravenous thrombolytics within three hours of onset.JLS, CSK, and SS have served as sit...",
+      "concepts": [
+        {
+          "name": "Clinical decision making",
+          "score": 0.5997827649116516
+        },
+        {
+          "name": "Cognition",
+          "score": 0.5706790685653687
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5167876482009888
+        },
+        {
+          "name": "Base (topology)",
+          "score": 0.4357336163520813
+        },
+        {
+          "name": "Data science",
+          "score": 0.41566258668899536
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Ubiquitous Log Odds: A Common Representation of Probability and Frequency Distortion in Perception, Action, and Cognition",
+      "authors": "Zhang, H., & Maloney, L. T.",
+      "year": 2012,
+      "journal": "Frontiers in Neuroscience",
+      "doi": "https://doi.org/10.3389/fnins.2012.00001",
+      "cited_by_count": 691,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fnins.2012.00001/pdf",
+      "apa_citation": "Zhang, H., & Maloney, L. T. (2012). Ubiquitous Log Odds: A Common Representation of Probability and Frequency Distortion in Perception, Action, and Cognition. *Frontiers in Neuroscience*. https://doi.org/10.3389/fnins.2012.00001",
+      "openalex_id": "https://openalex.org/W1995181543",
+      "abstract": "In decision from experience, the source of probability information affects how probability is distorted in the decision task. Understanding how and why probability is distorted is a key issue in understanding the peculiar character of experience-based decision. We consider how probability information is used not just in decision-making but also in a wide variety of cognitive, perceptual, and motor tasks. Very similar patterns of distortion of probability/frequency information have been found in ...",
+      "concepts": [
+        {
+          "name": "Perception",
+          "score": 0.6979146003723145
+        },
+        {
+          "name": "Odds",
+          "score": 0.6785271167755127
+        },
+        {
+          "name": "Representation (politics)",
+          "score": 0.6548373699188232
+        },
+        {
+          "name": "Cognition",
+          "score": 0.6089020371437073
+        },
+        {
+          "name": "Action (physics)",
+          "score": 0.5890437960624695
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Use (and abuse) of expert elicitation in support of decision making for public policy",
+      "authors": "Morgan, M. G.",
+      "year": 2014,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "doi": "https://doi.org/10.1073/pnas.1319946111",
+      "cited_by_count": 662,
+      "is_open_access": true,
+      "oa_url": "https://www.pnas.org/content/pnas/111/20/7176.full.pdf",
+      "apa_citation": "Morgan, M. G. (2014). Use (and abuse) of expert elicitation in support of decision making for public policy. *Proceedings of the National Academy of Sciences*. https://doi.org/10.1073/pnas.1319946111",
+      "openalex_id": "https://openalex.org/W2111275873",
+      "abstract": "The elicitation of scientific and technical judgments from experts, in the form of subjective probability distributions, can be a valuable addition to other forms of evidence in support of public policy decision making. This paper explores when it is sensible to perform such elicitation and how that can best be done. A number of key issues are discussed, including topics on which there are, and are not, experts who have knowledge that provides a basis for making informed predictive judgments; th...",
+      "concepts": [
+        {
+          "name": "Expert elicitation",
+          "score": 0.8493057489395142
+        },
+        {
+          "name": "Heuristics",
+          "score": 0.6840744018554688
+        },
+        {
+          "name": "Overconfidence effect",
+          "score": 0.5895949602127075
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5405802130699158
+        },
+        {
+          "name": "Management science",
+          "score": 0.5002257823944092
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Consumer acceptance of novel food technologies",
+      "authors": "Siegrist, M., & Hartmann, C.",
+      "year": 2020,
+      "journal": "Nature Food",
+      "doi": "https://doi.org/10.1038/s43016-020-0094-x",
+      "cited_by_count": 657,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s43016-020-0094-x.pdf",
+      "apa_citation": "Siegrist, M., & Hartmann, C. (2020). Consumer acceptance of novel food technologies. *Nature Food*. https://doi.org/10.1038/s43016-020-0094-x",
+      "openalex_id": "https://openalex.org/W3036874405",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Business",
+          "score": 0.42067259550094604
+        },
+        {
+          "name": "Computer science",
+          "score": 0.3967771530151367
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Super Wicked Problems and Climate Change: Restraining the Present to Liberate the Future",
+      "authors": "Lazarus, R. J.",
+      "year": 2008,
+      "journal": "Digital Access to Scholarship at Harvard (DASH) (Harvard University)",
+      "doi": "",
+      "cited_by_count": 638,
+      "is_open_access": true,
+      "oa_url": "http://nrs.harvard.edu/urn-3:HUL.InstRepos:12967877",
+      "apa_citation": "Lazarus, R. J. (2008). Super Wicked Problems and Climate Change: Restraining the Present to Liberate the Future. *Digital Access to Scholarship at Harvard (DASH) (Harvard University)*.",
+      "openalex_id": "https://openalex.org/W2118166376",
+      "abstract": "Climate change may soon have its “lawmaking moment” in the United States. The inherent problem with such lawmaking moments, however, is just that: they are moments. What Congress and the President do with much fanfare can quickly and quietly slip away in the ensuing years. This is famously so for environmental law. Subsequent legislative amendments, limited budgets, appropriations riders, interpretive agency rulings, massive delays in rulemaking, and simple nonenforcement are more than capable o...",
+      "concepts": [
+        {
+          "name": "Lawmaking",
+          "score": 0.8450887799263
+        },
+        {
+          "name": "Rulemaking",
+          "score": 0.8046591281890869
+        },
+        {
+          "name": "Legislation",
+          "score": 0.7403421401977539
+        },
+        {
+          "name": "Mandate",
+          "score": 0.6672734618186951
+        },
+        {
+          "name": "Legislature",
+          "score": 0.6473985910415649
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Communicating Statistical Information",
+      "authors": "Hoffrage, U., Lindsey, S. C., Hertwig, R., & Gigerenzer, G.",
+      "year": 2000,
+      "journal": "Science",
+      "doi": "https://doi.org/10.1126/science.290.5500.2261",
+      "cited_by_count": 633,
+      "is_open_access": true,
+      "oa_url": "http://hdl.handle.net/11858/00-001M-0000-0025-9B18-3",
+      "apa_citation": "Hoffrage, U., Lindsey, S. C., Hertwig, R., & Gigerenzer, G. (2000). Communicating Statistical Information. *Science*. https://doi.org/10.1126/science.290.5500.2261",
+      "openalex_id": "https://openalex.org/W1815763400",
+      "abstract": "Most people, experts included, have difficulties understanding and combining statistical information effectively. Hoffrage et al. demonstrate that these difficulties can be considerably reduced by communicating the information in terms of natural frequencies rather than in terms of probabilities. Several applications in medicine, legal decision-making, and education are discussed.",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.545628547668457
+        },
+        {
+          "name": "Natural (archaeology)",
+          "score": 0.5358816981315613
+        },
+        {
+          "name": "Data science",
+          "score": 0.39874914288520813
+        },
+        {
+          "name": "Geography",
+          "score": 0.0828268826007843
+        },
+        {
+          "name": "Archaeology",
+          "score": 0.0
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Imagination inflation: Imagining a childhood event inflates confidence that it occurred",
+      "authors": "Garry, M., Manning, C. G., Loftus, E. F., & Sherman, S. J.",
+      "year": 1996,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/bf03212420",
+      "cited_by_count": 631,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/BF03212420.pdf",
+      "apa_citation": "Garry, M., Manning, C. G., Loftus, E. F., & Sherman, S. J. (1996). Imagination inflation: Imagining a childhood event inflates confidence that it occurred. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/bf03212420",
+      "openalex_id": "https://openalex.org/W1965929030",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.7678828239440918
+        },
+        {
+          "name": "Counterfactual thinking",
+          "score": 0.714884877204895
+        },
+        {
+          "name": "Event (particle physics)",
+          "score": 0.6484200358390808
+        },
+        {
+          "name": "Cognition",
+          "score": 0.5708692073822021
+        },
+        {
+          "name": "Developmental psychology",
+          "score": 0.5509108304977417
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The heuristic-analytic theory of reasoning: Extension and evaluation",
+      "authors": "Evans, J. S. B. T.",
+      "year": 2006,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/bf03193858",
+      "cited_by_count": 630,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/BF03193858.pdf",
+      "apa_citation": "Evans, J. S. B. T. (2006). The heuristic-analytic theory of reasoning: Extension and evaluation. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/bf03193858",
+      "openalex_id": "https://openalex.org/W1970566767",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Heuristic",
+          "score": 0.703179121017456
+        },
+        {
+          "name": "Satisficing",
+          "score": 0.6919126510620117
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6398771405220032
+        },
+        {
+          "name": "Analytic reasoning",
+          "score": 0.5920683145523071
+        },
+        {
+          "name": "Relevance (law)",
+          "score": 0.54261714220047
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Online panels in social science research: Expanding sampling methods beyond Mechanical Turk",
+      "authors": "Chandler, J., Rosenzweig, C., Moss, A. J., Robinson, J., & Litman, L.",
+      "year": 2019,
+      "journal": "Behavior Research Methods",
+      "doi": "https://doi.org/10.3758/s13428-019-01273-7",
+      "cited_by_count": 629,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/s13428-019-01273-7.pdf",
+      "apa_citation": "Chandler, J., Rosenzweig, C., Moss, A. J., Robinson, J., & Litman, L. (2019). Online panels in social science research: Expanding sampling methods beyond Mechanical Turk. *Behavior Research Methods*. https://doi.org/10.3758/s13428-019-01273-7",
+      "openalex_id": "https://openalex.org/W2972421655",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.5558654069900513
+        },
+        {
+          "name": "Reliability (semiconductor)",
+          "score": 0.5268779397010803
+        },
+        {
+          "name": "Amazon rainforest",
+          "score": 0.5150060653686523
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.5125872492790222
+        },
+        {
+          "name": "Applied psychology",
+          "score": 0.49326199293136597
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "On Defining Artificial Intelligence",
+      "authors": "Wang, P.",
+      "year": 2019,
+      "journal": "Journal of Artificial General Intelligence",
+      "doi": "https://doi.org/10.2478/jagi-2019-0002",
+      "cited_by_count": 627,
+      "is_open_access": true,
+      "oa_url": "https://content.sciendo.com/downloadpdf/journals/jagi/10/2/article-p1.pdf",
+      "apa_citation": "Wang, P. (2019). On Defining Artificial Intelligence. *Journal of Artificial General Intelligence*. https://doi.org/10.2478/jagi-2019-0002",
+      "openalex_id": "https://openalex.org/W2969912247",
+      "abstract": "Abstract This article systematically analyzes the problem of defining “artificial intelligence.” It starts by pointing out that a definition influences the path of the research, then establishes four criteria of a good working definition of a notion: being similar to its common usage, drawing a sharp boundary, leading to fruitful research, and as simple as possible. According to these criteria, the representative definitions in the field are analyzed. A new definition is proposed, according to i...",
+      "concepts": [
+        {
+          "name": "Adaptation (eye)",
+          "score": 0.6795966625213623
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.6653721332550049
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6625156998634338
+        },
+        {
+          "name": "Simple (philosophy)",
+          "score": 0.5890969038009644
+        },
+        {
+          "name": "Foundation (evidence)",
+          "score": 0.5887780785560608
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Fear and fitness: An evolutionary analysis of anxiety disorders",
+      "authors": "Marks, I., & Nesse, R. M.",
+      "year": 1994,
+      "journal": "Ethology and Sociobiology",
+      "doi": "https://doi.org/10.1016/0162-3095(94)90002-7",
+      "cited_by_count": 622,
+      "is_open_access": true,
+      "oa_url": "https://hdl.handle.net/2027.42/31354",
+      "apa_citation": "Marks, I., & Nesse, R. M. (1994). Fear and fitness: An evolutionary analysis of anxiety disorders. *Ethology and Sociobiology*. https://doi.org/10.1016/0162-3095(94)90002-7",
+      "openalex_id": "https://openalex.org/W2154001443",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Anxiety",
+          "score": 0.8744126558303833
+        },
+        {
+          "name": "Harm",
+          "score": 0.7536022663116455
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7101434469223022
+        },
+        {
+          "name": "Arousal",
+          "score": 0.5113410353660583
+        },
+        {
+          "name": "Anxiety disorder",
+          "score": 0.43265533447265625
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Recruitment, Job Choice, and Post-Hire Consequences: A Call For New Research Directions",
+      "authors": "Rynes, S. L.",
+      "year": 1989,
+      "journal": "eCommons (Cornell University)",
+      "doi": "",
+      "cited_by_count": 618,
+      "is_open_access": true,
+      "oa_url": "https://hdl.handle.net/1813/77274",
+      "apa_citation": "Rynes, S. L. (1989). Recruitment, Job Choice, and Post-Hire Consequences: A Call For New Research Directions. *eCommons (Cornell University)*.",
+      "openalex_id": "https://openalex.org/W1627796000",
+      "abstract": "[Excerpt] \"Technology in employee selection is more highly developed than in recruiting or placement; therefore, the major emphasis is on selection Recruiting or placement are not less important processes; to the contrary, they probably are more vital and more profitable to the organization. An organization's success in recruiting defines the applicant population with which it will work; selection is more pleasant, if not easier, when any restriction of range or skewness of distribution is attri...",
+      "concepts": [
+        {
+          "name": "Selection (genetic algorithm)",
+          "score": 0.5620002150535583
+        },
+        {
+          "name": "Public relations",
+          "score": 0.5114706754684448
+        },
+        {
+          "name": "Work (physics)",
+          "score": 0.5114249587059021
+        },
+        {
+          "name": "Population",
+          "score": 0.5085071325302124
+        },
+        {
+          "name": "Distribution (mathematics)",
+          "score": 0.4642314314842224
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Differential effects of insular and ventromedial prefrontal cortex lesions on risky decision-making",
+      "authors": "Clark, L., Bechara, A., Damasio, H., Aitken, M. R. F., Sahakian, B. J., & Robbins, T. W.",
+      "year": 2008,
+      "journal": "Brain",
+      "doi": "https://doi.org/10.1093/brain/awn066",
+      "cited_by_count": 612,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/brain/article-pdf/131/5/1311/16695640/awn066.pdf",
+      "apa_citation": "Clark, L., Bechara, A., Damasio, H., Aitken, M. R. F., Sahakian, B. J., & Robbins, T. W. (2008). Differential effects of insular and ventromedial prefrontal cortex lesions on risky decision-making. *Brain*. https://doi.org/10.1093/brain/awn066",
+      "openalex_id": "https://openalex.org/W2109668460",
+      "abstract": "The ventromedial prefrontal cortex (vmPFC) and insular cortex are implicated in distributed neural circuitry that supports emotional decision-making. Previous studies of patients with vmPFC lesions have focused primarily on decision-making under uncertainty, when outcome probabilities are ambiguous (e.g. the Iowa Gambling Task). It remains unclear whether vmPFC is also necessary for decision-making under risk, when outcome probabilities are explicit. It is not known whether the effect of insular...",
+      "concepts": [
+        {
+          "name": "Ventromedial prefrontal cortex",
+          "score": 0.9753371477127075
+        },
+        {
+          "name": "Insular cortex",
+          "score": 0.7466177344322205
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7298754453659058
+        },
+        {
+          "name": "Prefrontal cortex",
+          "score": 0.5618443489074707
+        },
+        {
+          "name": "Cortex (anatomy)",
+          "score": 0.5612427592277527
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The dilution effect: Nondiagnostic information weakens the implications of diagnostic information",
+      "authors": "Nisbett, R. E., Zukier, H., & Lemley, R. E.",
+      "year": 1981,
+      "journal": "Cognitive Psychology",
+      "doi": "https://doi.org/10.1016/0010-0285(81)90010-4",
+      "cited_by_count": 611,
+      "is_open_access": true,
+      "oa_url": "https://hdl.handle.net/2027.42/24406",
+      "apa_citation": "Nisbett, R. E., Zukier, H., & Lemley, R. E. (1981). The dilution effect: Nondiagnostic information weakens the implications of diagnostic information. *Cognitive Psychology*. https://doi.org/10.1016/0010-0285(81)90010-4",
+      "openalex_id": "https://openalex.org/W2171421397",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Outcome (game theory)",
+          "score": 0.6540806293487549
+        },
+        {
+          "name": "Similarity (geometry)",
+          "score": 0.6233379244804382
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5654815435409546
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5619215369224548
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.46650949120521545
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Causal schemas in judgments under uncertainty",
+      "authors": "Tversky, A., & Kahneman, D.",
+      "year": 1982,
+      "journal": "Cambridge University Press eBooks",
+      "doi": "https://doi.org/10.1017/cbo9780511809477.009",
+      "cited_by_count": 603,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Tversky, A., & Kahneman, D. (1982). Causal schemas in judgments under uncertainty. *Cambridge University Press eBooks*. https://doi.org/10.1017/cbo9780511809477.009",
+      "openalex_id": "https://openalex.org/W1975889353",
+      "abstract": "Many of the decisions we make, in trivial as well as in crucial matters, depend on the apparent likelihood of events such as the keeping of a promise, the success of an enterprise, or the response to an action. Since we generally do not have adequate formal models to compute the probabilities of such events, their assessment is necessarily subjective and intuitive. The manner in which people evaluate evidence to assess probabilities has aroused much research interest in recent years, e.g., W. Ed...",
+      "concepts": [
+        {
+          "name": "Heuristics",
+          "score": 0.7323641777038574
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5093997120857239
+        },
+        {
+          "name": "Prospect theory",
+          "score": 0.45637500286102295
+        },
+        {
+          "name": "Action (physics)",
+          "score": 0.4521799087524414
+        },
+        {
+          "name": "Computer science",
+          "score": 0.36178767681121826
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "The effects of statistical training on thinking about everyday problems",
+      "authors": "Fong, G. T., Krantz, D. H., & Nisbett, R. E.",
+      "year": 1986,
+      "journal": "Cognitive Psychology",
+      "doi": "https://doi.org/10.1016/0010-0285(86)90001-0",
+      "cited_by_count": 599,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/science/article/pii/0010028586900010",
+      "apa_citation": "Fong, G. T., Krantz, D. H., & Nisbett, R. E. (1986). The effects of statistical training on thinking about everyday problems. *Cognitive Psychology*. https://doi.org/10.1016/0010-0285(86)90001-0",
+      "openalex_id": "https://openalex.org/W2121874913",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.7351049184799194
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5454022884368896
+        },
+        {
+          "name": "Quality (philosophy)",
+          "score": 0.5210882425308228
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4876948297023773
+        },
+        {
+          "name": "Domain (mathematical analysis)",
+          "score": 0.453460156917572
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Reading the wind: how middle managers assess the context for selling issues to top managers",
+      "authors": "Dutton, J. E., Ashford, S. J., NEILL, R. M. O., Hayes, E. L., & Wierba, E. E.",
+      "year": 1997,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/(sici)1097-0266(199705)18:5<407::aid-smj881>3.0.co;2-j",
+      "cited_by_count": 599,
+      "is_open_access": true,
+      "oa_url": "https://hdl.handle.net/2027.42/34603",
+      "apa_citation": "Dutton, J. E., Ashford, S. J., NEILL, R. M. O., Hayes, E. L., & Wierba, E. E. (1997). Reading the wind: how middle managers assess the context for selling issues to top managers. *Strategic Management Journal*. https://doi.org/10.1002/(sici)1097-0266(199705)18:5<407::aid-smj881>3.0.co;2-j",
+      "openalex_id": "https://openalex.org/W2169394630",
+      "abstract": "Issue selling is an important mechanism for creating change initiatives in organizations. This paper presents two studies that examine what middle managers think about as they decide whether or not to sell strategic issues to top management. In Study 1 middle managers identify themes that indicate a favorable or unfavorable context for issue selling. Top management’s willingness to listen and a supportive culture were the most often named contributors to context favorability, while fear of negat...",
+      "concepts": [
+        {
+          "name": "Middle management",
+          "score": 0.7239329814910889
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.7039041519165039
+        },
+        {
+          "name": "Marketing",
+          "score": 0.5440120697021484
+        },
+        {
+          "name": "Business",
+          "score": 0.5318189859390259
+        },
+        {
+          "name": "Public relations",
+          "score": 0.4616140127182007
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Differences in negativity bias underlie variations in political ideology",
+      "authors": "Hibbing, J. R., Smith, K. B., & Alford, J. R.",
+      "year": 2014,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/s0140525x13001192",
+      "cited_by_count": 597,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/72A29464D2FD037B03F7485616929560/S0140525X13001192a.pdf/div-class-title-differences-in-negativity-bias-underlie-variations-in-political-ideology-div.pdf",
+      "apa_citation": "Hibbing, J. R., Smith, K. B., & Alford, J. R. (2014). Differences in negativity bias underlie variations in political ideology. *Behavioral and Brain Sciences*. https://doi.org/10.1017/s0140525x13001192",
+      "openalex_id": "https://openalex.org/W2034144524",
+      "abstract": "Abstract Disputes between those holding differing political views are ubiquitous and deep-seated, and they often follow common, recognizable lines. The supporters of tradition and stability, sometimes referred to as conservatives, do battle with the supporters of innovation and reform, sometimes referred to as liberals. Understanding the correlates of those distinct political orientations is probably a prerequisite for managing political disputes, which are a source of social conflict that can l...",
+      "concepts": [
+        {
+          "name": "Ideology",
+          "score": 0.8121753931045532
+        },
+        {
+          "name": "Politics",
+          "score": 0.7510824799537659
+        },
+        {
+          "name": "Normative",
+          "score": 0.5634994506835938
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.5556243062019348
+        },
+        {
+          "name": "Disgust",
+          "score": 0.47723889350891113
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Do Behavioral Biases Affect Prices?",
+      "authors": "Coval, J. D., & Shumway, T.",
+      "year": 2005,
+      "journal": "The Journal of Finance",
+      "doi": "https://doi.org/10.1111/j.1540-6261.2005.00723.x",
+      "cited_by_count": 592,
+      "is_open_access": true,
+      "oa_url": "http://deepblue.lib.umich.edu/bitstream/2027.42/115930/1/jofi723.pdf",
+      "apa_citation": "Coval, J. D., & Shumway, T. (2005). Do Behavioral Biases Affect Prices?. *The Journal of Finance*. https://doi.org/10.1111/j.1540-6261.2005.00723.x",
+      "openalex_id": "https://openalex.org/W2170815702",
+      "abstract": "ABSTRACT This paper documents strong evidence for behavioral biases among Chicago Board of Trade proprietary traders and investigates the effect these biases have on prices. Our traders appear highly loss‐averse, regularly assuming above‐average afternoon risk to recover from morning losses. This behavior has important short‐term consequences for afternoon prices, as losing traders actively purchase contracts at higher prices and sell contracts at lower prices than those that prevailed previousl...",
+      "concepts": [
+        {
+          "name": "Affect (linguistics)",
+          "score": 0.6328551769256592
+        },
+        {
+          "name": "Economics",
+          "score": 0.6244527697563171
+        },
+        {
+          "name": "Loss aversion",
+          "score": 0.5530369281768799
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5502009987831116
+        },
+        {
+          "name": "Monetary economics",
+          "score": 0.5339312553405762
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Preference reversals: A broader perspective",
+      "authors": "Slovic, P., & Lichtenstein, S.",
+      "year": 1983,
+      "journal": "Scholars' Bank (University of Oregon)",
+      "doi": "",
+      "cited_by_count": 579,
+      "is_open_access": true,
+      "oa_url": "http://hdl.handle.net/1794/22320",
+      "apa_citation": "Slovic, P., & Lichtenstein, S. (1983). Preference reversals: A broader perspective. *Scholars' Bank (University of Oregon)*.",
+      "openalex_id": "https://openalex.org/W1600549204",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.772379994392395
+        },
+        {
+          "name": "Economics",
+          "score": 0.7624588012695312
+        },
+        {
+          "name": "Preference",
+          "score": 0.5825533866882324
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.49484390020370483
+        },
+        {
+          "name": "Neoclassical economics",
+          "score": 0.4885641038417816
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Cognitive effort: A neuroeconomic approach",
+      "authors": "Westbrook, A., & Braver, T. S.",
+      "year": 2015,
+      "journal": "Cognitive Affective & Behavioral Neuroscience",
+      "doi": "https://doi.org/10.3758/s13415-015-0334-y",
+      "cited_by_count": 573,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758%2Fs13415-015-0334-y.pdf",
+      "apa_citation": "Westbrook, A., & Braver, T. S. (2015). Cognitive effort: A neuroeconomic approach. *Cognitive Affective & Behavioral Neuroscience*. https://doi.org/10.3758/s13415-015-0334-y",
+      "openalex_id": "https://openalex.org/W2016649766",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Neuroeconomics",
+          "score": 0.879797101020813
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7682881355285645
+        },
+        {
+          "name": "Cognition",
+          "score": 0.7453690767288208
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.5941725969314575
+        },
+        {
+          "name": "Sketch",
+          "score": 0.4948577284812927
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Human Decisions and Machine Predictions",
+      "authors": "Kleinberg, J., Lakkaraju, H., Leskovec, J., Ludwig, J., & Mullainathan, S.",
+      "year": 2017,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w23180",
+      "cited_by_count": 569,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w23180",
+      "apa_citation": "Kleinberg, J., Lakkaraju, H., Leskovec, J., Ludwig, J., & Mullainathan, S. (2017). Human Decisions and Machine Predictions. *Unknown Source*. https://doi.org/10.3386/w23180",
+      "openalex_id": "https://openalex.org/W2890416412",
+      "abstract": "We examine how machine learning can be used to improve and understand human decisionmaking.In particular, we focus on a decision that has important policy consequences.Millions of times each year, judges must decide where defendants will await trial-at home or in jail.By law, this decision hinges on the judge's prediction of what the defendant would do if released.This is a promising machine learning application because it is a concrete prediction task for which there is a large volume of data a...",
+      "concepts": [
+        {
+          "name": "Counterfactual thinking",
+          "score": 0.8546887636184692
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5753016471862793
+        },
+        {
+          "name": "Welfare",
+          "score": 0.5481514930725098
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.5201430916786194
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4699777662754059
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Choosing versus rejecting: Why some options are both better and worse than others",
+      "authors": "Shafir, E.",
+      "year": 1993,
+      "journal": "Memory & Cognition",
+      "doi": "https://doi.org/10.3758/bf03197186",
+      "cited_by_count": 560,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/BF03197186.pdf",
+      "apa_citation": "Shafir, E. (1993). Choosing versus rejecting: Why some options are both better and worse than others. *Memory & Cognition*. https://doi.org/10.3758/bf03197186",
+      "openalex_id": "https://openalex.org/W2088424126",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.7502383589744568
+        },
+        {
+          "name": "Weighting",
+          "score": 0.6965363621711731
+        },
+        {
+          "name": "Compatibility (geochemistry)",
+          "score": 0.6561751365661621
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.457839697599411
+        },
+        {
+          "name": "LOOM",
+          "score": 0.4263957738876343
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Modelling with stakeholders – Next generation",
+      "authors": "Voinov, A., Kolagani, N., McCall, M. K., Glynn, P. D., Kragt, M. E., Ostermann, F., Pierce, S. A., & Ramu, P.",
+      "year": 2015,
+      "journal": "Environmental Modelling & Software",
+      "doi": "https://doi.org/10.1016/j.envsoft.2015.11.016",
+      "cited_by_count": 560,
+      "is_open_access": true,
+      "oa_url": "https://ars.els-cdn.com/content/image/1-s2.0-S1364815215301055-fx1_lrg.jpg",
+      "apa_citation": "Voinov, A., Kolagani, N., McCall, M. K., Glynn, P. D., Kragt, M. E., Ostermann, F., Pierce, S. A., & Ramu, P. (2015). Modelling with stakeholders – Next generation. *Environmental Modelling & Software*. https://doi.org/10.1016/j.envsoft.2015.11.016",
+      "openalex_id": "https://openalex.org/W2219940921",
+      "abstract": "This paper updates and builds on ‘Modelling with Stakeholders’ Voinov and Bousquet, 2010 which demonstrated the importance of, and demand for, stakeholder participation in resource and environmental modelling. This position paper returns to the concepts of that publication and reviews the progress made since 2010. A new development is the wide introduction and acceptance of social media and web applications, which dramatically changes the context and scale of stakeholder interactions and partici...",
+      "concepts": [
+        {
+          "name": "Stakeholder",
+          "score": 0.7061029672622681
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5443825125694275
+        },
+        {
+          "name": "Citizen journalism",
+          "score": 0.5205113291740417
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.4994330406188965
+        },
+        {
+          "name": "Stakeholder engagement",
+          "score": 0.45714524388313293
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Design Features of Graphs in Health Risk Communication: A Systematic Review",
+      "authors": "Ancker, J. S., Senathirajah, Y., Kukafka, R., & Starren, J.",
+      "year": 2006,
+      "journal": "Journal of the American Medical Informatics Association",
+      "doi": "https://doi.org/10.1197/jamia.m2115",
+      "cited_by_count": 550,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/jamia/article-pdf/13/6/608/2193662/13-6-608.pdf",
+      "apa_citation": "Ancker, J. S., Senathirajah, Y., Kukafka, R., & Starren, J. (2006). Design Features of Graphs in Health Risk Communication: A Systematic Review. *Journal of the American Medical Informatics Association*. https://doi.org/10.1197/jamia.m2115",
+      "openalex_id": "https://openalex.org/W2102661682",
+      "abstract": "This review describes recent experimental and focus group research on graphics as a method of communication about quantitative health risks. Some of the studies discussed in this review assessed effect of graphs on quantitative reasoning, others assessed effects on behavior or behavioral intentions, and still others assessed viewers' likes and dislikes. Graphical features that improve the accuracy of quantitative reasoning appear to differ from the features most likely to alter behavior or inten...",
+      "concepts": [
+        {
+          "name": "Graphics",
+          "score": 0.6515365242958069
+        },
+        {
+          "name": "Numeracy",
+          "score": 0.623731255531311
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6017574071884155
+        },
+        {
+          "name": "Hazard",
+          "score": 0.4393526613712311
+        },
+        {
+          "name": "Health communication",
+          "score": 0.4388814866542816
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The dynamics of resting fluctuations in the brain: metastability and its dynamical cortical core",
+      "authors": "Deco, G., Kringelbach, M. L., Jirsa, V., & Ritter, P.",
+      "year": 2017,
+      "journal": "Scientific Reports",
+      "doi": "https://doi.org/10.1038/s41598-017-03073-5",
+      "cited_by_count": 541,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41598-017-03073-5.pdf",
+      "apa_citation": "Deco, G., Kringelbach, M. L., Jirsa, V., & Ritter, P. (2017). The dynamics of resting fluctuations in the brain: metastability and its dynamical cortical core. *Scientific Reports*. https://doi.org/10.1038/s41598-017-03073-5",
+      "openalex_id": "https://openalex.org/W2951401594",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Connectomics",
+          "score": 0.9478615522384644
+        },
+        {
+          "name": "Neuroimaging",
+          "score": 0.7849747538566589
+        },
+        {
+          "name": "Connectome",
+          "score": 0.7588440775871277
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.7126163244247437
+        },
+        {
+          "name": "Human brain",
+          "score": 0.6525070071220398
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Personality Psychology and Economics",
+      "authors": "Almlund, M., Duckworth, A., Heckman, J. J., & Kautz, T.",
+      "year": 2011,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w16822",
+      "cited_by_count": 541,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w16822",
+      "apa_citation": "Almlund, M., Duckworth, A., Heckman, J. J., & Kautz, T. (2011). Personality Psychology and Economics. *Unknown Source*. https://doi.org/10.3386/w16822",
+      "openalex_id": "https://openalex.org/W2132319517",
+      "abstract": "This paper explores the power of personality traits both as predictors and as causes of academic and economic success, health, and criminal activity.Measured personality is interpreted as a construct derived from an economic model of preferences, constraints, and information.Evidence is reviewed about the \"situational specificity\" of personality traits and preferences.An extreme version of the situationist view claims that there are no stable personality traits or preference parameters that pers...",
+      "concepts": [
+        {
+          "name": "Personality",
+          "score": 0.7765529751777649
+        },
+        {
+          "name": "Psychology",
+          "score": 0.699607253074646
+        },
+        {
+          "name": "Big Five personality traits",
+          "score": 0.6633979082107544
+        },
+        {
+          "name": "Agreeableness",
+          "score": 0.657362699508667
+        },
+        {
+          "name": "Alternative five model of personality",
+          "score": 0.6321839094161987
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Presenting quantitative information about decision outcomes: a risk communication primer for patient decision aid developers",
+      "authors": "Trevena, L., Zikmund‐Fisher, B. J., Edwards, A., Gaissmaier, W., Galešić, M., Han, P. K. J., King, J. H., Lawson, M. L., Linder, S. K., Lipkus, I. M., Ozanne, E. M., Peters, E., Timmermans, D. R. M., & Woloshin, S.",
+      "year": 2013,
+      "journal": "BMC Medical Informatics and Decision Making",
+      "doi": "https://doi.org/10.1186/1472-6947-13-s2-s7",
+      "cited_by_count": 539,
+      "is_open_access": true,
+      "oa_url": "https://bmcmedinformdecismak.biomedcentral.com/counter/pdf/10.1186/1472-6947-13-S2-S7",
+      "apa_citation": "Trevena, L., Zikmund‐Fisher, B. J., Edwards, A., Gaissmaier, W., Galešić, M., Han, P. K. J., King, J. H., Lawson, M. L., Linder, S. K., Lipkus, I. M., Ozanne, E. M., Peters, E., Timmermans, D. R. M., & Woloshin, S. (2013). Presenting quantitative information about decision outcomes: a risk communication primer for patient decision aid developers. *BMC Medical Informatics and Decision Making*. https://doi.org/10.1186/1472-6947-13-s2-s7",
+      "openalex_id": "https://openalex.org/W2071677582",
+      "abstract": "A substantial and rapidly expanding evidence base exists for risk communication. Developers of tools to facilitate evidence-based decision making should apply these principles to improve the quality of risk communication in practice.",
+      "concepts": [
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6235156655311584
+        },
+        {
+          "name": "Decision aids",
+          "score": 0.5676347017288208
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5622084140777588
+        },
+        {
+          "name": "Event (particle physics)",
+          "score": 0.5306284427642822
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5076202154159546
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Plausible and desirable futures in the Anthropocene: A new research agenda",
+      "authors": "Bai, X., Leeuw, S. v. d., O’Brien, K., Berkhout, F., Biermann, F., Brondízio, E. S., Cudennec, C., Dearing, J. A., Duraiappah, A. K., Glaser, M., Revkin, A., Steffen, W., & Syvitski, J. P. M.",
+      "year": 2015,
+      "journal": "Global Environmental Change",
+      "doi": "https://doi.org/10.1016/j.gloenvcha.2015.09.017",
+      "cited_by_count": 538,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0959378015300546?via%3Dihub",
+      "apa_citation": "Bai, X., Leeuw, S. v. d., O’Brien, K., Berkhout, F., Biermann, F., Brondízio, E. S., Cudennec, C., Dearing, J. A., Duraiappah, A. K., Glaser, M., Revkin, A., Steffen, W., & Syvitski, J. P. M. (2015). Plausible and desirable futures in the Anthropocene: A new research agenda. *Global Environmental Change*. https://doi.org/10.1016/j.gloenvcha.2015.09.017",
+      "openalex_id": "https://openalex.org/W2216340177",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Anthropocene",
+          "score": 0.977922797203064
+        },
+        {
+          "name": "Futures contract",
+          "score": 0.8358503580093384
+        },
+        {
+          "name": "Earth system science",
+          "score": 0.5979506969451904
+        },
+        {
+          "name": "Futures studies",
+          "score": 0.5588534474372864
+        },
+        {
+          "name": "Unintended consequences",
+          "score": 0.5286917090415955
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Politics of Evidence: From evidence-based policy to the good governance of evidence",
+      "authors": "Parkhurst, J.",
+      "year": 2016,
+      "journal": "London School of Economics and Political Science Research Online (London School of Economics and Political Science)",
+      "doi": "https://doi.org/10.4324/9781315675008",
+      "cited_by_count": 537,
+      "is_open_access": true,
+      "oa_url": "http://eprints.lse.ac.uk/68604/1/Parkhurst_The%20Politics%20of%20Evidence.pdf",
+      "apa_citation": "Parkhurst, J. (2016). The Politics of Evidence: From evidence-based policy to the good governance of evidence. *London School of Economics and Political Science Research Online (London School of Economics and Political Science)*. https://doi.org/10.4324/9781315675008",
+      "openalex_id": "https://openalex.org/W2891502401",
+      "abstract": "There has been an enormous increase in interest in the use of evidence for public policymaking, but the vast majority of work on the subject has failed to engage with the political nature of decision making and how this influences the ways in which evidence will be used (or misused) within political areas. This book provides new insights into the nature of political bias with regards to evidence and critically considers what an ‘improved’ use of evidence would look like from a policymaking persp...",
+      "concepts": [
+        {
+          "name": "Politics",
+          "score": 0.7680690288543701
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.6028479933738708
+        },
+        {
+          "name": "Political science",
+          "score": 0.5732069611549377
+        },
+        {
+          "name": "Evidence-based policy",
+          "score": 0.5630657076835632
+        },
+        {
+          "name": "Corporate governance",
+          "score": 0.5274757742881775
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Screening tests: a review with examples",
+      "authors": "Maxim, L., Niebo, R., & Utell, M. J.",
+      "year": 2014,
+      "journal": "Inhalation Toxicology",
+      "doi": "https://doi.org/10.3109/08958378.2014.955932",
+      "cited_by_count": 534,
+      "is_open_access": true,
+      "oa_url": "https://www.tandfonline.com/doi/epdf/10.3109/08958378.2014.955932?needAccess=true&role=button",
+      "apa_citation": "Maxim, L., Niebo, R., & Utell, M. J. (2014). Screening tests: a review with examples. *Inhalation Toxicology*. https://doi.org/10.3109/08958378.2014.955932",
+      "openalex_id": "https://openalex.org/W2080051246",
+      "abstract": "Screening tests are widely used in medicine to assess the likelihood that members of a defined population have a particular disease. This article presents an overview of such tests including the definitions of key technical (sensitivity and specificity) and population characteristics necessary to assess the benefits and limitations of such tests. Several examples are used to illustrate calculations, including the characteristics of low dose computed tomography as a lung cancer screen, choice of ...",
+      "concepts": [
+        {
+          "name": "False positive paradox",
+          "score": 0.6609532833099365
+        },
+        {
+          "name": "Population",
+          "score": 0.5995181202888489
+        },
+        {
+          "name": "Mammography",
+          "score": 0.5142969489097595
+        },
+        {
+          "name": "Medicine",
+          "score": 0.511592447757721
+        },
+        {
+          "name": "Cutoff",
+          "score": 0.5101094841957092
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Near-Rational Wage and Price Setting and the Long-Run Phillips Curve",
+      "authors": "Akerlof, G. A., Dickens, W. T., & Perry, G. L. W.",
+      "year": 2000,
+      "journal": "Brookings Papers on Economic Activity",
+      "doi": "https://doi.org/10.1353/eca.2000.0001",
+      "cited_by_count": 529,
+      "is_open_access": true,
+      "oa_url": "https://muse.jhu.edu/pub/11/article/10312",
+      "apa_citation": "Akerlof, G. A., Dickens, W. T., & Perry, G. L. W. (2000). Near-Rational Wage and Price Setting and the Long-Run Phillips Curve. *Brookings Papers on Economic Activity*. https://doi.org/10.1353/eca.2000.0001",
+      "openalex_id": "https://openalex.org/W1988995432",
+      "abstract": "Near-Rational Wage and Price Setting and the Long-Run Phillips Curve George A. Akerlof, William T. Dickens, and George L. Perry Over thirty years ago, in his presidential address to the American Economic Association, Milton Friedman asserted that in the long run the Phillips curve was vertical at a natural rate of unemployment that could be identified by the behavior of inflation.1 Unemployment below the natural rate would generate accelerating inflation, and unemployment above it, accelerating ...",
+      "concepts": [
+        {
+          "name": "Phillips curve",
+          "score": 0.9417303800582886
+        },
+        {
+          "name": "Natural rate of unemployment",
+          "score": 0.9013636112213135
+        },
+        {
+          "name": "Economics",
+          "score": 0.881902277469635
+        },
+        {
+          "name": "NAIRU",
+          "score": 0.8748384118080139
+        },
+        {
+          "name": "Keynesian economics",
+          "score": 0.7806892395019531
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Contingent Valuation: A Practical Alternative when Prices Aren't Available",
+      "authors": "Carson, R. T.",
+      "year": 2012,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.26.4.27",
+      "cited_by_count": 517,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.26.4.27",
+      "apa_citation": "Carson, R. T. (2012). Contingent Valuation: A Practical Alternative when Prices Aren't Available. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.26.4.27",
+      "openalex_id": "https://openalex.org/W2163121127",
+      "abstract": "A person may be willing to make an economic tradeoff to assure that a wilderness area or scenic resource is protected even if neither that person nor (perhaps) anyone else will actually visit this area. This tradeoff is commonly labeled “passive use value.” Contingent valuation studies ask questions that help to reveal the monetary tradeoff each person would make concerning the value of goods or services. Such surveys are a practical alternative approach for eliciting the value of public goods, ...",
+      "concepts": [
+        {
+          "name": "Contingent valuation",
+          "score": 0.8405373096466064
+        },
+        {
+          "name": "Valuation (finance)",
+          "score": 0.7256957292556763
+        },
+        {
+          "name": "Damages",
+          "score": 0.6589016318321228
+        },
+        {
+          "name": "Economics",
+          "score": 0.5172199010848999
+        },
+        {
+          "name": "Natural resource",
+          "score": 0.45319876074790955
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Sustainable transportation and quality of life",
+      "authors": "Steg, L., & Gifford, R.",
+      "year": 2004,
+      "journal": "Journal of Transport Geography",
+      "doi": "https://doi.org/10.1016/j.jtrangeo.2004.11.003",
+      "cited_by_count": 511,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0966692304000870",
+      "apa_citation": "Steg, L., & Gifford, R. (2004). Sustainable transportation and quality of life. *Journal of Transport Geography*. https://doi.org/10.1016/j.jtrangeo.2004.11.003",
+      "openalex_id": "https://openalex.org/W2131566600",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Sustainability",
+          "score": 0.7649650573730469
+        },
+        {
+          "name": "Sustainable transport",
+          "score": 0.711769700050354
+        },
+        {
+          "name": "Dilemma",
+          "score": 0.6309263110160828
+        },
+        {
+          "name": "Relation (database)",
+          "score": 0.6210784316062927
+        },
+        {
+          "name": "Preference",
+          "score": 0.5006070137023926
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "On the reception and detection of pseudo-profound bullshit",
+      "authors": "Pennycook, G., Cheyne, J. A., Barr, N., Koehler, D. J., & Fugelsang, J. A.",
+      "year": 2015,
+      "journal": "Judgment and Decision Making",
+      "doi": "https://doi.org/10.1017/s1930297500006999",
+      "cited_by_count": 511,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0D3C87BCC238BCA38BC55E395BDC9999/S1930297500006999a.pdf/div-class-title-on-the-reception-and-detection-of-pseudo-profound-bullshit-div.pdf",
+      "apa_citation": "Pennycook, G., Cheyne, J. A., Barr, N., Koehler, D. J., & Fugelsang, J. A. (2015). On the reception and detection of pseudo-profound bullshit. *Judgment and Decision Making*. https://doi.org/10.1017/s1930297500006999",
+      "openalex_id": "https://openalex.org/W2282631200",
+      "abstract": "Abstract Although bullshit is common in everyday life and has attracted attention from philosophers, its reception (critical or ingenuous) has not, to our knowledge, been subject to empirical investigation. Here we focus on pseudo-profound bullshit, which consists of seemingly impressive assertions that are presented as true and meaningful but are actually vacuous. We presented participants with bullshit statements consisting of buzzwords randomly organized into statements with syntactic structu...",
+      "concepts": [
+        {
+          "name": "Epistemology",
+          "score": 0.5992087125778198
+        },
+        {
+          "name": "Discernment",
+          "score": 0.594009518623352
+        },
+        {
+          "name": "Meaning (existential)",
+          "score": 0.5862106084823608
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5545845031738281
+        },
+        {
+          "name": "Vagueness",
+          "score": 0.5480872988700867
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Managerial Traits and Capital Structure Decisions",
+      "authors": "Hackbarth, D.",
+      "year": 2008,
+      "journal": "Journal of Financial and Quantitative Analysis",
+      "doi": "https://doi.org/10.1017/s002210900001437x",
+      "cited_by_count": 505,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6E099367ECD59B1F01B43C9DCFC451ED/S002210900001437Xa.pdf/div-class-title-managerial-traits-and-capital-structure-decisions-div.pdf",
+      "apa_citation": "Hackbarth, D. (2008). Managerial Traits and Capital Structure Decisions. *Journal of Financial and Quantitative Analysis*. https://doi.org/10.1017/s002210900001437x",
+      "openalex_id": "https://openalex.org/W3124457260",
+      "abstract": "Abstract This article incorporates well-documented managerial traits into a tradeoff model of capital structure to study their impact on corporate financial policy and firm value. Optimistic and/or overconfident managers choose higher debt levels and issue new debt more often but need not follow a pecking order. The model also surprisingly uncovers that these managerial traits can play a positive role. Biased managers' higher debt levels restrain them from diverting funds, which increases firm v...",
+      "concepts": [
+        {
+          "name": "Pecking order",
+          "score": 0.7969952821731567
+        },
+        {
+          "name": "Debt",
+          "score": 0.7276527285575867
+        },
+        {
+          "name": "Capital structure",
+          "score": 0.7016635537147522
+        },
+        {
+          "name": "Business",
+          "score": 0.6055803894996643
+        },
+        {
+          "name": "Shareholder",
+          "score": 0.5607420206069946
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "At Least Bias Is Bipartisan: A Meta-Analytic Comparison of Partisan Bias in Liberals and Conservatives",
+      "authors": "Ditto, P. H., Liu, B. S., Clark, C. J., Wojcik, S. P., Chen, E. E., Grady, R. H., Celniker, J., & Zinger, J. F.",
+      "year": 2018,
+      "journal": "Perspectives on Psychological Science",
+      "doi": "https://doi.org/10.1177/1745691617746796",
+      "cited_by_count": 499,
+      "is_open_access": true,
+      "oa_url": "https://durham-repository.worktribe.com/preview/1348477/26561.pdf",
+      "apa_citation": "Ditto, P. H., Liu, B. S., Clark, C. J., Wojcik, S. P., Chen, E. E., Grady, R. H., Celniker, J., & Zinger, J. F. (2018). At Least Bias Is Bipartisan: A Meta-Analytic Comparison of Partisan Bias in Liberals and Conservatives. *Perspectives on Psychological Science*. https://doi.org/10.1177/1745691617746796",
+      "openalex_id": "https://openalex.org/W2611901353",
+      "abstract": "Both liberals and conservatives accuse their political opponents of partisan bias, but is there empirical evidence that one side of the political aisle is indeed more biased than the other? To address this question, we meta-analyzed the results of 51 experimental studies, involving over 18,000 participants, that examined one form of partisan bias—the tendency to evaluate otherwise identical information more favorably when it supports one’s political beliefs or allegiances than when it challenges...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.6712628602981567
+        },
+        {
+          "name": "Confirmation bias",
+          "score": 0.5025813579559326
+        },
+        {
+          "name": "Meta-analysis",
+          "score": 0.47210708260536194
+        },
+        {
+          "name": "Publication bias",
+          "score": 0.47142261266708374
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.40077751874923706
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Artificial Intelligence, Values, and Alignment",
+      "authors": "Gabriel, I.",
+      "year": 2020,
+      "journal": "Minds and Machines",
+      "doi": "https://doi.org/10.1007/s11023-020-09539-2",
+      "cited_by_count": 497,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11023-020-09539-2.pdf",
+      "apa_citation": "Gabriel, I. (2020). Artificial Intelligence, Values, and Alignment. *Minds and Machines*. https://doi.org/10.1007/s11023-020-09539-2",
+      "openalex_id": "https://openalex.org/W3002093512",
+      "abstract": "Abstract This paper looks at philosophical questions that arise in the context of AI alignment. It defends three propositions. First, normative and technical aspects of the AI alignment problem are interrelated, creating space for productive engagement between people working in both domains. Second, it is important to be clear about the goal of alignment. There are significant differences between AI that aligns with instructions, intentions, revealed preferences, ideal preferences, interests and...",
+      "concepts": [],
+      "type": "article"
+    },
+    {
+      "title": "Iterated Dominance and Iterated Best-Response in Experimental P-Beauty Contests",
+      "authors": "Ho, T., Camerer, C. F., & Weigelt, K.",
+      "year": 1996,
+      "journal": "The Caltech Institute Archives (California Institute of Technology)",
+      "doi": "https://doi.org/10.7907/2wqmd-n6102",
+      "cited_by_count": 488,
+      "is_open_access": true,
+      "oa_url": "https://resolver.caltech.edu/CaltechAUTHORS:20170815-170549846",
+      "apa_citation": "Ho, T., Camerer, C. F., & Weigelt, K. (1996). Iterated Dominance and Iterated Best-Response in Experimental P-Beauty Contests. *The Caltech Institute Archives (California Institute of Technology)*. https://doi.org/10.7907/2wqmd-n6102",
+      "openalex_id": "https://openalex.org/W1487847032",
+      "abstract": "We study a dominance-solvable 'p-beauty contest' game in which a group of players simultaneously choose numbers from a closed interval. The winner is the player whose number is the closest top times the average, where p =/ 1. The numbers players choose can be taken as an indication of the number of steps of iterated reasoning about others they do. Choices in the first period show that the median number of steps of iterated reasoning is either one or two. Repeating the game produces reliable conv...",
+      "concepts": [
+        {
+          "name": "Iterated function",
+          "score": 0.7850412130355835
+        },
+        {
+          "name": "Dominance (genetics)",
+          "score": 0.7085317373275757
+        },
+        {
+          "name": "Natural (archaeology)",
+          "score": 0.5410100817680359
+        },
+        {
+          "name": "Tourism",
+          "score": 0.4350129961967468
+        },
+        {
+          "name": "Computer science",
+          "score": 0.39872628450393677
+        }
+      ],
+      "type": "article"
+    }
+  ]
+}

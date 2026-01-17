@@ -1,0 +1,1033 @@
+{
+  "query": "bounded rationality artificial intelligence decision making",
+  "total_count": 49365,
+  "offset": 0,
+  "limit": 50,
+  "search_date": "2026-01-17T12:52:37.694227",
+  "filters": {
+    "field": null,
+    "year": null,
+    "min_citations": null,
+    "open_access": false
+  },
+  "results": [
+    {
+      "title": "A Framework for Bounded Rationality and Limited Resource Sensing for Optimized Decision Making in Artificial Intelligence",
+      "authors": "Ayub, R., Peddi, P., Khan, S., Maqbool, A., Khan, N., & Khan, H. A.",
+      "year": 2025,
+      "journal": "Contemporary Mathematics",
+      "doi": "https://doi.org/10.37256/cm.6420255724",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Ayub, R., Peddi, P., Khan, S., Maqbool, A., Khan, N., & Khan, H. A. (2025). A Framework for Bounded Rationality and Limited Resource Sensing for Optimized Decision Making in Artificial Intelligence. *Contemporary Mathematics*. https://doi.org/10.37256/cm.6420255724",
+      "semantic_scholar_id": "c21bfa21dcb6572a40bde749894844e5fb4e242e",
+      "url": "https://www.semanticscholar.org/paper/c21bfa21dcb6572a40bde749894844e5fb4e242e",
+      "abstract": "Bounded rationality acknowledges the constraints on an agent's cognitive resources and information availability, diverging from the notion of perfect rationality. Bounded Rationality in Artificial Intelligence (BRAI) involves stateful resources, where the agent's actions can alter the state of the resources, leading to observational bias and affecting the quality of information collected. We investigated how Artificial Intelligence (AI) agents could make optimal decisions despite various constra...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Political Scientist as an Economist: Decoding Bounded Rationality, AI (Artificial Intelligence), and Organizational Decision Making in the Works of Herbert A. Simon",
+      "authors": "DPA, E. N. B. P.",
+      "year": 2025,
+      "journal": "Education, Language and Sociology Research",
+      "doi": "https://doi.org/10.22158/elsr.v6n2p86",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "DPA, E. N. B. P. (2025). The Political Scientist as an Economist: Decoding Bounded Rationality, AI (Artificial Intelligence), and Organizational Decision Making in the Works of Herbert A. Simon. *Education, Language and Sociology Research*. https://doi.org/10.22158/elsr.v6n2p86",
+      "semantic_scholar_id": "7a5160ddc150dc3664cd38e09bf462e4668fe0b0",
+      "url": "https://www.semanticscholar.org/paper/7a5160ddc150dc3664cd38e09bf462e4668fe0b0",
+      "abstract": "Herbert A. Simon’s theories of administration successfully bring together an understanding of how and why decisions are made in respective organizations. Moreover, throughout his significant works, Simon sought practical solutions to particular administrative and management problems — that is, he lectured on how to organize and put in place practical solutions for workers or individuals (in companies), while they make significant contributions to organizational goals, using his theory of bounded...",
+      "fields": [
+        "Political Science",
+        "Economics",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Artificial intelligence and the end of bounded rationality: a new era in organizational decision making",
+      "authors": "Shick, M., Johnson, N., & Fan, Y.",
+      "year": 2023,
+      "journal": "Development and Learning in Organizations: an international journal",
+      "doi": "https://doi.org/10.1108/dlo-02-2023-0048",
+      "cited_by_count": 16,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Shick, M., Johnson, N., & Fan, Y. (2023). Artificial intelligence and the end of bounded rationality: a new era in organizational decision making. *Development and Learning in Organizations: an international journal*. https://doi.org/10.1108/dlo-02-2023-0048",
+      "semantic_scholar_id": "7f4a9b8a275a36c78549d8e682ef756383a7472b",
+      "url": "https://www.semanticscholar.org/paper/7f4a9b8a275a36c78549d8e682ef756383a7472b",
+      "abstract": "\nPurpose\nThe purpose of this viewpoint article is to serve as a discussion starting point regarding organizational leadership’s increasing reliance on AI – in particular, how the technology is used as a supplemental tool for supporting rational decision-making. Practical implications and directions for further research are presented.\n\n\nDesign/methodology/approach\nWith its inception in economics, the concept of rationality has a rich history across multiple research domains. Based on that literat...",
+      "fields": [
+        "Business",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rationality, Satisficing, Artificial Intelligence, and Decision‐Making in Public Organizations: The Contributions of Herbert Simon",
+      "authors": "Schwarz, G., Christensen, T., & Zhu, X.",
+      "year": 2022,
+      "journal": "PAR. Public Administration Review",
+      "doi": "https://doi.org/10.1111/puar.13540",
+      "cited_by_count": 26,
+      "influential_citations": 2,
+      "is_open_access": true,
+      "oa_url": "https://qmro.qmul.ac.uk/xmlui/bitstream/123456789/80343/2/Schwarz%20Bounded%20Rationality%2c%20Satisficing%2c%20Artificial%20Intelligence%2c%20and%20Decision-Making%20in%20Public%20Organizations%3a%20The%20Contributions%20of%20Herbert%20Simon%202022%20Accepted.pdf",
+      "apa_citation": "Schwarz, G., Christensen, T., & Zhu, X. (2022). Bounded Rationality, Satisficing, Artificial Intelligence, and Decision‐Making in Public Organizations: The Contributions of Herbert Simon. *PAR. Public Administration Review*. https://doi.org/10.1111/puar.13540",
+      "semantic_scholar_id": "9a4115f61e3f66c99bf49bb1f4a7ff7e1edf6feb",
+      "url": "https://www.semanticscholar.org/paper/9a4115f61e3f66c99bf49bb1f4a7ff7e1edf6feb",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Political Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Consumer Choice Features in the Context of Bounded Rationality and the Influence of Artificial Intelligence",
+      "authors": "Shcherbakov, A. P.",
+      "year": 2025,
+      "journal": "The world of new economy",
+      "doi": "https://doi.org/10.26794/2220-6469-2025-19-3-61-68",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Shcherbakov, A. P. (2025). Consumer Choice Features in the Context of Bounded Rationality and the Influence of Artificial Intelligence. *The world of new economy*. https://doi.org/10.26794/2220-6469-2025-19-3-61-68",
+      "semantic_scholar_id": "706a15af21d0371b9f22cbb95e1492cb6d7dc869",
+      "url": "https://www.semanticscholar.org/paper/706a15af21d0371b9f22cbb95e1492cb6d7dc869",
+      "abstract": "Subject. This article examines the impact of bounded rationality on consumer behavior and how modern artificial intelligence (AI) technologies are transforming economic decision-making processes. The purpose of the study is to demonstrate how human cognitive and time limitations, combined with algorithmic recommendation systems, dynamic pricing, and other AI tools, shape a new environment for making choices. The scientific significance of the research lies in the expansion of the classical «rati...",
+      "fields": [
+        "Economics",
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Trust Under Bounded Rationality: Exploring Human-AI Interaction in Decision-Making Through Large Language Models",
+      "authors": "Almutairi, W., & Almatrodi, I.",
+      "year": 2025,
+      "journal": "SAGE Open",
+      "doi": "https://doi.org/10.1177/21582440251380135",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Almutairi, W., & Almatrodi, I. (2025). Trust Under Bounded Rationality: Exploring Human-AI Interaction in Decision-Making Through Large Language Models. *SAGE Open*. https://doi.org/10.1177/21582440251380135",
+      "semantic_scholar_id": "3f5cc29081db261c2b93284c98a3e50ca3b1f90b",
+      "url": "https://www.semanticscholar.org/paper/3f5cc29081db261c2b93284c98a3e50ca3b1f90b",
+      "abstract": "This study investigates the role of artificial intelligence (AI) and large language models (LLMs) within Simon’s bounded rationality framework, focusing on factors such as preferences, competence, learning, and persuasion that influence decision-makers’ trust in AI outcomes. Data were collected using mixed methods, including surveys and interviews, followed by descriptive and thematic analyses to explore the trust dynamics in human-AI interactions under bounded rationality. Participants highligh...",
+      "fields": [
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Toward an Ecologically Valid Conceptual Framework for the Use of Artificial Intelligence in Clinical Settings: Need for Systems Thinking, Accountability, Decision-making, Trust, and Patient Safety Considerations in Safeguarding the Technology and Clinicians",
+      "authors": "Choudhury, A.",
+      "year": 2022,
+      "journal": "JMIR Human Factors",
+      "doi": "https://doi.org/10.2196/35421",
+      "cited_by_count": 33,
+      "influential_citations": 0,
+      "is_open_access": true,
+      "oa_url": "https://humanfactors.jmir.org/2022/2/e35421/PDF",
+      "apa_citation": "Choudhury, A. (2022). Toward an Ecologically Valid Conceptual Framework for the Use of Artificial Intelligence in Clinical Settings: Need for Systems Thinking, Accountability, Decision-making, Trust, and Patient Safety Considerations in Safeguarding the Technology and Clinicians. *JMIR Human Factors*. https://doi.org/10.2196/35421",
+      "semantic_scholar_id": "6b74b883432e8169d1e88e8c4b80e6b5e90af3f2",
+      "url": "https://www.semanticscholar.org/paper/6b74b883432e8169d1e88e8c4b80e6b5e90af3f2",
+      "abstract": "The health care management and the medical practitioner literature lack a descriptive conceptual framework for understanding the dynamic and complex interactions between clinicians and artificial intelligence (AI) systems. As most of the existing literature has been investigating AI’s performance and effectiveness from a statistical (analytical) standpoint, there is a lack of studies ensuring AI’s ecological validity. In this study, we derived a framework that focuses explicitly on the interacti...",
+      "fields": [
+        "Medicine",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The formal rationality of artificial intelligence-based algorithms and the problem of bias",
+      "authors": "Nishant, R., Schneckenberg, D., & Ravishankar, M.",
+      "year": 2023,
+      "journal": "Journal of Information and Technology",
+      "doi": "https://doi.org/10.1177/02683962231176842",
+      "cited_by_count": 53,
+      "influential_citations": 1,
+      "is_open_access": true,
+      "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/02683962231176842",
+      "apa_citation": "Nishant, R., Schneckenberg, D., & Ravishankar, M. (2023). The formal rationality of artificial intelligence-based algorithms and the problem of bias. *Journal of Information and Technology*. https://doi.org/10.1177/02683962231176842",
+      "semantic_scholar_id": "f18656375c25b7101c5d9c5c8b372b863f2ace62",
+      "url": "https://www.semanticscholar.org/paper/f18656375c25b7101c5d9c5c8b372b863f2ace62",
+      "abstract": "This paper presents a new perspective on the problem of bias in artificial intelligence (AI)-driven decision-making by examining the fundamental difference between AI and human rationality in making sense of data. Current research has focused primarily on software engineers’ bounded rationality and bias in the data fed to algorithms but has neglected the crucial role of algorithmic rationality in producing bias. Using a Weberian distinction between formal and substantive rationality, we inquire ...",
+      "fields": [
+        "Computer Science",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Human and Artificial Decision Making",
+      "authors": "Katsikopoulos, K.",
+      "year": 2024,
+      "journal": "Croatian Journal of Philosophy",
+      "doi": "https://doi.org/10.52685/cjp.24.72.5",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Katsikopoulos, K. (2024). Human and Artificial Decision Making. *Croatian Journal of Philosophy*. https://doi.org/10.52685/cjp.24.72.5",
+      "semantic_scholar_id": "9f87e3abf353f363065623a1626a5bd004538b77",
+      "url": "https://www.semanticscholar.org/paper/9f87e3abf353f363065623a1626a5bd004538b77",
+      "abstract": "Machines can now match, or outperform, human performance in several reasoning and decision tasks. Some say that all that intelligence amounts to is smart computation. This is not a new thesis, dating back to Leibniz as well as Simon and Newell, but what is new is what smart means. Today it is identified with complex statistics and optimisation. Simon’s meaning, however, of smart rested on bounded rationality, a unified view of human and artificial decision making. This view was f l eshed out by ...",
+      "fields": [
+        "Computer Science",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Strategic Decision-Making in the Age of AI: A Conceptual Framework for Managers",
+      "authors": "Rivero, O.",
+      "year": 2025,
+      "journal": "European Journal of Studies in Management and Business",
+      "doi": "https://doi.org/10.32038/mbrq.2025.35.01",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Rivero, O. (2025). Strategic Decision-Making in the Age of AI: A Conceptual Framework for Managers. *European Journal of Studies in Management and Business*. https://doi.org/10.32038/mbrq.2025.35.01",
+      "semantic_scholar_id": "4f0f90efbfb659238ac484b248a9a059550dc952",
+      "url": "https://www.semanticscholar.org/paper/4f0f90efbfb659238ac484b248a9a059550dc952",
+      "abstract": "As Artificial Intelligence (AI) continues to embed itself into the core of business operations, leaders face a growing challenge: making room for machine intelligence without sidelining human judgment, ethics, or long-term strategic thinking. This paper presents a five-pillar framework to help managers integrate AI responsibly and effectively into decision-making processes. The model draws on strategic management theory and is informed by real-world examples from various sectors, including healt...",
+      "fields": [
+        "Business",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Unleashing the Machine : Exploring the Dual Power of AI's Agentic Behavior and Anthropomorphic Design in an Agents Decision-Making",
+      "authors": "Pallepogu, J. P., & Gupta, S.",
+      "year": 2025,
+      "journal": "SIGMIS-CPR",
+      "doi": "https://doi.org/10.1145/3716489.3728441",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Pallepogu, J. P., & Gupta, S. (2025). Unleashing the Machine : Exploring the Dual Power of AI's Agentic Behavior and Anthropomorphic Design in an Agents Decision-Making. *SIGMIS-CPR*. https://doi.org/10.1145/3716489.3728441",
+      "semantic_scholar_id": "2b208419bc632a50bfa21eafc305842cf3182925",
+      "url": "https://www.semanticscholar.org/paper/2b208419bc632a50bfa21eafc305842cf3182925",
+      "abstract": "Artificial intelligence (AI) use is transforming organizational decision-making. Much of the focus of existing decision-making research has been on AI models' ability to process vast datasets, automate routine tasks, and allow individuals to focus on higher-order thinking [1, 2]. This focus has primarily drawn on the bounded rationality model, which implies that human decision-makers operate within limits of cognitive capacity, time, and accessible information, often leading to satisficing rathe...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "PROBLEMS OF USING ARTIFICIAL INTELLIGENCE IN INSTITUTIONAL ECONOMICS",
+      "authors": "Kushnir, A.",
+      "year": 2025,
+      "journal": "Economic problems and legal practice",
+      "doi": "https://doi.org/10.33693/2541-8025-2025-21-1-181-187",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kushnir, A. (2025). PROBLEMS OF USING ARTIFICIAL INTELLIGENCE IN INSTITUTIONAL ECONOMICS. *Economic problems and legal practice*. https://doi.org/10.33693/2541-8025-2025-21-1-181-187",
+      "semantic_scholar_id": "d53d36570f1b57becf9126f286026641438cb688",
+      "url": "https://www.semanticscholar.org/paper/d53d36570f1b57becf9126f286026641438cb688",
+      "abstract": "The purpose of this study is to establish and systematically describe the main problems of the use of artificial intelligence within the framework of institutional economics. The paper argued the following conclusions. Artificial intelligence has the potential to fundamentally change the economy: many traditional economic activities will soon become a thing of the past, and they will be replaced by approaches related to the platform use of AI. It has been established that artificial intelligence...",
+      "fields": [
+        "Economics",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "BEHAVIORAL ASPECTS OF INVESTMENT DECISION-MAKING IN FINANCIAL CRISES",
+      "authors": "Sukhopliuev, A. A.",
+      "year": 2025,
+      "journal": "EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA",
+      "doi": "https://doi.org/10.36871/ek.up.p.r.2025.10.08.021",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Sukhopliuev, A. A. (2025). BEHAVIORAL ASPECTS OF INVESTMENT DECISION-MAKING IN FINANCIAL CRISES. *EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA*. https://doi.org/10.36871/ek.up.p.r.2025.10.08.021",
+      "semantic_scholar_id": "b373c87094ff032943cfcb757bcdf534c2325e8e",
+      "url": "https://www.semanticscholar.org/paper/b373c87094ff032943cfcb757bcdf534c2325e8e",
+      "abstract": "The purpose of this article is to identify and substantiate the behavioral aspects of investment decision-making during financial crises. The research methodology incorporates a combination of approaches combining methods from behavioral economics, systematization, logical and comparative analysis. The theoretical framework is based on the paradigm of bounded rationality, complemented by the concept of technological determinism and the theory of adaptive markets. This article analyzes the behavi...",
+      "fields": [
+        "Economics",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "INNOVATIVE AND TRANSFORMATIONAL MANAGEMENT DECISION-MAKING AS A FACTOR OF SUSTAINABLE DEVELOPMENT OF THE UKRAINIAN ECONOMY",
+      "authors": "Franiv, I., & Vasulyuk, S.",
+      "year": 2025,
+      "journal": "State and Regions. Series: Economics and Business",
+      "doi": "https://doi.org/10.32782/1814-1161/2025-3-7",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Franiv, I., & Vasulyuk, S. (2025). INNOVATIVE AND TRANSFORMATIONAL MANAGEMENT DECISION-MAKING AS A FACTOR OF SUSTAINABLE DEVELOPMENT OF THE UKRAINIAN ECONOMY. *State and Regions. Series: Economics and Business*. https://doi.org/10.32782/1814-1161/2025-3-7",
+      "semantic_scholar_id": "5b758652cea4dc7afdb19cb7ae2cf6719c6d464e",
+      "url": "https://www.semanticscholar.org/paper/5b758652cea4dc7afdb19cb7ae2cf6719c6d464e",
+      "abstract": "The article proves that the theoretical foundations of innovative and transformational decision-making are based on the synthesis of classical innovation theories, the concept of bounded rationality and modern iterative management models. It is shown that transformational management differs from traditional approaches by its strategic orientation, flexibility and ability to integrate digital technologies into the decision-making process. The article systematizes the influence of digitalization a...",
+      "fields": [
+        "Economics",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Doubly-Bounded Rationality of an Artificial Agent and its Ability to Represent the Bounded Rationality of a Human Decision-Maker in Policy-Relevant Situations",
+      "authors": "Sotnik, G.",
+      "year": 2019,
+      "journal": "Journal of experimental and theoretical artificial intelligence (Print)",
+      "doi": "https://doi.org/10.1080/0952813x.2019.1672797",
+      "cited_by_count": 4,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Sotnik, G. (2019). The Doubly-Bounded Rationality of an Artificial Agent and its Ability to Represent the Bounded Rationality of a Human Decision-Maker in Policy-Relevant Situations. *Journal of experimental and theoretical artificial intelligence (Print)*. https://doi.org/10.1080/0952813x.2019.1672797",
+      "semantic_scholar_id": "7794dfbc430085fe1760e05a13502c412ba0e4d2",
+      "url": "https://www.semanticscholar.org/paper/7794dfbc430085fe1760e05a13502c412ba0e4d2",
+      "abstract": "ABSTRACT This article introduces two tools aimed at improving our understanding of the relationship between human and artificial rationality and helping us identify agents that are false positives or negatives. The first is a framework that systematically exposes where and how discrepancies between human and artificial rationalities can arise. The second is a test that utilises the insight gained from applying the framework in testing the ability of an artificial agent to represent human decisio...",
+      "fields": [
+        "Computer Science",
+        "Philosophy",
+        "Political Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Decision-Making under Bounded Rationality and Model Uncertainty: an Information-Theoretic Approach",
+      "authors": "Grau-Moya, J.",
+      "year": 2017,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.15496/PUBLIKATION-18246",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Grau-Moya, J. (2017). Decision-Making under Bounded Rationality and Model Uncertainty: an Information-Theoretic Approach. *Unknown Source*. https://doi.org/10.15496/PUBLIKATION-18246",
+      "semantic_scholar_id": "be38e61e0a32ca2594467106be0ee3382e31c564",
+      "url": "https://www.semanticscholar.org/paper/be38e61e0a32ca2594467106be0ee3382e31c564",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Mathematics",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Decision-Making in Complex Systems Using AI-Based Decision Support: The Role of Trust, Transparency, and Data Quality",
+      "authors": "Bondac, G., Stanescu, S., Ionescu, C., Duica, A., & Uzlău, M. C.",
+      "year": 2026,
+      "journal": "Electronics",
+      "doi": "https://doi.org/10.3390/electronics15020372",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Bondac, G., Stanescu, S., Ionescu, C., Duica, A., & Uzlău, M. C. (2026). Decision-Making in Complex Systems Using AI-Based Decision Support: The Role of Trust, Transparency, and Data Quality. *Electronics*. https://doi.org/10.3390/electronics15020372",
+      "semantic_scholar_id": "668646bb50e96722cd08645d1ea90059537d8e9e",
+      "url": "https://www.semanticscholar.org/paper/668646bb50e96722cd08645d1ea90059537d8e9e",
+      "abstract": "In the context of accelerated digital transformation, organizations increasingly operate as complex systems in which strategic decision-making is challenged by uncertainty, data heterogeneity, and bounded rationality. The integration of artificial intelligence (AI) into organizational processes is therefore redefining how decisions are supported and enacted. This study develops and validates an integrated conceptual model that explains how trust in AI-based decision support systems (AI-DSSs), da...",
+      "fields": [
+        "Computer Science",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Human Decision Making and Artificial Intelligence: A Comparison in the Domain of Sports Prediction",
+      "authors": "Pretorius, A., & Parry, D.",
+      "year": 2016,
+      "journal": "Research Conference of the South African Institute of Computer Scientists and Information Technologists",
+      "doi": "https://doi.org/10.1145/2987491.2987493",
+      "cited_by_count": 20,
+      "influential_citations": 2,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Pretorius, A., & Parry, D. (2016). Human Decision Making and Artificial Intelligence: A Comparison in the Domain of Sports Prediction. *Research Conference of the South African Institute of Computer Scientists and Information Technologists*. https://doi.org/10.1145/2987491.2987493",
+      "semantic_scholar_id": "1e6c484e76e156c036f5190f496b664fc0af1a3f",
+      "url": "https://www.semanticscholar.org/paper/1e6c484e76e156c036f5190f496b664fc0af1a3f",
+      "abstract": "",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rationality, Abstraction, and Hierarchical Decision-Making: An Information-Theoretic Optimality Principle",
+      "authors": "Genewein, T., Leibfried, F., Grau-Moya, J., & Braun, D. A.",
+      "year": 2015,
+      "journal": "Frontiers in Robotics and AI",
+      "doi": "https://doi.org/10.3389/frobt.2015.00027",
+      "cited_by_count": 122,
+      "influential_citations": 6,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/frobt.2015.00027/pdf",
+      "apa_citation": "Genewein, T., Leibfried, F., Grau-Moya, J., & Braun, D. A. (2015). Bounded Rationality, Abstraction, and Hierarchical Decision-Making: An Information-Theoretic Optimality Principle. *Frontiers in Robotics and AI*. https://doi.org/10.3389/frobt.2015.00027",
+      "semantic_scholar_id": "7814c02fdadf0ac83677220a1b66507d96ba6a60",
+      "url": "https://www.semanticscholar.org/paper/7814c02fdadf0ac83677220a1b66507d96ba6a60",
+      "abstract": "Abstraction and hierarchical information-processing are hallmarks of human and animal intelligence underlying the unrivaled flexibility of behavior in biological systems. Achieving such a flexibility in artificial systems is challenging, even with more and more computational power. Here we investigate the hypothesis that abstraction and hierarchical information-processing might in fact be the consequence of limitations in information-processing power. In particular, we study an information-theor...",
+      "fields": [
+        "Computer Science",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Artificial intelligence and radical uncertainty",
+      "authors": "Weiser, A., & Krogh, G. v.",
+      "year": 2023,
+      "journal": "European Management Review",
+      "doi": "https://doi.org/10.1111/emre.12630",
+      "cited_by_count": 12,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Weiser, A., & Krogh, G. v. (2023). Artificial intelligence and radical uncertainty. *European Management Review*. https://doi.org/10.1111/emre.12630",
+      "semantic_scholar_id": "ad2ef8b87d9a6bc77bbd6a2445bf9c47c4fc0ced",
+      "url": "https://www.semanticscholar.org/paper/ad2ef8b87d9a6bc77bbd6a2445bf9c47c4fc0ced",
+      "abstract": "Artificial intelligence (AI) offers new possibilities to augment human decision‐making under radical uncertainty. This viewpoint commentary explores how AI can relax limits of bounded rationality. It offers a framework for analyzing how AI can support human decision‐makers confronted with deep uncertainty by bolstering key decision‐making sub‐processes. Specifically, AI can help set agendas by scanning environments, formulate problems by providing contextual insights, identify creative alternati...",
+      "fields": [
+        "Computer Science",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rationality and Heuristics in Humans and in Artificial Cognitive Systems",
+      "authors": "Lieto, A.",
+      "year": 2019,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 2,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Lieto, A. (2019). Bounded Rationality and Heuristics in Humans and in Artificial Cognitive Systems. *Unknown Source*.",
+      "semantic_scholar_id": "d57988a07ecea712a135ea1dd023c1b0561606d5",
+      "url": "https://www.semanticscholar.org/paper/d57988a07ecea712a135ea1dd023c1b0561606d5",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Artificial Intelligence Techniques for Rational Decision Making",
+      "authors": "Marwala, T.",
+      "year": 2014,
+      "journal": "Advanced Information and Knowledge Processing",
+      "doi": "https://doi.org/10.1007/978-3-319-11424-8",
+      "cited_by_count": 22,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Marwala, T. (2014). Artificial Intelligence Techniques for Rational Decision Making. *Advanced Information and Knowledge Processing*. https://doi.org/10.1007/978-3-319-11424-8",
+      "semantic_scholar_id": "b9a6f14f5d3af6bdb31b40c6289e1b7aa323412f",
+      "url": "https://www.semanticscholar.org/paper/b9a6f14f5d3af6bdb31b40c6289e1b7aa323412f",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Economics",
+        "Engineering"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Modelling Bounded Rationality in Multi-Agent Interactions by Generalized Recursive Reasoning",
+      "authors": "Wen, Y., Yang, Y., & Wang, J.",
+      "year": 2019,
+      "journal": "International Joint Conference on Artificial Intelligence",
+      "doi": "https://doi.org/10.24963/ijcai.2020/58",
+      "cited_by_count": 57,
+      "influential_citations": 5,
+      "is_open_access": true,
+      "oa_url": "https://www.ijcai.org/proceedings/2020/0058.pdf",
+      "apa_citation": "Wen, Y., Yang, Y., & Wang, J. (2019). Modelling Bounded Rationality in Multi-Agent Interactions by Generalized Recursive Reasoning. *International Joint Conference on Artificial Intelligence*. https://doi.org/10.24963/ijcai.2020/58",
+      "semantic_scholar_id": "e52c01e0d247e48223429cc7117cb63b9a488d1d",
+      "url": "https://www.semanticscholar.org/paper/e52c01e0d247e48223429cc7117cb63b9a488d1d",
+      "abstract": "Though limited in real-world decision making, most multi-agent reinforcement learning (MARL) models assume perfectly rational agents -- a property hardly met due to individual's cognitive limitation and/or the tractability of the decision problem. In this paper, we introduce generalized recursive reasoning (GR2) as a novel framework to model agents with different \\emph{hierarchical} levels of rationality; our framework enables agents to exhibit varying levels of ``thinking'' ability thereby allo...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Flexibly-bounded Rationality and Marginalization of Irrationality Theories for Decision Making",
+      "authors": "Marwala, T.",
+      "year": 2013,
+      "journal": "arXiv.org",
+      "doi": "",
+      "cited_by_count": 8,
+      "influential_citations": 2,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Marwala, T. (2013). Flexibly-bounded Rationality and Marginalization of Irrationality Theories for Decision Making. *arXiv.org*.",
+      "semantic_scholar_id": "5f1857f14e15b96e91e41f4ca7a13260756f6b06",
+      "url": "https://www.semanticscholar.org/paper/5f1857f14e15b96e91e41f4ca7a13260756f6b06",
+      "abstract": "In this paper the theory of flexibly-bounded rationality which is an extension to the theory of bounded rationality is revisited. Rational decision making involves using information which is almost always imperfect and incomplete together with some intelligent machine which if it is a human being is inconsistent to make decisions. In bounded rationality, this decision is made irrespective of the fact that the information to be used is incomplete and imperfect and that the human brain is inconsis...",
+      "fields": [
+        "Computer Science",
+        "Philosophy",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Semi-bounded Rationality: A model for decision making",
+      "authors": "Marwala, T.",
+      "year": 2013,
+      "journal": "arXiv.org",
+      "doi": "",
+      "cited_by_count": 7,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Marwala, T. (2013). Semi-bounded Rationality: A model for decision making. *arXiv.org*.",
+      "semantic_scholar_id": "3e1ee2ddd7b68aedd5b5fd795d1a348f27406af7",
+      "url": "https://www.semanticscholar.org/paper/3e1ee2ddd7b68aedd5b5fd795d1a348f27406af7",
+      "abstract": "In this paper the theory of semi-bounded rationality is proposed as an extension of the theory of bounded rationality. In particular, it is proposed that a decision making process involves two components and these are the correlation machine, which estimates missing values, and the causal machine, which relates the cause to the effect. Rational decision making involves using information which is almost always imperfect and incomplete as well as some intelligent machine which if it is a human bei...",
+      "fields": [
+        "Computer Science",
+        "Economics",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rational Decision-Making in Feedforward Neural Networks",
+      "authors": "Leibfried, F., & Braun, D. A.",
+      "year": 2016,
+      "journal": "Conference on Uncertainty in Artificial Intelligence",
+      "doi": "",
+      "cited_by_count": 9,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Leibfried, F., & Braun, D. A. (2016). Bounded Rational Decision-Making in Feedforward Neural Networks. *Conference on Uncertainty in Artificial Intelligence*.",
+      "semantic_scholar_id": "52c961bb98e5cf200d888083fd3be7109af5477c",
+      "url": "https://www.semanticscholar.org/paper/52c961bb98e5cf200d888083fd3be7109af5477c",
+      "abstract": "Bounded rational decision-makers transform sensory input into motor output under limited computational resources. Mathematically, such decision-makers can be modeled as information-theoretic channels with limited transmission rate. Here, we apply this formalism for the first time to multilayer feedforward neural networks. We derive synaptic weight update rules for two scenarios, where either each neuron is considered as a bounded rational decision-maker or the network as a whole. In the update r...",
+      "fields": [
+        "Computer Science",
+        "Mathematics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Information Theory for Agents in Artificial Intelligence, Psychology, and Economics",
+      "authors": "Harré, M.",
+      "year": 2021,
+      "journal": "Entropy",
+      "doi": "https://doi.org/10.3390/e23030310",
+      "cited_by_count": 18,
+      "influential_citations": 0,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1099-4300/23/3/310/pdf?version=1615874221",
+      "apa_citation": "Harré, M. (2021). Information Theory for Agents in Artificial Intelligence, Psychology, and Economics. *Entropy*. https://doi.org/10.3390/e23030310",
+      "semantic_scholar_id": "f482bbc2e4b54b9090309bcc86219b45ae79a102",
+      "url": "https://www.semanticscholar.org/paper/f482bbc2e4b54b9090309bcc86219b45ae79a102",
+      "abstract": "This review looks at some of the central relationships between artificial intelligence, psychology, and economics through the lens of information theory, specifically focusing on formal models of decision-theory. In doing so we look at a particular approach that each field has adopted and how information theory has informed the development of the ideas of each field. A key theme is expected utility theory, its connection to information theory, the Bayesian approach to decision-making and forms o...",
+      "fields": [
+        "Computer Science",
+        "Medicine",
+        "Psychology",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Enhancing Collaborative Rationality between Humans and Machines through Data-Driven Decision Evaluation",
+      "authors": "Elgendy, N.",
+      "year": 2022,
+      "journal": "BIR Workshops",
+      "doi": "",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Elgendy, N. (2022). Enhancing Collaborative Rationality between Humans and Machines through Data-Driven Decision Evaluation. *BIR Workshops*.",
+      "semantic_scholar_id": "96630c56f4ab092eafaafdd5fc7906cb039e06af",
+      "url": "https://www.semanticscholar.org/paper/96630c56f4ab092eafaafdd5fc7906cb039e06af",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Bounded Rationality Model-Based Game Intelligent Decision-Making Method",
+      "authors": "Zhou, Q., Gao, C., & Meng, Z.",
+      "year": 2011,
+      "journal": "Artificial Intelligence and Computational Intelligence",
+      "doi": "https://doi.org/10.1007/978-3-642-23881-9_9",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Zhou, Q., Gao, C., & Meng, Z. (2011). The Bounded Rationality Model-Based Game Intelligent Decision-Making Method. *Artificial Intelligence and Computational Intelligence*. https://doi.org/10.1007/978-3-642-23881-9_9",
+      "semantic_scholar_id": "a8760d90c507e490fe4305eef675c4ba4cedb671",
+      "url": "https://www.semanticscholar.org/paper/a8760d90c507e490fe4305eef675c4ba4cedb671",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Using Neural Networks to Model Bounded Rationality in Interactive Decision-Making",
+      "authors": "Sgroi, D.",
+      "year": 2003,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.17863/CAM.4996",
+      "cited_by_count": 6,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Sgroi, D. (2003). Using Neural Networks to Model Bounded Rationality in Interactive Decision-Making. *Unknown Source*. https://doi.org/10.17863/CAM.4996",
+      "semantic_scholar_id": "9cb52584a258f6090efd807d1caac18e06a59c90",
+      "url": "https://www.semanticscholar.org/paper/9cb52584a258f6090efd807d1caac18e06a59c90",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Logic, Reasoning, Decision-Making",
+      "authors": "Reva, N.",
+      "year": 2018,
+      "journal": "Future Human Image",
+      "doi": "https://doi.org/10.29202/fhi/10/8",
+      "cited_by_count": 10,
+      "influential_citations": 0,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.29202/fhi/10/8",
+      "apa_citation": "Reva, N. (2018). Logic, Reasoning, Decision-Making. *Future Human Image*. https://doi.org/10.29202/fhi/10/8",
+      "semantic_scholar_id": "98c173cdaed042f1195afee0a430c621f08a2a18",
+      "url": "https://www.semanticscholar.org/paper/98c173cdaed042f1195afee0a430c621f08a2a18",
+      "abstract": "The author focuses the main attention on the people’s everyday reasoning and its mechanism developing the idea that the human mind influenced by the bounded rationality does not always use the logical tools to make a decision. More precisely, the author is talking about the deductive reasoning cherished by Aristotle and its place in real-life reasoning. The main questions raised in this paper are: (1) Does Aristotelian syllogism work for real life? (2) Are we the rational creatures with the “com...",
+      "fields": [
+        "Sociology",
+        "Philosophy",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rationality in the Twenty-First Century",
+      "authors": "Guastello, S.",
+      "year": 2016,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1007/978-4-431-55312-0_1",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Guastello, S. (2016). Bounded Rationality in the Twenty-First Century. *Unknown Source*. https://doi.org/10.1007/978-4-431-55312-0_1",
+      "semantic_scholar_id": "a036edcc40ec2766ba7969ad4e9e0801df577515",
+      "url": "https://www.semanticscholar.org/paper/a036edcc40ec2766ba7969ad4e9e0801df577515",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Information-Theoretic Bounded Rationality",
+      "authors": "Ortega, P. A., Braun, D. A., Dyer, J., Kim, K., & Tishby, N.",
+      "year": 2015,
+      "journal": "arXiv.org",
+      "doi": "",
+      "cited_by_count": 54,
+      "influential_citations": 2,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Ortega, P. A., Braun, D. A., Dyer, J., Kim, K., & Tishby, N. (2015). Information-Theoretic Bounded Rationality. *arXiv.org*.",
+      "semantic_scholar_id": "a5a6611134e82077184a2d3b7a336c75402cdaaf",
+      "url": "https://www.semanticscholar.org/paper/a5a6611134e82077184a2d3b7a336c75402cdaaf",
+      "abstract": "Bounded rationality, that is, decision-making and planning under resource limitations, is widely regarded as an important open problem in artificial intelligence, reinforcement learning, computational neuroscience and economics. This paper offers a consolidated presentation of a theory of bounded rationality based on information-theoretic ideas. We provide a conceptual justification for using the free energy functional as the objective function for characterizing bounded-rational decisions. This...",
+      "fields": [
+        "Mathematics",
+        "Computer Science",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rationality of Restricted Turing Machines",
+      "authors": "Chen, L., Tang, P., & Wang, R.",
+      "year": 2015,
+      "journal": "AAAI Conference on Artificial Intelligence",
+      "doi": "https://doi.org/10.1609/aaai.v31i1.10564",
+      "cited_by_count": 14,
+      "influential_citations": 1,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1609/aaai.v31i1.10564",
+      "apa_citation": "Chen, L., Tang, P., & Wang, R. (2015). Bounded Rationality of Restricted Turing Machines. *AAAI Conference on Artificial Intelligence*. https://doi.org/10.1609/aaai.v31i1.10564",
+      "semantic_scholar_id": "e28b5b611be04c2bc439581699f0fa701afd8499",
+      "url": "https://www.semanticscholar.org/paper/e28b5b611be04c2bc439581699f0fa701afd8499",
+      "abstract": "\n \n Bounded rationality aims to understand the effects of how limited rationality affects decision-making. The traditional models in game theory and multiagent system research, such as finite automata or unrestricted Turing machine, fall short of capturing how intelligent agents make decision in realistic applications. To address this problem, we model bounded rational agents as restricted Turing machines: restrictions on running time and on storage space. We study our model under the context of...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "An Adversarial Interpretation of Information-Theoretic Bounded Rationality",
+      "authors": "Ortega, P. A., & Lee, D. D.",
+      "year": 2014,
+      "journal": "AAAI Conference on Artificial Intelligence",
+      "doi": "https://doi.org/10.1609/aaai.v28i1.9071",
+      "cited_by_count": 13,
+      "influential_citations": 1,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/9071/8930",
+      "apa_citation": "Ortega, P. A., & Lee, D. D. (2014). An Adversarial Interpretation of Information-Theoretic Bounded Rationality. *AAAI Conference on Artificial Intelligence*. https://doi.org/10.1609/aaai.v28i1.9071",
+      "semantic_scholar_id": "9ad101fbcbb3aa95a65a5913f75faed0a8957ba7",
+      "url": "https://www.semanticscholar.org/paper/9ad101fbcbb3aa95a65a5913f75faed0a8957ba7",
+      "abstract": "\n \n Recently, there has been a growing interest in modeling planning with information constraints. Accordingly, an agent maximizes a regularized expected utility known as the free energy, where the regularizer is given by the information divergence from a prior to a posterior policy. While this approach can be justified in various ways, including from statistical mechanics and information theory, it is still unclear how it relates to decision-making against adversarial environments. This connect...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Information, Utility and Bounded Rationality",
+      "authors": "Braun, D. A., & Ortega, P. A.",
+      "year": 2011,
+      "journal": "Artificial General Intelligence",
+      "doi": "https://doi.org/10.1007/978-3-642-22887-2_28",
+      "cited_by_count": 79,
+      "influential_citations": 3,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Braun, D. A., & Ortega, P. A. (2011). Information, Utility and Bounded Rationality. *Artificial General Intelligence*. https://doi.org/10.1007/978-3-642-22887-2_28",
+      "semantic_scholar_id": "cd98c06f98a098c618b43e89c2b681a5f3903127",
+      "url": "https://www.semanticscholar.org/paper/cd98c06f98a098c618b43e89c2b681a5f3903127",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Metareasoning and Bounded Rationality",
+      "authors": "Zilberstein, S.",
+      "year": 2011,
+      "journal": "Metareasoning",
+      "doi": "https://doi.org/10.7551/mitpress/9780262014809.003.0003",
+      "cited_by_count": 36,
+      "influential_citations": 3,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Zilberstein, S. (2011). Metareasoning and Bounded Rationality. *Metareasoning*. https://doi.org/10.7551/mitpress/9780262014809.003.0003",
+      "semantic_scholar_id": "d6a8215ca0d3554f05c7773d67e97d0c7b96d46a",
+      "url": "https://www.semanticscholar.org/paper/d6a8215ca0d3554f05c7773d67e97d0c7b96d46a",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Economics",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Models of Bounded Rationality, Volume 1: Economic Analysis and Public Policy",
+      "authors": "Simon, H.",
+      "year": 1982,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 71,
+      "influential_citations": 4,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Simon, H. (1982). Models of Bounded Rationality, Volume 1: Economic Analysis and Public Policy. *Unknown Source*.",
+      "semantic_scholar_id": "afad79c0171bbce74ae060dcf60c553d2d544d1f",
+      "url": "https://www.semanticscholar.org/paper/afad79c0171bbce74ae060dcf60c553d2d544d1f",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Sociology",
+        "Economics",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded rationality via recursion",
+      "authors": "Latek, M., Axtell, R., & Kamiński, B.",
+      "year": 2009,
+      "journal": "Adaptive Agents and Multi-Agent Systems",
+      "doi": "https://doi.org/10.1145/1558013.1558076",
+      "cited_by_count": 20,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Latek, M., Axtell, R., & Kamiński, B. (2009). Bounded rationality via recursion. *Adaptive Agents and Multi-Agent Systems*. https://doi.org/10.1145/1558013.1558076",
+      "semantic_scholar_id": "8be613aa8c75d251bfcb4d702720a3e1ca1c794b",
+      "url": "https://www.semanticscholar.org/paper/8be613aa8c75d251bfcb4d702720a3e1ca1c794b",
+      "abstract": "Current trends in model construction in the field of agent-based computational economics base behavior of agents on either game theoretic procedures (e.g. belief learning, fictitious play, Bayesian learning) or are inspired by artificial intelligence (e.g. reinforcement learning). Evidence from experiments with human subjects puts the first approach in doubt, whereas the second one imposes significant computational and memory requirements on agents. In this paper, we introduce an efficient compu...",
+      "fields": [
+        "Computer Science",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Introduction: Bounded Rationality of Economic Man: New Frontiers in Evolutionary Psychology and Bioeconomics",
+      "authors": "Wang, X. T.",
+      "year": 2001,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1023/A:1020556123832",
+      "cited_by_count": 11,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Wang, X. T. (2001). Introduction: Bounded Rationality of Economic Man: New Frontiers in Evolutionary Psychology and Bioeconomics. *Unknown Source*. https://doi.org/10.1023/A:1020556123832",
+      "semantic_scholar_id": "de24b2429a888864b210fd909f4bd6666202669b",
+      "url": "https://www.semanticscholar.org/paper/de24b2429a888864b210fd909f4bd6666202669b",
+      "abstract": "",
+      "fields": [
+        "Sociology",
+        "Economics",
+        "Law"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rationality",
+      "authors": "Doyle, J.",
+      "year": 2009,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1201/b20014-12",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Doyle, J. (2009). Bounded Rationality. *Unknown Source*. https://doi.org/10.1201/b20014-12",
+      "semantic_scholar_id": "3623e7e31aa46272db142b0858658bbd02a1172d",
+      "url": "https://www.semanticscholar.org/paper/3623e7e31aa46272db142b0858658bbd02a1172d",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Networks of Influence Diagrams: A Formalism for Representing Agents' Beliefs and Decision-Making Processes",
+      "authors": "Gal, Y., & Pfeffer, A.",
+      "year": 2008,
+      "journal": "Journal of Artificial Intelligence Research",
+      "doi": "https://doi.org/10.1613/jair.2503",
+      "cited_by_count": 69,
+      "influential_citations": 1,
+      "is_open_access": true,
+      "oa_url": "https://jair.org/index.php/jair/article/download/10570/25297",
+      "apa_citation": "Gal, Y., & Pfeffer, A. (2008). Networks of Influence Diagrams: A Formalism for Representing Agents' Beliefs and Decision-Making Processes. *Journal of Artificial Intelligence Research*. https://doi.org/10.1613/jair.2503",
+      "semantic_scholar_id": "8e4e23559653c1137bb6828ecd2614b67d3fddf4",
+      "url": "https://www.semanticscholar.org/paper/8e4e23559653c1137bb6828ecd2614b67d3fddf4",
+      "abstract": "This paper presents Networks of Influence Diagrams (NID), a compact, natural and highly expressive language for reasoning about agents' beliefs and decision-making processes. NIDs are graphical structures in which agents' mental models are represented as nodes in a network; a mental model for an agent may itself use descriptions of the mental models of other agents. NIDs are demonstrated by examples, showing how they can be used to describe conflicting and cyclic belief structures, and certain f...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Group level learning and decision making: a simulation of a group of managers",
+      "authors": "Visentin, M.",
+      "year": 2011,
+      "journal": "Journal of experimental and theoretical artificial intelligence (Print)",
+      "doi": "https://doi.org/10.1080/09528131003712996",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Visentin, M. (2011). Group level learning and decision making: a simulation of a group of managers. *Journal of experimental and theoretical artificial intelligence (Print)*. https://doi.org/10.1080/09528131003712996",
+      "semantic_scholar_id": "8f4d5be8e4ba618b993a8c6cd0387475173b741c",
+      "url": "https://www.semanticscholar.org/paper/8f4d5be8e4ba618b993a8c6cd0387475173b741c",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Business",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Decision making in complex systems",
+      "authors": "Sarma, V.",
+      "year": 1994,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1007/BF02169361",
+      "cited_by_count": 9,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Sarma, V. (1994). Decision making in complex systems. *Unknown Source*. https://doi.org/10.1007/BF02169361",
+      "semantic_scholar_id": "bf497919465158c9f2ba4cb859b00f4b6212a214",
+      "url": "https://www.semanticscholar.org/paper/bf497919465158c9f2ba4cb859b00f4b6212a214",
+      "abstract": "",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Herbert Simon's Legacy for Public Administration",
+      "authors": "Gomes, R., & Domingos, F.",
+      "year": 2025,
+      "journal": "Public Administration",
+      "doi": "https://doi.org/10.1111/padm.13051",
+      "cited_by_count": 3,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gomes, R., & Domingos, F. (2025). Herbert Simon's Legacy for Public Administration. *Public Administration*. https://doi.org/10.1111/padm.13051",
+      "semantic_scholar_id": "e19b4b3961518bbab03c321ee8ec7010fbfe9c18",
+      "url": "https://www.semanticscholar.org/paper/e19b4b3961518bbab03c321ee8ec7010fbfe9c18",
+      "abstract": "Herbert Simon's pioneering developments on bounded rationality and artificial intelligence (AI) have had a profound and lasting impact on public administration. This paper systematically examines Simon's legacy, exploring how his concepts have shaped scholarship in three core areas: decision‐making, human performance, and organizational knowledge. By connecting Simon's insights into contemporary advancements in AI, we highlight several avenues for further research. We uncover opportunities to en...",
+      "fields": [
+        "Political Science",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Simon, Herbert A.",
+      "authors": "Feigenbaum, E.",
+      "year": 2006,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1002/0470018860.S00729",
+      "cited_by_count": 933,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Feigenbaum, E. (2006). Simon, Herbert A.. *Unknown Source*. https://doi.org/10.1002/0470018860.S00729",
+      "semantic_scholar_id": "da247a834ad043df07e1935dd18dc0803827476b",
+      "url": "https://www.semanticscholar.org/paper/da247a834ad043df07e1935dd18dc0803827476b",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Computer Science",
+        "Economics",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Künstliche Intelligenz und Jobs: Eine Untersuchung aus der Perspektive der Theorien zur beschränkten Rationalität",
+      "authors": "Würtemberger, S., & Baum, T. V.",
+      "year": 2025,
+      "journal": "IU Discussion Papers Human Resources",
+      "doi": "https://doi.org/10.56250/4060",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Würtemberger, S., & Baum, T. V. (2025). Künstliche Intelligenz und Jobs: Eine Untersuchung aus der Perspektive der Theorien zur beschränkten Rationalität. *IU Discussion Papers Human Resources*. https://doi.org/10.56250/4060",
+      "semantic_scholar_id": "d445a7b63f5924f19dde0139e1b3ff476360789b",
+      "url": "https://www.semanticscholar.org/paper/d445a7b63f5924f19dde0139e1b3ff476360789b",
+      "abstract": "Since the introduction of ChatGPT in November 2022, the societal debate on the impact of artificial intelligence (AI) on the labor market has intensified. Advances in data processing technology have long been seen as drivers of productivity, significantly influencing businesses worldwide. This study examines why AI is regarded as a major disruptive force in the workplace and how its impact can be measured. The theory of \"Bounded Rationality\" (BR) serves as the theoretical framework to analyze ho...",
+      "fields": [
+        "Business",
+        "Economics",
+        "Computer Science",
+        "Sociology",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "MUSE-RASA captures human dimension in climate-energy-economic models via global geoAI-ML agent datasets",
+      "authors": "Moya, D., Copara, D., Olivo, A., Castro, C., Giarola, S., & Hawkes, A.",
+      "year": 2023,
+      "journal": "Scientific Data",
+      "doi": "https://doi.org/10.1038/s41597-023-02529-w",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41597-023-02529-w.pdf",
+      "apa_citation": "Moya, D., Copara, D., Olivo, A., Castro, C., Giarola, S., & Hawkes, A. (2023). MUSE-RASA captures human dimension in climate-energy-economic models via global geoAI-ML agent datasets. *Scientific Data*. https://doi.org/10.1038/s41597-023-02529-w",
+      "semantic_scholar_id": "1c6f93188c5478abb6c4d7d376a667d11cccf3c2",
+      "url": "https://www.semanticscholar.org/paper/1c6f93188c5478abb6c4d7d376a667d11cccf3c2",
+      "abstract": "This article provides a combined geospatial artificial intelligence-machine learning, geoAI-ML, agent-based, data-driven, technology-rich, bottom-up approach and datasets for capturing the human dimension in climate-energy-economy models. Seven stages were required to conduct this study and build thirteen datasets to characterise and parametrise geospatial agents in 28 regions, globally. Fundamentally, the methodology starts collecting and handling data, ending with the application of the ModUla...",
+      "fields": [
+        "Medicine",
+        "Environmental Science",
+        "Computer Science",
+        "Engineering",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Applicability of the Future State Maximization Paradigm to Agent-Based Modeling: A Case Study on the Emergence of Socially Sub-Optimal Mobility Behavior",
+      "authors": "Plakolb, S., & Strelkovskii, N.",
+      "year": 2023,
+      "journal": "Syst.",
+      "doi": "https://doi.org/10.3390/systems11020105",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2079-8954/11/2/105/pdf?version=1676533075",
+      "apa_citation": "Plakolb, S., & Strelkovskii, N. (2023). Applicability of the Future State Maximization Paradigm to Agent-Based Modeling: A Case Study on the Emergence of Socially Sub-Optimal Mobility Behavior. *Syst.*. https://doi.org/10.3390/systems11020105",
+      "semantic_scholar_id": "e3fb1aa54dda81b6716088acd48728e05feea15d",
+      "url": "https://www.semanticscholar.org/paper/e3fb1aa54dda81b6716088acd48728e05feea15d",
+      "abstract": "Novel developments in artificial intelligence excel in regard to the abilities of rule-based agent-based models (ABMs), but are still limited in their representation of bounded rationality. The future state maximization (FSX) paradigm presents a promising methodology for describing the intelligent behavior of agents. FSX agents explore their future state space using “walkers” as virtual entities probing for a maximization of possible states. Recent studies have demonstrated the applicability of ...",
+      "fields": [
+        "Computer Science",
+        "Sociology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Negotiation Decision Support Systems: Analysing Negotiations Under the Conditions of Risk",
+      "authors": "Agarwal, N.",
+      "year": 2014,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.15209/JBSGE.V4I3.163",
+      "cited_by_count": 5,
+      "influential_citations": 1,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.15209/jbsge.v4i3.163",
+      "apa_citation": "Agarwal, N. (2014). Negotiation Decision Support Systems: Analysing Negotiations Under the Conditions of Risk. *Unknown Source*. https://doi.org/10.15209/JBSGE.V4I3.163",
+      "semantic_scholar_id": "bd7263f036d7fc516ecab52ee8d449999c0359ac",
+      "url": "https://www.semanticscholar.org/paper/bd7263f036d7fc516ecab52ee8d449999c0359ac",
+      "abstract": "Negotiation Theory is a research area with research emphasis from three different research streams being game theory, psychology and negotiation analysis. Recently, negotiation theory research has moved towards the combination of game theory and psychology negotiation theory models that could be called Integrated Negotiation Theory (INT). As, negotiations are often impacted by external factors, there is risk associated with achieving the expected outcomes. Prospect theory and Negotiation theory ...",
+      "fields": [
+        "Computer Science",
+        "Psychology",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    }
+  ]
+}

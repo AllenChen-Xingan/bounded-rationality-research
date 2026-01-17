@@ -1,0 +1,3588 @@
+{
+  "query": "Herbert Simon bounded rationality",
+  "total_count": 8932,
+  "page": 1,
+  "per_page": 100,
+  "total_pages": 90,
+  "search_date": "2026-01-17T13:22:58.804889",
+  "filters": {
+    "concept": null,
+    "concepts": null,
+    "from_year": 1950,
+    "to_year": null,
+    "cited_by_count": null,
+    "open_access": false,
+    "peer_reviewed": false,
+    "type": null
+  },
+  "results": [
+    {
+      "title": "International regimes, transactions, and change: embedded liberalism in the postwar economic order",
+      "authors": "Ruggie, J. G.",
+      "year": 1982,
+      "journal": "International Organization",
+      "doi": "https://doi.org/10.1017/s0020818300018993",
+      "cited_by_count": 4357,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/238A600FEFE7EDBC2DDAB30E6A28B4D9/S0020818300018993a.pdf/div-class-title-international-regimes-transactions-and-change-embedded-liberalism-in-the-postwar-economic-order-div.pdf",
+      "apa_citation": "Ruggie, J. G. (1982). International regimes, transactions, and change: embedded liberalism in the postwar economic order. *International Organization*. https://doi.org/10.1017/s0020818300018993",
+      "openalex_id": "https://openalex.org/W1992680417",
+      "abstract": "The prevailing model of international economic regimes is strictly positivistic in its epistemological orientation and stresses the distribution of material power capabilities in its explanatory logic. It is inadequate to account for the current set of international economic regimes and for the differences between past and present regimes. The model elaborated here departs from the prevailing view in two respects, while adhering to it in a third. First, it argues that regimes comprise not simply...",
+      "concepts": [
+        {
+          "name": "Demise",
+          "score": 0.6268088221549988
+        },
+        {
+          "name": "Meaning (existential)",
+          "score": 0.608788251876831
+        },
+        {
+          "name": "Realm",
+          "score": 0.5916271805763245
+        },
+        {
+          "name": "Liberalism",
+          "score": 0.5235376358032227
+        },
+        {
+          "name": "Order (exchange)",
+          "score": 0.5172886848449707
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Models of Bounded Rationality",
+      "authors": "Simon, H. A.",
+      "year": 1997,
+      "journal": "The MIT Press eBooks",
+      "doi": "https://doi.org/10.7551/mitpress/4711.001.0001",
+      "cited_by_count": 4144,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Simon, H. A. (1997). Models of Bounded Rationality. *The MIT Press eBooks*. https://doi.org/10.7551/mitpress/4711.001.0001",
+      "openalex_id": "https://openalex.org/W1510672157",
+      "abstract": "Offering alternative models based on such concepts as satisficing (acceptance of viable choices that may not be the undiscoverable optimum) and bounded rationality (the limited extent to which rational calculation can direct human behavior), Simon shows concretely why more empirical research based on experiments and direct observation, rather than just statistical analysis of economic aggregates, is needed.Throughout Herbert Simon's wide-ranging career—in public administration, business administ...",
+      "concepts": [
+        {
+          "name": "Satisficing",
+          "score": 0.9578289985656738
+        },
+        {
+          "name": "Bounded rationality",
+          "score": 0.8999192118644714
+        },
+        {
+          "name": "Rationality",
+          "score": 0.6959545016288757
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.49033665657043457
+        },
+        {
+          "name": "Management science",
+          "score": 0.47873207926750183
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Rankings and Reactivity: How Public Measures Recreate Social Worlds",
+      "authors": "Espeland, W. N., & Sauder, M.",
+      "year": 2007,
+      "journal": "American Journal of Sociology",
+      "doi": "https://doi.org/10.1086/517897",
+      "cited_by_count": 2196,
+      "is_open_access": true,
+      "oa_url": "https://openresearch-repository.anu.edu.au/bitstreams/71a502d6-5f93-4c8e-9a4c-53cbdca3f784/download",
+      "apa_citation": "Espeland, W. N., & Sauder, M. (2007). Rankings and Reactivity: How Public Measures Recreate Social Worlds. *American Journal of Sociology*. https://doi.org/10.1086/517897",
+      "openalex_id": "https://openalex.org/W1945197361",
+      "abstract": "Recently, there has been a proliferation of measures responding to demands for accountability and transparency. Using the example of media rankings of law schools, this article argues that the methodological concept of reactivity - the idea that people change their behavior in reaction to being evaluated, observed, or measured- offers a useful lens for disclosing how these measures effect change. A framework is proposed for investigating the consequences, both intended and unintended, of public ...",
+      "concepts": [
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.8307380676269531
+        },
+        {
+          "name": "Reactivity (psychology)",
+          "score": 0.8055602312088013
+        },
+        {
+          "name": "Accountability",
+          "score": 0.6338003277778625
+        },
+        {
+          "name": "Unintended consequences",
+          "score": 0.4787137508392334
+        },
+        {
+          "name": "Through-the-lens metering",
+          "score": 0.4672028720378876
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Politics, Power, and Pathologies of International Organizations",
+      "authors": "Barnett, M., & Finnemore, M.",
+      "year": 1999,
+      "journal": "International Organization",
+      "doi": "https://doi.org/10.1162/002081899551048",
+      "cited_by_count": 2044,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8D7D4BACDF573D26E3A40682A6195F89/S002081839944086Xa.pdf/div-class-title-the-politics-power-and-pathologies-of-international-organizations-div.pdf",
+      "apa_citation": "Barnett, M., & Finnemore, M. (1999). The Politics, Power, and Pathologies of International Organizations. *International Organization*. https://doi.org/10.1162/002081899551048",
+      "openalex_id": "https://openalex.org/W2142889348",
+      "abstract": "International Relations scholars have vigorous theories to explain why international organizations (IOs) are created, but they have paid little attention to IO behavior and whether IOs actually do what their creators intend. This blind spot flows logically from the economic theories of organization that have dominated the study of international institutions and regimes. To recover the agency and autonomy of IOs, we offer a constructivist approach. Building on Max Weber's well-known analysis of b...",
+      "concepts": [
+        {
+          "name": "Bureaucracy",
+          "score": 0.8543124198913574
+        },
+        {
+          "name": "Normative",
+          "score": 0.6166529059410095
+        },
+        {
+          "name": "Politics",
+          "score": 0.6125448346138
+        },
+        {
+          "name": "Agency (philosophy)",
+          "score": 0.5100001096725464
+        },
+        {
+          "name": "International relations",
+          "score": 0.46957775950431824
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Proceedings of the International Congress of Mathematicians",
+      "authors": "Chatterji, S. D.",
+      "year": 1995,
+      "journal": "Birkhäuser Basel eBooks",
+      "doi": "https://doi.org/10.1007/978-3-0348-9078-6",
+      "cited_by_count": 2024,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/bfm%3A978-3-0348-9078-6%2F1",
+      "apa_citation": "Chatterji, S. D. (1995). Proceedings of the International Congress of Mathematicians. *Birkhäuser Basel eBooks*. https://doi.org/10.1007/978-3-0348-9078-6",
+      "openalex_id": "https://openalex.org/W2487893106",
+      "abstract": "Louis Nirenberg is one of the most outstanding analysts of the twentieth century.Formorethanhalfacentury,hehasbeenaworldleaderinpartialdifferential equations – a master of inequalities and regularity theory – with fundamental contribution in geometry, complex analysis, and fluid dynamics. Nirenberg is a household name in these fields. In addition to the depth and its basic importance, his work also has enormous influence on others. In each of the last 10 years, top 15 cited papers in mathematics...",
+      "concepts": [
+        {
+          "name": "Pinnacle",
+          "score": 0.8344255685806274
+        },
+        {
+          "name": "State (computer science)",
+          "score": 0.53974449634552
+        },
+        {
+          "name": "Library science",
+          "score": 0.46768122911453247
+        },
+        {
+          "name": "Mathematics education",
+          "score": 0.45520949363708496
+        },
+        {
+          "name": "Current (fluid)",
+          "score": 0.42010581493377686
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Bacterial Quorum Sensing: Its Role in Virulence and Possibilities for Its Control",
+      "authors": "Rutherford, S. T., & Bassler, B. L.",
+      "year": 2012,
+      "journal": "Cold Spring Harbor Perspectives in Medicine",
+      "doi": "https://doi.org/10.1101/cshperspect.a012427",
+      "cited_by_count": 2005,
+      "is_open_access": true,
+      "oa_url": "http://perspectivesinmedicine.cshlp.org/content/2/11/a012427.full.pdf",
+      "apa_citation": "Rutherford, S. T., & Bassler, B. L. (2012). Bacterial Quorum Sensing: Its Role in Virulence and Possibilities for Its Control. *Cold Spring Harbor Perspectives in Medicine*. https://doi.org/10.1101/cshperspect.a012427",
+      "openalex_id": "https://openalex.org/W2140405224",
+      "abstract": "Quorum sensing is a process of cell-cell communication that allows bacteria to share information about cell density and adjust gene expression accordingly. This process enables bacteria to express energetically expensive processes as a collective only when the impact of those processes on the environment or on a host will be maximized. Among the many traits controlled by quorum sensing is the expression of virulence factors by pathogenic bacteria. Here we review the quorum-sensing circuits of St...",
+      "concepts": [
+        {
+          "name": "Quorum sensing",
+          "score": 0.9867067933082581
+        },
+        {
+          "name": "Virulence",
+          "score": 0.8508684039115906
+        },
+        {
+          "name": "Pseudomonas aeruginosa",
+          "score": 0.7587817907333374
+        },
+        {
+          "name": "Bacillus cereus",
+          "score": 0.6732636094093323
+        },
+        {
+          "name": "Virulence factor",
+          "score": 0.5928682684898376
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Contingent Valuation: Is Some Number Better than No Number?",
+      "authors": "Dia­mond, P., & Hausman, J. A.",
+      "year": 1994,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.8.4.45",
+      "cited_by_count": 1943,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.8.4.45",
+      "apa_citation": "Dia­mond, P., & Hausman, J. A. (1994). Contingent Valuation: Is Some Number Better than No Number?. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.8.4.45",
+      "openalex_id": "https://openalex.org/W1968513304",
+      "abstract": "Without market outcomes for comparison, internal consistency tests, particularly adding-up tests, are needed for credibility. When tested, contingent valuation has failed. Proponents find surveys tested poorly done. To the authors’ knowledge, no survey has passed these tests. The ‘embedding effect’ is the similarity of willingness-to-pay responses that theory suggests (and sometimes requires) be different. This problem has long been recognized but not solved. The authors conclude that current me...",
+      "concepts": [
+        {
+          "name": "Credibility",
+          "score": 0.7510908842086792
+        },
+        {
+          "name": "Contingent valuation",
+          "score": 0.6980235576629639
+        },
+        {
+          "name": "Valuation (finance)",
+          "score": 0.5948070883750916
+        },
+        {
+          "name": "Actuarial science",
+          "score": 0.5583450794219971
+        },
+        {
+          "name": "Consistency (knowledge bases)",
+          "score": 0.49243244528770447
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Homo Heuristicus: Why Biased Minds Make Better Inferences",
+      "authors": "Gigerenzer, G., & Brighton, H.",
+      "year": 2009,
+      "journal": "Topics in Cognitive Science",
+      "doi": "https://doi.org/10.1111/j.1756-8765.2008.01006.x",
+      "cited_by_count": 1754,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1756-8765.2008.01006.x",
+      "apa_citation": "Gigerenzer, G., & Brighton, H. (2009). Homo Heuristicus: Why Biased Minds Make Better Inferences. *Topics in Cognitive Science*. https://doi.org/10.1111/j.1756-8765.2008.01006.x",
+      "openalex_id": "https://openalex.org/W2157581667",
+      "abstract": "Abstract Heuristics are efficient cognitive processes that ignore information. In contrast to the widely held view that less processing reduces accuracy, the study of heuristics shows that less information, computation, and time can in fact improve accuracy. We review the major progress made so far: (a) the discovery of less‐is‐more effects; (b) the study of the ecological rationality of heuristics, which examines in which environments a given strategy succeeds or fails, and why; (c) an advancem...",
+      "concepts": [
+        {
+          "name": "Heuristics",
+          "score": 0.9267294406890869
+        },
+        {
+          "name": "Exploit",
+          "score": 0.6826470494270325
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6625975966453552
+        },
+        {
+          "name": "Toolbox",
+          "score": 0.6198055148124695
+        },
+        {
+          "name": "Social heuristics",
+          "score": 0.6071785688400269
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "System Dynamics: Systems Thinking and Modeling for a Complex World",
+      "authors": "Sterman, J. D.",
+      "year": 2002,
+      "journal": "DSpace@MIT (Massachusetts Institute of Technology)",
+      "doi": "",
+      "cited_by_count": 1731,
+      "is_open_access": true,
+      "oa_url": "http://hdl.handle.net/1721.1/102741",
+      "apa_citation": "Sterman, J. D. (2002). System Dynamics: Systems Thinking and Modeling for a Complex World. *DSpace@MIT (Massachusetts Institute of Technology)*.",
+      "openalex_id": "https://openalex.org/W2167989376",
+      "abstract": "Todays problems often arise as unintended consequences of yesterdays solutions. Social systems often suffer from policy resistance, the tendency for well-intentioned interventions to be defeated by the response of the system to the intervention itself. The field of system dynamics, created at MIT in the 1950s by Jay Forrester, is designed to help us learn about the structure and dynamics of the complex systems in which we are embedded, design high-leverage policies for sustained improvement, and...",
+      "concepts": [
+        {
+          "name": "System dynamics",
+          "score": 0.6789683103561401
+        },
+        {
+          "name": "Unintended consequences",
+          "score": 0.6446660757064819
+        },
+        {
+          "name": "Leverage (statistics)",
+          "score": 0.5801376700401306
+        },
+        {
+          "name": "Systems thinking",
+          "score": 0.5635700821876526
+        },
+        {
+          "name": "Management science",
+          "score": 0.5581082701683044
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Strategy research: governance and competence perspectives",
+      "authors": "Williamson, O. E.",
+      "year": 1999,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/(sici)1097-0266(199912)20:12<1087::aid-smj71>3.0.co;2-z",
+      "cited_by_count": 1566,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/%28SICI%291097-0266%28199912%2920%3A12%3C1087%3A%3AAID-SMJ71%3E3.0.CO%3B2-Z",
+      "apa_citation": "Williamson, O. E. (1999). Strategy research: governance and competence perspectives. *Strategic Management Journal*. https://doi.org/10.1002/(sici)1097-0266(199912)20:12<1087::aid-smj71>3.0.co;2-z",
+      "openalex_id": "https://openalex.org/W2097273566",
+      "abstract": "Business strategy is a complex subject and is usefully examined from several perspectives. This paper applies the lenses of governance and competence to the study of strategy. Both the governance and the competence perspectives have had the benefit of distinguished antecedents. They have also had to deal with tautological reputations. I begin with the governance perspective, with emphasis on the six key moves through which it has been operationalized. I then examine the competence perspective in...",
+      "concepts": [
+        {
+          "name": "Operationalization",
+          "score": 0.9178880453109741
+        },
+        {
+          "name": "Competence (human resources)",
+          "score": 0.8508138656616211
+        },
+        {
+          "name": "Corporate governance",
+          "score": 0.7444393634796143
+        },
+        {
+          "name": "Transaction cost",
+          "score": 0.604253888130188
+        },
+        {
+          "name": "Database transaction",
+          "score": 0.56783527135849
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Complement System Part I â€“ Molecular Mechanisms of Activation and Regulation",
+      "authors": "Merle, N. S., Church, S., Frémeaux‐Bacchi, V., & Roumenina, L. T.",
+      "year": 2015,
+      "journal": "Frontiers in Immunology",
+      "doi": "https://doi.org/10.3389/fimmu.2015.00262",
+      "cited_by_count": 1476,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fimmu.2015.00262/pdf",
+      "apa_citation": "Merle, N. S., Church, S., Frémeaux‐Bacchi, V., & Roumenina, L. T. (2015). Complement System Part I â€“ Molecular Mechanisms of Activation and Regulation. *Frontiers in Immunology*. https://doi.org/10.3389/fimmu.2015.00262",
+      "openalex_id": "https://openalex.org/W1486365785",
+      "abstract": "Complement is a complex innate immune surveillance system, playing a key role in defense against pathogens and in host homeostasis. The complement system is initiated by conformational changes in recognition molecular complexes upon sensing danger signals. The subsequent cascade of enzymatic reactions is tightly regulated to assure that complement is activated only at specific locations requiring defense against pathogens, thus avoiding host tissue damage. Here, we discuss the recent advances de...",
+      "concepts": [
+        {
+          "name": "Complement system",
+          "score": 0.8479542136192322
+        },
+        {
+          "name": "Anaphylatoxin",
+          "score": 0.7492122650146484
+        },
+        {
+          "name": "Complement membrane attack complex",
+          "score": 0.5884448289871216
+        },
+        {
+          "name": "Innate immune system",
+          "score": 0.5371533036231995
+        },
+        {
+          "name": "Complement (music)",
+          "score": 0.5271579623222351
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Measuring the Degree of Internationalization of a Firm",
+      "authors": "Sullivan, D.",
+      "year": 1994,
+      "journal": "Journal of International Business Studies",
+      "doi": "https://doi.org/10.1057/palgrave.jibs.8490203",
+      "cited_by_count": 1445,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1057/palgrave.jibs.8490203.pdf",
+      "apa_citation": "Sullivan, D. (1994). Measuring the Degree of Internationalization of a Firm. *Journal of International Business Studies*. https://doi.org/10.1057/palgrave.jibs.8490203",
+      "openalex_id": "https://openalex.org/W2045426908",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Internationalization",
+          "score": 0.7987813949584961
+        },
+        {
+          "name": "International business",
+          "score": 0.6242749691009521
+        },
+        {
+          "name": "Multinational corporation",
+          "score": 0.5678497552871704
+        },
+        {
+          "name": "Degree (music)",
+          "score": 0.5449522733688354
+        },
+        {
+          "name": "Positivism",
+          "score": 0.5032317042350769
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Culture and Institutions",
+      "authors": "Alesina, A., & Giuliano, P.",
+      "year": 2015,
+      "journal": "Journal of Economic Literature",
+      "doi": "https://doi.org/10.1257/jel.53.4.898",
+      "cited_by_count": 1355,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jel.53.4.898",
+      "apa_citation": "Alesina, A., & Giuliano, P. (2015). Culture and Institutions. *Journal of Economic Literature*. https://doi.org/10.1257/jel.53.4.898",
+      "openalex_id": "https://openalex.org/W2591654989",
+      "abstract": "A growing body of empirical work measuring different types of cultural traits has shown that culture matters for a variety of economic outcomes. This paper focuses on one specific aspect of the relevance of culture: its relationship to institutions. We review work with a theoretical, empirical, and historical bent to assess the presence of a two-way causal effect between culture and institutions. ( JEL D02, D72, I32, J12, Z13)",
+      "concepts": [
+        {
+          "name": "Relevance (law)",
+          "score": 0.7877100706100464
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.6667561531066895
+        },
+        {
+          "name": "Work (physics)",
+          "score": 0.5947482585906982
+        },
+        {
+          "name": "Empirical research",
+          "score": 0.5381048917770386
+        },
+        {
+          "name": "Economics",
+          "score": 0.37516510486602783
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "On the Internationalization Process of Firms: A Critical Analysis",
+      "authors": "Andersen, O.",
+      "year": 1993,
+      "journal": "Journal of International Business Studies",
+      "doi": "https://doi.org/10.1057/palgrave.jibs.8490230",
+      "cited_by_count": 1348,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1057/palgrave.jibs.8490230.pdf",
+      "apa_citation": "Andersen, O. (1993). On the Internationalization Process of Firms: A Critical Analysis. *Journal of International Business Studies*. https://doi.org/10.1057/palgrave.jibs.8490230",
+      "openalex_id": "https://openalex.org/W2020193945",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Internationalization",
+          "score": 0.9262843728065491
+        },
+        {
+          "name": "International business",
+          "score": 0.8441386818885803
+        },
+        {
+          "name": "Order (exchange)",
+          "score": 0.6416467428207397
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.6145882606506348
+        },
+        {
+          "name": "Strengths and weaknesses",
+          "score": 0.4557059705257416
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Theory and research in strategic management: Swings of a pendulum",
+      "authors": "Hoskisson, R. E., Hitt, M. A., Wan, W. P., & Yiu, D. W.",
+      "year": 1999,
+      "journal": "Journal of Management",
+      "doi": "https://doi.org/10.1177/014920639902500307",
+      "cited_by_count": 1278,
+      "is_open_access": true,
+      "oa_url": "https://shareok.org/bitstreams/b4866078-bf62-4034-8bb9-6c26d1520b0c/download",
+      "apa_citation": "Hoskisson, R. E., Hitt, M. A., Wan, W. P., & Yiu, D. W. (1999). Theory and research in strategic management: Swings of a pendulum. *Journal of Management*. https://doi.org/10.1177/014920639902500307",
+      "openalex_id": "https://openalex.org/W1999551228",
+      "abstract": "The development of the field of strategic management within the last two decades has been dramatic. While its roots have been in a more applied area, often referred to as business policy, the current field of strategic management is strongly theory based, with substantial empirical research, and is eclectic in nature. This review of the development of the field and its current position examines the field’s early development and the primary theoretical and methodological bases through its history...",
+      "concepts": [
+        {
+          "name": "Strategic management",
+          "score": 0.6836866140365601
+        },
+        {
+          "name": "Contingency theory",
+          "score": 0.6181780099868774
+        },
+        {
+          "name": "Strategic planning",
+          "score": 0.6127098202705383
+        },
+        {
+          "name": "Strategic Choice Theory",
+          "score": 0.5038198828697205
+        },
+        {
+          "name": "Strategic financial management",
+          "score": 0.4938279092311859
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Bounded rationality: The adaptive toolbox.",
+      "authors": "Gigerenzer, G., & Selten, R.",
+      "year": 2001,
+      "journal": "RePEc: Research Papers in Economics",
+      "doi": "",
+      "cited_by_count": 1248,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gigerenzer, G., & Selten, R. (2001). Bounded rationality: The adaptive toolbox.. *RePEc: Research Papers in Economics*.",
+      "openalex_id": "https://openalex.org/W1989020845",
+      "abstract": "In a complex and uncertain world, humans and animals make decisions under the constraints of limited knowledge, resources, and time. Yet models of rational decision making in economics, cognitive science, biology, and other fields largely ignore these real constraints and instead assume agents with perfect information and unlimited time. About forty years ago, Herbert Simon challenged this view with his notion of \"bounded rationality.\" Today, bounded rationality has become a fashionable term use...",
+      "concepts": [
+        {
+          "name": "Bounded rationality",
+          "score": 0.9369637966156006
+        },
+        {
+          "name": "Heuristics",
+          "score": 0.7132245302200317
+        },
+        {
+          "name": "Toolbox",
+          "score": 0.7057703733444214
+        },
+        {
+          "name": "Social heuristics",
+          "score": 0.7031793594360352
+        },
+        {
+          "name": "Rationality",
+          "score": 0.6933462023735046
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Organizations and Markets",
+      "authors": "Simon, H. A.",
+      "year": 1991,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.5.2.25",
+      "cited_by_count": 1196,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.5.2.25",
+      "apa_citation": "Simon, H. A. (1991). Organizations and Markets. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.5.2.25",
+      "openalex_id": "https://openalex.org/W4241576146",
+      "abstract": "The economies of modern industrialized society can more appropriately be labeled organizational economies than market economies. Thus, even market-driven capitalist economies need a theory of organizations as much as they need a theory of markets. The attempts of the new institutional economics to explain organizational behavior solely in terms of agency, asymmetric information, transaction costs, opportunism, and other concepts drawn from neoclassical economics ignore key organizational mechani...",
+      "concepts": [
+        {
+          "name": "Opportunism",
+          "score": 0.7386364340782166
+        },
+        {
+          "name": "Transaction cost",
+          "score": 0.6940212249755859
+        },
+        {
+          "name": "Bureaucracy",
+          "score": 0.6256849765777588
+        },
+        {
+          "name": "Economics",
+          "score": 0.6115937829017639
+        },
+        {
+          "name": "Agency (philosophy)",
+          "score": 0.4884849786758423
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Shaping the Next One Hundred Years: New Methods for Quantitative, Long-Term Policy Analysis",
+      "authors": "Lempert, R. J., Popper, S. W., & Bankes, S. C.",
+      "year": 2003,
+      "journal": "RAND Corporation eBooks",
+      "doi": "https://doi.org/10.7249/mr1626",
+      "cited_by_count": 1183,
+      "is_open_access": true,
+      "oa_url": "https://www.rand.org/content/dam/rand/pubs/monograph_reports/2007/MR1626.pdf",
+      "apa_citation": "Lempert, R. J., Popper, S. W., & Bankes, S. C. (2003). Shaping the Next One Hundred Years: New Methods for Quantitative, Long-Term Policy Analysis. *RAND Corporation eBooks*. https://doi.org/10.7249/mr1626",
+      "openalex_id": "https://openalex.org/W607674676",
+      "abstract": "The checkered history of predicting the future — e.g., “Man will never fly” — has dissuaded policymakers from considering the long-term effects of decisions. New analytic methods, enabled by modern computers, transform our ability to reason about the future. The authors here demonstrate a quantitative approach to long-term policy analysis (LTPA). Robust methods enable decisionmakers to examine a vast range of futures and design adaptive strategies to be robust across them. Using sustainable deve...",
+      "concepts": [
+        {
+          "name": "Futures contract",
+          "score": 0.7079792022705078
+        },
+        {
+          "name": "Term (time)",
+          "score": 0.6853025555610657
+        },
+        {
+          "name": "Computer science",
+          "score": 0.47090888023376465
+        },
+        {
+          "name": "Range (aeronautics)",
+          "score": 0.46674591302871704
+        },
+        {
+          "name": "Operations research",
+          "score": 0.44151052832603455
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Vector Autoregressions",
+      "authors": "Stock, J. H., & Watson, M. W.",
+      "year": 2001,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.15.4.101",
+      "cited_by_count": 1080,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.15.4.101",
+      "apa_citation": "Stock, J. H., & Watson, M. W. (2001). Vector Autoregressions. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.15.4.101",
+      "openalex_id": "https://openalex.org/W4234722734",
+      "abstract": "This paper critically reviews the use of vector autoregressions (VARs) for four tasks: data description, forecasting, structural inference, and policy analysis. The paper begins with a review of VAR analysis, highlighting the differences between reduced-form VARs, recursive VARs and structural VARs. A three variable VAR that includes the unemployment rate, price inflation and the short term interest rate is used to show how VAR methods are used for the four tasks. The paper concludes that VARs h...",
+      "concepts": [
+        {
+          "name": "Vector autoregression",
+          "score": 0.8005717396736145
+        },
+        {
+          "name": "Inference",
+          "score": 0.6367204785346985
+        },
+        {
+          "name": "Econometrics",
+          "score": 0.6123657822608948
+        },
+        {
+          "name": "Bayesian vector autoregression",
+          "score": 0.6081554889678955
+        },
+        {
+          "name": "Inflation (cosmology)",
+          "score": 0.5686277747154236
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Modeling Bounded Rationality",
+      "authors": "Rubinstein, A.",
+      "year": 1998,
+      "journal": "The MIT Press eBooks",
+      "doi": "https://doi.org/10.7551/mitpress/4702.001.0001",
+      "cited_by_count": 1021,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Rubinstein, A. (1998). Modeling Bounded Rationality. *The MIT Press eBooks*. https://doi.org/10.7551/mitpress/4702.001.0001",
+      "openalex_id": "https://openalex.org/W2329310016",
+      "abstract": "The notion of bounded rationality was initiated in the 1950s by Herbert Simon; only recently has it influenced mainstream economics. In this book, Ariel Rubinstein defines models of bounded rationality as those in which elements of the process of choice are explicitly embedded. The book focuses on the challenges of modeling bounded rationality, rather than on substantial economic implications. In the first part of the book, the author considers the modeling of choice. After discussing some psych...",
+      "concepts": [
+        {
+          "name": "Bounded rationality",
+          "score": 0.8040308356285095
+        },
+        {
+          "name": "Rationality",
+          "score": 0.5855474472045898
+        },
+        {
+          "name": "Bounded function",
+          "score": 0.47346702218055725
+        },
+        {
+          "name": "Computer science",
+          "score": 0.452256441116333
+        },
+        {
+          "name": "Mathematical economics",
+          "score": 0.38140588998794556
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Complement System Part II: Role in Immunity",
+      "authors": "Merle, N. S., Noé, R., Halbwachs‐Mecarelli, L., Frémeaux‐Bacchi, V., & Roumenina, L. T.",
+      "year": 2015,
+      "journal": "Frontiers in Immunology",
+      "doi": "https://doi.org/10.3389/fimmu.2015.00257",
+      "cited_by_count": 982,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fimmu.2015.00257/pdf",
+      "apa_citation": "Merle, N. S., Noé, R., Halbwachs‐Mecarelli, L., Frémeaux‐Bacchi, V., & Roumenina, L. T. (2015). Complement System Part II: Role in Immunity. *Frontiers in Immunology*. https://doi.org/10.3389/fimmu.2015.00257",
+      "openalex_id": "https://openalex.org/W1499593166",
+      "abstract": "International audience",
+      "concepts": [
+        {
+          "name": "Complement system",
+          "score": 0.7122466564178467
+        },
+        {
+          "name": "Anaphylatoxin",
+          "score": 0.6963593363761902
+        },
+        {
+          "name": "Immunology",
+          "score": 0.6276506185531616
+        },
+        {
+          "name": "Complement membrane attack complex",
+          "score": 0.6150184869766235
+        },
+        {
+          "name": "Immune system",
+          "score": 0.5746378898620605
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The economics and psychology of personality traits",
+      "authors": "Borghans, L., Duckworth, A., Heckman, J. J., & Weel, B. t.",
+      "year": 2008,
+      "journal": "Data Archiving and Networked Services (DANS)",
+      "doi": "https://doi.org/10.26481/umaror.2008001",
+      "cited_by_count": 975,
+      "is_open_access": true,
+      "oa_url": "https://cris.maastrichtuniversity.nl/en/publications/00ee4c7d-33eb-4792-a610-75f9a02a89c6",
+      "apa_citation": "Borghans, L., Duckworth, A., Heckman, J. J., & Weel, B. t. (2008). The economics and psychology of personality traits. *Data Archiving and Networked Services (DANS)*. https://doi.org/10.26481/umaror.2008001",
+      "openalex_id": "https://openalex.org/W3123344346",
+      "abstract": "This paper explores the interface between personality psychology and economics. We examine the predictive power of personality and the stability of personality traits over the life cycle. We develop simple analytical frameworks for interpreting the evidence in personality psychology and suggest promising avenues for future research.",
+      "concepts": [
+        {
+          "name": "Personality",
+          "score": 0.7338107824325562
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6410493850708008
+        },
+        {
+          "name": "Predictive power",
+          "score": 0.6021310091018677
+        },
+        {
+          "name": "Big Five personality traits",
+          "score": 0.5477133393287659
+        },
+        {
+          "name": "Big Five personality traits and culture",
+          "score": 0.5392303466796875
+        }
+      ],
+      "type": "paratext"
+    },
+    {
+      "title": "The impact of information systems on organizations and markets",
+      "authors": "Gurbaxani, V., & Whang, S.",
+      "year": 1991,
+      "journal": "Communications of the ACM",
+      "doi": "https://doi.org/10.1145/99977.99990",
+      "cited_by_count": 955,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/99977.99990",
+      "apa_citation": "Gurbaxani, V., & Whang, S. (1991). The impact of information systems on organizations and markets. *Communications of the ACM*. https://doi.org/10.1145/99977.99990",
+      "openalex_id": "https://openalex.org/W1991358063",
+      "abstract": "The adoption of information technology (IT) in organizations has been growing at a rapid pace. The use of the technology has evolved from the automation of structured processes to systems that are truly revolutionary in that they introduce change into fundamental business procedures. Indeed, it is believed that “More than being helped by computers, companies will live by them, shaping strategy and structure to fit new information technology [25].” While the importance of the relationship between...",
+      "concepts": [
+        {
+          "name": "Pace",
+          "score": 0.7987304925918579
+        },
+        {
+          "name": "Information technology",
+          "score": 0.640866756439209
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.6120388507843018
+        },
+        {
+          "name": "Information system",
+          "score": 0.5215087532997131
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.5120413899421692
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "From Homo Economicus to Homo Sapiens",
+      "authors": "Thaler, R. H.",
+      "year": 2000,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.14.1.133",
+      "cited_by_count": 900,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.14.1.133",
+      "apa_citation": "Thaler, R. H. (2000). From Homo Economicus to Homo Sapiens. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.14.1.133",
+      "openalex_id": "https://openalex.org/W2117398432",
+      "abstract": "In responding to a request for predictions about the future of economics, I predict that Homo Economicus will evolve into Homo Sapiens, or, more simply put, economics will become more related to human behavior. My specific predictions are that Homo Economicus will start to lose IQ, will become a slower learner, will start interacting with other species, and that economists will start to study human cognition, human emotion, and will distinguish more clearly between normative and descriptive theo...",
+      "concepts": [
+        {
+          "name": "Homo economicus",
+          "score": 0.9961303472518921
+        },
+        {
+          "name": "Homo sapiens",
+          "score": 0.8989616632461548
+        },
+        {
+          "name": "Normative",
+          "score": 0.7467808127403259
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.5756716728210449
+        },
+        {
+          "name": "Economics",
+          "score": 0.462236225605011
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Choice Under Uncertainty: Problems Solved and Unsolved",
+      "authors": "Machina, M. J.",
+      "year": 1987,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.1.1.121",
+      "cited_by_count": 877,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.1.1.121",
+      "apa_citation": "Machina, M. J. (1987). Choice Under Uncertainty: Problems Solved and Unsolved. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.1.1.121",
+      "openalex_id": "https://openalex.org/W4235007239",
+      "abstract": "Fifteen years ago, the theory of choice under uncertainty could be considered one of the “success stories” of economic analysis: it rested on solid axiomatic foundations, it had seen important breakthroughs in the analytics of risk, risk aversion, and their applications to economic issues, and it stood ready to provide the theoretical underpinnings for the newly emerging “information revolution” in economics. Today choice under uncertainty is a field in flux: the standard theory is being challen...",
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.6415783166885376
+        },
+        {
+          "name": "Axiom",
+          "score": 0.6064069271087646
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5464188456535339
+        },
+        {
+          "name": "Analytics",
+          "score": 0.5246315598487854
+        },
+        {
+          "name": "Risk aversion (psychology)",
+          "score": 0.5215275883674622
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Anomalies: Intertemporal Choice",
+      "authors": "Loewenstein, G., & Thaler, R. H.",
+      "year": 1989,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.3.4.181",
+      "cited_by_count": 862,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.3.4.181",
+      "apa_citation": "Loewenstein, G., & Thaler, R. H. (1989). Anomalies: Intertemporal Choice. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.3.4.181",
+      "openalex_id": "https://openalex.org/W2090540065",
+      "abstract": "We examine a number of situations in which people do not appear to discount money flows at the market rate of interest or any other single discount rate. Discount rates observed in both laboratory and field decision-making environments are shown to depend on the magnitude and sign of what is being discounted, on the time delay, on whether the choice is cast in terms of speed-up or delay, on the way in which a choice is framed, and on whether future benefits or costs induce savoring or dread.",
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.737350583076477
+        },
+        {
+          "name": "Intertemporal choice",
+          "score": 0.6511393189430237
+        },
+        {
+          "name": "Sign (mathematics)",
+          "score": 0.6442511081695557
+        },
+        {
+          "name": "Interest rate",
+          "score": 0.49487799406051636
+        },
+        {
+          "name": "Microeconomics",
+          "score": 0.46053576469421387
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Psychological Treatments for the World: Lessons from Low- and Middle-Income Countries",
+      "authors": "Singla, D. R., Kohrt, B. A., Murray, L. K., Anand, A., Chorpita, B. F., & Patel, V.",
+      "year": 2017,
+      "journal": "Annual Review of Clinical Psychology",
+      "doi": "https://doi.org/10.1146/annurev-clinpsy-032816-045217",
+      "cited_by_count": 835,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-clinpsy-032816-045217",
+      "apa_citation": "Singla, D. R., Kohrt, B. A., Murray, L. K., Anand, A., Chorpita, B. F., & Patel, V. (2017). Psychological Treatments for the World: Lessons from Low- and Middle-Income Countries. *Annual Review of Clinical Psychology*. https://doi.org/10.1146/annurev-clinpsy-032816-045217",
+      "openalex_id": "https://openalex.org/W2404531844",
+      "abstract": "Common mental disorders, including depression, anxiety, and posttraumatic stress, are leading causes of disability worldwide. Treatment for these disorders is limited in low- and middle-income countries. This systematic review synthesizes the implementation processes and examines the effectiveness of psychological treatments for common mental disorders in adults delivered by nonspecialist providers in low- and middle-income countries. In total, 27 trials met the eligibility criteria; most treatm...",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.6530022621154785
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.6384005546569824
+        },
+        {
+          "name": "Depression (economics)",
+          "score": 0.5985667705535889
+        },
+        {
+          "name": "Intervention (counseling)",
+          "score": 0.5372661352157593
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.5079479813575745
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Perspectives on Growth Theory",
+      "authors": "Solow, R. M.",
+      "year": 1994,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.8.1.45",
+      "cited_by_count": 800,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.8.1.45",
+      "apa_citation": "Solow, R. M. (1994). Perspectives on Growth Theory. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.8.1.45",
+      "openalex_id": "https://openalex.org/W2057207144",
+      "abstract": "This essay relates recent developments in growth theory to problems and ideas that first engaged R. F. Harrod, E. Domar, and their neoclassical successors. The body of ‘new growth theory’ began by finding special ways to assume that there are constant returns to capital. It is shown that this is a very nonrobust assumption, thus not a good basis for growth theory. More promising is the attempt to create a genuinely endogenous theory of the process of innovation. This notion has always been prese...",
+      "concepts": [
+        {
+          "name": "Ingenuity",
+          "score": 0.9095122814178467
+        },
+        {
+          "name": "Neoclassical economics",
+          "score": 0.6059914827346802
+        },
+        {
+          "name": "Growth theory",
+          "score": 0.5969690084457397
+        },
+        {
+          "name": "Economics",
+          "score": 0.5675754547119141
+        },
+        {
+          "name": "Constant (computer programming)",
+          "score": 0.4929172992706299
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Simon, Herbert A.",
+      "authors": "Feigenbaum, E. A.",
+      "year": 2005,
+      "journal": "Encyclopedia of Cognitive Science",
+      "doi": "https://doi.org/10.1002/0470018860.s00729",
+      "cited_by_count": 756,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Feigenbaum, E. A. (2005). Simon, Herbert A.. *Encyclopedia of Cognitive Science*. https://doi.org/10.1002/0470018860.s00729",
+      "openalex_id": "https://openalex.org/W1549112112",
+      "abstract": "Abstract Herbert A. Simon (1916–2001) was an American scientist whose research ranged broadly over the cognitive and social sciences, computer science, economics, and the philosophy of science. For his fundamental, innovative, and penetrating contributions he received the highest research awards in the fields of economics, psychology, computer science and artificial intelligence, including the 1978 Nobel Prize for Economics for his model of bounded rationality in decision‐making and problem‐solv...",
+      "concepts": [
+        {
+          "name": "Bounded rationality",
+          "score": 0.8425050973892212
+        },
+        {
+          "name": "Rationality",
+          "score": 0.5321523547172546
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.45747897028923035
+        },
+        {
+          "name": "Philosophy of science",
+          "score": 0.4304192364215851
+        },
+        {
+          "name": "Behavioural sciences",
+          "score": 0.4249866008758545
+        }
+      ],
+      "type": "other"
+    },
+    {
+      "title": "Information Avoidance",
+      "authors": "Golman, R., Hagmann, D., & Loewenstein, G.",
+      "year": 2017,
+      "journal": "Journal of Economic Literature",
+      "doi": "https://doi.org/10.1257/jel.20151245",
+      "cited_by_count": 740,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jel.20151245",
+      "apa_citation": "Golman, R., Hagmann, D., & Loewenstein, G. (2017). Information Avoidance. *Journal of Economic Literature*. https://doi.org/10.1257/jel.20151245",
+      "openalex_id": "https://openalex.org/W4238212557",
+      "abstract": "We commonly think of information as a means to an end. However, a growing theoretical and experimental literature suggests that information may directly enter the agent's utility function. This can create an incentive to avoid information, even when it is useful, free, and independent of strategic considerations. We review research documenting the occurrence of information avoidance, as well as theoretical and empirical research on reasons why people avoid information, drawing from economics, ps...",
+      "concepts": [
+        {
+          "name": "Incentive",
+          "score": 0.6545376777648926
+        },
+        {
+          "name": "Function (biology)",
+          "score": 0.5272516012191772
+        },
+        {
+          "name": "Economics",
+          "score": 0.4091281294822693
+        },
+        {
+          "name": "Psychology",
+          "score": 0.3464985489845276
+        },
+        {
+          "name": "Microeconomics",
+          "score": 0.257596880197525
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Behavioral Economics: Past, Present, Future",
+      "authors": "Camerer, C. F., & Loewenstein, G.",
+      "year": 2003,
+      "journal": "The Caltech Institute Archives (California Institute of Technology)",
+      "doi": "",
+      "cited_by_count": 738,
+      "is_open_access": true,
+      "oa_url": "https://resolver.caltech.edu/CaltechAUTHORS:20110204-152338626",
+      "apa_citation": "Camerer, C. F., & Loewenstein, G. (2003). Behavioral Economics: Past, Present, Future. *The Caltech Institute Archives (California Institute of Technology)*.",
+      "openalex_id": "https://openalex.org/W1789388849",
+      "abstract": "Behavioral economics increases the explanatory power of economics by providing it with more realistic psychological foundations. This book consists of representative recent articles in behavioral economics. This chapter is intended to provide an introduction to the approach and methods of behavioral economics, and to some of its major findings, applications, and promising new directions. It also seeks to fill some unavoidable gaps in the chapters’ coverage of topics.",
+      "concepts": [
+        {
+          "name": "Behavioral economics",
+          "score": 0.7553383708000183
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.5510936379432678
+        },
+        {
+          "name": "Behavioural economics",
+          "score": 0.5393419861793518
+        },
+        {
+          "name": "Explanatory power",
+          "score": 0.504833996295929
+        },
+        {
+          "name": "Economics",
+          "score": 0.4770452380180359
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "Principal-Agent Models: An Expansion?",
+      "authors": "Waterman, R. W., & Meier, K. J.",
+      "year": 1998,
+      "journal": "Journal of Public Administration Research and Theory",
+      "doi": "https://doi.org/10.1093/oxfordjournals.jpart.a024377",
+      "cited_by_count": 682,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/jpart/article-pdf/8/2/173/2887925/8-2-173.pdf",
+      "apa_citation": "Waterman, R. W., & Meier, K. J. (1998). Principal-Agent Models: An Expansion?. *Journal of Public Administration Research and Theory*. https://doi.org/10.1093/oxfordjournals.jpart.a024377",
+      "openalex_id": "https://openalex.org/W2095530998",
+      "abstract": "Principal-agent models have been the basis for an extensive set of studies relating bureaucracy to elected officials. Yet despite the outpouring of research, there has been little attempt to test the basic assumptions of the principal-agent model. The model makes two assumptions: that goal conflict exists between principals and agents and that agents have more information than their principals, which results in an information asymmetry between them. But how valid are these assumptions? Can insta...",
+      "concepts": [
+        {
+          "name": "Bureaucracy",
+          "score": 0.8786364793777466
+        },
+        {
+          "name": "Principal (computer security)",
+          "score": 0.7812328338623047
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.6353331208229065
+        },
+        {
+          "name": "Principal–agent problem",
+          "score": 0.543891191482544
+        },
+        {
+          "name": "Presentation (obstetrics)",
+          "score": 0.4846521019935608
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Modeling Bounded Rationality",
+      "authors": "Friedman, D., & Rubinstein, A.",
+      "year": 1998,
+      "journal": "Southern Economic Journal",
+      "doi": "https://doi.org/10.2307/1060679",
+      "cited_by_count": 678,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Friedman, D., & Rubinstein, A. (1998). Modeling Bounded Rationality. *Southern Economic Journal*. https://doi.org/10.2307/1060679",
+      "openalex_id": "https://openalex.org/W1539297723",
+      "abstract": "The notion of bounded rationality was initiated in the 1950s by Herbert Simon; only recently has it influenced mainstream economics. In this book, Ariel Rubinstein defines models of bounded rationality as those in which elements of the process of choice are explicitly embedded. The book focuses on the challenges of modeling bounded rationality, rather than on substantial economic implications. In the first part of the book, the author considers the modeling of choice. After discussing some psych...",
+      "concepts": [
+        {
+          "name": "Bounded rationality",
+          "score": 0.770858645439148
+        },
+        {
+          "name": "Rationality",
+          "score": 0.6284470558166504
+        },
+        {
+          "name": "Bounded function",
+          "score": 0.5609609484672546
+        },
+        {
+          "name": "Mathematical economics",
+          "score": 0.545491635799408
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4058237671852112
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Vaccine adjuvants: mechanisms and platforms",
+      "authors": "Zhao, T., Cai, Y., Jiang, Y., He, X., Wei, Y., Yu, Y., & Tian, X.",
+      "year": 2023,
+      "journal": "Signal Transduction and Targeted Therapy",
+      "doi": "https://doi.org/10.1038/s41392-023-01557-7",
+      "cited_by_count": 666,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41392-023-01557-7.pdf",
+      "apa_citation": "Zhao, T., Cai, Y., Jiang, Y., He, X., Wei, Y., Yu, Y., & Tian, X. (2023). Vaccine adjuvants: mechanisms and platforms. *Signal Transduction and Targeted Therapy*. https://doi.org/10.1038/s41392-023-01557-7",
+      "openalex_id": "https://openalex.org/W4384819234",
+      "abstract": "Abstract Adjuvants are indispensable components of vaccines. Despite being widely used in vaccines, their action mechanisms are not yet clear. With a greater understanding of the mechanisms by which the innate immune response controls the antigen-specific response, the adjuvants’ action mechanisms are beginning to be elucidated. Adjuvants can be categorized as immunostimulants and delivery systems. Immunostimulants are danger signal molecules that lead to the maturation and activation of antigen...",
+      "concepts": [
+        {
+          "name": "Adjuvant",
+          "score": 0.8464444279670715
+        },
+        {
+          "name": "Antigen",
+          "score": 0.7087249159812927
+        },
+        {
+          "name": "Immune system",
+          "score": 0.6892075538635254
+        },
+        {
+          "name": "Vaccine adjuvant",
+          "score": 0.6103366613388062
+        },
+        {
+          "name": "Immunology",
+          "score": 0.5667471885681152
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Cultural group selection plays an essential role in explaining human cooperation: A sketch of the evidence",
+      "authors": "Richerson, P. J., Baldini, R., Bell, A. V., Demps, K., Frost, K., Hillis, V., Mathew, S., Newton, E. K., Naar, N., Newson, L., Ross, C. T., Smaldino, P. E., Waring, T. M., & Zefferman, M.",
+      "year": 2014,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/s0140525x1400106x",
+      "cited_by_count": 645,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/638ED0187A9727D9D327661A91DE0759/S0140525X1400106Xa.pdf/div-class-title-cultural-group-selection-plays-an-essential-role-in-explaining-human-cooperation-a-sketch-of-the-evidence-div.pdf",
+      "apa_citation": "Richerson, P. J., Baldini, R., Bell, A. V., Demps, K., Frost, K., Hillis, V., Mathew, S., Newton, E. K., Naar, N., Newson, L., Ross, C. T., Smaldino, P. E., Waring, T. M., & Zefferman, M. (2014). Cultural group selection plays an essential role in explaining human cooperation: A sketch of the evidence. *Behavioral and Brain Sciences*. https://doi.org/10.1017/s0140525x1400106x",
+      "openalex_id": "https://openalex.org/W2155058526",
+      "abstract": "Abstract Human cooperation is highly unusual. We live in large groups composed mostly of non-relatives. Evolutionists have proposed a number of explanations for this pattern, including cultural group selection and extensions of more general processes such as reciprocity, kin selection, and multi-level selection acting on genes. Evolutionary processes are consilient; they affect several different empirical domains, such as patterns of behavior and the proximal drivers of that behavior. In this ta...",
+      "concepts": [
+        {
+          "name": "Sketch",
+          "score": 0.9289225339889526
+        },
+        {
+          "name": "Selection (genetic algorithm)",
+          "score": 0.702664315700531
+        },
+        {
+          "name": "Group (periodic table)",
+          "score": 0.5757436156272888
+        },
+        {
+          "name": "Psychology",
+          "score": 0.4882183372974396
+        },
+        {
+          "name": "Group selection",
+          "score": 0.41364115476608276
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Economics of Fairness, Reciprocity and Altruism - Experimental Evidence and New Theories",
+      "authors": "Fehr, E., & Schmidt, K. M.",
+      "year": 2005,
+      "journal": "Open access LMU (Ludwid Maxmilian's Universitat Munchen)",
+      "doi": "https://doi.org/10.5282/ubm/epub.13484",
+      "cited_by_count": 627,
+      "is_open_access": true,
+      "oa_url": "https://epub.ub.uni-muenchen.de/13484/1/66.pdf",
+      "apa_citation": "Fehr, E., & Schmidt, K. M. (2005). The Economics of Fairness, Reciprocity and Altruism - Experimental Evidence and New Theories. *Open access LMU (Ludwid Maxmilian's Universitat Munchen)*. https://doi.org/10.5282/ubm/epub.13484",
+      "openalex_id": "https://openalex.org/W3216421604",
+      "abstract": "Chapter written for the Handbook of Reciprocity, Gift-Giving and Altruism",
+      "concepts": [
+        {
+          "name": "Altruism (biology)",
+          "score": 0.9136350154876709
+        },
+        {
+          "name": "Reciprocity (cultural anthropology)",
+          "score": 0.8902466297149658
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.6229121685028076
+        },
+        {
+          "name": "Economics",
+          "score": 0.6215541362762451
+        },
+        {
+          "name": "Microeconomics",
+          "score": 0.4607499837875366
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "The role of hypoxia in the tumor microenvironment and development of cancer stem cell: a novel approach to developing treatment",
+      "authors": "Nejad, A. E., Najafgholian, S., Rostami, A., Sistani, A., Shojaeifar, S., Esparvarinha, M., Nedaeinia, R., Javanmard, S. H., Taherian, M., Ahmadlou, M., Salehi, R., Sadeghi, B., & Manian, M.",
+      "year": 2021,
+      "journal": "Cancer Cell International",
+      "doi": "https://doi.org/10.1186/s12935-020-01719-5",
+      "cited_by_count": 623,
+      "is_open_access": true,
+      "oa_url": "https://cancerci.biomedcentral.com/track/pdf/10.1186/s12935-020-01719-5",
+      "apa_citation": "Nejad, A. E., Najafgholian, S., Rostami, A., Sistani, A., Shojaeifar, S., Esparvarinha, M., Nedaeinia, R., Javanmard, S. H., Taherian, M., Ahmadlou, M., Salehi, R., Sadeghi, B., & Manian, M. (2021). The role of hypoxia in the tumor microenvironment and development of cancer stem cell: a novel approach to developing treatment. *Cancer Cell International*. https://doi.org/10.1186/s12935-020-01719-5",
+      "openalex_id": "https://openalex.org/W3121420611",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Hypoxia (environmental)",
+          "score": 0.7823563814163208
+        },
+        {
+          "name": "Tumor microenvironment",
+          "score": 0.6788991093635559
+        },
+        {
+          "name": "Cancer research",
+          "score": 0.6706116199493408
+        },
+        {
+          "name": "Angiogenesis",
+          "score": 0.6192541122436523
+        },
+        {
+          "name": "Metastasis",
+          "score": 0.5957185626029968
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Recommendations for the use of cardiac troponin measurement in acute cardiac care",
+      "authors": "Thygesen, K., Mair, J., Katus, H. A., Plebani, M., Venge, P., Collinson, P., Lindahl, B., Giannitsis, E., Hasin, Y., Galvani, M., Tubaro, M., Alpert, J. S., Biasucci, L. M., Köenig, W., Mueller, C., Huber, K., Hamm, C. W., Jaffe, A. S., & Care, t. S. G. o. B. i. C. o. t. E. W. G. o. A. C.",
+      "year": 2010,
+      "journal": "European Heart Journal",
+      "doi": "https://doi.org/10.1093/eurheartj/ehq251",
+      "cited_by_count": 618,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/eurheartj/article-pdf/31/18/2197/1307793/ehq251.pdf",
+      "apa_citation": "Thygesen, K., Mair, J., Katus, H. A., Plebani, M., Venge, P., Collinson, P., Lindahl, B., Giannitsis, E., Hasin, Y., Galvani, M., Tubaro, M., Alpert, J. S., Biasucci, L. M., Köenig, W., Mueller, C., Huber, K., Hamm, C. W., Jaffe, A. S., & Care, t. S. G. o. B. i. C. o. t. E. W. G. o. A. C. (2010). Recommendations for the use of cardiac troponin measurement in acute cardiac care. *European Heart Journal*. https://doi.org/10.1093/eurheartj/ehq251",
+      "openalex_id": "https://openalex.org/W2104867019",
+      "abstract": "The release of cardiomyocyte components, i.e. biomarkers, into the bloodstream in higher than usual quantities indicates an ongoing pathological process. Thus, detection of elevated concentrations of cardiac biomarkers in blood is a sign of cardiac injury which could be due to supply-demand imbalance, toxic effects, or haemodynamic stress. It is up to the clinician to determine the most probable aetiology, the proper therapeutic measures, and the subsequent risk implied by the process. For this ...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9109724164009094
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6040782332420349
+        },
+        {
+          "name": "Intensive care medicine",
+          "score": 0.5979921817779541
+        },
+        {
+          "name": "Troponin",
+          "score": 0.5085388422012329
+        },
+        {
+          "name": "Biomarker",
+          "score": 0.47391852736473083
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A risk/return paradox for strategic management",
+      "authors": "Bowman, E. H.",
+      "year": 2011,
+      "journal": "DSpace@MIT (Massachusetts Institute of Technology)",
+      "doi": "",
+      "cited_by_count": 607,
+      "is_open_access": true,
+      "oa_url": "http://hdl.handle.net/1721.1/48928",
+      "apa_citation": "Bowman, E. H. (2011). A risk/return paradox for strategic management. *DSpace@MIT (Massachusetts Institute of Technology)*.",
+      "openalex_id": "https://openalex.org/W1530927730",
+      "abstract": "The total set of industries from Value Line is used to demonstrate that business risk and return are negatively correlated across companies within industries. Some empirical questions about industries themselves are also raised. The concepts of income smoothing and corporate strategy are utilized to explain this apparent paradox. Further work is both suggested and",
+      "concepts": [
+        {
+          "name": "Strategic management",
+          "score": 0.5490522384643555
+        },
+        {
+          "name": "Risk–return spectrum",
+          "score": 0.5242022275924683
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.4806293845176697
+        },
+        {
+          "name": "Work (physics)",
+          "score": 0.47251778841018677
+        },
+        {
+          "name": "Business",
+          "score": 0.471641480922699
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Technological Change and the Environment",
+      "authors": "Jaffe, A. B., Newell, R. G., & Stavins, R. N.",
+      "year": 2000,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w7970",
+      "cited_by_count": 598,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w7970",
+      "apa_citation": "Jaffe, A. B., Newell, R. G., & Stavins, R. N. (2000). Technological Change and the Environment. *Unknown Source*. https://doi.org/10.3386/w7970",
+      "openalex_id": "https://openalex.org/W2135596665",
+      "abstract": "This book provides a state-of-the-art review of both classical and emerging themes in forest resource economics. The authors show how neo-classical economic principles can be used to analyze forest policy issues across existing and developing market economies in the United States, Latin America, and South and Southeast Asia. The chapters encompass traditional and modern areas of concern in forest policy, including timber production and markets, multiple use forestry, and valuation of non-market ...",
+      "concepts": [
+        {
+          "name": "Technological change",
+          "score": 0.4384787380695343
+        },
+        {
+          "name": "Business",
+          "score": 0.3205387592315674
+        },
+        {
+          "name": "Computer science",
+          "score": 0.2506270110607147
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.09891766309738159
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Organizational Decision Making",
+      "authors": "Shapira, Z., Shapira, Z., Kleinmuntz, D. N., Shapira, Z., March, J. G., Starbuck, W. H., Kunreuther, H., Dutton, J. E., Salancik, G. R., Zajac, E. J., Camerer, C., Staw, B. M., Fischhoff, B., Garud, R., Zhou, X., Connolly, T., O'Connor, E. S., Radner, R., & Payne, J. W.",
+      "year": 1996,
+      "journal": "Cambridge University Press eBooks",
+      "doi": "https://doi.org/10.1017/cbo9780511584169",
+      "cited_by_count": 580,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Shapira, Z., Shapira, Z., Kleinmuntz, D. N., Shapira, Z., March, J. G., Starbuck, W. H., Kunreuther, H., Dutton, J. E., Salancik, G. R., Zajac, E. J., Camerer, C., Staw, B. M., Fischhoff, B., Garud, R., Zhou, X., Connolly, T., O'Connor, E. S., Radner, R., & Payne, J. W. (1996). Organizational Decision Making. *Cambridge University Press eBooks*. https://doi.org/10.1017/cbo9780511584169",
+      "openalex_id": "https://openalex.org/W1994789696",
+      "abstract": "Decision making in organizations is often pictured as a coherent and rational process in which alternative interests and perspectives are considered in an orderly manner until the optimal alternative is selected. Yet, as many members of organizations have discovered from their own experience, real decision processes in organizations only seldom fit such a description. This book brings together researchers who focus on cognitive aspects of decision processes, on the one hand, and those who study ...",
+      "concepts": [
+        {
+          "name": "Heuristics",
+          "score": 0.734572172164917
+        },
+        {
+          "name": "Ambiguity",
+          "score": 0.7073081731796265
+        },
+        {
+          "name": "Bounded rationality",
+          "score": 0.6905190944671631
+        },
+        {
+          "name": "Rationality",
+          "score": 0.5886954069137573
+        },
+        {
+          "name": "Business decision mapping",
+          "score": 0.5060791373252869
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Preference reversals: A broader perspective",
+      "authors": "Slovic, P., & Lichtenstein, S.",
+      "year": 1983,
+      "journal": "Scholars' Bank (University of Oregon)",
+      "doi": "",
+      "cited_by_count": 579,
+      "is_open_access": true,
+      "oa_url": "http://hdl.handle.net/1794/22320",
+      "apa_citation": "Slovic, P., & Lichtenstein, S. (1983). Preference reversals: A broader perspective. *Scholars' Bank (University of Oregon)*.",
+      "openalex_id": "https://openalex.org/W1600549204",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.772379994392395
+        },
+        {
+          "name": "Economics",
+          "score": 0.7624588012695312
+        },
+        {
+          "name": "Preference",
+          "score": 0.5825533866882324
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.49484390020370483
+        },
+        {
+          "name": "Neoclassical economics",
+          "score": 0.4885641038417816
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Citizenship, Identity and Social History",
+      "authors": "Tilly, C.",
+      "year": 1995,
+      "journal": "International Review of Social History",
+      "doi": "https://doi.org/10.1017/s0020859000113586",
+      "cited_by_count": 546,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CDEDA964A161EA1B0D405F4C5D76F74A/S0020859000113586a.pdf/div-class-title-citizenship-identity-and-social-history-div.pdf",
+      "apa_citation": "Tilly, C. (1995). Citizenship, Identity and Social History. *International Review of Social History*. https://doi.org/10.1017/s0020859000113586",
+      "openalex_id": "https://openalex.org/W1971331515",
+      "abstract": "With appropriate lags for rethinking, research, writing and publication, international events impinge strongly on the work of social scientists and social historians. The recent popularity of democratization, globalization, international institutions, ethnicity, nationalism, citizenship and identity as research themes stems largely from world affairs: civilianization of major authoritarian regimes in Latin America; dismantling of apartheid in South Africa; collapse of the Soviet Union, the Warsa...",
+      "concepts": [
+        {
+          "name": "Nationalism",
+          "score": 0.7946524620056152
+        },
+        {
+          "name": "Ethnic nationalism",
+          "score": 0.7116000652313232
+        },
+        {
+          "name": "Political science",
+          "score": 0.7078450918197632
+        },
+        {
+          "name": "Democratization",
+          "score": 0.5988582372665405
+        },
+        {
+          "name": "Politics",
+          "score": 0.5909959077835083
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Anomalies: The Winner's Curse",
+      "authors": "Thaler, R. H.",
+      "year": 1988,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.2.1.191",
+      "cited_by_count": 535,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.2.1.191",
+      "apa_citation": "Thaler, R. H. (1988). Anomalies: The Winner's Curse. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.2.1.191",
+      "openalex_id": "https://openalex.org/W2075832535",
+      "abstract": "Next time that you find yourself a little short of cash for lunch, try the following experiment in your class. Take a jar and fill it with coins, noting the total value of the coins. Now auction off the jar to your class (offering to pay the winning bidder in bills to control for penny aversion). Chances are very high that the following results will be obtained: (1) the average bid will be significantly less than the value of the coins (bidders are risk averse); (2) the winning bid will exceed t...",
+      "concepts": [
+        {
+          "name": "Winner's curse",
+          "score": 0.9299203753471375
+        },
+        {
+          "name": "Curse",
+          "score": 0.9083255529403687
+        },
+        {
+          "name": "Economics",
+          "score": 0.6389886140823364
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.6107140183448792
+        },
+        {
+          "name": "Common value auction",
+          "score": 0.6049996018409729
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "New Antithrombotic Drugs",
+      "authors": "Eikelboom, J. W., Hirsh, J., & Spencer, F. A.",
+      "year": 2012,
+      "journal": "CHEST Journal",
+      "doi": "https://doi.org/10.1378/chest.11-2294",
+      "cited_by_count": 527,
+      "is_open_access": true,
+      "oa_url": "http://journal.chestnet.org/article/S0012369212601214/pdf",
+      "apa_citation": "Eikelboom, J. W., Hirsh, J., & Spencer, F. A. (2012). New Antithrombotic Drugs. *CHEST Journal*. https://doi.org/10.1378/chest.11-2294",
+      "openalex_id": "https://openalex.org/W1986579965",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Antithrombotic",
+          "score": 0.971002459526062
+        },
+        {
+          "name": "Medicine",
+          "score": 0.9328134059906006
+        },
+        {
+          "name": "Intensive care medicine",
+          "score": 0.7036612033843994
+        },
+        {
+          "name": "Anticoagulant",
+          "score": 0.6176903247833252
+        },
+        {
+          "name": "Clinical Practice",
+          "score": 0.5472996234893799
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Steroid Sulfatase: Molecular Biology, Regulation, and Inhibition",
+      "authors": "Reed, M., Purohit, A., Woo, L. W. L., Newman, S. T., & POTTER, B. V. L.",
+      "year": 2005,
+      "journal": "Endocrine Reviews",
+      "doi": "https://doi.org/10.1210/er.2004-0003",
+      "cited_by_count": 513,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/edrv/article-pdf/26/2/171/8861316/edrv0171.pdf",
+      "apa_citation": "Reed, M., Purohit, A., Woo, L. W. L., Newman, S. T., & POTTER, B. V. L. (2005). Steroid Sulfatase: Molecular Biology, Regulation, and Inhibition. *Endocrine Reviews*. https://doi.org/10.1210/er.2004-0003",
+      "openalex_id": "https://openalex.org/W2020948060",
+      "abstract": "Steroid sulfatase (STS) is responsible for the hydrolysis of aryl and alkyl steroid sulfates and therefore has a pivotal role in regulating the formation of biologically active steroids. The enzyme is widely distributed throughout the body, and its action is implicated in physiological processes and pathological conditions. The crystal structure of the enzyme has been resolved, but relatively little is known about what regulates its expression or activity. Research into the control and inhibitio...",
+      "concepts": [
+        {
+          "name": "Steroid sulfatase",
+          "score": 0.924688994884491
+        },
+        {
+          "name": "Sulfatase",
+          "score": 0.5822509527206421
+        },
+        {
+          "name": "Steroid",
+          "score": 0.5487783551216125
+        },
+        {
+          "name": "Enzyme",
+          "score": 0.5227577686309814
+        },
+        {
+          "name": "Dehydroepiandrosterone",
+          "score": 0.4960997998714447
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Evolutionary-scale prediction of atomic level protein structure with a language model",
+      "authors": "Lin, Z., Akin, H., Rao, R., Hie, B., Zhu, Z., Lu, W., Smetanin, N., Verkuil, R., Kabeli, O., Shmueli, Y., Costa, A. d. S., Fazel-Zarandi, M., Sercu, T., Candido, S., & Rives, A.",
+      "year": 2022,
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "doi": "https://doi.org/10.1101/2022.07.20.500902",
+      "cited_by_count": 509,
+      "is_open_access": true,
+      "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2022/10/31/2022.07.20.500902.full.pdf",
+      "apa_citation": "Lin, Z., Akin, H., Rao, R., Hie, B., Zhu, Z., Lu, W., Smetanin, N., Verkuil, R., Kabeli, O., Shmueli, Y., Costa, A. d. S., Fazel-Zarandi, M., Sercu, T., Candido, S., & Rives, A. (2022). Evolutionary-scale prediction of atomic level protein structure with a language model. *bioRxiv (Cold Spring Harbor Laboratory)*. https://doi.org/10.1101/2022.07.20.500902",
+      "openalex_id": "https://openalex.org/W4286500588",
+      "abstract": "Abstract Artificial intelligence has the potential to open insight into the structure of proteins at the scale of evolution. It has only recently been possible to extend protein structure prediction to two hundred million cataloged proteins. Characterizing the structures of the exponentially growing billions of protein sequences revealed by large scale gene sequencing experiments would necessitate a break-through in the speed of folding. Here we show that direct inference of structure from prima...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6278747320175171
+        },
+        {
+          "name": "Inference",
+          "score": 0.5535842180252075
+        },
+        {
+          "name": "Scale (ratio)",
+          "score": 0.5502974987030029
+        },
+        {
+          "name": "Language model",
+          "score": 0.49229896068573
+        },
+        {
+          "name": "Protein structure prediction",
+          "score": 0.4768570363521576
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Increasing Returns, Path Dependence, and the Study of Politics",
+      "authors": "Pierson, P.",
+      "year": 2018,
+      "journal": "Političke perspektive",
+      "doi": "https://doi.org/10.20901/pp.7.1-2.05",
+      "cited_by_count": 509,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.20901/pp.7.1-2.05",
+      "apa_citation": "Pierson, P. (2018). Increasing Returns, Path Dependence, and the Study of Politics. *Političke perspektive*. https://doi.org/10.20901/pp.7.1-2.05",
+      "openalex_id": "https://openalex.org/W2904044044",
+      "abstract": "Politički procesi se u društvenim naukama sve više opisuju kao „putno zavisni“. Sam koncept se, međutim, obično primenjuje bez ozbiljnije razrade. U ovom članku se putna zavisnost kao društveni proces smešta unutar dinamike „rastućih prinosa“. Rekapitulirajući skorije radove iz oblasti ekonomije, predlažući širenje na političke odnose, tekst koji stoji pred vama pokazuje da procesi rastućih prinosa dominiraju, i da postoji valjana analitička osnova za istraživanje njihovih uzroka i posledica. Is...",
+      "concepts": [
+        {
+          "name": "Politics",
+          "score": 0.6957907676696777
+        },
+        {
+          "name": "Path dependence",
+          "score": 0.5684995651245117
+        },
+        {
+          "name": "Path (computing)",
+          "score": 0.5532894134521484
+        },
+        {
+          "name": "Political science",
+          "score": 0.3616234064102173
+        },
+        {
+          "name": "Economics",
+          "score": 0.34122270345687866
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Microfinance Meets the Market",
+      "authors": "Cull, R., Demirgüç‐Kunt, A., & Morduch, J.",
+      "year": 2009,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.23.1.167",
+      "cited_by_count": 500,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.23.1.167",
+      "apa_citation": "Cull, R., Demirgüç‐Kunt, A., & Morduch, J. (2009). Microfinance Meets the Market. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.23.1.167",
+      "openalex_id": "https://openalex.org/W3126031363",
+      "abstract": "In this paper, we examine the economic logic behind microfinance institutions and consider the movement from socially oriented nonprofit microfinance institutions to for- profit microfinance. Drawing on a large dataset that includes most of the world's leading microfinance institutions, we explore eight questions about the microfinance “industry”: Who are the lenders? How widespread is profitability? Are loans in fact repaid at the high rates advertised? Who are the customers? Why are interest r...",
+      "concepts": [
+        {
+          "name": "Microfinance",
+          "score": 0.9877672791481018
+        },
+        {
+          "name": "Profitability index",
+          "score": 0.7392724752426147
+        },
+        {
+          "name": "Subsidy",
+          "score": 0.6858807802200317
+        },
+        {
+          "name": "Profit (economics)",
+          "score": 0.5238929986953735
+        },
+        {
+          "name": "Business",
+          "score": 0.5060057044029236
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "AXL receptor tyrosine kinase as a promising anti-cancer approach: functions, molecular mechanisms and clinical applications",
+      "authors": "Zhu, C., Wei, Y., & Wei, X.",
+      "year": 2019,
+      "journal": "Molecular Cancer",
+      "doi": "https://doi.org/10.1186/s12943-019-1090-3",
+      "cited_by_count": 491,
+      "is_open_access": true,
+      "oa_url": "https://molecular-cancer.biomedcentral.com/track/pdf/10.1186/s12943-019-1090-3",
+      "apa_citation": "Zhu, C., Wei, Y., & Wei, X. (2019). AXL receptor tyrosine kinase as a promising anti-cancer approach: functions, molecular mechanisms and clinical applications. *Molecular Cancer*. https://doi.org/10.1186/s12943-019-1090-3",
+      "openalex_id": "https://openalex.org/W2987630755",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "GAS6",
+          "score": 0.9442519545555115
+        },
+        {
+          "name": "Biology",
+          "score": 0.6776363253593445
+        },
+        {
+          "name": "Receptor tyrosine kinase",
+          "score": 0.669298529624939
+        },
+        {
+          "name": "AXL receptor tyrosine kinase",
+          "score": 0.6352545022964478
+        },
+        {
+          "name": "Cancer research",
+          "score": 0.5871633291244507
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Complement component C3 – The “Swiss Army Knife” of innate immunity and host defense",
+      "authors": "Ricklin, D., Reis, E. S., Mastellos, D. C., Gros, P., & Lambris, J. D.",
+      "year": 2016,
+      "journal": "Immunological Reviews",
+      "doi": "https://doi.org/10.1111/imr.12500",
+      "cited_by_count": 491,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/imr.12500",
+      "apa_citation": "Ricklin, D., Reis, E. S., Mastellos, D. C., Gros, P., & Lambris, J. D. (2016). Complement component C3 – The “Swiss Army Knife” of innate immunity and host defense. *Immunological Reviews*. https://doi.org/10.1111/imr.12500",
+      "openalex_id": "https://openalex.org/W2545964391",
+      "abstract": "Summary As a preformed defense system, complement faces a delicate challenge in providing an immediate, forceful response to pathogens even at first encounter, while sparing host cells in the process. For this purpose, it engages a tightly regulated network of plasma proteins, cell surface receptors, and regulators. Complement component C3 plays a particularly versatile role in this process by keeping the cascade alert, acting as a point of convergence of activation pathways, fueling the amplifi...",
+      "concepts": [
+        {
+          "name": "Biology",
+          "score": 0.7114481329917908
+        },
+        {
+          "name": "Innate immune system",
+          "score": 0.5805754661560059
+        },
+        {
+          "name": "Complement system",
+          "score": 0.5638158917427063
+        },
+        {
+          "name": "Effector",
+          "score": 0.5477225184440613
+        },
+        {
+          "name": "Immune system",
+          "score": 0.5298609137535095
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Nudges for Privacy and Security",
+      "authors": "Acquisti, A., Adjerid, I., Balebako, R., Brandimarte, L., Cranor, L. F., Komanduri, S., Leon, P. G., Sadeh, N., Schaub, F., Sleeper, M., Wang, Y., & Wilson, S.",
+      "year": 2017,
+      "journal": "ACM Computing Surveys",
+      "doi": "https://doi.org/10.1145/3054926",
+      "cited_by_count": 469,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3054926",
+      "apa_citation": "Acquisti, A., Adjerid, I., Balebako, R., Brandimarte, L., Cranor, L. F., Komanduri, S., Leon, P. G., Sadeh, N., Schaub, F., Sleeper, M., Wang, Y., & Wilson, S. (2017). Nudges for Privacy and Security. *ACM Computing Surveys*. https://doi.org/10.1145/3054926",
+      "openalex_id": "https://openalex.org/W2545457694",
+      "abstract": "Advancements in information technology often task users with complex and consequential privacy and security decisions. A growing body of research has investigated individuals’ choices in the presence of privacy and information security tradeoffs, the decision-making hurdles affecting those choices, and ways to mitigate such hurdles. This article provides a multi-disciplinary assessment of the literature pertaining to privacy and security decision making. It focuses on research on assisting indiv...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.8722149133682251
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6742270588874817
+        },
+        {
+          "name": "Internet privacy",
+          "score": 0.5523317456245422
+        },
+        {
+          "name": "Computer security",
+          "score": 0.539556622505188
+        },
+        {
+          "name": "Paternalism",
+          "score": 0.5221531391143799
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Vitamin C—Sources, Physiological Role, Kinetics, Deficiency, Use, Toxicity, and Determination",
+      "authors": "Doseděl, M., Jirkovský, E., Macáková, K., Krčmová, L. K., Javorská, L., Pourová, J., Mercolini, L., Remião, F., Nováková, L., Mladěnka, P., & OEMONOM, o. b. o. T.",
+      "year": 2021,
+      "journal": "Nutrients",
+      "doi": "https://doi.org/10.3390/nu13020615",
+      "cited_by_count": 467,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2072-6643/13/2/615/pdf?version=1614069109",
+      "apa_citation": "Doseděl, M., Jirkovský, E., Macáková, K., Krčmová, L. K., Javorská, L., Pourová, J., Mercolini, L., Remião, F., Nováková, L., Mladěnka, P., & OEMONOM, o. b. o. T. (2021). Vitamin C—Sources, Physiological Role, Kinetics, Deficiency, Use, Toxicity, and Determination. *Nutrients*. https://doi.org/10.3390/nu13020615",
+      "openalex_id": "https://openalex.org/W3132713966",
+      "abstract": "Vitamin C (L-ascorbic acid) has been known as an antioxidant for most people. However, its physiological role is much larger and encompasses very different processes ranging from facilitation of iron absorption through involvement in hormones and carnitine synthesis for important roles in epigenetic processes. Contrarily, high doses act as a pro-oxidant than an anti-oxidant. This may also be the reason why plasma levels are meticulously regulated on the level of absorption and excretion in the k...",
+      "concepts": [
+        {
+          "name": "Toxicity",
+          "score": 0.6418907642364502
+        },
+        {
+          "name": "Vitamin",
+          "score": 0.5783130526542664
+        },
+        {
+          "name": "Kinetics",
+          "score": 0.4878833293914795
+        },
+        {
+          "name": "Medicine",
+          "score": 0.46929770708084106
+        },
+        {
+          "name": "Vitamin D and neurology",
+          "score": 0.45401349663734436
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Untitled",
+      "authors": "Aaronson, S., & Архипов, A. A.",
+      "year": 2013,
+      "journal": "Theory of Computing",
+      "doi": "https://doi.org/10.4086/toc.2013.v009a004",
+      "cited_by_count": 453,
+      "is_open_access": true,
+      "oa_url": "https://theoryofcomputing.org/articles/v009a004/v009a004.pdf",
+      "apa_citation": "Aaronson, S., & Архипов, A. A. (2013). Untitled. *Theory of Computing*. https://doi.org/10.4086/toc.2013.v009a004",
+      "openalex_id": "https://openalex.org/W2611715903",
+      "abstract": "We give new evidence that quantum computers—moreover, rudimentary quantum computers built entirely out of linear-optical elements—cannot be efficiently simulated by classical computers. In particular, we define a model of computation in which identical photons are generated, sent through a linear-optical network, then nonadaptively measured to count the number of photons in each mode. This model is not known or believed to be universal for quantum computation, and indeed, we discuss the prospect...",
+      "concepts": [
+        {
+          "name": "Conjecture",
+          "score": 0.7011758089065552
+        },
+        {
+          "name": "Quantum computer",
+          "score": 0.5812427401542664
+        },
+        {
+          "name": "Hierarchy",
+          "score": 0.5484257340431213
+        },
+        {
+          "name": "Mathematics",
+          "score": 0.5419820547103882
+        },
+        {
+          "name": "Polynomial",
+          "score": 0.5411805510520935
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Factors Influencing Farmers’ Adoption of Best Management Practices: A Review and Synthesis",
+      "authors": "Liu, T., Bruins, R., & Heberling, M. T.",
+      "year": 2018,
+      "journal": "Sustainability",
+      "doi": "https://doi.org/10.3390/su10020432",
+      "cited_by_count": 439,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2071-1050/10/2/432/pdf?version=1518013194",
+      "apa_citation": "Liu, T., Bruins, R., & Heberling, M. T. (2018). Factors Influencing Farmers’ Adoption of Best Management Practices: A Review and Synthesis. *Sustainability*. https://doi.org/10.3390/su10020432",
+      "openalex_id": "https://openalex.org/W2788704280",
+      "abstract": "Best management practices (BMPs) for reducing agricultural non-point source pollution are widely available. However, agriculture remains a major global contributor to degradation of waters because farmers often do not adopt BMPs. To improve water quality, it is necessary to understand the factors that influence BMP adoption by farmers. We review the findings of BMP adoption studies from both developed and developing countries, published after (or otherwise not included in) two major literature r...",
+      "concepts": [
+        {
+          "name": "Business",
+          "score": 0.6432316899299622
+        },
+        {
+          "name": "Incentive",
+          "score": 0.5699501037597656
+        },
+        {
+          "name": "Marketing",
+          "score": 0.547817051410675
+        },
+        {
+          "name": "Certificate",
+          "score": 0.5436581373214722
+        },
+        {
+          "name": "Conceptual framework",
+          "score": 0.5370025038719177
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Behavioral Economics: How Psychology Made Its (Limited) Way Back Into Economics",
+      "authors": "Sent, E.",
+      "year": 2004,
+      "journal": "History of Political Economy",
+      "doi": "https://doi.org/10.1215/00182702-36-4-735",
+      "cited_by_count": 429,
+      "is_open_access": true,
+      "oa_url": "https://read.dukeupress.edu/hope/article-pdf/36/4/735/428095/hope036-04-07-Sent.pdf",
+      "apa_citation": "Sent, E. (2004). Behavioral Economics: How Psychology Made Its (Limited) Way Back Into Economics. *History of Political Economy*. https://doi.org/10.1215/00182702-36-4-735",
+      "openalex_id": "https://openalex.org/W1986675330",
+      "abstract": "\\n Contains fulltext :\\n 67175.pdf (Publisher’s version ) (Open Access)\\n",
+      "concepts": [
+        {
+          "name": "Icon",
+          "score": 0.6951058506965637
+        },
+        {
+          "name": "Citation",
+          "score": 0.6102069020271301
+        },
+        {
+          "name": "Download",
+          "score": 0.5651953816413879
+        },
+        {
+          "name": "Section (typography)",
+          "score": 0.555967390537262
+        },
+        {
+          "name": "Sociology",
+          "score": 0.35130196809768677
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Intergenerational Transfers and Savings",
+      "authors": "Kotlikoff, L. J.",
+      "year": 1988,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.2.2.41",
+      "cited_by_count": 411,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.2.2.41",
+      "apa_citation": "Kotlikoff, L. J. (1988). Intergenerational Transfers and Savings. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.2.2.41",
+      "openalex_id": "https://openalex.org/W3123488825",
+      "abstract": "What is the main explanation for savings? Is it primarily accumulation for retirement as claimed by Albert Ando, Richard Brumberg, and Franco Modigliani in their celebrated Life Cycle Model of Savings? Is it primarily intentional accumulation for intergenerational transfers? Or is it primarily precautionary savings, much of which may be bequeathed because of imperfections in annuity markets? The answer to the savings puzzle has many policy implications and is key to understanding the distributio...",
+      "concepts": [
+        {
+          "name": "Annuity",
+          "score": 0.8621077537536621
+        },
+        {
+          "name": "Economics",
+          "score": 0.8273540735244751
+        },
+        {
+          "name": "Overlapping generations model",
+          "score": 0.5652804374694824
+        },
+        {
+          "name": "Precautionary savings",
+          "score": 0.46466338634490967
+        },
+        {
+          "name": "Intergenerational equity",
+          "score": 0.4640824794769287
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Understanding Learning Culturally: Overcoming the Dualism Between Social and Individual Views of Learning",
+      "authors": "Hodkinson, P., Biesta, G., & James, D.",
+      "year": 2008,
+      "journal": "Vocations and Learning",
+      "doi": "https://doi.org/10.1007/s12186-007-9001-y",
+      "cited_by_count": 406,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s12186-007-9001-y.pdf",
+      "apa_citation": "Hodkinson, P., Biesta, G., & James, D. (2008). Understanding Learning Culturally: Overcoming the Dualism Between Social and Individual Views of Learning. *Vocations and Learning*. https://doi.org/10.1007/s12186-007-9001-y",
+      "openalex_id": "https://openalex.org/W2150808116",
+      "abstract": "This paper identifies limitations within the current literature on understanding learning. Overcoming these limitations entails replacing dualist views of learning as either individual or social, by using a theory of learning cultures and a cultural theory of learning, which articulate with each other. To do this, we argue that it is possible and indeed necessary to combine major elements of participatory or situated views of learning with elements of Deweyan embodied construction. Bourdieu’s co...",
+      "concepts": [
+        {
+          "name": "Habitus",
+          "score": 0.6569736003875732
+        },
+        {
+          "name": "Epistemology",
+          "score": 0.6453379988670349
+        },
+        {
+          "name": "Sociology",
+          "score": 0.5283597111701965
+        },
+        {
+          "name": "Social learning",
+          "score": 0.5238842368125916
+        },
+        {
+          "name": "Metaphor",
+          "score": 0.5124852657318115
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Non-coding RNAs in cardiovascular diseases: diagnostic and therapeutic perspectives",
+      "authors": "Poller, W., Dimmeler, S., Heymans, S., Zeller, T., Haas, J., Karakas, M., Leistner, D. M., Jakob, P., Nakagawa, S., Blankenberg, S., Engelhardt, S., Thum, T., Weber, C., Meder, B., Hajjar, R. J., & Landmesser, U.",
+      "year": 2017,
+      "journal": "European Heart Journal",
+      "doi": "https://doi.org/10.1093/eurheartj/ehx165",
+      "cited_by_count": 405,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/eurheartj/article-pdf/39/29/2704/25416080/ehx165.pdf",
+      "apa_citation": "Poller, W., Dimmeler, S., Heymans, S., Zeller, T., Haas, J., Karakas, M., Leistner, D. M., Jakob, P., Nakagawa, S., Blankenberg, S., Engelhardt, S., Thum, T., Weber, C., Meder, B., Hajjar, R. J., & Landmesser, U. (2017). Non-coding RNAs in cardiovascular diseases: diagnostic and therapeutic perspectives. *European Heart Journal*. https://doi.org/10.1093/eurheartj/ehx165",
+      "openalex_id": "https://openalex.org/W2606441208",
+      "abstract": "Recent research has demonstrated that the non-coding genome plays a key role in genetic programming and gene regulation during development as well as in health and cardiovascular disease. About 99% of the human genome do not encode proteins, but are transcriptionally active representing a broad spectrum of non-coding RNAs (ncRNAs) with important regulatory and structural functions. Non-coding RNAs have been identified as critical novel regulators of cardiovascular risk factors and cell functions...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.6395206451416016
+        },
+        {
+          "name": "Computational biology",
+          "score": 0.5707804560661316
+        },
+        {
+          "name": "RNA interference",
+          "score": 0.5655606985092163
+        },
+        {
+          "name": "Gene silencing",
+          "score": 0.49262648820877075
+        },
+        {
+          "name": "Bioinformatics",
+          "score": 0.48250293731689453
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Power Laws in Economics: An Introduction",
+      "authors": "Gabaix, X.",
+      "year": 2016,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.30.1.185",
+      "cited_by_count": 404,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.30.1.185",
+      "apa_citation": "Gabaix, X. (2016). Power Laws in Economics: An Introduction. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.30.1.185",
+      "openalex_id": "https://openalex.org/W2261150581",
+      "abstract": "Many of the insights of economics seem to be qualitative, with many fewer reliable quantitative laws. However a series of power laws in economics do count as true and nontrivial quantitative laws—and they are not only established empirically, but also understood theoretically. I will start by providing several illustrations of empirical power laws having to do with patterns involving cities, firms, and the stock market. I summarize some of the theoretical explanations that have been proposed. I ...",
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.6866867542266846
+        },
+        {
+          "name": "Power (physics)",
+          "score": 0.45933997631073
+        },
+        {
+          "name": "Market power",
+          "score": 0.45394542813301086
+        },
+        {
+          "name": "Stock (firearms)",
+          "score": 0.43121153116226196
+        },
+        {
+          "name": "Law",
+          "score": 0.41116952896118164
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Information overload in the information age: a review of the literature from business administration, business psychology, and related disciplines with a bibliometric approach and framework development",
+      "authors": "Roetzel, P. G.",
+      "year": 2018,
+      "journal": "BuR - Business Research",
+      "doi": "https://doi.org/10.1007/s40685-018-0069-z",
+      "cited_by_count": 392,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s40685-018-0069-z.pdf",
+      "apa_citation": "Roetzel, P. G. (2018). Information overload in the information age: a review of the literature from business administration, business psychology, and related disciplines with a bibliometric approach and framework development. *BuR - Business Research*. https://doi.org/10.1007/s40685-018-0069-z",
+      "openalex_id": "https://openalex.org/W2828983966",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Information overload",
+          "score": 0.8670132160186768
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.6514475345611572
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.519862174987793
+        },
+        {
+          "name": "Information system",
+          "score": 0.4755106568336487
+        },
+        {
+          "name": "Structuring",
+          "score": 0.4720509946346283
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Relational Interdependence Between Social and Individual Agency in Work and Working Life",
+      "authors": "Billett, S.",
+      "year": 2006,
+      "journal": "Mind Culture and Activity",
+      "doi": "https://doi.org/10.1207/s15327884mca1301_5",
+      "cited_by_count": 391,
+      "is_open_access": true,
+      "oa_url": "https://www.tandfonline.com/doi/abs/10.1207/s15327884mca1301_5",
+      "apa_citation": "Billett, S. (2006). Relational Interdependence Between Social and Individual Agency in Work and Working Life. *Mind Culture and Activity*. https://doi.org/10.1207/s15327884mca1301_5",
+      "openalex_id": "https://openalex.org/W2002741339",
+      "abstract": "A greater acknowledgment of relational interdependence between individual and social agencies is warranted within conceptions of learning throughout working life. Currently, some accounts of learning tend to overly privilege social agency in the form of situational contributions. This de-emphasises the contributions of the more widely socially sourced, relational, and negotiated contributions of both individual and social agency. As these accounts fail to fully acknowledge the accumulated outcom...",
+      "concepts": [
+        {
+          "name": "Agency (philosophy)",
+          "score": 0.7473747134208679
+        },
+        {
+          "name": "Subjectivity",
+          "score": 0.647851288318634
+        },
+        {
+          "name": "Privilege (computing)",
+          "score": 0.6125966906547546
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.5472381711006165
+        },
+        {
+          "name": "Situational ethics",
+          "score": 0.5323446393013
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Design Problems and Design Paradoxes",
+      "authors": "Dorst, K.",
+      "year": 2006,
+      "journal": "Design Issues",
+      "doi": "https://doi.org/10.1162/desi.2006.22.3.4",
+      "cited_by_count": 390,
+      "is_open_access": true,
+      "oa_url": "https://direct.mit.edu/desi/article-pdf/22/3/4/1714101/desi.2006.22.3.4.pdf",
+      "apa_citation": "Dorst, K. (2006). Design Problems and Design Paradoxes. *Design Issues*. https://doi.org/10.1162/desi.2006.22.3.4",
+      "openalex_id": "https://openalex.org/W2108319166",
+      "abstract": "No abstract",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.44456925988197327
+        },
+        {
+          "name": "Management science",
+          "score": 0.40724867582321167
+        },
+        {
+          "name": "Architectural engineering",
+          "score": 0.3888351321220398
+        },
+        {
+          "name": "Systems engineering",
+          "score": 0.3337953984737396
+        },
+        {
+          "name": "Engineering",
+          "score": 0.3326183557510376
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Bounded Ethicality as a Psychological Barrier to Recognizing Conflicts of Interest",
+      "authors": "Chugh, D., Bazerman, M. H., & Banaji, M. R.",
+      "year": 2005,
+      "journal": "Cambridge University Press eBooks",
+      "doi": "https://doi.org/10.1017/cbo9780511610332.006",
+      "cited_by_count": 379,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Chugh, D., Bazerman, M. H., & Banaji, M. R. (2005). Bounded Ethicality as a Psychological Barrier to Recognizing Conflicts of Interest. *Cambridge University Press eBooks*. https://doi.org/10.1017/cbo9780511610332.006",
+      "openalex_id": "https://openalex.org/W1619904243",
+      "abstract": "But there is a more subtle question of conflict of interest that derives directly from human bounded rationality. The fact is, if we become involved in a particular activity and devote an important part of our lives to that activity, we will surely assign it a greater importance and value than we would have prior to our involvement with it.It's very hard for us, sometimes, not to draw from such facts a conclusion that human beings are rather dishonest creatures…. Yet most of the bias that arises...",
+      "concepts": [
+        {
+          "name": "Creatures",
+          "score": 0.8050099015235901
+        },
+        {
+          "name": "Bounded rationality",
+          "score": 0.5948489308357239
+        },
+        {
+          "name": "Dishonesty",
+          "score": 0.5493844747543335
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.5024576187133789
+        },
+        {
+          "name": "Rationality",
+          "score": 0.48536360263824463
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "On the Complexities of Complex Economic Dynamics",
+      "authors": "Rosser, J. B.",
+      "year": 1999,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.13.4.169",
+      "cited_by_count": 375,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.13.4.169",
+      "apa_citation": "Rosser, J. B. (1999). On the Complexities of Complex Economic Dynamics. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.13.4.169",
+      "openalex_id": "https://openalex.org/W2086202190",
+      "abstract": "Complex economic nonlinear dynamics endogenously do not converge to a point, a limit cycle, or an explosion. Their study developed out of earlier studies of cybernetic, catastrophic, and chaotic systems. Complexity analysis stresses interactions among dispersed agents without a global controller, tangled hierarchies, adaptive learning, evolution, and novelty, and out-of-equilibrium dynamics. Complexity methods include interacting particle systems, self-organized criticality, and evolutionary gam...",
+      "concepts": [
+        {
+          "name": "Bounded rationality",
+          "score": 0.7246254086494446
+        },
+        {
+          "name": "Computer science",
+          "score": 0.539929986000061
+        },
+        {
+          "name": "Complex system",
+          "score": 0.536450207233429
+        },
+        {
+          "name": "Complex dynamics",
+          "score": 0.5104226469993591
+        },
+        {
+          "name": "Chaotic",
+          "score": 0.4896438717842102
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Heterogeneous Agent Models in Economics and Finance",
+      "authors": "Hommes, C.",
+      "year": 2005,
+      "journal": "RePEc: Research Papers in Economics",
+      "doi": "",
+      "cited_by_count": 370,
+      "is_open_access": true,
+      "oa_url": "https://papers.tinbergen.nl/05056.pdf",
+      "apa_citation": "Hommes, C. (2005). Heterogeneous Agent Models in Economics and Finance. *RePEc: Research Papers in Economics*.",
+      "openalex_id": "https://openalex.org/W3125836965",
+      "abstract": "This chapter surveys work on dynamic heterogeneous agent models (HAMs) in economics and finance. Emphasis is given to simple models that, at least to some extent, are tractable by analytic methods in combination with computational tools. Most of these models are behavioral models with boundedly rational agents using different heuristics or rule of thumb strategies that may not be perfect, but perform reasonably well. Typically these models are highly nonlinear, e.g. due to evolutionary switching...",
+      "concepts": [
+        {
+          "name": "Stylized fact",
+          "score": 0.9347192049026489
+        },
+        {
+          "name": "Heuristics",
+          "score": 0.6627553105354309
+        },
+        {
+          "name": "Rule of thumb",
+          "score": 0.6533286571502686
+        },
+        {
+          "name": "Mean reversion",
+          "score": 0.5998519062995911
+        },
+        {
+          "name": "Trend following",
+          "score": 0.5961900353431702
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Learning under Uncertainty: Networks in Crisis Management",
+      "authors": "Moynihan, D. P.",
+      "year": 2008,
+      "journal": "Public Administration Review",
+      "doi": "https://doi.org/10.1111/j.1540-6210.2007.00867.x",
+      "cited_by_count": 369,
+      "is_open_access": true,
+      "oa_url": "https://minds.wisconsin.edu/bitstream/1793/36322/1/moynihan2005-028.pdf",
+      "apa_citation": "Moynihan, D. P. (2008). Learning under Uncertainty: Networks in Crisis Management. *Public Administration Review*. https://doi.org/10.1111/j.1540-6210.2007.00867.x",
+      "openalex_id": "https://openalex.org/W2165416955",
+      "abstract": "This article examines learning in networks dealing with conditions of high uncertainty. The author examines the case of a crisis response network dealing with an exotic animal disease outbreak. The article identifies the basic difficulties of learning under crisis conditions. The network had to learn most of the elements taken for granted in more mature structural forms—the nature of the structural framework in which it was working, how to adapt that framework, the role and actions appropriate f...",
+      "concepts": [
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.7848680019378662
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5818159580230713
+        },
+        {
+          "name": "Crisis management",
+          "score": 0.5336469411849976
+        },
+        {
+          "name": "Control (management)",
+          "score": 0.48610472679138184
+        },
+        {
+          "name": "Learning network",
+          "score": 0.4685652554035187
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Several Roads Lead to International Norms, but Few Via International Socialization: A Case Study of the European Commission",
+      "authors": "Hooghe, L.",
+      "year": 2005,
+      "journal": "International Organization",
+      "doi": "https://doi.org/10.1017/s0020818305050307",
+      "cited_by_count": 367,
+      "is_open_access": true,
+      "oa_url": "https://research.vu.nl/en/publications/ec4f8f84-f025-4514-8f93-6e8e6a43e4c1",
+      "apa_citation": "Hooghe, L. (2005). Several Roads Lead to International Norms, but Few Via International Socialization: A Case Study of the European Commission. *International Organization*. https://doi.org/10.1017/s0020818305050307",
+      "openalex_id": "https://openalex.org/W2159504179",
+      "abstract": "Can an international organization socialize those who work within it? The European Commission of the European Union is a crucial case because it is an autonomous international organization with a vocation to defend supranational norms. If this body cannot socialize its members, which international organization can? I develop theoretical expectations about how time, organizational structure, alternative processes of preference formation, and national socialization affect international socializati...",
+      "concepts": [
+        {
+          "name": "Socialization",
+          "score": 0.6769822239875793
+        },
+        {
+          "name": "Political science",
+          "score": 0.6435909867286682
+        },
+        {
+          "name": "Commission",
+          "score": 0.5869194269180298
+        },
+        {
+          "name": "Public administration",
+          "score": 0.5047587156295776
+        },
+        {
+          "name": "Chapel",
+          "score": 0.5006570816040039
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Speed/Accuracy Trade-Off between the Habitual and the Goal-Directed Processes",
+      "authors": "Keramati, M., Dezfouli, A., & Piray, P.",
+      "year": 2011,
+      "journal": "PLoS Computational Biology",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1002055",
+      "cited_by_count": 364,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1002055&type=printable",
+      "apa_citation": "Keramati, M., Dezfouli, A., & Piray, P. (2011). Speed/Accuracy Trade-Off between the Habitual and the Goal-Directed Processes. *PLoS Computational Biology*. https://doi.org/10.1371/journal.pcbi.1002055",
+      "openalex_id": "https://openalex.org/W2080834410",
+      "abstract": "Instrumental responses are hypothesized to be of two kinds: habitual and goal-directed, mediated by the sensorimotor and the associative cortico-basal ganglia circuits, respectively. The existence of the two heterogeneous associative learning mechanisms can be hypothesized to arise from the comparative advantages that they have at different stages of learning. In this paper, we assume that the goal-directed system is behaviourally flexible, but slow in choice selection. The habitual system, in c...",
+      "concepts": [
+        {
+          "name": "Tonic (physiology)",
+          "score": 0.615975022315979
+        },
+        {
+          "name": "Reinforcement learning",
+          "score": 0.6150009036064148
+        },
+        {
+          "name": "Associative learning",
+          "score": 0.5490423440933228
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5155332088470459
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.5091692805290222
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Hybrid-augmented intelligence: collaboration and cognition",
+      "authors": "Zheng, N., Liu, Z., Ren, P., Ma, Y., Chen, S., Yu, S., Xue, J., Chen, B., & Wang, F.",
+      "year": 2017,
+      "journal": "Frontiers of Information Technology & Electronic Engineering",
+      "doi": "https://doi.org/10.1631/fitee.1700053",
+      "cited_by_count": 350,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1631%2FFITEE.1700053.pdf",
+      "apa_citation": "Zheng, N., Liu, Z., Ren, P., Ma, Y., Chen, S., Yu, S., Xue, J., Chen, B., & Wang, F. (2017). Hybrid-augmented intelligence: collaboration and cognition. *Frontiers of Information Technology & Electronic Engineering*. https://doi.org/10.1631/fitee.1700053",
+      "openalex_id": "https://openalex.org/W2587937998",
+      "abstract": "The long-term goal of artificial intelligence (AI) is to make machines learn and think like human beings. Due to the high levels of uncertainty and vulnerability in human life and the open-ended nature of problems that humans are facing, no matter how intelligent machines are, they are unable to completely replace humans. Therefore, it is necessary to introduce human cognitive capabilities or human-like cognitive models into AI systems to develop a new form of AI, that is, hybrid-augmented intel...",
+      "concepts": [
+        {
+          "name": "Human intelligence",
+          "score": 0.7656697034835815
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7253684997558594
+        },
+        {
+          "name": "Cognition",
+          "score": 0.6014317274093628
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5785320997238159
+        },
+        {
+          "name": "Augmented reality",
+          "score": 0.5227418541908264
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Bounding rationality to the world",
+      "authors": "Todd, P. M., & Gigerenzer, G.",
+      "year": 2003,
+      "journal": "Journal of Economic Psychology",
+      "doi": "https://doi.org/10.1016/s0167-4870(02)00200-3",
+      "cited_by_count": 347,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0167487002002003",
+      "apa_citation": "Todd, P. M., & Gigerenzer, G. (2003). Bounding rationality to the world. *Journal of Economic Psychology*. https://doi.org/10.1016/s0167-4870(02)00200-3",
+      "openalex_id": "https://openalex.org/W2112156109",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Bounded rationality",
+          "score": 0.8486722707748413
+        },
+        {
+          "name": "Heuristics",
+          "score": 0.832768440246582
+        },
+        {
+          "name": "Satisficing",
+          "score": 0.78788161277771
+        },
+        {
+          "name": "Social heuristics",
+          "score": 0.770560085773468
+        },
+        {
+          "name": "Bounding overwatch",
+          "score": 0.6601539850234985
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Toward a Behavioral Theory of Boards and Corporate Governance",
+      "authors": "Ees, H. v., Gabrielsson, J., & Huse, M.",
+      "year": 2009,
+      "journal": "Corporate Governance An International Review",
+      "doi": "https://doi.org/10.1111/j.1467-8683.2009.00741.x",
+      "cited_by_count": 343,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1467-8683.2009.00741.x",
+      "apa_citation": "Ees, H. v., Gabrielsson, J., & Huse, M. (2009). Toward a Behavioral Theory of Boards and Corporate Governance. *Corporate Governance An International Review*. https://doi.org/10.1111/j.1467-8683.2009.00741.x",
+      "openalex_id": "https://openalex.org/W1969199526",
+      "abstract": "ABSTRACT Manuscript Type: Review Research Question/Issue: A coherent alternative to an economic approach of corporate governance is missing. In this paper we take steps towards developing a behavioral theory of boards and corporate governance. Research Findings/Results: Building upon concepts such as political bargaining, routinization of decision making, satisficing, and problemistic search, a behavioral theory of boards and corporate governance will focus more on (1) interactions and processes...",
+      "concepts": [
+        {
+          "name": "Corporate governance",
+          "score": 0.8605861067771912
+        },
+        {
+          "name": "Stylized fact",
+          "score": 0.6958109736442566
+        },
+        {
+          "name": "Satisficing",
+          "score": 0.5872872471809387
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.5332462787628174
+        },
+        {
+          "name": "Politics",
+          "score": 0.518578052520752
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Inflammation in Renal Diseases: New and Old Players",
+      "authors": "Andrade‐Oliveira, V., Foresto‐Neto, O., Watanabe, I. K. M., Zatz, R., & Câmara, N. O. S.",
+      "year": 2019,
+      "journal": "Frontiers in Pharmacology",
+      "doi": "https://doi.org/10.3389/fphar.2019.01192",
+      "cited_by_count": 340,
+      "is_open_access": true,
+      "oa_url": "https://fjfsdata01prod.blob.core.windows.net/articles/files/452338/pubmed-zip/.versions/2/.package-entries/fphar-10-01192.pdf?sv=2018-03-28&sr=b&sig=5lxepfxpjr%2BtaARRXBGknHIDWIgmlrenr40VmQZBLiE%3D&se=2021-02-21T20%3A26%3A05Z&sp=r&rscd=attachment%3B%20filename%2A%3DUTF-8%27%27fphar-10-01192.pdf",
+      "apa_citation": "Andrade‐Oliveira, V., Foresto‐Neto, O., Watanabe, I. K. M., Zatz, R., & Câmara, N. O. S. (2019). Inflammation in Renal Diseases: New and Old Players. *Frontiers in Pharmacology*. https://doi.org/10.3389/fphar.2019.01192",
+      "openalex_id": "https://openalex.org/W2979968626",
+      "abstract": "Inflammation, a process intimately linked to renal disease, can be defined as a complex network of interactions between renal parenchymal cells and resident immune cells, such as macrophages and dendritic cells, coupled with recruitment of circulating monocytes, lymphocytes, and neutrophils. Once stimulated, these cells activate specialized structures such as Toll-like receptor and Nod-like receptor (NLR). By detecting danger-associated molecules, these receptors can set in motion major innate i...",
+      "concepts": [
+        {
+          "name": "Inflammation",
+          "score": 0.728872537612915
+        },
+        {
+          "name": "Inflammasome",
+          "score": 0.6587556600570679
+        },
+        {
+          "name": "Innate immune system",
+          "score": 0.568363606929779
+        },
+        {
+          "name": "Immune system",
+          "score": 0.5289813280105591
+        },
+        {
+          "name": "Immunology",
+          "score": 0.5079746842384338
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "A Survey of Traffic Prediction: from Spatio-Temporal Data to Intelligent Transportation",
+      "authors": "Yuan, H., & Li, G.",
+      "year": 2021,
+      "journal": "Data Science and Engineering",
+      "doi": "https://doi.org/10.1007/s41019-020-00151-z",
+      "cited_by_count": 324,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s41019-020-00151-z.pdf",
+      "apa_citation": "Yuan, H., & Li, G. (2021). A Survey of Traffic Prediction: from Spatio-Temporal Data to Intelligent Transportation. *Data Science and Engineering*. https://doi.org/10.1007/s41019-020-00151-z",
+      "openalex_id": "https://openalex.org/W3125675327",
+      "abstract": "Abstract Intelligent transportation (e.g., intelligent traffic light) makes our travel more convenient and efficient. With the development of mobile Internet and position technologies, it is reasonable to collect spatio-temporal data and then leverage these data to achieve the goal of intelligent transportation, and here, traffic prediction plays an important role. In this paper, we provide a comprehensive survey on traffic prediction, which is from the spatio-temporal data layer to the intellig...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.8452712297439575
+        },
+        {
+          "name": "Leverage (statistics)",
+          "score": 0.6895878314971924
+        },
+        {
+          "name": "Intelligent transportation system",
+          "score": 0.6588484644889832
+        },
+        {
+          "name": "Focus (optics)",
+          "score": 0.5804096460342407
+        },
+        {
+          "name": "Data pre-processing",
+          "score": 0.5131826996803284
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Economics of Fairness, Reciprocity and Altruism - Experimental Evidence and New Theories",
+      "authors": "Fehr, E., & Schmidt, K. M.",
+      "year": 2005,
+      "journal": "Econstor (Econstor)",
+      "doi": "https://doi.org/10.5282/ubm/epub.726",
+      "cited_by_count": 321,
+      "is_open_access": true,
+      "oa_url": "http://hdl.handle.net/10419/104156",
+      "apa_citation": "Fehr, E., & Schmidt, K. M. (2005). The Economics of Fairness, Reciprocity and Altruism - Experimental Evidence and New Theories. *Econstor (Econstor)*. https://doi.org/10.5282/ubm/epub.726",
+      "openalex_id": "https://openalex.org/W2101590994",
+      "abstract": "This paper surveys recent experimental and field evidence on the impact of concerns for fairness, reciprocity and altruism on economic decision making. It also reviews some new theoretical attempts to model the observed behavior.",
+      "concepts": [
+        {
+          "name": "Altruism (biology)",
+          "score": 0.8199362754821777
+        },
+        {
+          "name": "Reciprocity (cultural anthropology)",
+          "score": 0.7083557844161987
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.6336725950241089
+        },
+        {
+          "name": "Economics",
+          "score": 0.6246142387390137
+        },
+        {
+          "name": "Incentive",
+          "score": 0.5471176505088806
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "INNOVATION: A GUIDE TO THE LITERATURE",
+      "authors": "Fagerberg, J.",
+      "year": 2018,
+      "journal": "Edward Elgar Publishing eBooks",
+      "doi": "https://doi.org/10.4337/9781788110266.00007",
+      "cited_by_count": 321,
+      "is_open_access": true,
+      "oa_url": "https://www.elgaronline.com/downloadpdf/9781788110259.00007.pdf",
+      "apa_citation": "Fagerberg, J. (2018). INNOVATION: A GUIDE TO THE LITERATURE. *Edward Elgar Publishing eBooks*. https://doi.org/10.4337/9781788110266.00007",
+      "openalex_id": "https://openalex.org/W4235525507",
+      "abstract": "was founded in 1965 with Christopher Freeman as its Wrst director.From the beginning, it had a crossdisciplinary research staV consisting of researchers with backgrounds in subjects as diverse as economics, sociology, psychology, and engineering.SPRU developed its own cross-disciplinary Master and Ph.D. programs and carried out externally funded research, much of which came to focus on the role of innovation in economic and social change.It attracted a large number of young scholars from other c...",
+      "concepts": [
+        {
+          "name": "Sociology",
+          "score": 0.3167140483856201
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "Connecting the Dots in Public Management: Political Environment, Organizational Goal Ambiguity, and the Public Manager's Role Ambiguity",
+      "authors": "Pandey, S. K.",
+      "year": 2006,
+      "journal": "Journal of Public Administration Research and Theory",
+      "doi": "https://doi.org/10.1093/jopart/muj006",
+      "cited_by_count": 320,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/jpart/article-pdf/16/4/511/2728052/muj006.pdf",
+      "apa_citation": "Pandey, S. K. (2006). Connecting the Dots in Public Management: Political Environment, Organizational Goal Ambiguity, and the Public Manager's Role Ambiguity. *Journal of Public Administration Research and Theory*. https://doi.org/10.1093/jopart/muj006",
+      "openalex_id": "https://openalex.org/W2053346082",
+      "abstract": "This article is a systematic effort to study a key theoretical question from the vantage point of public sector organizational behavior. Most political science models, with a primary interest in democratic control of bureaucracy, study the political influence on the bureaucracy from an agency theory perspective. Organization behavior literature, on the other hand, is focused largely on the study of individual-level phenomena in private organizations and does not incorporate political context as ...",
+      "concepts": [
+        {
+          "name": "Ambiguity",
+          "score": 0.7439442873001099
+        },
+        {
+          "name": "Bureaucracy",
+          "score": 0.6801755428314209
+        },
+        {
+          "name": "Polity",
+          "score": 0.5538074374198914
+        },
+        {
+          "name": "Politics",
+          "score": 0.49539291858673096
+        },
+        {
+          "name": "Public relations",
+          "score": 0.4584599733352661
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "When the Claim Hits: Bilateral Investment Treaties and Bounded Rational Learning",
+      "authors": "Poulsen, L. N. S., & Aisbett, E.",
+      "year": 2013,
+      "journal": "World Politics",
+      "doi": "https://doi.org/10.1017/s0043887113000063",
+      "cited_by_count": 317,
+      "is_open_access": true,
+      "oa_url": "https://muse.jhu.edu/pub/122/article/505176",
+      "apa_citation": "Poulsen, L. N. S., & Aisbett, E. (2013). When the Claim Hits: Bilateral Investment Treaties and Bounded Rational Learning. *World Politics*. https://doi.org/10.1017/s0043887113000063",
+      "openalex_id": "https://openalex.org/W2134375389",
+      "abstract": "Using the international investment regime as its point of departure, the article applies notions of bounded rationality to the study of economic diplomacy. Through a multimethod approach, it shows that developing countries often ignored the risks of bilateral investment treaties ( bit s) until they themselves became subject to an investment treaty claim. Thus the behavior of developing country governments with regard to the international investment regime is consistent with that routinely observ...",
+      "concepts": [
+        {
+          "name": "Bounded rationality",
+          "score": 0.7515029907226562
+        },
+        {
+          "name": "Diplomacy",
+          "score": 0.7284089922904968
+        },
+        {
+          "name": "Investment (military)",
+          "score": 0.6920170783996582
+        },
+        {
+          "name": "Treaty",
+          "score": 0.606375515460968
+        },
+        {
+          "name": "Subject (documents)",
+          "score": 0.5323073863983154
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Quantity implicatures, exhaustive interpretation, and rational conversation",
+      "authors": "Franke, M.",
+      "year": 2011,
+      "journal": "Semantics and Pragmatics",
+      "doi": "https://doi.org/10.3765/sp.4.1",
+      "cited_by_count": 316,
+      "is_open_access": true,
+      "oa_url": "https://semprag.org/index.php/sp/article/download/sp.4.1/articlepdf",
+      "apa_citation": "Franke, M. (2011). Quantity implicatures, exhaustive interpretation, and rational conversation. *Semantics and Pragmatics*. https://doi.org/10.3765/sp.4.1",
+      "openalex_id": "https://openalex.org/W2007457397",
+      "abstract": "Quantity implicatures are inferences triggered by an utterance based on what other utterances a speaker could have made instead. Using ideas and formalisms from game theory, I demonstrate that these inferences can be explained in a strictly Gricean sense as *rational behavior*. To this end, I offer a procedure for constructing the context of utterance insofar as it is relevant for quantity reasoning as a game between speaker and hearer. I then give a new solution concept that improves on classic...",
+      "concepts": [
+        {
+          "name": "Utterance",
+          "score": 0.7926806211471558
+        },
+        {
+          "name": "Rotation formalisms in three dimensions",
+          "score": 0.757758617401123
+        },
+        {
+          "name": "Interpretation (philosophy)",
+          "score": 0.7481951117515564
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6941652297973633
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5995439887046814
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Business Ethics as Practice",
+      "authors": "Clegg, S., Kornberger, M., & Rhodes, C.",
+      "year": 2006,
+      "journal": "British Journal of Management",
+      "doi": "https://doi.org/10.1111/j.1467-8551.2006.00493.x",
+      "cited_by_count": 315,
+      "is_open_access": true,
+      "oa_url": "https://research.vu.nl/en/publications/77b2d316-12a4-48ba-a890-ff398d059e35",
+      "apa_citation": "Clegg, S., Kornberger, M., & Rhodes, C. (2006). Business Ethics as Practice. *British Journal of Management*. https://doi.org/10.1111/j.1467-8551.2006.00493.x",
+      "openalex_id": "https://openalex.org/W2149683492",
+      "abstract": "In this article we develop a conceptualization of business ethics as practice. Starting from the view that the ethics that organizations display in practice will have been forged through an ongoing process of debate and contestation over moral choices, we examine ethics in relation to the ambiguous, unpredictable, and subjective contexts of managerial action. Furthermore, we examine how discursively constituted practice relates to managerial subjectivity and the possibilities of managers being m...",
+      "concepts": [
+        {
+          "name": "Business ethics",
+          "score": 0.7403285503387451
+        },
+        {
+          "name": "Conceptualization",
+          "score": 0.7386055588722229
+        },
+        {
+          "name": "Information ethics",
+          "score": 0.654213547706604
+        },
+        {
+          "name": "Meta-ethics",
+          "score": 0.5935720205307007
+        },
+        {
+          "name": "Sociology",
+          "score": 0.5846948027610779
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "CREST—A program for the exploration of low-energy molecular chemical space",
+      "authors": "Pracht, P., Grimme, S., Bannwarth, C., Bohle, F., Ehlert, S., Feldmann, G., Gorges, J., Müller, M., Stauch, T., Plett, C., Spicher, S., Steinbach, P., Wesołowski, P. A., & Zeller, F.",
+      "year": 2024,
+      "journal": "The Journal of Chemical Physics",
+      "doi": "https://doi.org/10.1063/5.0197592",
+      "cited_by_count": 313,
+      "is_open_access": true,
+      "oa_url": "https://pubs.aip.org/aip/jcp/article-pdf/doi/10.1063/5.0197592/19837939/114110_1_5.0197592.pdf",
+      "apa_citation": "Pracht, P., Grimme, S., Bannwarth, C., Bohle, F., Ehlert, S., Feldmann, G., Gorges, J., Müller, M., Stauch, T., Plett, C., Spicher, S., Steinbach, P., Wesołowski, P. A., & Zeller, F. (2024). CREST—A program for the exploration of low-energy molecular chemical space. *The Journal of Chemical Physics*. https://doi.org/10.1063/5.0197592",
+      "openalex_id": "https://openalex.org/W4393045038",
+      "abstract": "Conformer–rotamer sampling tool (CREST) is an open-source program for the efficient and automated exploration of molecular chemical space. Originally developed in Pracht et al. [Phys. Chem. Chem. Phys. 22, 7169 (2020)] as an automated driver for calculations at the extended tight-binding level (xTB), it offers a variety of molecular- and metadynamics simulations, geometry optimization, and molecular structure analysis capabilities. Implemented algorithms include automated procedures for conforma...",
+      "concepts": [
+        {
+          "name": "Crest",
+          "score": 0.7269220948219299
+        },
+        {
+          "name": "Space (punctuation)",
+          "score": 0.6541038751602173
+        },
+        {
+          "name": "Chemical space",
+          "score": 0.6369240283966064
+        },
+        {
+          "name": "Space program",
+          "score": 0.6049597263336182
+        },
+        {
+          "name": "Energy (signal processing)",
+          "score": 0.4360729455947876
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Economics and Psychology of Personality Traits",
+      "authors": "Borghans, L., Duckworth, A., Heckman, J. J., & Weel, B. t.",
+      "year": 2008,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w13810",
+      "cited_by_count": 312,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w13810",
+      "apa_citation": "Borghans, L., Duckworth, A., Heckman, J. J., & Weel, B. t. (2008). The Economics and Psychology of Personality Traits. *Unknown Source*. https://doi.org/10.3386/w13810",
+      "openalex_id": "https://openalex.org/W2041879016",
+      "abstract": "This paper explores the interface between personality psychology and economics.We examine the predictive power of personality and the stability of personality traits over the life cycle.We develop simple analytical frameworks for interpreting the evidence in personality psychology and suggest promising avenues for future research.",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.5531710386276245
+        },
+        {
+          "name": "Big Five personality traits",
+          "score": 0.4516323506832123
+        },
+        {
+          "name": "Personality",
+          "score": 0.4498337209224701
+        },
+        {
+          "name": "Personality psychology",
+          "score": 0.4379357099533081
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.36807316541671753
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Economics, Bounded Rationality and the Cognitive Revolution",
+      "authors": "Mirowski, P., Simon, H. A., Egidi, M., Marris, R., & Viale, R.",
+      "year": 1994,
+      "journal": "Southern Economic Journal",
+      "doi": "https://doi.org/10.2307/1060599",
+      "cited_by_count": 307,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Mirowski, P., Simon, H. A., Egidi, M., Marris, R., & Viale, R. (1994). Economics, Bounded Rationality and the Cognitive Revolution. *Southern Economic Journal*. https://doi.org/10.2307/1060599",
+      "openalex_id": "https://openalex.org/W2061995914",
+      "abstract": "Part 1 Bounded rationality: discussion introductory comment colloquium with H.A. Simon. Part 2 Herbert Simon reprints: rational choice and the structure of the environment (1956) thinking by comuters (1966) information processing in computers and man (1964) scientific discovery as problem solving (1988). Part 3 New papers: subejective rationality and the explanation of social behaviour, Raymond Boudon organizational learning, problem solving and the division of labour, Massimo Egidi cognitive co...",
+      "concepts": [
+        {
+          "name": "Bounded rationality",
+          "score": 0.9102810621261597
+        },
+        {
+          "name": "Rationality",
+          "score": 0.6858434677124023
+        },
+        {
+          "name": "Bounded function",
+          "score": 0.5487015843391418
+        },
+        {
+          "name": "Economics",
+          "score": 0.5476887226104736
+        },
+        {
+          "name": "Mathematical economics",
+          "score": 0.5144832134246826
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Generative artificial intelligence as a new context for management theories: analysis of ChatGPT",
+      "authors": "Korzyński, P., Mazurek, G., Altmann, A., Ejdys, J., Kazlauskaitė, R., Paliszkiewicz, J., Wach, K., & Ziemba, E.",
+      "year": 2023,
+      "journal": "Central European Management Journal",
+      "doi": "https://doi.org/10.1108/cemj-02-2023-0091",
+      "cited_by_count": 306,
+      "is_open_access": true,
+      "oa_url": "https://www.emerald.com/insight/content/doi/10.1108/CEMJ-02-2023-0091/full/pdf?title=generative-artificial-intelligence-as-a-new-context-for-management-theories-analysis-of-chatgpt",
+      "apa_citation": "Korzyński, P., Mazurek, G., Altmann, A., Ejdys, J., Kazlauskaitė, R., Paliszkiewicz, J., Wach, K., & Ziemba, E. (2023). Generative artificial intelligence as a new context for management theories: analysis of ChatGPT. *Central European Management Journal*. https://doi.org/10.1108/cemj-02-2023-0091",
+      "openalex_id": "https://openalex.org/W4361028617",
+      "abstract": "Purpose The primary purpose of this paper is to examine how generative Artificial Intelligence (AI) such as ChatGPT may serve as a new context for management theories and concepts. Design/methodology/approach The paper presents the analyses of selected management theories on decision-making, knowledge management, customer service, human resource management and administrative tasks and explains what may change after generative AI adoption. Findings The paper indicates that some management theorie...",
+      "concepts": [
+        {
+          "name": "Generative grammar",
+          "score": 0.8370422720909119
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.6720925569534302
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5686548948287964
+        },
+        {
+          "name": "Originality",
+          "score": 0.5415246486663818
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5158173441886902
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "HDAC inhibitor‐based therapies: Can we interpret the code?",
+      "authors": "New, M. I., Olzscha, H., & Thangue, N. B. L.",
+      "year": 2012,
+      "journal": "Molecular Oncology",
+      "doi": "https://doi.org/10.1016/j.molonc.2012.09.003",
+      "cited_by_count": 306,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1016/j.molonc.2012.09.003",
+      "apa_citation": "New, M. I., Olzscha, H., & Thangue, N. B. L. (2012). HDAC inhibitor‐based therapies: Can we interpret the code?. *Molecular Oncology*. https://doi.org/10.1016/j.molonc.2012.09.003",
+      "openalex_id": "https://openalex.org/W2014364284",
+      "abstract": "Abnormal epigenetic control is a common early event in tumour progression, and aberrant acetylation in particular has been implicated in tumourigenesis. One of the most promising approaches towards drugs that modulate epigenetic processes has been seen in the development of inhibitors of histone deacetylases (HDACs). HDACs regulate the acetylation of histones in nucleosomes, which mediates changes in chromatin conformation, leading to regulation of gene expression. HDACs also regulate the acetyl...",
+      "concepts": [
+        {
+          "name": "Romidepsin",
+          "score": 0.888166069984436
+        },
+        {
+          "name": "Vorinostat",
+          "score": 0.8620685338973999
+        },
+        {
+          "name": "Histone deacetylase",
+          "score": 0.723090648651123
+        },
+        {
+          "name": "Epigenetics",
+          "score": 0.6724726557731628
+        },
+        {
+          "name": "Acetylation",
+          "score": 0.6682969927787781
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Foundations of complexity economics",
+      "authors": "Arthur, W. B.",
+      "year": 2021,
+      "journal": "Nature Reviews Physics",
+      "doi": "https://doi.org/10.1038/s42254-020-00273-3",
+      "cited_by_count": 305,
+      "is_open_access": true,
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/7844781",
+      "apa_citation": "Arthur, W. B. (2021). Foundations of complexity economics. *Nature Reviews Physics*. https://doi.org/10.1038/s42254-020-00273-3",
+      "openalex_id": "https://openalex.org/W3126994326",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Outcome (game theory)",
+          "score": 0.7806000709533691
+        },
+        {
+          "name": "Perfect information",
+          "score": 0.6532928347587585
+        },
+        {
+          "name": "Face (sociological concept)",
+          "score": 0.6462212800979614
+        },
+        {
+          "name": "Imperfect",
+          "score": 0.645951509475708
+        },
+        {
+          "name": "Economics",
+          "score": 0.6119213104248047
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Chapter 4. Relational work and impoliteness: Negotiating norms of linguistic behaviour",
+      "authors": "Locher, M. A., & Watts, R. J.",
+      "year": 2008,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1515/9783110208344.2.77",
+      "cited_by_count": 298,
+      "is_open_access": true,
+      "oa_url": "http://edoc.unibas.ch/11514/1/20131011104830_5257bb5e2b421.pdf",
+      "apa_citation": "Locher, M. A., & Watts, R. J. (2008). Chapter 4. Relational work and impoliteness: Negotiating norms of linguistic behaviour. *Unknown Source*. https://doi.org/10.1515/9783110208344.2.77",
+      "openalex_id": "https://openalex.org/W2260562808",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Negotiation",
+          "score": 0.7175253629684448
+        },
+        {
+          "name": "Linguistics",
+          "score": 0.6668186783790588
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5159834027290344
+        },
+        {
+          "name": "Work (physics)",
+          "score": 0.4923602342605591
+        },
+        {
+          "name": "Sociology",
+          "score": 0.4310241937637329
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "Seeing Ourselves Through Technology",
+      "authors": "Rettberg, J. W.",
+      "year": 2014,
+      "journal": "Palgrave Macmillan UK eBooks",
+      "doi": "https://doi.org/10.1057/9781137476661",
+      "cited_by_count": 294,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1057/9781137476661",
+      "apa_citation": "Rettberg, J. W. (2014). Seeing Ourselves Through Technology. *Palgrave Macmillan UK eBooks*. https://doi.org/10.1057/9781137476661",
+      "openalex_id": "https://openalex.org/W4213268897",
+      "abstract": "This book is open access under a CC BY license. Selfies, blogs and lifelogging devices have become important ways in which we understand ourselves. Jill Walker Rettberg analyses these and related genres as three intertwined modes of self-representation: visual, written and quantitative. Rettberg explores topics like the meaning of Instagram filters, smartphone apps that write your diary for you, and the ways in which governments and commercial entities create their own representations of us from...",
+      "concepts": [
+        {
+          "name": "License",
+          "score": 0.8634127378463745
+        },
+        {
+          "name": "World Wide Web",
+          "score": 0.45927056670188904
+        },
+        {
+          "name": "Computer science",
+          "score": 0.44542422890663147
+        },
+        {
+          "name": "Lifelog",
+          "score": 0.4174860119819641
+        },
+        {
+          "name": "Human–computer interaction",
+          "score": 0.1864027976989746
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "From Cashews to Nudges: The Evolution of Behavioral Economics",
+      "authors": "Thaler, R. H.",
+      "year": 2018,
+      "journal": "American Economic Review",
+      "doi": "https://doi.org/10.1257/aer.108.6.1265",
+      "cited_by_count": 293,
+      "is_open_access": true,
+      "oa_url": "https://pubs.aeaweb.org/doi/pdfplus/10.1257/aer.108.6.1265",
+      "apa_citation": "Thaler, R. H. (2018). From Cashews to Nudges: The Evolution of Behavioral Economics. *American Economic Review*. https://doi.org/10.1257/aer.108.6.1265",
+      "openalex_id": "https://openalex.org/W2786022849",
+      "abstract": "Richard H. Thaler delivered his Prize Lecture on 8 December 20167 at the Aula Magna, Stockholm University.",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.8915129899978638
+        },
+        {
+          "name": "Economics",
+          "score": 0.736915111541748
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.5053072571754456
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.36412373185157776
+        },
+        {
+          "name": "Microeconomics",
+          "score": 0.20686447620391846
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Economics and Psychology of Personality Traits",
+      "authors": "Borghans, L., Duckworth, A., Heckman, J. J., & Weel, B. t.",
+      "year": 2008,
+      "journal": "SSRN Electronic Journal",
+      "doi": "https://doi.org/10.2139/ssrn.1135909",
+      "cited_by_count": 289,
+      "is_open_access": true,
+      "oa_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=1135909",
+      "apa_citation": "Borghans, L., Duckworth, A., Heckman, J. J., & Weel, B. t. (2008). The Economics and Psychology of Personality Traits. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.1135909",
+      "openalex_id": "https://openalex.org/W4298055126",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.6370298862457275
+        },
+        {
+          "name": "Personality",
+          "score": 0.44072476029396057
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.34967803955078125
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.3290766477584839
+        },
+        {
+          "name": "Economics",
+          "score": 0.231008380651474
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Behavioral Corporate Finance: A Survey",
+      "authors": "Baker, M., Ruback, R. S., & Wurgler, J.",
+      "year": 2004,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w10863",
+      "cited_by_count": 287,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w10863",
+      "apa_citation": "Baker, M., Ruback, R. S., & Wurgler, J. (2004). Behavioral Corporate Finance: A Survey. *Unknown Source*. https://doi.org/10.3386/w10863",
+      "openalex_id": "https://openalex.org/W2588662777",
+      "abstract": "Research in behavioral corporate finance takes two distinct approaches.The first emphasizes that investors are less than fully rational.It views managerial financing and investment decisions as rational responses to securities market mispricing.The second approach emphasizes that managers are less than fully rational.It studies the effect of nonstandard preferences and judgmental biases on managerial decisions.This survey reviews the theory, empirical challenges, and current evidence pertaining ...",
+      "concepts": [
+        {
+          "name": "Corporate finance",
+          "score": 0.544418454170227
+        },
+        {
+          "name": "Business",
+          "score": 0.5078848004341125
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.48328784108161926
+        },
+        {
+          "name": "Finance",
+          "score": 0.45750144124031067
+        },
+        {
+          "name": "Accounting",
+          "score": 0.3929886519908905
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "The Economics and Psychology of Personality Traits",
+      "authors": "Borghans, L., Duckworth, A., Heckman, J. J., & Weel, B. t.",
+      "year": 2008,
+      "journal": "The Journal of Human Resources",
+      "doi": "https://doi.org/10.3368/jhr.43.4.972",
+      "cited_by_count": 286,
+      "is_open_access": true,
+      "oa_url": "http://jhr.uwpress.org/content/43/4/972.full.pdf",
+      "apa_citation": "Borghans, L., Duckworth, A., Heckman, J. J., & Weel, B. t. (2008). The Economics and Psychology of Personality Traits. *The Journal of Human Resources*. https://doi.org/10.3368/jhr.43.4.972",
+      "openalex_id": "https://openalex.org/W2560821290",
+      "abstract": "Lex Borghans, Angela Lee Duckworth, James J. Heckman and Bas ter Weel",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.6150605082511902
+        },
+        {
+          "name": "Big Five personality traits",
+          "score": 0.588854968547821
+        },
+        {
+          "name": "Personality",
+          "score": 0.5309072732925415
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.40456923842430115
+        },
+        {
+          "name": "Economics",
+          "score": 0.3984494209289551
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Why Has CEO Pay Increased So Much?",
+      "authors": "Gabaix, X., & Landier, A.",
+      "year": 2006,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w12365",
+      "cited_by_count": 285,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w12365",
+      "apa_citation": "Gabaix, X., & Landier, A. (2006). Why Has CEO Pay Increased So Much?. *Unknown Source*. https://doi.org/10.3386/w12365",
+      "openalex_id": "https://openalex.org/W4299715684",
+      "abstract": "This paper develops a simple competitive model of CEO pay. A large part of the rise in CEO compensation in the US economy is explained without assuming managerial entrenchment, mishandling of options, or theft. CEOs have observable managerial talent and are matched to assets in a competitive assignment model. The marginal impact of a CEO’s talent is assumed to increase with the value of the assets under his control. Under very general assumptions, using results from extreme value theory, the mod...",
+      "concepts": [
+        {
+          "name": "Business",
+          "score": 0.4278712868690491
+        },
+        {
+          "name": "Economics",
+          "score": 0.33975639939308167
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "For a Relational Musicology: Music and Interdisciplinarity, Beyond the Practice Turn",
+      "authors": "Born, G.",
+      "year": 2010,
+      "journal": "Journal of the Royal Musical Association",
+      "doi": "https://doi.org/10.1080/02690403.2010.506265",
+      "cited_by_count": 280,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B18BEA6B906CBA06F672F33D20EE8296/S0269040300000906a.pdf/div-class-title-for-a-relational-musicology-music-and-interdisciplinarity-beyond-the-practice-turn-div.pdf",
+      "apa_citation": "Born, G. (2010). For a Relational Musicology: Music and Interdisciplinarity, Beyond the Practice Turn. *Journal of the Royal Musical Association*. https://doi.org/10.1080/02690403.2010.506265",
+      "openalex_id": "https://openalex.org/W1521173870",
+      "abstract": "What would contemporary music scholarship look like if it was no longer imprinted with the disciplinary assumptions, boundaries and divisions inherited from the last century? This article proposes that a generative model for future music studies would take the form of a relational musicology. The model is drawn from the author's work; but signs of an incipient relational musicology are found scattered across recent research in musicology, ethnomusicology, and jazz and popular music studies. In s...",
+      "concepts": [
+        {
+          "name": "Musicology",
+          "score": 0.9237403869628906
+        },
+        {
+          "name": "Ethnomusicology",
+          "score": 0.7290253043174744
+        },
+        {
+          "name": "Music history",
+          "score": 0.6624480485916138
+        },
+        {
+          "name": "Scholarship",
+          "score": 0.6029283404350281
+        },
+        {
+          "name": "Music theory",
+          "score": 0.5478437542915344
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Against Formal Phonology",
+      "authors": "Port, R. F., & Leary, A. P.",
+      "year": 2005,
+      "journal": "Language",
+      "doi": "https://doi.org/10.1353/lan.2005.0195",
+      "cited_by_count": 278,
+      "is_open_access": true,
+      "oa_url": "https://muse.jhu.edu/pub/24/article/191118",
+      "apa_citation": "Port, R. F., & Leary, A. P. (2005). Against Formal Phonology. *Language*. https://doi.org/10.1353/lan.2005.0195",
+      "openalex_id": "https://openalex.org/W2067965259",
+      "abstract": "Chomsky and Halle (1968) and many formal linguists rely on the notion of a universally available phonetic space defined in discrete time. This assumption plays a central role in phonological theory. Discreteness at the phonetic level guarantees the discreteness of all other levels of language. But decades of phonetics research demonstrate that there exists no universal inventory of phonetic objects. We discuss three kinds of evidence: first, phonologies differ incommensurably. Second, some phone...",
+      "concepts": [
+        {
+          "name": "Phonology",
+          "score": 0.8731144666671753
+        },
+        {
+          "name": "Linguistics",
+          "score": 0.7502905130386353
+        },
+        {
+          "name": "Phonetics",
+          "score": 0.6812533140182495
+        },
+        {
+          "name": "Theoretical linguistics",
+          "score": 0.5454460382461548
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.5295957922935486
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Behavioral Public Administration <i>ad fontes:</i> A Synthesis of Research on Bounded Rationality, Cognitive Biases, and Nudging in Public Organizations",
+      "authors": "Battaglio, R. P., Belardinelli, P., Bellè, N., & Cantarelli, P.",
+      "year": 2018,
+      "journal": "Public Administration Review",
+      "doi": "https://doi.org/10.1111/puar.12994",
+      "cited_by_count": 274,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Battaglio, R. P., Belardinelli, P., Bellè, N., & Cantarelli, P. (2018). Behavioral Public Administration <i>ad fontes:</i> A Synthesis of Research on Bounded Rationality, Cognitive Biases, and Nudging in Public Organizations. *Public Administration Review*. https://doi.org/10.1111/puar.12994",
+      "openalex_id": "https://openalex.org/W2893287921",
+      "abstract": "Abstract This article provides a comprehensive overview of how policy makers, practitioners, and scholars can fruitfully use behavioral science to tackle public administration, management, and policy issues. The article systematically reviews 109 articles in the public administration discipline that are inspired by the behavioral sciences to identify emerging research trajectories, significant gaps, and promising applied research directions. In an attempt to systematize and take stock of the nas...",
+      "concepts": [
+        {
+          "name": "Bounded rationality",
+          "score": 0.7542606592178345
+        },
+        {
+          "name": "Overconfidence effect",
+          "score": 0.7265753149986267
+        },
+        {
+          "name": "Scholarship",
+          "score": 0.6788080930709839
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.6073936820030212
+        },
+        {
+          "name": "Choice architecture",
+          "score": 0.5987927317619324
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Targeted Therapy for Advanced Prostate Cancer: Inhibition of the PI3K/Akt/mTOR Pathway",
+      "authors": "Morgan, T. M., Koreckij, T. D., & Corey, E.",
+      "year": 2009,
+      "journal": "Current Cancer Drug Targets",
+      "doi": "https://doi.org/10.2174/156800909787580999",
+      "cited_by_count": 274,
+      "is_open_access": true,
+      "oa_url": "http://www.eurekaselect.com/article/13795",
+      "apa_citation": "Morgan, T. M., Koreckij, T. D., & Corey, E. (2009). Targeted Therapy for Advanced Prostate Cancer: Inhibition of the PI3K/Akt/mTOR Pathway. *Current Cancer Drug Targets*. https://doi.org/10.2174/156800909787580999",
+      "openalex_id": "https://openalex.org/W2115806147",
+      "abstract": "A large number of novel therapeutics is currently undergoing clinical evaluation for the treatment of prostate cancer, and small molecule signal transduction inhibitors are a promising class of agents. These inhibitors have recently become a standard therapy in renal cell carcinoma and offer significant promise in prostate cancer. Through an understanding of the key pathways involved in prostate cancer progression, a rational drug design can be aimed at the molecules critical to cellular signali...",
+      "concepts": [
+        {
+          "name": "PI3K/AKT/mTOR pathway",
+          "score": 0.8883861899375916
+        },
+        {
+          "name": "Prostate cancer",
+          "score": 0.7851389050483704
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6819992065429688
+        },
+        {
+          "name": "PTEN",
+          "score": 0.6560550928115845
+        },
+        {
+          "name": "Protein kinase B",
+          "score": 0.6263179183006287
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "How to Stop Harassment: Professional Construction of Legal Compliance in Organizations",
+      "authors": "Dobbin, F., & Kelly, E. L.",
+      "year": 2007,
+      "journal": "American Journal of Sociology",
+      "doi": "https://doi.org/10.1086/508788",
+      "cited_by_count": 270,
+      "is_open_access": true,
+      "oa_url": "https://www.journals.uchicago.edu/doi/epdf/10.1086/508788",
+      "apa_citation": "Dobbin, F., & Kelly, E. L. (2007). How to Stop Harassment: Professional Construction of Legal Compliance in Organizations. *American Journal of Sociology*. https://doi.org/10.1086/508788",
+      "openalex_id": "https://openalex.org/W2070838402",
+      "abstract": "Most employers installed sexual harassment grievance procedures and sensitivity training by the late 1990s. It was personnel experts, not courts, legislatures, or lawyers, who promoted these antiharassment strategies, drawn from the profession’s tool kit. Personnel succeeded because it was executives, not public officials, who defined professional jurisdiction, and executives proved susceptible to personnel’s argument that bureaucratic routines could reduce legal risk. With each landmark in hara...",
+      "concepts": [
+        {
+          "name": "Grievance",
+          "score": 0.7649680972099304
+        },
+        {
+          "name": "Harassment",
+          "score": 0.7612345814704895
+        },
+        {
+          "name": "Jurisdiction",
+          "score": 0.617920458316803
+        },
+        {
+          "name": "Staffing",
+          "score": 0.49140727519989014
+        },
+        {
+          "name": "Bureaucracy",
+          "score": 0.49015387892723083
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Moral Satisficing: Rethinking Moral Behavior as Bounded Rationality",
+      "authors": "Gigerenzer, G.",
+      "year": 2010,
+      "journal": "Topics in Cognitive Science",
+      "doi": "https://doi.org/10.1111/j.1756-8765.2010.01094.x",
+      "cited_by_count": 268,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1756-8765.2010.01094.x",
+      "apa_citation": "Gigerenzer, G. (2010). Moral Satisficing: Rethinking Moral Behavior as Bounded Rationality. *Topics in Cognitive Science*. https://doi.org/10.1111/j.1756-8765.2010.01094.x",
+      "openalex_id": "https://openalex.org/W2118411866",
+      "abstract": "What is the nature of moral behavior? According to the study of bounded rationality, it results not from character traits or rational deliberation alone, but from the interplay between mind and environment. In this view, moral behavior is based on pragmatic social heuristics rather than moral rules or maximization principles. These social heuristics are not good or bad per se, but solely in relation to the environments in which they are used. This has methodological implications for the study of...",
+      "concepts": [
+        {
+          "name": "Social heuristics",
+          "score": 0.8104039430618286
+        },
+        {
+          "name": "Social cognitive theory of morality",
+          "score": 0.7022726535797119
+        },
+        {
+          "name": "Moral disengagement",
+          "score": 0.6947607398033142
+        },
+        {
+          "name": "Heuristics",
+          "score": 0.6901564598083496
+        },
+        {
+          "name": "Satisficing",
+          "score": 0.6473478674888611
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "On the numerical evaluation of Fredholm determinants",
+      "authors": "Bornemann, F.",
+      "year": 2009,
+      "journal": "Mathematics of Computation",
+      "doi": "https://doi.org/10.1090/s0025-5718-09-02280-7",
+      "cited_by_count": 268,
+      "is_open_access": true,
+      "oa_url": "https://www.ams.org/mcom/2010-79-270/S0025-5718-09-02280-7/S0025-5718-09-02280-7.pdf",
+      "apa_citation": "Bornemann, F. (2009). On the numerical evaluation of Fredholm determinants. *Mathematics of Computation*. https://doi.org/10.1090/s0025-5718-09-02280-7",
+      "openalex_id": "https://openalex.org/W2951868104",
+      "abstract": "Some significant quantities in mathematics and physics are most naturally expressed as the Fredholm determinant of an integral operator, most notably many of the distribution functions in random matrix theory. Though their numerical values are of interest, there is no systematic numerical treatment of Fredholm determinants to be found in the literature. Instead, the few numerical evaluations that are available rely on eigenfunction expansions of the operator, if expressible in terms of special f...",
+      "concepts": [
+        {
+          "name": "Fredholm determinant",
+          "score": 0.8461806774139404
+        },
+        {
+          "name": "Mathematics",
+          "score": 0.8376789689064026
+        },
+        {
+          "name": "Fredholm integral equation",
+          "score": 0.6356267333030701
+        },
+        {
+          "name": "Nyström method",
+          "score": 0.6019676923751831
+        },
+        {
+          "name": "Fredholm theory",
+          "score": 0.5927973389625549
+        }
+      ],
+      "type": "article"
+    }
+  ]
+}

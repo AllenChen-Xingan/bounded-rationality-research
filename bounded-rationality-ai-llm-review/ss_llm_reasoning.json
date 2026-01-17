@@ -1,0 +1,1012 @@
+{
+  "query": "large language models reasoning limitations cognitive biases",
+  "total_count": 7584,
+  "offset": 0,
+  "limit": 50,
+  "search_date": "2026-01-17T12:55:40.996857",
+  "filters": {
+    "field": null,
+    "year": "2020-2025",
+    "min_citations": null,
+    "open_access": false
+  },
+  "results": [
+    {
+      "title": "Cognitive Decision Routing in Large Language Models: When to Think Fast, When to Think Slow",
+      "authors": "Du, Y., Guo, C., Wang, W., & Tang, G.",
+      "year": 2025,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2508.16636",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Du, Y., Guo, C., Wang, W., & Tang, G. (2025). Cognitive Decision Routing in Large Language Models: When to Think Fast, When to Think Slow. *arXiv.org*. https://doi.org/10.48550/arXiv.2508.16636",
+      "semantic_scholar_id": "b3d06e5e5e30bc594c14349b8d47af9c590d3da3",
+      "url": "https://www.semanticscholar.org/paper/b3d06e5e5e30bc594c14349b8d47af9c590d3da3",
+      "abstract": "Large Language Models (LLMs) face a fundamental challenge in deciding when to rely on rapid, intuitive responses versus engaging in slower, more deliberate reasoning. Inspired by Daniel Kahneman's dual-process theory and his insights on human cognitive biases, we propose a novel Cognitive Decision Routing (CDR) framework that dynamically determines the appropriate reasoning strategy based on query characteristics. Our approach addresses the current limitations where models either apply uniform r...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Dual-process theory and decision-making in large language models",
+      "authors": "Brady, O., Nulty, P., Zhang, L., Ward, T. E., & McGovern, D. P.",
+      "year": 2025,
+      "journal": "Nature Reviews Psychology",
+      "doi": "https://doi.org/10.1038/s44159-025-00506-1",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Brady, O., Nulty, P., Zhang, L., Ward, T. E., & McGovern, D. P. (2025). Dual-process theory and decision-making in large language models. *Nature Reviews Psychology*. https://doi.org/10.1038/s44159-025-00506-1",
+      "semantic_scholar_id": "50f293ab0208b14d3316949f69d583b8bffb83fc",
+      "url": "https://www.semanticscholar.org/paper/50f293ab0208b14d3316949f69d583b8bffb83fc",
+      "abstract": "",
+      "fields": [
+        "Linguistics",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Understanding Conversational AI: Philosophy, Ethics, and Social Impact of Large Language Models",
+      "authors": "Poibeau, T.",
+      "year": 2025,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.5334/bde",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Poibeau, T. (2025). Understanding Conversational AI: Philosophy, Ethics, and Social Impact of Large Language Models. *Unknown Source*. https://doi.org/10.5334/bde",
+      "semantic_scholar_id": "23b78d6e063982f1d110b6365601ebfc00304059",
+      "url": "https://www.semanticscholar.org/paper/23b78d6e063982f1d110b6365601ebfc00304059",
+      "abstract": "\n \n What do large language models really know—and what does it mean to live alongside them?\n \n \n This book offers a critical and interdisciplinary exploration of large language models (LLMs), examining how they reshape our understanding of language, cognition, and society. Drawing on philosophy of language, linguistics, cognitive science, and AI ethics, it investigates how these models generate meaning, simulate reasoning, and perform tasks that once seemed uniquely human—from translation to mor...",
+      "fields": [
+        "Philosophy",
+        "Computer Science",
+        "Linguistics",
+        "Sociology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Reefknot: A Comprehensive Benchmark for Relation Hallucination Evaluation, Analysis and Mitigation in Multimodal Large Language Models",
+      "authors": "Zheng, K., Chen, J., Yan, Y., Zou, X., & Hu, X.",
+      "year": 2024,
+      "journal": "Annual Meeting of the Association for Computational Linguistics",
+      "doi": "https://doi.org/10.48550/arXiv.2408.09429",
+      "cited_by_count": 17,
+      "influential_citations": 2,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Zheng, K., Chen, J., Yan, Y., Zou, X., & Hu, X. (2024). Reefknot: A Comprehensive Benchmark for Relation Hallucination Evaluation, Analysis and Mitigation in Multimodal Large Language Models. *Annual Meeting of the Association for Computational Linguistics*. https://doi.org/10.48550/arXiv.2408.09429",
+      "semantic_scholar_id": "4f83d9c391d782d358c2bf0d7ffc6150924dae01",
+      "url": "https://www.semanticscholar.org/paper/4f83d9c391d782d358c2bf0d7ffc6150924dae01",
+      "abstract": "Hallucination issues continue to affect multimodal large language models (MLLMs), with existing research mainly addressing object-level or attribute-level hallucinations, neglecting the more complex relation hallucinations that require advanced reasoning. Current benchmarks for relation hallucinations lack detailed evaluation and effective mitigation, and their datasets often suffer from biases due to systematic annotation processes. To address these challenges, we introduce Reefknot, a comprehe...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "CBEval: A framework for evaluating and interpreting cognitive biases in LLMs",
+      "authors": "Shaikh, A., Dandekar, R., Panat, S., & Dandekar, R.",
+      "year": 2024,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2412.03605",
+      "cited_by_count": 11,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Shaikh, A., Dandekar, R., Panat, S., & Dandekar, R. (2024). CBEval: A framework for evaluating and interpreting cognitive biases in LLMs. *arXiv.org*. https://doi.org/10.48550/arXiv.2412.03605",
+      "semantic_scholar_id": "2bb9ff309e126dca684c46bbde119f40258b5024",
+      "url": "https://www.semanticscholar.org/paper/2bb9ff309e126dca684c46bbde119f40258b5024",
+      "abstract": "Rapid advancements in Large Language models (LLMs) has significantly enhanced their reasoning capabilities. Despite improved performance on benchmarks, LLMs exhibit notable gaps in their cognitive processes. Additionally, as reflections of human-generated data, these models have the potential to inherit cognitive biases, raising concerns about their reasoning and decision making capabilities. In this paper we present a framework to interpret, understand and provide insights into a host of cognit...",
+      "fields": [
+        "Computer Science",
+        "Linguistics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bridging Social Psychology and LLM Reasoning: Conflict-Aware Meta-Review Generation via Cognitive Alignment",
+      "authors": "Chen, W., Ding, H., Yuan, M., Zhang, Z., Wang, D., & Zhuang, F.",
+      "year": 2025,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2503.13879",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Chen, W., Ding, H., Yuan, M., Zhang, Z., Wang, D., & Zhuang, F. (2025). Bridging Social Psychology and LLM Reasoning: Conflict-Aware Meta-Review Generation via Cognitive Alignment. *arXiv.org*. https://doi.org/10.48550/arXiv.2503.13879",
+      "semantic_scholar_id": "713b2c3797b2bd3e80be6b85d9a1808797899eeb",
+      "url": "https://www.semanticscholar.org/paper/713b2c3797b2bd3e80be6b85d9a1808797899eeb",
+      "abstract": "The rapid growth of scholarly submissions has overwhelmed traditional peer review systems, driving the need for intelligent automation to preserve scientific rigor. While large language models (LLMs) show promise in automating manuscript critiques, their ability to synthesize high-stakes meta-reviews, which require conflict-aware reasoning and consensus derivation, remains underdeveloped. Existing methods fail to effectively handle conflicting viewpoints within differing opinions, and often intr...",
+      "fields": [
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Language models and psychological sciences",
+      "authors": "Sartori, G., & Orrú, G.",
+      "year": 2023,
+      "journal": "Frontiers in Psychology",
+      "doi": "https://doi.org/10.3389/fpsyg.2023.1279317",
+      "cited_by_count": 44,
+      "influential_citations": 2,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2023.1279317/pdf?isPublishedV2=False",
+      "apa_citation": "Sartori, G., & Orrú, G. (2023). Language models and psychological sciences. *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2023.1279317",
+      "semantic_scholar_id": "6a6cae8ead5953b69c42990f8d0942841135e80a",
+      "url": "https://www.semanticscholar.org/paper/6a6cae8ead5953b69c42990f8d0942841135e80a",
+      "abstract": "Large language models (LLMs) are demonstrating impressive performance on many reasoning and problem-solving tasks from cognitive psychology. When tested, their accuracy is often on par with average neurotypical adults, challenging long-standing critiques of associative models. Here we analyse recent findings at the intersection of LLMs and cognitive science. Here we discuss how modern LLMs resurrect associationist principles, with abilities like long-distance associations enabling complex reason...",
+      "fields": [
+        "Medicine",
+        "Psychology",
+        "Linguistics",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "AgentCDM: Enhancing Multi-Agent Collaborative Decision-Making via ACH-Inspired Structured Reasoning",
+      "authors": "Zhao, X., Zhao, S., Yu, H., Zhang, L., & Li, Q.",
+      "year": 2025,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2508.11995",
+      "cited_by_count": 2,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Zhao, X., Zhao, S., Yu, H., Zhang, L., & Li, Q. (2025). AgentCDM: Enhancing Multi-Agent Collaborative Decision-Making via ACH-Inspired Structured Reasoning. *arXiv.org*. https://doi.org/10.48550/arXiv.2508.11995",
+      "semantic_scholar_id": "0b8fedf95b85ea2c99d95b283885528b0a28168c",
+      "url": "https://www.semanticscholar.org/paper/0b8fedf95b85ea2c99d95b283885528b0a28168c",
+      "abstract": "Multi-agent systems (MAS) powered by large language models (LLMs) hold significant promise for solving complex decision-making tasks. However, the core process of collaborative decision-making (CDM) within these systems remains underexplored. Existing approaches often rely on either ``dictatorial\"strategies that are vulnerable to the cognitive biases of a single agent, or ``voting-based\"methods that fail to fully harness collective intelligence. To address these limitations, we propose \\textbf{A...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Thinking Before Looking: Improving Multimodal LLM Reasoning via Mitigating Visual Hallucination",
+      "authors": "Zheng, H., Xu, T., Sun, H., Pu, S., Chen, R., & Sun, L.",
+      "year": 2024,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2411.12591",
+      "cited_by_count": 26,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Zheng, H., Xu, T., Sun, H., Pu, S., Chen, R., & Sun, L. (2024). Thinking Before Looking: Improving Multimodal LLM Reasoning via Mitigating Visual Hallucination. *arXiv.org*. https://doi.org/10.48550/arXiv.2411.12591",
+      "semantic_scholar_id": "8e3d6656c3f5a1b4c23181240c0c5f9b71890a1f",
+      "url": "https://www.semanticscholar.org/paper/8e3d6656c3f5a1b4c23181240c0c5f9b71890a1f",
+      "abstract": "Multimodal large language models (MLLMs) have advanced the integration of visual and linguistic modalities, establishing themselves as the dominant paradigm for visual-language tasks. Current approaches like chain of thought (CoT) reasoning have augmented the cognitive capabilities of large language models (LLMs), yet their adaptation to MLLMs is hindered by heightened risks of hallucination in cross-modality comprehension. In this paper, we find that the thinking while looking paradigm in curre...",
+      "fields": [
+        "Computer Science",
+        "Linguistics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Integrating LLM in Agent-Based Social Simulation: Opportunities and Challenges",
+      "authors": "Taillandier, P., Zucker, J., Grignard, A., Gaudou, B., Huynh, N., & Drogoul, A.",
+      "year": 2025,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2507.19364",
+      "cited_by_count": 3,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Taillandier, P., Zucker, J., Grignard, A., Gaudou, B., Huynh, N., & Drogoul, A. (2025). Integrating LLM in Agent-Based Social Simulation: Opportunities and Challenges. *arXiv.org*. https://doi.org/10.48550/arXiv.2507.19364",
+      "semantic_scholar_id": "363636e14d23fefba385847824e0c7719de180c3",
+      "url": "https://www.semanticscholar.org/paper/363636e14d23fefba385847824e0c7719de180c3",
+      "abstract": "This position paper examines the use of Large Language Models (LLMs) in social simulation, analyzing both their potential and their limitations from a computational social science perspective. The first part reviews recent findings on the ability of LLMs to replicate key aspects of human cognition, including Theory of Mind reasoning and social inference, while also highlighting significant limitations such as cognitive biases, lack of true understanding, and inconsistencies in behavior. The seco...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "REFER: Mitigating Bias in Opinion Summarisation via Frequency Framed Prompting",
+      "authors": "Huang, N., Fayek, H., & Zhang, X.",
+      "year": 2025,
+      "journal": "Proceedings of The 5th New Frontiers in Summarization Workshop",
+      "doi": "https://doi.org/10.48550/arXiv.2509.15723",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Huang, N., Fayek, H., & Zhang, X. (2025). REFER: Mitigating Bias in Opinion Summarisation via Frequency Framed Prompting. *Proceedings of The 5th New Frontiers in Summarization Workshop*. https://doi.org/10.48550/arXiv.2509.15723",
+      "semantic_scholar_id": "4851f80bc7f317ebb1c07df37ae9494892e2c0ce",
+      "url": "https://www.semanticscholar.org/paper/4851f80bc7f317ebb1c07df37ae9494892e2c0ce",
+      "abstract": "Individuals express diverse opinions, a fair summary should represent these viewpoints comprehensively. Previous research on fairness in opinion summarisation using large language models (LLMs) relied on hyperparameter tuning or providing ground truth distributional information in prompts. However, these methods face practical limitations: end-users rarely modify default model parameters, and accurate distributional information is often unavailable. Building upon cognitive science research demon...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Limitations of large language models in clinical problem-solving arising from inflexible reasoning",
+      "authors": "Kim, J., Podlasek, A., Shidara, K., Liu, F., Alaa, A., & Bernardo, D.",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "doi": "https://doi.org/10.1038/s41598-025-22940-0",
+      "cited_by_count": 19,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kim, J., Podlasek, A., Shidara, K., Liu, F., Alaa, A., & Bernardo, D. (2025). Limitations of large language models in clinical problem-solving arising from inflexible reasoning. *Scientific Reports*. https://doi.org/10.1038/s41598-025-22940-0",
+      "semantic_scholar_id": "8536dba22d34f719cf156228e8cc534138f7615a",
+      "url": "https://www.semanticscholar.org/paper/8536dba22d34f719cf156228e8cc534138f7615a",
+      "abstract": "Large Language Models (LLMs) have attained human-level accuracy on medical question-answer (QA) benchmarks. However, their limitations in navigating clinical scenarios requiring flexible reasoning have recently been shown, raising concerns about the robustness and generalizability of LLM reasoning across diverse, real-world medical tasks. To probe potential LLM failure modes in clinical problem-solving, we present the medical abstraction and reasoning corpus (mARC-QA). mARC-QA assesses clinical ...",
+      "fields": [
+        "Medicine",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "From System 1 to System 2: A Survey of Reasoning Large Language Models",
+      "authors": "Li, Z., Zhang, D., Zhang, M., Zhang, J., Liu, Z., Yao, Y., Xu, H., Zheng, J., Wang, P., Chen, X., Zhang, Y., Yin, F., Dong, J., Guo, Z., Song, L., & Liu, C.",
+      "year": 2025,
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "doi": "https://doi.org/10.48550/arXiv.2502.17419",
+      "cited_by_count": 179,
+      "influential_citations": 6,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Li, Z., Zhang, D., Zhang, M., Zhang, J., Liu, Z., Yao, Y., Xu, H., Zheng, J., Wang, P., Chen, X., Zhang, Y., Yin, F., Dong, J., Guo, Z., Song, L., & Liu, C. (2025). From System 1 to System 2: A Survey of Reasoning Large Language Models. *IEEE Transactions on Pattern Analysis and Machine Intelligence*. https://doi.org/10.48550/arXiv.2502.17419",
+      "semantic_scholar_id": "f4195d4e283e289665cfc7a65fde2fa7b8814091",
+      "url": "https://www.semanticscholar.org/paper/f4195d4e283e289665cfc7a65fde2fa7b8814091",
+      "abstract": "Achieving human-level intelligence requires refining the transition from the fast, intuitive System 1 to the slower, more deliberate System 2 reasoning. While System 1 excels in quick, heuristic decisions, System 2 relies on logical reasoning for more accurate judgments and reduced biases. Foundational Large Language Models (LLMs) excel at fast decision-making but lack the depth for complex reasoning, as they have not yet fully embraced the step-by-step analysis characteristic of true System 2 t...",
+      "fields": [
+        "Medicine",
+        "Computer Science",
+        "Linguistics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "(Ir)rationality and cognitive biases in large language models",
+      "authors": "Macmillan-Scott, O., & Musolesi, M.",
+      "year": 2024,
+      "journal": "Royal Society Open Science",
+      "doi": "https://doi.org/10.1098/rsos.240255",
+      "cited_by_count": 32,
+      "influential_citations": 1,
+      "is_open_access": true,
+      "oa_url": "https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.240255",
+      "apa_citation": "Macmillan-Scott, O., & Musolesi, M. (2024). (Ir)rationality and cognitive biases in large language models. *Royal Society Open Science*. https://doi.org/10.1098/rsos.240255",
+      "semantic_scholar_id": "274bf622d6e28581c6f0fbb039e07c3723ff29f7",
+      "url": "https://www.semanticscholar.org/paper/274bf622d6e28581c6f0fbb039e07c3723ff29f7",
+      "abstract": "Do large language models (LLMs) display rational reasoning? LLMs have been shown to contain human biases due to the data they have been trained on; whether this is reflected in rational reasoning remains less clear. In this paper, we answer this question by evaluating seven language models using tasks from the cognitive psychology literature. We find that, like humans, LLMs display irrationality in these tasks. However, the way this irrationality is displayed does not reflect that shown by human...",
+      "fields": [
+        "Medicine",
+        "Computer Science",
+        "Psychology",
+        "Linguistics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Dynamic Evaluation with Cognitive Reasoning for Multi-turn Safety of Large Language Models",
+      "authors": "Zhang, L., Cao, Y., Xie, Y., Fang, F., & Li, Y.",
+      "year": 2025,
+      "journal": "Annual Meeting of the Association for Computational Linguistics",
+      "doi": "https://doi.org/10.18653/v1/2025.acl-long.963",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Zhang, L., Cao, Y., Xie, Y., Fang, F., & Li, Y. (2025). Dynamic Evaluation with Cognitive Reasoning for Multi-turn Safety of Large Language Models. *Annual Meeting of the Association for Computational Linguistics*. https://doi.org/10.18653/v1/2025.acl-long.963",
+      "semantic_scholar_id": "992fd2d43ca1d489ec168b04c313a6cb66331343",
+      "url": "https://www.semanticscholar.org/paper/992fd2d43ca1d489ec168b04c313a6cb66331343",
+      "abstract": "The rapid advancement of Large Language Models (LLMs) poses significant challenges for safety evaluation. Current static datasets struggle to identify emerging vulnerabilities due to three limitations: (1) they risk being exposed in model training data, leading to evaluation bias; (2) their limited prompt diversity fails to capture real-world application scenarios; (3) they are limited to provide human-like multi-turn interactions. To address these limitations, we propose a dynamic evaluation fr...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Large language models show amplified cognitive biases in moral decision-making",
+      "authors": "Cheung, V., Maier, M., & Lieder, F.",
+      "year": 2025,
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "doi": "https://doi.org/10.1073/pnas.2412015122",
+      "cited_by_count": 16,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Cheung, V., Maier, M., & Lieder, F. (2025). Large language models show amplified cognitive biases in moral decision-making. *Proceedings of the National Academy of Sciences of the United States of America*. https://doi.org/10.1073/pnas.2412015122",
+      "semantic_scholar_id": "ae0ec4bd8faea95dcde10b238d6d21415a1340b0",
+      "url": "https://www.semanticscholar.org/paper/ae0ec4bd8faea95dcde10b238d6d21415a1340b0",
+      "abstract": "Significance How will people’s increasing reliance on large language models (LLMs) influence their opinions about important moral and societal decisions? Our experiments demonstrate that the decisions and advice of LLMs are systematically biased against doing anything, and this bias is stronger than in humans. Moreover, we identified a bias in LLMs’ responses that has not been found in people. LLMs tend to answer “no,” thus flipping their decision/advice depending on how the question is worded. ...",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Cognitive bias in clinical large language models",
+      "authors": "Mahajan, A., Obermeyer, Z., Daneshjou, R., Lester, J. C., & Powell, D.",
+      "year": 2025,
+      "journal": "npj Digital Medicine",
+      "doi": "https://doi.org/10.1038/s41746-025-01790-0",
+      "cited_by_count": 13,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Mahajan, A., Obermeyer, Z., Daneshjou, R., Lester, J. C., & Powell, D. (2025). Cognitive bias in clinical large language models. *npj Digital Medicine*. https://doi.org/10.1038/s41746-025-01790-0",
+      "semantic_scholar_id": "cf8ded4b63c5d46b60356b5b6d99a6372c70efe0",
+      "url": "https://www.semanticscholar.org/paper/cf8ded4b63c5d46b60356b5b6d99a6372c70efe0",
+      "abstract": "Cognitive bias accounts for a significant portion of preventable errors in healthcare, contributing to significant patient morbidity and mortality each year. As large language models (LLMs) are introduced into healthcare and clinical decision-making, these systems are at risk of inheriting – and even amplifying – these existing biases. This article explores both the cognitive biases impacting LLM-assisted medicine and the countervailing strengths these technologies bring to addressing these limi...",
+      "fields": [
+        "Medicine",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Exploring Reasoning Biases in Large Language Models Through Syllogism: Insights from the NeuBAROCO Dataset",
+      "authors": "Ozeki, K., Ando, R., Morishita, T., Abe, H., Mineshima, K., & Okada, M.",
+      "year": 2024,
+      "journal": "Annual Meeting of the Association for Computational Linguistics",
+      "doi": "https://doi.org/10.48550/arXiv.2408.04403",
+      "cited_by_count": 9,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Ozeki, K., Ando, R., Morishita, T., Abe, H., Mineshima, K., & Okada, M. (2024). Exploring Reasoning Biases in Large Language Models Through Syllogism: Insights from the NeuBAROCO Dataset. *Annual Meeting of the Association for Computational Linguistics*. https://doi.org/10.48550/arXiv.2408.04403",
+      "semantic_scholar_id": "ac13ca1957cd566eddc45112cd9386fd7ba76499",
+      "url": "https://www.semanticscholar.org/paper/ac13ca1957cd566eddc45112cd9386fd7ba76499",
+      "abstract": "This paper explores the question of how accurately current large language models can perform logical reasoning in natural language, with an emphasis on whether these models exhibit reasoning biases similar to humans. Specifically, our study focuses on syllogistic reasoning, a form of deductive reasoning extensively studied in cognitive science as a natural form of human reasoning. We present a syllogism dataset called NeuBAROCO, which consists of syllogistic reasoning problems in English and Jap...",
+      "fields": [
+        "Computer Science",
+        "Linguistics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "EquiBench: Benchmarking Large Language Models’ Reasoning about Program Semantics via Equivalence Checking",
+      "authors": "Wei, A., Cao, J., Li, R., Chen, H., Zhang, Y., Wang, Z., Liu, Y., Teixeira, T. S. F. X., Yang, D., Wang, K., & Aiken, A.",
+      "year": 2025,
+      "journal": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+      "doi": "https://doi.org/10.18653/v1/2025.emnlp-main.1718",
+      "cited_by_count": 2,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Wei, A., Cao, J., Li, R., Chen, H., Zhang, Y., Wang, Z., Liu, Y., Teixeira, T. S. F. X., Yang, D., Wang, K., & Aiken, A. (2025). EquiBench: Benchmarking Large Language Models’ Reasoning about Program Semantics via Equivalence Checking. *Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing*. https://doi.org/10.18653/v1/2025.emnlp-main.1718",
+      "semantic_scholar_id": "c5d4389c02f2c88dd301c5f80053008cb8dec061",
+      "url": "https://www.semanticscholar.org/paper/c5d4389c02f2c88dd301c5f80053008cb8dec061",
+      "abstract": "As large language models (LLMs) become integral to code-related tasks, a central question emerges: Do LLMs truly understand program semantics? We introduce EquiBench, a new benchmark for evaluating LLMs through equivalence checking, i.e., determining whether two programs produce identical outputs for all possible inputs. Unlike prior code generation benchmarks, this task directly tests a model's ability to reason about program semantics. EquiBench consists of 2400 program pairs across four langu...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Ensemble Large Language Models: A Survey",
+      "authors": "Mienye, I. D., & Swart, T. G.",
+      "year": 2025,
+      "journal": "Information",
+      "doi": "https://doi.org/10.3390/info16080688",
+      "cited_by_count": 16,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Mienye, I. D., & Swart, T. G. (2025). Ensemble Large Language Models: A Survey. *Information*. https://doi.org/10.3390/info16080688",
+      "semantic_scholar_id": "a9f286cc987bfd83d2321c1ed6d6284d2db86fcf",
+      "url": "https://www.semanticscholar.org/paper/a9f286cc987bfd83d2321c1ed6d6284d2db86fcf",
+      "abstract": "Large language models (LLMs) have transformed the field of natural language processing (NLP), achieving state-of-the-art performance in tasks such as translation, summarization, and reasoning. Despite their impressive capabilities, challenges persist, including biases, limited interpretability, and resource-intensive training. Ensemble learning, a technique that combines multiple models to improve performance, presents a promising avenue for addressing these limitations in LLMs. This review expl...",
+      "fields": [
+        "Computer Science",
+        "Linguistics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models",
+      "authors": "Mirzadeh, I., Alizadeh-Vahid, K., Shahrokhi, H., Tuzel, O., Bengio, S., & Farajtabar, M.",
+      "year": 2024,
+      "journal": "International Conference on Learning Representations",
+      "doi": "",
+      "cited_by_count": 410,
+      "influential_citations": 31,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Mirzadeh, I., Alizadeh-Vahid, K., Shahrokhi, H., Tuzel, O., Bengio, S., & Farajtabar, M. (2024). GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models. *International Conference on Learning Representations*.",
+      "semantic_scholar_id": "05506581cade1a8ef6372616cec20b81a3d5c366",
+      "url": "https://www.semanticscholar.org/paper/05506581cade1a8ef6372616cec20b81a3d5c366",
+      "abstract": "Recent advancements in Large Language Models (LLMs) have sparked interest in their formal reasoning capabilities, particularly in mathematics. The GSM8K benchmark is widely used to assess the mathematical reasoning of models on grade-school-level questions. While the performance of LLMs on GSM8K has significantly improved in recent years, it remains unclear whether their mathematical reasoning capabilities have genuinely advanced, raising questions about the reliability of the reported metrics. ...",
+      "fields": [
+        "Computer Science",
+        "Mathematics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Large Language Models lack essential metacognition for reliable medical reasoning",
+      "authors": "Griot, M., Hemptinne, C., Vanderdonckt, J., & Yuksel, D.",
+      "year": 2025,
+      "journal": "Nature Communications",
+      "doi": "https://doi.org/10.1038/s41467-024-55628-6",
+      "cited_by_count": 80,
+      "influential_citations": 4,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1038/s41467-024-55628-6",
+      "apa_citation": "Griot, M., Hemptinne, C., Vanderdonckt, J., & Yuksel, D. (2025). Large Language Models lack essential metacognition for reliable medical reasoning. *Nature Communications*. https://doi.org/10.1038/s41467-024-55628-6",
+      "semantic_scholar_id": "1aaa4c92848a921714ee438ea7c2785888f6a49f",
+      "url": "https://www.semanticscholar.org/paper/1aaa4c92848a921714ee438ea7c2785888f6a49f",
+      "abstract": "Large Language Models have demonstrated expert-level accuracy on medical board examinations, suggesting potential for clinical decision support systems. However, their metacognitive abilities, crucial for medical decision-making, remain largely unexplored. To address this gap, we developed MetaMedQA, a benchmark incorporating confidence scores and metacognitive tasks into multiple-choice medical questions. We evaluated twelve models on dimensions including confidence-based accuracy, missing answ...",
+      "fields": [
+        "Medicine",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Can Large Language Models Detect Errors in Long Chain-of-Thought Reasoning?",
+      "authors": "He, Y., Li, S., Liu, J., Wang, W., Bu, X., Zhang, G., Peng, Z., Zhang, Z., Zheng, Z., Su, W., & Zheng, B.",
+      "year": 2025,
+      "journal": "Annual Meeting of the Association for Computational Linguistics",
+      "doi": "https://doi.org/10.48550/arXiv.2502.19361",
+      "cited_by_count": 42,
+      "influential_citations": 4,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "He, Y., Li, S., Liu, J., Wang, W., Bu, X., Zhang, G., Peng, Z., Zhang, Z., Zheng, Z., Su, W., & Zheng, B. (2025). Can Large Language Models Detect Errors in Long Chain-of-Thought Reasoning?. *Annual Meeting of the Association for Computational Linguistics*. https://doi.org/10.48550/arXiv.2502.19361",
+      "semantic_scholar_id": "196f38764cb1b6b2796f167a22b1fd451e9ee397",
+      "url": "https://www.semanticscholar.org/paper/196f38764cb1b6b2796f167a22b1fd451e9ee397",
+      "abstract": "Recently, o1-like models have drawn significant attention, where these models produce the long Chain-of-Thought (CoT) reasoning steps to improve the reasoning abilities of existing Large Language Models (LLMs). In this paper, to understand the qualities of these long CoTs and measure the critique abilities of existing LLMs on these long CoTs, we introduce the DeltaBench, including the generated long CoTs from different o1-like models (e.g., QwQ, DeepSeek-R1) for different reasoning tasks (e.g., ...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Large Language Models Meet Symbolic Provers for Logical Reasoning Evaluation",
+      "authors": "Qi, C., Ma, R., Li, B., Du, H., Hui, B., Wu, J., Laili, Y., & He, C.",
+      "year": 2025,
+      "journal": "International Conference on Learning Representations",
+      "doi": "https://doi.org/10.48550/arXiv.2502.06563",
+      "cited_by_count": 25,
+      "influential_citations": 6,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Qi, C., Ma, R., Li, B., Du, H., Hui, B., Wu, J., Laili, Y., & He, C. (2025). Large Language Models Meet Symbolic Provers for Logical Reasoning Evaluation. *International Conference on Learning Representations*. https://doi.org/10.48550/arXiv.2502.06563",
+      "semantic_scholar_id": "f8192ee0765fe874d2259536e92aa33a48e50bb1",
+      "url": "https://www.semanticscholar.org/paper/f8192ee0765fe874d2259536e92aa33a48e50bb1",
+      "abstract": "First-order logic (FOL) reasoning, which involves sequential deduction, is pivotal for intelligent systems and serves as a valuable task for evaluating reasoning capabilities, particularly in chain-of-thought (CoT) contexts. Existing benchmarks often rely on extensive human annotation or handcrafted templates, making it difficult to achieve the necessary complexity, scalability, and diversity for robust evaluation. To address these limitations, we propose a novel framework called ProverGen that ...",
+      "fields": [
+        "Computer Science",
+        "Linguistics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "PHYBench: Holistic Evaluation of Physical Perception and Reasoning in Large Language Models",
+      "authors": "Qiu, S., Guo, S., Song, Z., Sun, Y., Cai, Z., Wei, J., Luo, T., Yin, Y., Zhang, H., Hu, Y., Wang, C., Tang, C., Chang, H., Liu, Q., Zhou, Z., Zhang, T., Zhang, J., Liu, Z., Li, M., ... Zhang, Y.",
+      "year": 2025,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2504.16074",
+      "cited_by_count": 26,
+      "influential_citations": 3,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Qiu, S., Guo, S., Song, Z., Sun, Y., Cai, Z., Wei, J., Luo, T., Yin, Y., Zhang, H., Hu, Y., Wang, C., Tang, C., Chang, H., Liu, Q., Zhou, Z., Zhang, T., Zhang, J., Liu, Z., Li, M., ... Zhang, Y. (2025). PHYBench: Holistic Evaluation of Physical Perception and Reasoning in Large Language Models. *arXiv.org*. https://doi.org/10.48550/arXiv.2504.16074",
+      "semantic_scholar_id": "3a29dc29c338a7a2ee22a2438982e93dbe58fa75",
+      "url": "https://www.semanticscholar.org/paper/3a29dc29c338a7a2ee22a2438982e93dbe58fa75",
+      "abstract": "Current benchmarks for evaluating the reasoning capabilities of Large Language Models (LLMs) face significant limitations: task oversimplification, data contamination, and flawed evaluation items. These deficiencies necessitate more rigorous assessment methods. To address these limitations, we introduce PHYBench, a benchmark of 500 original physics problems ranging from high school to Physics Olympiad difficulty. PHYBench addresses data contamination through original content and employs a system...",
+      "fields": [
+        "Computer Science",
+        "Physics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Mitigating Cognitive Biases in Clinical Decision-Making Through Multi-Agent Conversations Using Large Language Models: Simulation Study",
+      "authors": "Ke, Y., Yang, R., Lie, S., Lim, T. X. Y., Ning, Y., Li, I., Abdullah, H., Ting, D., & Liu, N.",
+      "year": 2024,
+      "journal": "Journal of Medical Internet Research",
+      "doi": "https://doi.org/10.2196/59439",
+      "cited_by_count": 40,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Ke, Y., Yang, R., Lie, S., Lim, T. X. Y., Ning, Y., Li, I., Abdullah, H., Ting, D., & Liu, N. (2024). Mitigating Cognitive Biases in Clinical Decision-Making Through Multi-Agent Conversations Using Large Language Models: Simulation Study. *Journal of Medical Internet Research*. https://doi.org/10.2196/59439",
+      "semantic_scholar_id": "dc185e9974367145c0f37d196f2c8ffdd23da4d5",
+      "url": "https://www.semanticscholar.org/paper/dc185e9974367145c0f37d196f2c8ffdd23da4d5",
+      "abstract": "Background Cognitive biases in clinical decision-making significantly contribute to errors in diagnosis and suboptimal patient outcomes. Addressing these biases presents a formidable challenge in the medical field. Objective This study aimed to explore the role of large language models (LLMs) in mitigating these biases through the use of the multi-agent framework. We simulate the clinical decision-making processes through multi-agent conversation and evaluate its efficacy in improving diagnostic...",
+      "fields": [
+        "Medicine",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "How Does Cognitive Bias Affect Large Language Models? A Case Study on the Anchoring Effect in Price Negotiation Simulations",
+      "authors": "Takenami, Y., Huang, Y. J., Murawaki, Y., & Chu, C.",
+      "year": 2025,
+      "journal": "Conference on Empirical Methods in Natural Language Processing",
+      "doi": "https://doi.org/10.48550/arXiv.2508.21137",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Takenami, Y., Huang, Y. J., Murawaki, Y., & Chu, C. (2025). How Does Cognitive Bias Affect Large Language Models? A Case Study on the Anchoring Effect in Price Negotiation Simulations. *Conference on Empirical Methods in Natural Language Processing*. https://doi.org/10.48550/arXiv.2508.21137",
+      "semantic_scholar_id": "a0f2704bab838d808a7aca0806371d02196e0157",
+      "url": "https://www.semanticscholar.org/paper/a0f2704bab838d808a7aca0806371d02196e0157",
+      "abstract": "Cognitive biases, well-studied in humans, can also be observed in LLMs, affecting their reliability in real-world applications. This paper investigates the anchoring effect in LLM-driven price negotiations. To this end, we instructed seller LLM agents to apply the anchoring effect and evaluated negotiations using not only an objective metric but also a subjective metric. Experimental results show that LLMs are influenced by the anchoring effect like humans. Additionally, we investigated the rela...",
+      "fields": [
+        "Computer Science",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "A Survey on Large Language Models with some Insights on their Capabilities and Limitations",
+      "authors": "Matarazzo, A., & Torlone, R.",
+      "year": 2025,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2501.04040",
+      "cited_by_count": 51,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Matarazzo, A., & Torlone, R. (2025). A Survey on Large Language Models with some Insights on their Capabilities and Limitations. *arXiv.org*. https://doi.org/10.48550/arXiv.2501.04040",
+      "semantic_scholar_id": "f368207e62977cdbee6c890088fd0fae7284feb0",
+      "url": "https://www.semanticscholar.org/paper/f368207e62977cdbee6c890088fd0fae7284feb0",
+      "abstract": "The rapid advancement of artificial intelligence, particularly with the development of Large Language Models (LLMs) built on the transformer architecture, has redefined the capabilities of natural language processing. These models now exhibit remarkable performance across various language-related tasks, such as text generation, question answering, translation, and summarization, often rivaling human-like comprehension. More intriguingly, LLMs have demonstrated emergent abilities extending beyond...",
+      "fields": [
+        "Computer Science",
+        "Linguistics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Evaluating the o1 reasoning large language model for cognitive bias: a vignette study",
+      "authors": "Degany, O., Laros, S., Idan, D., & Einav, S.",
+      "year": 2025,
+      "journal": "Critical Care",
+      "doi": "https://doi.org/10.1186/s13054-025-05591-5",
+      "cited_by_count": 3,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Degany, O., Laros, S., Idan, D., & Einav, S. (2025). Evaluating the o1 reasoning large language model for cognitive bias: a vignette study. *Critical Care*. https://doi.org/10.1186/s13054-025-05591-5",
+      "semantic_scholar_id": "dfbb9645b5580d4b08e4a1d5e3a21b2998c08531",
+      "url": "https://www.semanticscholar.org/paper/dfbb9645b5580d4b08e4a1d5e3a21b2998c08531",
+      "abstract": "Cognitive biases, systematic deviations from logical judgment, are well documented in clinical decision-making, particularly in clinical settings characterized by high decision load, limited time, and diagnostic uncertainty-such as critical care. Prior work demonstrated that large language models, particularly GPT-4, reproduce many of these biases, sometimes to a greater extent than human clinicians. We tested whether the o1 model (o1-2024–12-17), a newly released AI system with enhanced reasoni...",
+      "fields": [
+        "Medicine",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Large Language Models and Cognitive Science: A Comprehensive Review of Similarities, Differences, and Challenges",
+      "authors": "Niu, Q., Liu, J., Bi, Z., Feng, P., Peng, B., Chen, K., & Li, M.",
+      "year": 2024,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2409.02387",
+      "cited_by_count": 47,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Niu, Q., Liu, J., Bi, Z., Feng, P., Peng, B., Chen, K., & Li, M. (2024). Large Language Models and Cognitive Science: A Comprehensive Review of Similarities, Differences, and Challenges. *arXiv.org*. https://doi.org/10.48550/arXiv.2409.02387",
+      "semantic_scholar_id": "1d67e374db528795faee1aa0b9a09fda1b4fd576",
+      "url": "https://www.semanticscholar.org/paper/1d67e374db528795faee1aa0b9a09fda1b4fd576",
+      "abstract": "This comprehensive review explores the intersection of Large Language Models (LLMs) and cognitive science, examining similarities and differences between LLMs and human cognitive processes. We analyze methods for evaluating LLMs cognitive abilities and discuss their potential as cognitive models. The review covers applications of LLMs in various cognitive fields, highlighting insights gained for cognitive science research. We assess cognitive biases and limitations of LLMs, along with proposed m...",
+      "fields": [
+        "Computer Science",
+        "Linguistics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "On the Self-Verification Limitations of Large Language Models on Reasoning and Planning Tasks",
+      "authors": "Stechly, K., Valmeekam, K., & Kambhampati, S.",
+      "year": 2024,
+      "journal": "International Conference on Learning Representations",
+      "doi": "https://doi.org/10.48550/arXiv.2402.08115",
+      "cited_by_count": 98,
+      "influential_citations": 2,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Stechly, K., Valmeekam, K., & Kambhampati, S. (2024). On the Self-Verification Limitations of Large Language Models on Reasoning and Planning Tasks. *International Conference on Learning Representations*. https://doi.org/10.48550/arXiv.2402.08115",
+      "semantic_scholar_id": "112e0260c960c02a808cbf191420b13ef824da1c",
+      "url": "https://www.semanticscholar.org/paper/112e0260c960c02a808cbf191420b13ef824da1c",
+      "abstract": "There has been considerable divergence of opinion on the reasoning abilities of Large Language Models (LLMs). While the initial optimism that reasoning might emerge automatically with scale has been tempered thanks to a slew of counterexamples--ranging from multiplication to simple planning--there persists a wide spread belief that LLMs can self-critique and improve their own solutions in an iterative fashion. This belief seemingly rests on the assumption that verification of correctness should ...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Benchmarking Reasoning Robustness in Large Language Models",
+      "authors": "Yu, T., Jing, Y., Zhang, X., Jiang, W., Wu, W., Wang, Y., Hu, W., Du, B., & Tao, D.",
+      "year": 2025,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2503.04550",
+      "cited_by_count": 20,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Yu, T., Jing, Y., Zhang, X., Jiang, W., Wu, W., Wang, Y., Hu, W., Du, B., & Tao, D. (2025). Benchmarking Reasoning Robustness in Large Language Models. *arXiv.org*. https://doi.org/10.48550/arXiv.2503.04550",
+      "semantic_scholar_id": "29d2be00dea3b214ac5a9bdd6f2b7388702b351b",
+      "url": "https://www.semanticscholar.org/paper/29d2be00dea3b214ac5a9bdd6f2b7388702b351b",
+      "abstract": "Despite the recent success of large language models (LLMs) in reasoning such as DeepSeek, we for the first time identify a key dilemma in reasoning robustness and generalization: significant performance degradation on novel or incomplete data, suggesting a reliance on memorized patterns rather than systematic reasoning. Our closer examination reveals four key unique limitations underlying this issue:(1) Positional bias--models favor earlier queries in multi-query inputs but answering the wrong o...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "FormalMATH: Benchmarking Formal Mathematical Reasoning of Large Language Models",
+      "authors": "Yu, Z., Peng, R., Ding, K., Li, Y., Peng, Z., Liu, M., Zhang, Y., Yuan, Z., Xin, H., Huang, W., Wen, Y., Zhang, G., & Liu, W.",
+      "year": 2025,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2505.02735",
+      "cited_by_count": 17,
+      "influential_citations": 2,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Yu, Z., Peng, R., Ding, K., Li, Y., Peng, Z., Liu, M., Zhang, Y., Yuan, Z., Xin, H., Huang, W., Wen, Y., Zhang, G., & Liu, W. (2025). FormalMATH: Benchmarking Formal Mathematical Reasoning of Large Language Models. *arXiv.org*. https://doi.org/10.48550/arXiv.2505.02735",
+      "semantic_scholar_id": "1a30dfd53be562d10a7cc33bf475c1c6569f659e",
+      "url": "https://www.semanticscholar.org/paper/1a30dfd53be562d10a7cc33bf475c1c6569f659e",
+      "abstract": "Formal mathematical reasoning remains a critical challenge for artificial intelligence, hindered by limitations of existing benchmarks in scope and scale. To address this, we present FormalMATH, a large-scale Lean4 benchmark comprising 5,560 formally verified problems spanning from high-school Olympiad challenges to undergraduate-level theorems across diverse domains (e.g., algebra, applied mathematics, calculus, number theory, and discrete mathematics). To mitigate the inefficiency of manual fo...",
+      "fields": [
+        "Computer Science",
+        "Mathematics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Reinforced MLLM: A Survey on RL-Based Reasoning in Multimodal Large Language Models",
+      "authors": "Zhou, G., Qiu, P., Chen, C., Wang, J., Yang, Z., Xu, J., & Qiu, M.",
+      "year": 2025,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2504.21277",
+      "cited_by_count": 19,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Zhou, G., Qiu, P., Chen, C., Wang, J., Yang, Z., Xu, J., & Qiu, M. (2025). Reinforced MLLM: A Survey on RL-Based Reasoning in Multimodal Large Language Models. *arXiv.org*. https://doi.org/10.48550/arXiv.2504.21277",
+      "semantic_scholar_id": "4b2e85aae0ded21da525fd1de93444f63b6f70bc",
+      "url": "https://www.semanticscholar.org/paper/4b2e85aae0ded21da525fd1de93444f63b6f70bc",
+      "abstract": "The application of reinforcement learning (RL) to enhance the reasoning capabilities of Multimodal Large Language Models (MLLMs) constitutes a rapidly advancing research area. While MLLMs extend Large Language Models (LLMs) to handle diverse modalities such as vision, audio, and video, enabling robust reasoning across multimodal inputs remains challenging. This paper provides a systematic review of recent advances in RL-based reasoning for MLLMs, covering key algorithmic designs, reward mechanis...",
+      "fields": [
+        "Computer Science",
+        "Linguistics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Position: Multimodal Large Language Models Can Significantly Advance Scientific Reasoning",
+      "authors": "Yan, Y., Wang, S., Huo, J., Ye, J., Chu, Z., Hu, X., Yu, P. S., Gomes, C., Selman, B., & Wen, Q.",
+      "year": 2025,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2502.02871",
+      "cited_by_count": 26,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Yan, Y., Wang, S., Huo, J., Ye, J., Chu, Z., Hu, X., Yu, P. S., Gomes, C., Selman, B., & Wen, Q. (2025). Position: Multimodal Large Language Models Can Significantly Advance Scientific Reasoning. *arXiv.org*. https://doi.org/10.48550/arXiv.2502.02871",
+      "semantic_scholar_id": "cf81d21d2196599f6a1e1ca4c3fdfac6e2d01e19",
+      "url": "https://www.semanticscholar.org/paper/cf81d21d2196599f6a1e1ca4c3fdfac6e2d01e19",
+      "abstract": "Scientific reasoning, the process through which humans apply logic, evidence, and critical thinking to explore and interpret scientific phenomena, is essential in advancing knowledge reasoning across diverse fields. However, despite significant progress, current scientific reasoning models still struggle with generalization across domains and often fall short of multimodal perception. Multimodal Large Language Models (MLLMs), which integrate text, images, and other modalities, present an excitin...",
+      "fields": [
+        "Computer Science",
+        "Chemistry",
+        "Physics",
+        "Mathematics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "InftyThink: Breaking the Length Limits of Long-Context Reasoning in Large Language Models",
+      "authors": "Yan, Y., Shen, Y., Liu, Y., Jiang, J., Zhang, M., Shao, J., & Zhuang, Y.",
+      "year": 2025,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2503.06692",
+      "cited_by_count": 27,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Yan, Y., Shen, Y., Liu, Y., Jiang, J., Zhang, M., Shao, J., & Zhuang, Y. (2025). InftyThink: Breaking the Length Limits of Long-Context Reasoning in Large Language Models. *arXiv.org*. https://doi.org/10.48550/arXiv.2503.06692",
+      "semantic_scholar_id": "e2e13191a89f5529249e4ecb82493718980a5bc3",
+      "url": "https://www.semanticscholar.org/paper/e2e13191a89f5529249e4ecb82493718980a5bc3",
+      "abstract": "Advanced reasoning in large language models has achieved remarkable performance on challenging tasks, but the prevailing long-context reasoning paradigm faces critical limitations: quadratic computational scaling with sequence length, reasoning constrained by maximum context boundaries, and performance degradation beyond pre-training context windows. Existing approaches primarily compress reasoning chains without addressing the fundamental scaling problem. To overcome these challenges, we introd...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Evaluating Large Language Models with NeuBAROCO: Syllogistic Reasoning Ability and Human-like Biases",
+      "authors": "Ando, R., Morishita, T., Abe, H., Mineshima, K., & Okada, M.",
+      "year": 2023,
+      "journal": "NALOMA",
+      "doi": "https://doi.org/10.48550/arXiv.2306.12567",
+      "cited_by_count": 17,
+      "influential_citations": 1,
+      "is_open_access": true,
+      "oa_url": "http://arxiv.org/pdf/2306.12567",
+      "apa_citation": "Ando, R., Morishita, T., Abe, H., Mineshima, K., & Okada, M. (2023). Evaluating Large Language Models with NeuBAROCO: Syllogistic Reasoning Ability and Human-like Biases. *NALOMA*. https://doi.org/10.48550/arXiv.2306.12567",
+      "semantic_scholar_id": "8ac0a5d4ee77fcb420aa4fbb999d26bae2d0b130",
+      "url": "https://www.semanticscholar.org/paper/8ac0a5d4ee77fcb420aa4fbb999d26bae2d0b130",
+      "abstract": "This paper investigates whether current large language models exhibit biases in logical reasoning, similar to humans. Specifically, we focus on syllogistic reasoning, a well-studied form of inference in the cognitive science of human deduction. To facilitate our analysis, we introduce a dataset called NeuBAROCO, originally designed for psychological experiments that assess human logical abilities in syllogistic reasoning. The dataset consists of syllogistic inferences in both English and Japanes...",
+      "fields": [
+        "Computer Science",
+        "Linguistics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "A Survey on Large Language Models for Mathematical Reasoning",
+      "authors": "Wang, P., Liu, T., Wang, C., Wang, Y., Yan, S., Jia, C., Liu, X., Chen, X., Xu, J., Li, Z., & Yu, Y.",
+      "year": 2025,
+      "journal": "ACM Computing Surveys",
+      "doi": "https://doi.org/10.1145/3786333",
+      "cited_by_count": 18,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Wang, P., Liu, T., Wang, C., Wang, Y., Yan, S., Jia, C., Liu, X., Chen, X., Xu, J., Li, Z., & Yu, Y. (2025). A Survey on Large Language Models for Mathematical Reasoning. *ACM Computing Surveys*. https://doi.org/10.1145/3786333",
+      "semantic_scholar_id": "b00bf6242d2a7b9455080330b31be29d8c554ab8",
+      "url": "https://www.semanticscholar.org/paper/b00bf6242d2a7b9455080330b31be29d8c554ab8",
+      "abstract": "Mathematical reasoning has long represented one of the most fundamental and challenging frontiers in artificial intelligence research. In recent years, large language models (LLMs) have achieved significant advances in this area. This survey examines the development of mathematical reasoning abilities in LLMs through two high-level cognitive phases: comprehension, where models gain mathematical understanding via diverse pretraining strategies, and answer generation, which has progressed from dir...",
+      "fields": [
+        "Computer Science",
+        "Mathematics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "CogAtom: From Cognitive Atoms to Olympiad-level Mathematical Reasoning in Large Language Models",
+      "authors": "Chen, Z., He, J., Zhang, Y., Hu, X., Wen, H., Bai, J., & Rong, W.",
+      "year": 2025,
+      "journal": "Conference on Empirical Methods in Natural Language Processing",
+      "doi": "https://doi.org/10.48550/arXiv.2509.17318",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Chen, Z., He, J., Zhang, Y., Hu, X., Wen, H., Bai, J., & Rong, W. (2025). CogAtom: From Cognitive Atoms to Olympiad-level Mathematical Reasoning in Large Language Models. *Conference on Empirical Methods in Natural Language Processing*. https://doi.org/10.48550/arXiv.2509.17318",
+      "semantic_scholar_id": "836022d3032d1326e1c0716716d79088bd89441b",
+      "url": "https://www.semanticscholar.org/paper/836022d3032d1326e1c0716716d79088bd89441b",
+      "abstract": "Mathematical reasoning poses significant challenges for Large Language Models (LLMs) due to its demand for multi-step reasoning and abstract conceptual integration. While recent test-time scaling techniques rely heavily on high-quality, challenging problems, the scarcity of Olympiad-level math problems remains a bottleneck. We introduce CogAtom, a novel cognitive atom-based framework for synthesizing mathematically rigorous and cognitively diverse problems. Unlike prior approaches, CogAtom model...",
+      "fields": [
+        "Computer Science",
+        "Mathematics",
+        "Linguistics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Reasoning Limitations of Multimodal Large Language Models. A case study of Bongard Problems",
+      "authors": "Malki'nski, M., Pawlonka, S., & Ma'ndziuk, J.",
+      "year": 2024,
+      "journal": "International Conference on Machine Learning",
+      "doi": "https://doi.org/10.48550/arXiv.2411.01173",
+      "cited_by_count": 14,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Malki'nski, M., Pawlonka, S., & Ma'ndziuk, J. (2024). Reasoning Limitations of Multimodal Large Language Models. A case study of Bongard Problems. *International Conference on Machine Learning*. https://doi.org/10.48550/arXiv.2411.01173",
+      "semantic_scholar_id": "55791d92a0eb9de2ec97a91b7f0d662b42b8e2b4",
+      "url": "https://www.semanticscholar.org/paper/55791d92a0eb9de2ec97a91b7f0d662b42b8e2b4",
+      "abstract": "Abstract visual reasoning (AVR) involves discovering shared concepts across images through analogy, akin to solving IQ test problems. Bongard Problems (BPs) remain a key challenge in AVR, requiring both visual reasoning and verbal description. We investigate whether multimodal large language models (MLLMs) can solve BPs by formulating a set of diverse MLLM-suited solution strategies and testing $4$ proprietary and $4$ open-access models on $3$ BP datasets featuring synthetic (classic BPs) and re...",
+      "fields": [
+        "Computer Science",
+        "Linguistics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Cognitive Biases in Large Language Models: A Survey and Mitigation Experiments",
+      "authors": "Sumita, Y., Takeuchi, K., & Kashima, H.",
+      "year": 2024,
+      "journal": "ACM Symposium on Applied Computing",
+      "doi": "https://doi.org/10.1145/3672608.3707812",
+      "cited_by_count": 18,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Sumita, Y., Takeuchi, K., & Kashima, H. (2024). Cognitive Biases in Large Language Models: A Survey and Mitigation Experiments. *ACM Symposium on Applied Computing*. https://doi.org/10.1145/3672608.3707812",
+      "semantic_scholar_id": "d1a9c46f750b37c6f445af954e0a8d142e059e3d",
+      "url": "https://www.semanticscholar.org/paper/d1a9c46f750b37c6f445af954e0a8d142e059e3d",
+      "abstract": "Large Language Models (LLMs) are trained on large corpora written by humans and demonstrate high performance on various tasks. However, as humans are susceptible to cognitive biases, which can result in irrational judgments, LLMs can also be influenced by these biases, leading to irrational decision-making. For example, changing the order of options in multiple-choice questions affects the performance of LLMs due to order bias. In our research, we first conducted an extensive survey of existing ...",
+      "fields": [
+        "Computer Science",
+        "Linguistics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "ChatLogic: Integrating Logic Programming with Large Language Models for Multi-Step Reasoning",
+      "authors": "Wang, Z., Liu, J., Bao, Q., Rong, H., & Zhang, J.",
+      "year": 2024,
+      "journal": "IEEE International Joint Conference on Neural Network",
+      "doi": "https://doi.org/10.1109/IJCNN60899.2024.10650138",
+      "cited_by_count": 12,
+      "influential_citations": 0,
+      "is_open_access": true,
+      "oa_url": "http://arxiv.org/pdf/2407.10162",
+      "apa_citation": "Wang, Z., Liu, J., Bao, Q., Rong, H., & Zhang, J. (2024). ChatLogic: Integrating Logic Programming with Large Language Models for Multi-Step Reasoning. *IEEE International Joint Conference on Neural Network*. https://doi.org/10.1109/IJCNN60899.2024.10650138",
+      "semantic_scholar_id": "3e620c9b16582d6a4f1508298f4160c4fe07afee",
+      "url": "https://www.semanticscholar.org/paper/3e620c9b16582d6a4f1508298f4160c4fe07afee",
+      "abstract": "Large language models (LLMs) such as ChatGPT and GPT-4 have demonstrated impressive capabilities in various generative tasks. However, their performance is often hampered by limitations in accessing and leveraging long-term memory, leading to specific vulnerabilities and biases, especially during long interactions. This paper introduces ChatLogic, an innovative framework specifically targeted at LLM reasoning tasks that can enhance the performance of LLMs in multi-step deductive reasoning tasks ...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Beyond Lines and Circles: Unveiling the Geometric Reasoning Gap in Large Language Models",
+      "authors": "Mouselinos, S., Michalewski, H., & Malinowski, M.",
+      "year": 2024,
+      "journal": "Conference on Empirical Methods in Natural Language Processing",
+      "doi": "https://doi.org/10.48550/arXiv.2402.03877",
+      "cited_by_count": 11,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Mouselinos, S., Michalewski, H., & Malinowski, M. (2024). Beyond Lines and Circles: Unveiling the Geometric Reasoning Gap in Large Language Models. *Conference on Empirical Methods in Natural Language Processing*. https://doi.org/10.48550/arXiv.2402.03877",
+      "semantic_scholar_id": "b9c304cd9449d98014d21e44ce77add601e5ca04",
+      "url": "https://www.semanticscholar.org/paper/b9c304cd9449d98014d21e44ce77add601e5ca04",
+      "abstract": "Large Language Models (LLMs) demonstrate ever-increasing abilities in mathematical and algorithmic tasks, yet their geometric reasoning skills are underexplored. We investigate LLMs' abilities in constructive geometric problem-solving one of the most fundamental steps in the development of human mathematical reasoning. Our work reveals notable challenges that the state-of-the-art LLMs face in this domain despite many successes in similar areas. LLMs exhibit biases in target variable selection an...",
+      "fields": [
+        "Computer Science",
+        "Mathematics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Do Large Language Models Show Human-like Biases? Exploring Confidence - Competence Gap in AI",
+      "authors": "Singh, A. K., Lamichhane, B., Devkota, S., Dhakal, U., & Dhakal, C.",
+      "year": 2024,
+      "journal": "Inf.",
+      "doi": "https://doi.org/10.3390/info15020092",
+      "cited_by_count": 15,
+      "influential_citations": 1,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2078-2489/15/2/92/pdf?version=1707214065",
+      "apa_citation": "Singh, A. K., Lamichhane, B., Devkota, S., Dhakal, U., & Dhakal, C. (2024). Do Large Language Models Show Human-like Biases? Exploring Confidence - Competence Gap in AI. *Inf.*. https://doi.org/10.3390/info15020092",
+      "semantic_scholar_id": "525ff089b6c5df9b311124adc3e549060093c982",
+      "url": "https://www.semanticscholar.org/paper/525ff089b6c5df9b311124adc3e549060093c982",
+      "abstract": "This study investigates self-assessment tendencies in Large Language Models (LLMs), examining if patterns resemble human cognitive biases like the Dunning–Kruger effect. LLMs, including GPT, BARD, Claude, and LLaMA, are evaluated using confidence scores on reasoning tasks. The models provide self-assessed confidence levels before and after responding to different questions. The results show cases where high confidence does not correlate with correctness, suggesting overconfidence. Conversely, lo...",
+      "fields": [
+        "Computer Science",
+        "Linguistics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "FairCoT: Enhancing Fairness in Text-to-Image Generation via Chain of Thought Reasoning with Multimodal Large Language Models",
+      "authors": "Sahili, Z. A., Patras, I., & Purver, M.",
+      "year": 2024,
+      "journal": "Conference on Empirical Methods in Natural Language Processing",
+      "doi": "https://doi.org/10.18653/v1/2025.findings-emnlp.42",
+      "cited_by_count": 2,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Sahili, Z. A., Patras, I., & Purver, M. (2024). FairCoT: Enhancing Fairness in Text-to-Image Generation via Chain of Thought Reasoning with Multimodal Large Language Models. *Conference on Empirical Methods in Natural Language Processing*. https://doi.org/10.18653/v1/2025.findings-emnlp.42",
+      "semantic_scholar_id": "58c9ad2947ebfc4a9bfc19596087963b6a343d50",
+      "url": "https://www.semanticscholar.org/paper/58c9ad2947ebfc4a9bfc19596087963b6a343d50",
+      "abstract": "In the domain of text-to-image generative models, biases inherent in training datasets often propagate into generated content, posing significant ethical challenges, particularly in socially sensitive contexts. We introduce FairCoT, a novel framework that enhances fairness in text to image models through Chain of Thought (CoT) reasoning within multimodal generative large language models. FairCoT employs iterative CoT refinement to systematically mitigate biases, and dynamically adjusts textual p...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Are Large Vision Language Models up to the Challenge of Chart Comprehension and Reasoning? An Extensive Investigation into the Capabilities and Limitations of LVLMs",
+      "authors": "Islam, M. S., Rahman, R., Masry, A., Laskar, M. T. R., Nayeem, M. T., & Hoque, E.",
+      "year": 2024,
+      "journal": "Conference on Empirical Methods in Natural Language Processing",
+      "doi": "https://doi.org/10.48550/arXiv.2406.00257",
+      "cited_by_count": 27,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Islam, M. S., Rahman, R., Masry, A., Laskar, M. T. R., Nayeem, M. T., & Hoque, E. (2024). Are Large Vision Language Models up to the Challenge of Chart Comprehension and Reasoning? An Extensive Investigation into the Capabilities and Limitations of LVLMs. *Conference on Empirical Methods in Natural Language Processing*. https://doi.org/10.48550/arXiv.2406.00257",
+      "semantic_scholar_id": "694d309c4765f57bed172d91f8a844f2237dd509",
+      "url": "https://www.semanticscholar.org/paper/694d309c4765f57bed172d91f8a844f2237dd509",
+      "abstract": "Natural language is a powerful complementary modality of communication for data visualizations, such as bar and line charts. To facilitate chart-based reasoning using natural language, various downstream tasks have been introduced recently such as chart question answering, chart summarization, and fact-checking with charts. These tasks pose a unique challenge, demanding both vision-language reasoning and a nuanced understanding of chart data tables, visual encodings, and natural language prompts...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "MindScope: Exploring Cognitive Biases in Large Language Models Through Multi-Agent Systems",
+      "authors": "Xie, Z., Zhao, J., Wang, Y., Shi, J., Bai, Y., Wu, X., & He, L.",
+      "year": 2024,
+      "journal": "European Conference on Artificial Intelligence",
+      "doi": "https://doi.org/10.3233/FAIA240879",
+      "cited_by_count": 4,
+      "influential_citations": 0,
+      "is_open_access": true,
+      "oa_url": "https://ebooks.iospress.nl/pdf/doi/10.3233/FAIA240879",
+      "apa_citation": "Xie, Z., Zhao, J., Wang, Y., Shi, J., Bai, Y., Wu, X., & He, L. (2024). MindScope: Exploring Cognitive Biases in Large Language Models Through Multi-Agent Systems. *European Conference on Artificial Intelligence*. https://doi.org/10.3233/FAIA240879",
+      "semantic_scholar_id": "3dfd78e997987422b4a4586a354e17d5012cabee",
+      "url": "https://www.semanticscholar.org/paper/3dfd78e997987422b4a4586a354e17d5012cabee",
+      "abstract": "Detecting cognitive biases in large language models (LLMs) is a fascinating task that aims to probe the existing cognitive biases within these models. Current methods for detecting cognitive biases in language models generally suffer from incomplete detection capabilities and a restricted range of detectable bias types. To address this issue, we introduced the 'MindScope' dataset, which distinctively integrates static and dynamic elements. The static component comprises 5,170 open-ended question...",
+      "fields": [
+        "Computer Science",
+        "Linguistics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Cognitive Biases in Large Language Models for News Recommendation",
+      "authors": "Lyu, Y., Zhang, X., Ren, Z., & Rijke, M. D.",
+      "year": 2024,
+      "journal": "arXiv.org",
+      "doi": "https://doi.org/10.48550/arXiv.2410.02897",
+      "cited_by_count": 6,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Lyu, Y., Zhang, X., Ren, Z., & Rijke, M. D. (2024). Cognitive Biases in Large Language Models for News Recommendation. *arXiv.org*. https://doi.org/10.48550/arXiv.2410.02897",
+      "semantic_scholar_id": "180a8e75bb158971049301eaba0168829dcd0daf",
+      "url": "https://www.semanticscholar.org/paper/180a8e75bb158971049301eaba0168829dcd0daf",
+      "abstract": "Despite large language models (LLMs) increasingly becoming important components of news recommender systems, employing LLMs in such systems introduces new risks, such as the influence of cognitive biases in LLMs. Cognitive biases refer to systematic patterns of deviation from norms or rationality in the judgment process, which can result in inaccurate outputs from LLMs, thus threatening the reliability of news recommender systems. Specifically, LLM-based news recommender systems affected by cogn...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "An evaluation framework for clinical use of large language models in patient interaction tasks",
+      "authors": "Johri, S., Jeong, J., Tran, B. A., Schlessinger, D. I., Wongvibulsin, S., Barnes, L., Zhou, H., Cai, Z. R., Allen, E. V. V., Kim, D. A., Daneshjou, R., & Rajpurkar, P.",
+      "year": 2025,
+      "journal": "Nature Medicine",
+      "doi": "https://doi.org/10.1038/s41591-024-03328-5",
+      "cited_by_count": 108,
+      "influential_citations": 7,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Johri, S., Jeong, J., Tran, B. A., Schlessinger, D. I., Wongvibulsin, S., Barnes, L., Zhou, H., Cai, Z. R., Allen, E. V. V., Kim, D. A., Daneshjou, R., & Rajpurkar, P. (2025). An evaluation framework for clinical use of large language models in patient interaction tasks. *Nature Medicine*. https://doi.org/10.1038/s41591-024-03328-5",
+      "semantic_scholar_id": "597f3cc7c41ba1da58624f79771b26a5fd8de1ba",
+      "url": "https://www.semanticscholar.org/paper/597f3cc7c41ba1da58624f79771b26a5fd8de1ba",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "VRoPE: Rotary Position Embedding for Video Large Language Models",
+      "authors": "Liu, Z., Guo, L., Tang, Y., Cai, J., Ma, K., Chen, X., & Liu, J.",
+      "year": 2025,
+      "journal": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+      "doi": "https://doi.org/10.48550/arXiv.2502.11664",
+      "cited_by_count": 7,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Liu, Z., Guo, L., Tang, Y., Cai, J., Ma, K., Chen, X., & Liu, J. (2025). VRoPE: Rotary Position Embedding for Video Large Language Models. *Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing*. https://doi.org/10.48550/arXiv.2502.11664",
+      "semantic_scholar_id": "0c0d935a560a766e0e77b146be6bc35a3458bc81",
+      "url": "https://www.semanticscholar.org/paper/0c0d935a560a766e0e77b146be6bc35a3458bc81",
+      "abstract": "Rotary Position Embedding (RoPE) has shown strong performance in text-based Large Language Models (LLMs), but extending it to video remains a challenge due to the intricate spatiotemporal structure of video frames. Existing adaptations, such as RoPE-3D, attempt to encode spatial and temporal dimensions separately but suffer from two major limitations: positional bias in attention distribution and disruptions in video-text transitions. To overcome these issues, we propose Video Rotary Position Em...",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    }
+  ]
+}

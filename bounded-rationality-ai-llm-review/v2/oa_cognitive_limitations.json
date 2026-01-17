@@ -1,0 +1,3571 @@
+{
+  "query": "cognitive limitations information processing",
+  "total_count": 70639,
+  "page": 1,
+  "per_page": 100,
+  "total_pages": 707,
+  "search_date": "2026-01-17T13:25:30.297419",
+  "filters": {
+    "concept": null,
+    "concepts": null,
+    "from_year": 1980,
+    "to_year": null,
+    "cited_by_count": ">50",
+    "open_access": false,
+    "peer_reviewed": false,
+    "type": null
+  },
+  "results": [
+    {
+      "title": "Older Adults' Reasons for Using Technology while Aging in Place",
+      "authors": "Peek, S. T. M., Luijkx, K., Rijnaard, M. D., Nieboer, M., Voort, C. S. v. d., Aarts, S., Hoof, J. v., Vrijhoef, H. J., & Wouters, E.",
+      "year": 2015,
+      "journal": "Gerontology",
+      "doi": "https://doi.org/10.1159/000430949",
+      "cited_by_count": 19707,
+      "is_open_access": true,
+      "oa_url": "https://karger.com/ger/article-pdf/62/2/226/2837897/000430949.pdf",
+      "apa_citation": "Peek, S. T. M., Luijkx, K., Rijnaard, M. D., Nieboer, M., Voort, C. S. v. d., Aarts, S., Hoof, J. v., Vrijhoef, H. J., & Wouters, E. (2015). Older Adults' Reasons for Using Technology while Aging in Place. *Gerontology*. https://doi.org/10.1159/000430949",
+      "openalex_id": "https://openalex.org/W2167311298",
+      "abstract": "&lt;b&gt;&lt;i&gt;Background:&lt;/i&gt;&lt;/b&gt; Most older adults prefer to age in place, and supporting older adults to remain in their own homes and communities is also favored by policy makers. Technology can play a role in staying independent, active and healthy. However, the use of technology varies considerably among older adults. Previous research indicates that current models of technology acceptance are missing essential predictors specific to community-dwelling older adults. Furtherm...",
+      "concepts": [
+        {
+          "name": "Gerontology",
+          "score": 0.7115103602409363
+        },
+        {
+          "name": "Aging in place",
+          "score": 0.6217492818832397
+        },
+        {
+          "name": "Thematic analysis",
+          "score": 0.6025394797325134
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5981771945953369
+        },
+        {
+          "name": "Nonprobability sampling",
+          "score": 0.5113503336906433
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The diagnosis of dementia due to Alzheimer's disease: Recommendations from the National Institute on Aging‐Alzheimer's Association workgroups on diagnostic guidelines for Alzheimer's disease",
+      "authors": "McKhann, G. M., Knopman, D. S., Chertkow, H., Hyman, B. T., Jack, C. R., Kawas, C. H., Klunk, W. E., Koroshetz, W. J., Manly, J. J., Mayeux, R., Mohs, R. C., Morris, J. C., Rossor, M. N., Scheltens, P., Carrillo, M. C., Thies, B., Weıntraub, S., & Phelps, C. H.",
+      "year": 2011,
+      "journal": "Alzheimer s & Dementia",
+      "doi": "https://doi.org/10.1016/j.jalz.2011.03.005",
+      "cited_by_count": 18199,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1016/j.jalz.2011.03.005",
+      "apa_citation": "McKhann, G. M., Knopman, D. S., Chertkow, H., Hyman, B. T., Jack, C. R., Kawas, C. H., Klunk, W. E., Koroshetz, W. J., Manly, J. J., Mayeux, R., Mohs, R. C., Morris, J. C., Rossor, M. N., Scheltens, P., Carrillo, M. C., Thies, B., Weıntraub, S., & Phelps, C. H. (2011). The diagnosis of dementia due to Alzheimer's disease: Recommendations from the National Institute on Aging‐Alzheimer's Association workgroups on diagnostic guidelines for Alzheimer's disease. *Alzheimer s & Dementia*. https://doi.org/10.1016/j.jalz.2011.03.005",
+      "openalex_id": "https://openalex.org/W2115017507",
+      "abstract": "The National Institute on Aging and the Alzheimer's Association charged a workgroup with the task of revising the 1984 criteria for Alzheimer's disease (AD) dementia. The workgroup sought to ensure that the revised criteria would be flexible enough to be used by both general healthcare providers without access to neuropsychological testing, advanced imaging, and cerebrospinal fluid measures, and specialized investigators involved in research or in clinical trial studies who would have these tool...",
+      "concepts": [
+        {
+          "name": "Dementia",
+          "score": 0.7063384056091309
+        },
+        {
+          "name": "Disease",
+          "score": 0.6606549024581909
+        },
+        {
+          "name": "Alzheimer's disease",
+          "score": 0.5829137563705444
+        },
+        {
+          "name": "Association (psychology)",
+          "score": 0.5364232063293457
+        },
+        {
+          "name": "Medicine",
+          "score": 0.48294752836227417
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Software survey: VOSviewer, a computer program for bibliometric mapping",
+      "authors": "Eck, N. J. v., & Waltman, L.",
+      "year": 2009,
+      "journal": "Scientometrics",
+      "doi": "https://doi.org/10.1007/s11192-009-0146-3",
+      "cited_by_count": 17876,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf",
+      "apa_citation": "Eck, N. J. v., & Waltman, L. (2009). Software survey: VOSviewer, a computer program for bibliometric mapping. *Scientometrics*. https://doi.org/10.1007/s11192-009-0146-3",
+      "openalex_id": "https://openalex.org/W2150220236",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6863651275634766
+        },
+        {
+          "name": "Construct (python library)",
+          "score": 0.5755789279937744
+        },
+        {
+          "name": "Bibliometrics",
+          "score": 0.5201380848884583
+        },
+        {
+          "name": "Citation",
+          "score": 0.5027782917022705
+        },
+        {
+          "name": "Software",
+          "score": 0.498150110244751
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global burden of 369 diseases and injuries in 204 countries and territories, 1990–2019: a systematic analysis for the Global Burden of Disease Study 2019",
+      "authors": "Vos, T., Lim, S. S., Abbafati, C., Abbas, K., Abbasi, M., Abbasifard, M., Abbasi‐Kangevari, M., Abbastabar, H., Abd-Allah, F., Abdelalim, A., Abdollahı, M., Abdollahpour, I., Abolhassani, H., Aboyans, V., Abrams, E. M., Abreu, L. G., Abrigo, M. R., Abu‐Raddad, L. J., Abushouk, A. I., ... Acebedo, A.",
+      "year": 2020,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(20)30925-9",
+      "cited_by_count": 17773,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673620309259/pdf",
+      "apa_citation": "Vos, T., Lim, S. S., Abbafati, C., Abbas, K., Abbasi, M., Abbasifard, M., Abbasi‐Kangevari, M., Abbastabar, H., Abd-Allah, F., Abdelalim, A., Abdollahı, M., Abdollahpour, I., Abolhassani, H., Aboyans, V., Abrams, E. M., Abreu, L. G., Abrigo, M. R., Abu‐Raddad, L. J., Abushouk, A. I., ... Acebedo, A. (2020). Global burden of 369 diseases and injuries in 204 countries and territories, 1990–2019: a systematic analysis for the Global Burden of Disease Study 2019. *The Lancet*. https://doi.org/10.1016/s0140-6736(20)30925-9",
+      "openalex_id": "https://openalex.org/W3092849554",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Burden of disease",
+          "score": 0.6977304220199585
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5043481588363647
+        },
+        {
+          "name": "Disease",
+          "score": 0.49789977073669434
+        },
+        {
+          "name": "Disease burden",
+          "score": 0.4721788465976715
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.4483446478843689
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions",
+      "authors": "Sterne, J. A. C., Hernán, M. A., Reeves, B. C., Savović, J., Berkman, N. D., Viswanathan, M., Henry, D., Altman, D. G., Ansari, M., Boutron, I., Carpenter, J. R., Chan, A., Churchill, R., Deeks, J. J., Hróbjartsson, A., Kirkham, J. J., Jüni, P., Loke, Y. K., Pigott, T. D., ... Ramsay, C.",
+      "year": 2016,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj.i4919",
+      "cited_by_count": 17012,
+      "is_open_access": true,
+      "oa_url": "https://www.bmj.com/content/bmj/355/bmj.i4919.full.pdf",
+      "apa_citation": "Sterne, J. A. C., Hernán, M. A., Reeves, B. C., Savović, J., Berkman, N. D., Viswanathan, M., Henry, D., Altman, D. G., Ansari, M., Boutron, I., Carpenter, J. R., Chan, A., Churchill, R., Deeks, J. J., Hróbjartsson, A., Kirkham, J. J., Jüni, P., Loke, Y. K., Pigott, T. D., ... Ramsay, C. (2016). ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions. *BMJ*. https://doi.org/10.1136/bmj.i4919",
+      "openalex_id": "https://openalex.org/W2531269403",
+      "abstract": "Non-randomised studies of the effects of interventions are critical to many areas of healthcare evaluation, but their results may be biased. It is therefore important to understand and appraise their strengths and weaknesses. We developed ROBINS-I (âRisk Of Bias In Non-randomised Studies - of Interventionsâ), a new tool for evaluating risk of bias in estimates of the comparative effectiveness (harm or benefit) of interventions from studies that did not use randomisation to allocate units (in...",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.8379109501838684
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5872930288314819
+        },
+        {
+          "name": "Strengths and weaknesses",
+          "score": 0.5695809721946716
+        },
+        {
+          "name": "Systematic review",
+          "score": 0.5523392558097839
+        },
+        {
+          "name": "Harm",
+          "score": 0.5276176929473877
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Induction of Decision Trees",
+      "authors": "Quinlan, J. R.",
+      "year": 1986,
+      "journal": "Machine Learning",
+      "doi": "https://doi.org/10.1023/a:1022643204877",
+      "cited_by_count": 14345,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1023%2FA%3A1022643204877.pdf",
+      "apa_citation": "Quinlan, J. R. (1986). Induction of Decision Trees. *Machine Learning*. https://doi.org/10.1023/a:1022643204877",
+      "openalex_id": "https://openalex.org/W2149706766",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.7158214449882507
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7005055546760559
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5029117465019226
+        },
+        {
+          "name": "Inference",
+          "score": 0.48622575402259827
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.4802042245864868
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "2013 ESH/ESC Guidelines for the management of arterial hypertension",
+      "authors": "Mancia, G., Fagard, R., Narkiewicz, K., Redón, J., Zanchetti, A., Böhm, M., Christiaens, T., Cífková, R., Backer, G. D., Dominiczak, A. F., Galderisi, M., Grobbee, D. E., Jaarsma, T., Kirchhof, P., Kjeldsen, S. E., Laurent, S., Manolis, A. J., Nilsson, P. M., Ruilope, L. M., ... Schmieder, R. E.",
+      "year": 2013,
+      "journal": "European Heart Journal",
+      "doi": "https://doi.org/10.1093/eurheartj/eht151",
+      "cited_by_count": 13629,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/eurheartj/article-pdf/34/28/2159/17895598/eht151.pdf",
+      "apa_citation": "Mancia, G., Fagard, R., Narkiewicz, K., Redón, J., Zanchetti, A., Böhm, M., Christiaens, T., Cífková, R., Backer, G. D., Dominiczak, A. F., Galderisi, M., Grobbee, D. E., Jaarsma, T., Kirchhof, P., Kjeldsen, S. E., Laurent, S., Manolis, A. J., Nilsson, P. M., Ruilope, L. M., ... Schmieder, R. E. (2013). 2013 ESH/ESC Guidelines for the management of arterial hypertension. *European Heart Journal*. https://doi.org/10.1093/eurheartj/eht151",
+      "openalex_id": "https://openalex.org/W2133416234",
+      "abstract": "The ESH/ESC Guidelines represent the views of the ESH and ESC and were arrived at after careful consideration of the available evidence at the time they were written.Health professionals are encouraged to take them fully into account when exercising their clinical judgement. The guidelines do not, however, override the individual responsibility of health professionals to make appropriate decisions in the circumstances of the individual patients, in consultation with that patient, and where appro...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9475167989730835
+        },
+        {
+          "name": "Guardian",
+          "score": 0.8230665922164917
+        },
+        {
+          "name": "Health professionals",
+          "score": 0.7061613202095032
+        },
+        {
+          "name": "Judgement",
+          "score": 0.6861207485198975
+        },
+        {
+          "name": "Clinical judgement",
+          "score": 0.6528211236000061
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global, regional, and national incidence, prevalence, and years lived with disability for 328 diseases and injuries for 195 countries, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016",
+      "authors": "Vos, T., Abajobir, A. A., Abate, K. H., Abbafati, C., Abbas, K., Abd-Allah, F., Abdulkader, R. S., Abdulle, A., Abebo, T. A., Abera, S. F., Aboyans, V., Abu‐Raddad, L. J., Ackerman, I. N., Adamu, A. A., Adetokunboh, O., Afarideh, M., Afshin, A., Agarwal, S., Aggarwal, R., ... Agrawal, A.",
+      "year": 2017,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(17)32154-2",
+      "cited_by_count": 13275,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673617321542/pdf",
+      "apa_citation": "Vos, T., Abajobir, A. A., Abate, K. H., Abbafati, C., Abbas, K., Abd-Allah, F., Abdulkader, R. S., Abdulle, A., Abebo, T. A., Abera, S. F., Aboyans, V., Abu‐Raddad, L. J., Ackerman, I. N., Adamu, A. A., Adetokunboh, O., Afarideh, M., Afshin, A., Agarwal, S., Aggarwal, R., ... Agrawal, A. (2017). Global, regional, and national incidence, prevalence, and years lived with disability for 328 diseases and injuries for 195 countries, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016. *The Lancet*. https://doi.org/10.1016/s0140-6736(17)32154-2",
+      "openalex_id": "https://openalex.org/W2751884637",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Incidence (geometry)",
+          "score": 0.7112920880317688
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6231419444084167
+        },
+        {
+          "name": "Burden of disease",
+          "score": 0.5833873748779297
+        },
+        {
+          "name": "Disease",
+          "score": 0.5236461162567139
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.4794853627681732
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Induction of decision trees",
+      "authors": "Quinlan, J. R.",
+      "year": 1986,
+      "journal": "Machine Learning",
+      "doi": "https://doi.org/10.1007/bf00116251",
+      "cited_by_count": 12270,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/BF00116251.pdf",
+      "apa_citation": "Quinlan, J. R. (1986). Induction of decision trees. *Machine Learning*. https://doi.org/10.1007/bf00116251",
+      "openalex_id": "https://openalex.org/W4236137412",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.7029544115066528
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6804324984550476
+        },
+        {
+          "name": "Decision tree",
+          "score": 0.6632379293441772
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.5981363654136658
+        },
+        {
+          "name": "ID3",
+          "score": 0.5969242453575134
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The behaviour change wheel: A new method for characterising and designing behaviour change interventions",
+      "authors": "Michie, S., Stralen, M. M. v., & West, R.",
+      "year": 2011,
+      "journal": "Implementation Science",
+      "doi": "https://doi.org/10.1186/1748-5908-6-42",
+      "cited_by_count": 12142,
+      "is_open_access": true,
+      "oa_url": "https://implementationscience.biomedcentral.com/counter/pdf/10.1186/1748-5908-6-42",
+      "apa_citation": "Michie, S., Stralen, M. M. v., & West, R. (2011). The behaviour change wheel: A new method for characterising and designing behaviour change interventions. *Implementation Science*. https://doi.org/10.1186/1748-5908-6-42",
+      "openalex_id": "https://openalex.org/W2136608905",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.8559091091156006
+        },
+        {
+          "name": "Behaviour change",
+          "score": 0.7707796692848206
+        },
+        {
+          "name": "Intervention (counseling)",
+          "score": 0.6073254942893982
+        },
+        {
+          "name": "Behavior change methods",
+          "score": 0.5574679374694824
+        },
+        {
+          "name": "Behavior change",
+          "score": 0.520566999912262
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "2016 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure",
+      "authors": "Ponikowski, P., Voors, A. A., Anker, S. D., Bueno, H., Cleland, J. G. F., Coats, A. J. S., Falk, V., González-Juanatey, J. R., Harjola, V., Jankowska, E. A., Jessup, M., Linde, C., Nihoyannopoulos, P., Parissis, J. T., Pieske, B., Riley, J. P., Rosano, G. M. C., Ruilope, L. M., Ruschitzka, F., ... Rutten, F. H.",
+      "year": 2016,
+      "journal": "European Heart Journal",
+      "doi": "https://doi.org/10.1093/eurheartj/ehw128",
+      "cited_by_count": 11195,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/eurheartj/article-pdf/37/27/2129/23748755/ehw128.pdf",
+      "apa_citation": "Ponikowski, P., Voors, A. A., Anker, S. D., Bueno, H., Cleland, J. G. F., Coats, A. J. S., Falk, V., González-Juanatey, J. R., Harjola, V., Jankowska, E. A., Jessup, M., Linde, C., Nihoyannopoulos, P., Parissis, J. T., Pieske, B., Riley, J. P., Rosano, G. M. C., Ruilope, L. M., Ruschitzka, F., ... Rutten, F. H. (2016). 2016 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. *European Heart Journal*. https://doi.org/10.1093/eurheartj/ehw128",
+      "openalex_id": "https://openalex.org/W2397911846",
+      "abstract": "No abstract available.",
+      "concepts": [],
+      "type": "article"
+    },
+    {
+      "title": "The job demands-resources model of burnout.",
+      "authors": "Demerouti, E., Bakker, A. B., Nachreiner, F., & Schaufeli, W. B.",
+      "year": 2001,
+      "journal": "Journal of Applied Psychology",
+      "doi": "https://doi.org/10.1037/0021-9010.86.3.499",
+      "cited_by_count": 10748,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Demerouti, E., Bakker, A. B., Nachreiner, F., & Schaufeli, W. B. (2001). The job demands-resources model of burnout.. *Journal of Applied Psychology*. https://doi.org/10.1037/0021-9010.86.3.499",
+      "openalex_id": "https://openalex.org/W2127625785",
+      "abstract": "The job demands-resources (JD-R) model proposes that working conditions can be categorized into 2 broad categories, job demands and job resources. that are differentially related to specific outcomes. A series of LISREL analyses using self-reports as well as observer ratings of the working conditions provided strong evidence for the JD-R model: Job demands are primarily related to the exhaustion component of burnout, whereas (lack of) job resources are primarily related to disengagement. Highly ...",
+      "concepts": [
+        {
+          "name": "LISREL",
+          "score": 0.8365032076835632
+        },
+        {
+          "name": "Disengagement theory",
+          "score": 0.80501389503479
+        },
+        {
+          "name": "Burnout",
+          "score": 0.7481814622879028
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6993141770362854
+        },
+        {
+          "name": "Occupational burnout",
+          "score": 0.631545901298523
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Minimal information for studies of extracellular vesicles 2018 (MISEV2018): a position statement of the International Society for Extracellular Vesicles and update of the MISEV2014 guidelines",
+      "authors": "Théry, C., Witwer, K. W., Aïkawa, E., Alcaraz, M. J., Anderson, J. D., Andriantsitohaina, R., Antoniou, A., Arab, T., Archer, F., Atkin‐Smith, G. K., Ayre, D. C., Bach, J., Bachurski, D., Baharvand, H., Balaj, L., Baldacchino, S., Bauer, N., Baxter, A. A., Bebawy, M., ... Beckham, C.",
+      "year": 2018,
+      "journal": "Journal of Extracellular Vesicles",
+      "doi": "https://doi.org/10.1080/20013078.2018.1535750",
+      "cited_by_count": 10483,
+      "is_open_access": true,
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/20013078.2018.1535750?needAccess=true",
+      "apa_citation": "Théry, C., Witwer, K. W., Aïkawa, E., Alcaraz, M. J., Anderson, J. D., Andriantsitohaina, R., Antoniou, A., Arab, T., Archer, F., Atkin‐Smith, G. K., Ayre, D. C., Bach, J., Bachurski, D., Baharvand, H., Balaj, L., Baldacchino, S., Bauer, N., Baxter, A. A., Bebawy, M., ... Beckham, C. (2018). Minimal information for studies of extracellular vesicles 2018 (MISEV2018): a position statement of the International Society for Extracellular Vesicles and update of the MISEV2014 guidelines. *Journal of Extracellular Vesicles*. https://doi.org/10.1080/20013078.2018.1535750",
+      "openalex_id": "https://openalex.org/W2900756811",
+      "abstract": "ABSTRACT The last decade has seen a sharp increase in the number of scientific publications describing physiological and pathological functions of extracellular vesicles (EVs), a collective term covering various subtypes of cell‐released, membranous structures, called exosomes, microvesicles, microparticles, ectosomes, oncosomes, apoptotic bodies, and many other names. However, specific issues arise when working with these entities, whose size and amount often make them difficult to obtain as re...",
+      "concepts": [
+        {
+          "name": "Extracellular vesicles",
+          "score": 0.8849489688873291
+        },
+        {
+          "name": "Vesicle",
+          "score": 0.6246987581253052
+        },
+        {
+          "name": "Microvesicles",
+          "score": 0.5285471677780151
+        },
+        {
+          "name": "Extracellular",
+          "score": 0.4827927350997925
+        },
+        {
+          "name": "Position (finance)",
+          "score": 0.48139429092407227
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "2018 ESC/ESH Guidelines for the management of arterial hypertension",
+      "authors": "Williams, B., Mancia, G., Spiering, W., Rosei, E. A., Azizi, M., Burnier, M., Clement, D. L., Coca, A., Simone, G. d., Dominiczak, A. F., Kahan, T., Mahfoud, F., Redón, J., Ruilope, L. M., Zanchetti, A., Kerins, M., Kjeldsen, S. E., Kreutz, R., Laurent, S., ... Lip, G. Y.",
+      "year": 2018,
+      "journal": "European Heart Journal",
+      "doi": "https://doi.org/10.1093/eurheartj/ehy339",
+      "cited_by_count": 10011,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/eurheartj/article-pdf/39/33/3021/31148893/ehy339.pdf",
+      "apa_citation": "Williams, B., Mancia, G., Spiering, W., Rosei, E. A., Azizi, M., Burnier, M., Clement, D. L., Coca, A., Simone, G. d., Dominiczak, A. F., Kahan, T., Mahfoud, F., Redón, J., Ruilope, L. M., Zanchetti, A., Kerins, M., Kjeldsen, S. E., Kreutz, R., Laurent, S., ... Lip, G. Y. (2018). 2018 ESC/ESH Guidelines for the management of arterial hypertension. *European Heart Journal*. https://doi.org/10.1093/eurheartj/ehy339",
+      "openalex_id": "https://openalex.org/W2888589263",
+      "abstract": "The Task Force for the management of arterial hypertension of the European Society of Cardiology (ESC) and the European Society of Hypertension (ESH)",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9733520150184631
+        },
+        {
+          "name": "Ambiguity",
+          "score": 0.5292500853538513
+        },
+        {
+          "name": "Contradiction",
+          "score": 0.5048473477363586
+        },
+        {
+          "name": "Intensive care medicine",
+          "score": 0.40446585416793823
+        },
+        {
+          "name": "Family medicine",
+          "score": 0.3483816385269165
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews",
+      "authors": "Page, M. J., Moher, D., Bossuyt, P. M., Boutron, I., Hoffmann, T., Mulrow, C. D., Shamseer, L., Tetzlaff, J., Akl, E. A., Brennan, S., Chou, R., Glanville, J., Grimshaw, J., Hróbjartsson, A., Lalu, M. M., Li, T., Loder, E., Mayo‐Wilson, E., McDonald, S., ... McGuinness, L. A.",
+      "year": 2021,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj.n160",
+      "cited_by_count": 9720,
+      "is_open_access": true,
+      "oa_url": "https://www.bmj.com/content/bmj/372/bmj.n160.full.pdf",
+      "apa_citation": "Page, M. J., Moher, D., Bossuyt, P. M., Boutron, I., Hoffmann, T., Mulrow, C. D., Shamseer, L., Tetzlaff, J., Akl, E. A., Brennan, S., Chou, R., Glanville, J., Grimshaw, J., Hróbjartsson, A., Lalu, M. M., Li, T., Loder, E., Mayo‐Wilson, E., McDonald, S., ... McGuinness, L. A. (2021). PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. *BMJ*. https://doi.org/10.1136/bmj.n160",
+      "openalex_id": "https://openalex.org/W3123893780",
+      "abstract": "The methods and results of systematic reviews should be reported in sufficient detail to allow users to assess the trustworthiness and applicability of the review findings. The Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) statement was developed to facilitate transparent and complete reporting of systematic reviews and has been updated (to PRISMA 2020) to reflect recent advances in systematic review methodology and terminology. Here, we present the explanation and ...",
+      "concepts": [
+        {
+          "name": "Systematic review",
+          "score": 0.9191707968711853
+        },
+        {
+          "name": "Terminology",
+          "score": 0.676697313785553
+        },
+        {
+          "name": "Guideline",
+          "score": 0.5370238423347473
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5033356547355652
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.43978026509284973
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+      "authors": "Bull, F., Al-Ansari, S. S., Biddle, S., Borodulin, K., Buman, M. P., Cardon, G., Carty, C., Chaput, J., Chastin, S., Chou, R., Dempsey, P. C., DiPietro, L., Ekelund, U., Firth, J., Friedenreich, C. M., García, L., Gichu, M., Jago, R., Katzmarzyk, P. T., ... Lambert, E. V.",
+      "year": 2020,
+      "journal": "British Journal of Sports Medicine",
+      "doi": "https://doi.org/10.1136/bjsports-2020-102955",
+      "cited_by_count": 9631,
+      "is_open_access": true,
+      "oa_url": "https://bjsm.bmj.com/content/bjsports/54/24/1451.full.pdf",
+      "apa_citation": "Bull, F., Al-Ansari, S. S., Biddle, S., Borodulin, K., Buman, M. P., Cardon, G., Carty, C., Chaput, J., Chastin, S., Chou, R., Dempsey, P. C., DiPietro, L., Ekelund, U., Firth, J., Friedenreich, C. M., García, L., Gichu, M., Jago, R., Katzmarzyk, P. T., ... Lambert, E. V. (2020). World Health Organization 2020 guidelines on physical activity and sedentary behaviour. *British Journal of Sports Medicine*. https://doi.org/10.1136/bjsports-2020-102955",
+      "openalex_id": "https://openalex.org/W3108106255",
+      "abstract": "Objectives To describe new WHO 2020 guidelines on physical activity and sedentary behaviour. Methods The guidelines were developed in accordance with WHO protocols. An expert Guideline Development Group reviewed evidence to assess associations between physical activity and sedentary behaviour for an agreed set of health outcomes and population groups. The assessment used and systematically updated recent relevant systematic reviews; new primary reviews addressed additional health outcomes or sub...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.6978830099105835
+        },
+        {
+          "name": "Guideline",
+          "score": 0.6343278884887695
+        },
+        {
+          "name": "Physical activity",
+          "score": 0.5572390556335449
+        },
+        {
+          "name": "Population",
+          "score": 0.5010123252868652
+        },
+        {
+          "name": "Physical therapy",
+          "score": 0.4844701290130615
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "‘Small Changes' to Diet and Physical Activity Behaviors for Weight Management",
+      "authors": "Hills, A. P., Byrne, N. M., Lindstrom, R. C., & Hill, J. O.",
+      "year": 2013,
+      "journal": "Obesity Facts",
+      "doi": "https://doi.org/10.1159/000345030",
+      "cited_by_count": 9502,
+      "is_open_access": true,
+      "oa_url": "https://karger.com/ofa/article-pdf/6/3/228/3301537/000345030.pdf",
+      "apa_citation": "Hills, A. P., Byrne, N. M., Lindstrom, R. C., & Hill, J. O. (2013). ‘Small Changes' to Diet and Physical Activity Behaviors for Weight Management. *Obesity Facts*. https://doi.org/10.1159/000345030",
+      "openalex_id": "https://openalex.org/W2040106495",
+      "abstract": "Obesity is associated with numerous short- and long-term health consequences. Low levels of physical activity and poor dietary habits are consistent with an increased risk of obesity in an obesogenic environment. Relatively little research has investigated associations between eating and activity behaviors by using a systems biology approach and by considering the dynamics of the energy balance concept. A significant body of research indicates that a small positive energy balance over time is su...",
+      "concepts": [
+        {
+          "name": "Bedtime",
+          "score": 0.7929086685180664
+        },
+        {
+          "name": "Medicine",
+          "score": 0.7716408967971802
+        },
+        {
+          "name": "Ethnic group",
+          "score": 0.6463596820831299
+        },
+        {
+          "name": "Evening",
+          "score": 0.6443990468978882
+        },
+        {
+          "name": "Neophobia",
+          "score": 0.5700786709785461
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "NIA‐AA Research Framework: Toward a biological definition of Alzheimer's disease",
+      "authors": "Jack, C. R., Bennett, D. A., Blennow, K., Carrillo, M. C., Dunn, B., Haeberlein, S. B., Holtzman, D. M., Jagust, W. J., Jessen, F., Karlawish, J., Liu, E., Molinuevo, J. L., Montine, T. J., Phelps, C. H., Rankin, K. P., Rowe, C. C., Scheltens, P., Siemers, E., Snyder, H. M., ... Sperling, R. A.",
+      "year": 2018,
+      "journal": "Alzheimer s & Dementia",
+      "doi": "https://doi.org/10.1016/j.jalz.2018.02.018",
+      "cited_by_count": 9498,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1016/j.jalz.2018.02.018",
+      "apa_citation": "Jack, C. R., Bennett, D. A., Blennow, K., Carrillo, M. C., Dunn, B., Haeberlein, S. B., Holtzman, D. M., Jagust, W. J., Jessen, F., Karlawish, J., Liu, E., Molinuevo, J. L., Montine, T. J., Phelps, C. H., Rankin, K. P., Rowe, C. C., Scheltens, P., Siemers, E., Snyder, H. M., ... Sperling, R. A. (2018). NIA‐AA Research Framework: Toward a biological definition of Alzheimer's disease. *Alzheimer s & Dementia*. https://doi.org/10.1016/j.jalz.2018.02.018",
+      "openalex_id": "https://openalex.org/W2798054687",
+      "abstract": "Abstract In 2011, the National Institute on Aging and Alzheimer's Association created separate diagnostic recommendations for the preclinical, mild cognitive impairment, and dementia stages of Alzheimer's disease. Scientific progress in the interim led to an initiative by the National Institute on Aging and Alzheimer's Association to update and unify the 2011 guidelines. This unifying update is labeled a “research framework” because its intended use is for observational and interventional resear...",
+      "concepts": [
+        {
+          "name": "Disease",
+          "score": 0.600470244884491
+        },
+        {
+          "name": "Alzheimer's disease",
+          "score": 0.4319360852241516
+        },
+        {
+          "name": "Psychology",
+          "score": 0.37062305212020874
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.3403348922729492
+        },
+        {
+          "name": "Medicine",
+          "score": 0.31433865427970886
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Better reporting of interventions: template for intervention description and replication (TIDieR) checklist and guide",
+      "authors": "Hoffmann, T., Glasziou, P., Boutron, I., Milne, R., Perera, R., Moher, D., Altman, D. G., Barbour, V., Macdonald, H., Johnston, M., Lamb, S. E., Dixon‐Woods, M., McCulloch, P., Wyatt, J. C., Chan, A., & Michie, S.",
+      "year": 2014,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj.g1687",
+      "cited_by_count": 9433,
+      "is_open_access": true,
+      "oa_url": "https://www.bmj.com/content/bmj/348/bmj.g1687.full.pdf",
+      "apa_citation": "Hoffmann, T., Glasziou, P., Boutron, I., Milne, R., Perera, R., Moher, D., Altman, D. G., Barbour, V., Macdonald, H., Johnston, M., Lamb, S. E., Dixon‐Woods, M., McCulloch, P., Wyatt, J. C., Chan, A., & Michie, S. (2014). Better reporting of interventions: template for intervention description and replication (TIDieR) checklist and guide. *BMJ*. https://doi.org/10.1136/bmj.g1687",
+      "openalex_id": "https://openalex.org/W2145555293",
+      "abstract": "Without a complete published description of interventions, clinicians and patients cannot reliably implement interventions that are shown to be useful, and other researchers cannot replicate or build on research findings. The quality of description of interventions in publications, however, is remarkably poor. To improve the completeness of reporting, and ultimately the replicability, of interventions, an international group of experts and stakeholders developed the Template for Intervention Des...",
+      "concepts": [
+        {
+          "name": "Checklist",
+          "score": 0.9313411712646484
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.7854357361793518
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6429484486579895
+        },
+        {
+          "name": "Replicate",
+          "score": 0.599956750869751
+        },
+        {
+          "name": "Delphi method",
+          "score": 0.51148521900177
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Use of Cronbach’s Alpha When Developing and Reporting Research Instruments in Science Education",
+      "authors": "Taber, K. S.",
+      "year": 2017,
+      "journal": "Research in Science Education",
+      "doi": "https://doi.org/10.1007/s11165-016-9602-2",
+      "cited_by_count": 9312,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007%2Fs11165-016-9602-2.pdf",
+      "apa_citation": "Taber, K. S. (2017). The Use of Cronbach’s Alpha When Developing and Reporting Research Instruments in Science Education. *Research in Science Education*. https://doi.org/10.1007/s11165-016-9602-2",
+      "openalex_id": "https://openalex.org/W2623703952",
+      "abstract": "Cronbach's alpha is a statistic commonly quoted by authors to demonstrate that tests and scales that have been constructed or adopted for research projects are fit for purpose. Cronbach's alpha is regularly adopted in studies in science education: it was referred to in 69 different papers published in 4 leading science education journals in a single year (2015)—usually as a measure of reliability. This article explores how this statistic is used in reporting science education research and what i...",
+      "concepts": [
+        {
+          "name": "Cronbach's alpha",
+          "score": 0.8830305933952332
+        },
+        {
+          "name": "Science education",
+          "score": 0.6886275410652161
+        },
+        {
+          "name": "Alpha (finance)",
+          "score": 0.6102448105812073
+        },
+        {
+          "name": "Psychology",
+          "score": 0.360140860080719
+        },
+        {
+          "name": "Mathematics education",
+          "score": 0.3475092351436615
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Development and preliminary testing of the new five-level version of EQ-5D (EQ-5D-5L)",
+      "authors": "Herdman, M., Gudex, C., Lloyd, A., Janssen, M., Kind, P., Parkin, D., Bonsel, G. J., & Badı́a, X.",
+      "year": 2011,
+      "journal": "Quality of Life Research",
+      "doi": "https://doi.org/10.1007/s11136-011-9903-x",
+      "cited_by_count": 9081,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11136-011-9903-x.pdf",
+      "apa_citation": "Herdman, M., Gudex, C., Lloyd, A., Janssen, M., Kind, P., Parkin, D., Bonsel, G. J., & Badı́a, X. (2011). Development and preliminary testing of the new five-level version of EQ-5D (EQ-5D-5L). *Quality of Life Research*. https://doi.org/10.1007/s11136-011-9903-x",
+      "openalex_id": "https://openalex.org/W1990166011",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Quality of Life Research",
+          "score": 0.7154129147529602
+        },
+        {
+          "name": "Public health",
+          "score": 0.6033803224563599
+        },
+        {
+          "name": "EQ-5D",
+          "score": 0.5084697008132935
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.38082191348075867
+        },
+        {
+          "name": "Psychology",
+          "score": 0.33576229214668274
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Reinforcement Learning: A Survey",
+      "authors": "Kaelbling, L. P., Littman, M. L., & Moore, A.",
+      "year": 1996,
+      "journal": "Journal of Artificial Intelligence Research",
+      "doi": "https://doi.org/10.1613/jair.301",
+      "cited_by_count": 8577,
+      "is_open_access": true,
+      "oa_url": "https://www.jair.org/index.php/jair/article/download/10166/24110",
+      "apa_citation": "Kaelbling, L. P., Littman, M. L., & Moore, A. (1996). Reinforcement Learning: A Survey. *Journal of Artificial Intelligence Research*. https://doi.org/10.1613/jair.301",
+      "openalex_id": "https://openalex.org/W2107726111",
+      "abstract": "This paper surveys the field of reinforcement learning from a computer-science perspective. It is written to be accessible to researchers familiar with machine learning. Both the historical basis of the field and a broad selection of current work are summarized. Reinforcement learning is the problem faced by an agent that learns behavior through trial-and-error interactions with a dynamic environment. The work described here has a resemblance to work in psychology, but differs considerably in th...",
+      "concepts": [
+        {
+          "name": "Reinforcement learning",
+          "score": 0.8780721426010132
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6580080986022949
+        },
+        {
+          "name": "Reinforcement",
+          "score": 0.5217393636703491
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5168231129646301
+        },
+        {
+          "name": "Markov decision process",
+          "score": 0.5127854943275452
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "European Guidelines on cardiovascular disease prevention in clinical practice (version 2012): The Fifth Joint Task Force of the European Society of Cardiology and Other Societies on Cardiovascular Disease Prevention in Clinical Practice (constituted by representatives of nine societies and by invited experts) * Developed with the special contribution of the European Association for Cardiovascular Prevention &amp; Rehabilitation (EACPR)",
+      "authors": "Perk, J., Backer, G. D., Gohlke, H., Graham, I., Reiner, Ž., Verschuren, M., Albus, C., Benlian, P., Boysen, G., Cífková, R., Deaton, C., Ebrahim, S., Fisher, M., Germanò, G., Hobbs, R., Hoes, A., Karadeniz, S., Mezzani, A., Prescott, E., ... Rydén, L.",
+      "year": 2012,
+      "journal": "European Heart Journal",
+      "doi": "https://doi.org/10.1093/eurheartj/ehs092",
+      "cited_by_count": 8495,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/eurheartj/article-pdf/33/13/1635/17893548/ehs092.pdf",
+      "apa_citation": "Perk, J., Backer, G. D., Gohlke, H., Graham, I., Reiner, Ž., Verschuren, M., Albus, C., Benlian, P., Boysen, G., Cífková, R., Deaton, C., Ebrahim, S., Fisher, M., Germanò, G., Hobbs, R., Hoes, A., Karadeniz, S., Mezzani, A., Prescott, E., ... Rydén, L. (2012). European Guidelines on cardiovascular disease prevention in clinical practice (version 2012): The Fifth Joint Task Force of the European Society of Cardiology and Other Societies on Cardiovascular Disease Prevention in Clinical Practice (constituted by representatives of nine societies and by invited experts) * Developed with the special contribution of the European Association for Cardiovascular Prevention &amp; Rehabilitation (EACPR). *European Heart Journal*. https://doi.org/10.1093/eurheartj/ehs092",
+      "openalex_id": "https://openalex.org/W3021842026",
+      "abstract": "peer reviewed",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9757566452026367
+        },
+        {
+          "name": "Clinical Practice",
+          "score": 0.683859646320343
+        },
+        {
+          "name": "Task force",
+          "score": 0.6635226607322693
+        },
+        {
+          "name": "Disease",
+          "score": 0.6338404417037964
+        },
+        {
+          "name": "Clopidogrel",
+          "score": 0.5682854652404785
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk",
+      "authors": "Mach, F., Baigent, C., Catapano, A. L., Koskinas, K. C., Casula, M., Badimón, L., Chapman, M. J., Backer, G. G. D., Delgado, V., Ference, B. A., Graham, I. M., Halliday, A., Landmesser, U., Mihaylova, B., Pedersen, T. R., Riccardi, G., Richter, D. J., Sabatine, M. S., Taskinen, M., ... Tokgozoglu, L.",
+      "year": 2019,
+      "journal": "European Heart Journal",
+      "doi": "https://doi.org/10.1093/eurheartj/ehz455",
+      "cited_by_count": 8219,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/eurheartj/article-pdf/41/1/111/33707502/ehz455.pdf",
+      "apa_citation": "Mach, F., Baigent, C., Catapano, A. L., Koskinas, K. C., Casula, M., Badimón, L., Chapman, M. J., Backer, G. G. D., Delgado, V., Ference, B. A., Graham, I. M., Halliday, A., Landmesser, U., Mihaylova, B., Pedersen, T. R., Riccardi, G., Richter, D. J., Sabatine, M. S., Taskinen, M., ... Tokgozoglu, L. (2019). 2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk. *European Heart Journal*. https://doi.org/10.1093/eurheartj/ehz455",
+      "openalex_id": "https://openalex.org/W3183857127",
+      "abstract": "&lt;p&gt;Prepared by The Task Force for the management of dyslipidaemias of the European Society of Cardiology (ESC) and European Atherosclerosis Society (EAS)&lt;/p&gt; \\n&lt;p&gt;&lt;/p&gt;",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.8414300680160522
+        },
+        {
+          "name": "Medical prescription",
+          "score": 0.5627461075782776
+        },
+        {
+          "name": "Health professionals",
+          "score": 0.5160129070281982
+        },
+        {
+          "name": "Health care",
+          "score": 0.4960986077785492
+        },
+        {
+          "name": "Ambiguity",
+          "score": 0.4106397330760956
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Acts of meaning",
+      "authors": "Unknown Author",
+      "year": 1991,
+      "journal": "Choice Reviews Online",
+      "doi": "https://doi.org/10.5860/choice.28-6498",
+      "cited_by_count": 8196,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Unknown Author (1991). Acts of meaning. *Choice Reviews Online*. https://doi.org/10.5860/choice.28-6498",
+      "openalex_id": "https://openalex.org/W1751769270",
+      "abstract": "Jerome Bruner argues that the cognitive revolution, with its current fixation on mind as information processor; has led psychology away from the deeper objective of understanding mind as a creator of meanings. Only by breaking out of the limitations imposed by a computational model of mind can we grasp the special interaction through which mind both constitutes and is constituted by culture. (http://books.google.fr/books?id=YHt_M41uIuUC&pg=PA157&dq=Bruner,+J.+%281990%29.+Acts+of+meaning&hl=fr&ei...",
+      "concepts": [
+        {
+          "name": "Meaning (existential)",
+          "score": 0.7684248685836792
+        },
+        {
+          "name": "Linguistics",
+          "score": 0.38940754532814026
+        },
+        {
+          "name": "Philosophy",
+          "score": 0.34297114610671997
+        },
+        {
+          "name": "History",
+          "score": 0.326173335313797
+        },
+        {
+          "name": "Epistemology",
+          "score": 0.28663918375968933
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Fusiform Face Area: A Module in Human Extrastriate Cortex Specialized for Face Perception",
+      "authors": "Kanwisher, N., McDermott, J. H., & Chun, M. M.",
+      "year": 1997,
+      "journal": "Journal of Neuroscience",
+      "doi": "https://doi.org/10.1523/jneurosci.17-11-04302.1997",
+      "cited_by_count": 7822,
+      "is_open_access": true,
+      "oa_url": "https://www.jneurosci.org/content/jneuro/17/11/4302.full.pdf",
+      "apa_citation": "Kanwisher, N., McDermott, J. H., & Chun, M. M. (1997). The Fusiform Face Area: A Module in Human Extrastriate Cortex Specialized for Face Perception. *Journal of Neuroscience*. https://doi.org/10.1523/jneurosci.17-11-04302.1997",
+      "openalex_id": "https://openalex.org/W2123341385",
+      "abstract": "Using functional magnetic resonance imaging (fMRI), we found an area in the fusiform gyrus in 12 of the 15 subjects tested that was significantly more active when the subjects viewed faces than when they viewed assorted common objects. This face activation was used to define a specific region of interest individually for each subject, within which several new tests of face specificity were run. In each of five subjects tested, the predefined candidate “face area” also responded significantly mor...",
+      "concepts": [
+        {
+          "name": "Fusiform gyrus",
+          "score": 0.8517758846282959
+        },
+        {
+          "name": "Fusiform face area",
+          "score": 0.7587809562683105
+        },
+        {
+          "name": "Face (sociological concept)",
+          "score": 0.6360820531845093
+        },
+        {
+          "name": "Face perception",
+          "score": 0.5947554111480713
+        },
+        {
+          "name": "Functional magnetic resonance imaging",
+          "score": 0.5793386101722717
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Outcomes for Implementation Research: Conceptual Distinctions, Measurement Challenges, and Research Agenda",
+      "authors": "Proctor, E. K., Silmere, H., Raghavan, R., Hovmand, P. S., Aarons, G., Bunger, A. C., Griffey, R. T., & Hensley, M. A.",
+      "year": 2010,
+      "journal": "Administration and Policy in Mental Health and Mental Health Services Research",
+      "doi": "https://doi.org/10.1007/s10488-010-0319-7",
+      "cited_by_count": 7682,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10488-010-0319-7.pdf",
+      "apa_citation": "Proctor, E. K., Silmere, H., Raghavan, R., Hovmand, P. S., Aarons, G., Bunger, A. C., Griffey, R. T., & Hensley, M. A. (2010). Outcomes for Implementation Research: Conceptual Distinctions, Measurement Challenges, and Research Agenda. *Administration and Policy in Mental Health and Mental Health Services Research*. https://doi.org/10.1007/s10488-010-0319-7",
+      "openalex_id": "https://openalex.org/W2140092196",
+      "abstract": "An unresolved issue in the field of implementation research is how to conceptualize and evaluate successful implementation. This paper advances the concept of \"implementation outcomes\" distinct from service system and clinical treatment outcomes. This paper proposes a heuristic, working \"taxonomy\" of eight conceptually distinct implementation outcomes-acceptability, adoption, appropriateness, feasibility, fidelity, implementation cost, penetration, and sustainability-along with their nominal def...",
+      "concepts": [
+        {
+          "name": "Fidelity",
+          "score": 0.6322444677352905
+        },
+        {
+          "name": "Implementation research",
+          "score": 0.6138507127761841
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5686609745025635
+        },
+        {
+          "name": "Management science",
+          "score": 0.5649905204772949
+        },
+        {
+          "name": "Process management",
+          "score": 0.5320013165473938
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Mild cognitive impairment as a diagnostic entity",
+      "authors": "Petersen, R. C.",
+      "year": 2004,
+      "journal": "Journal of Internal Medicine",
+      "doi": "https://doi.org/10.1111/j.1365-2796.2004.01388.x",
+      "cited_by_count": 7645,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1365-2796.2004.01388.x",
+      "apa_citation": "Petersen, R. C. (2004). Mild cognitive impairment as a diagnostic entity. *Journal of Internal Medicine*. https://doi.org/10.1111/j.1365-2796.2004.01388.x",
+      "openalex_id": "https://openalex.org/W2028436804",
+      "abstract": "Abstract. The concept of cognitive impairment intervening between normal ageing and very early dementia has been in the literature for many years. Recently, the construct of mild cognitive impairment (MCI) has been proposed to designate an early, but abnormal, state of cognitive impairment. MCI has generated a great deal of research from both clinical and research perspectives. Numerous epidemiological studies have documented the accelerated rate of progression to dementia and Alzheimer's diseas...",
+      "concepts": [
+        {
+          "name": "Dementia",
+          "score": 0.8301129341125488
+        },
+        {
+          "name": "Medicine",
+          "score": 0.7103819251060486
+        },
+        {
+          "name": "Cognitive impairment",
+          "score": 0.6695860028266907
+        },
+        {
+          "name": "Medical diagnosis",
+          "score": 0.630126953125
+        },
+        {
+          "name": "Disease",
+          "score": 0.5999985933303833
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Guidelines for the Early Management of Patients With Acute Ischemic Stroke",
+      "authors": "Jauch, E. C., Saver, J. L., Adams, H. P., Bruno, A., Connors, J. J., Demaerschalk, B. M., Khatri, P., McMullan, P. W., Qureshi, A. I., Rosenfield, K., Scott, P., Summers, D., Wang, D. Z., Wintermark, M., & Yonas, H.",
+      "year": 2013,
+      "journal": "Stroke",
+      "doi": "https://doi.org/10.1161/str.0b013e318284056a",
+      "cited_by_count": 7611,
+      "is_open_access": true,
+      "oa_url": "https://www.ahajournals.org/doi/pdf/10.1161/STR.0b013e318284056a",
+      "apa_citation": "Jauch, E. C., Saver, J. L., Adams, H. P., Bruno, A., Connors, J. J., Demaerschalk, B. M., Khatri, P., McMullan, P. W., Qureshi, A. I., Rosenfield, K., Scott, P., Summers, D., Wang, D. Z., Wintermark, M., & Yonas, H. (2013). Guidelines for the Early Management of Patients With Acute Ischemic Stroke. *Stroke*. https://doi.org/10.1161/str.0b013e318284056a",
+      "openalex_id": "https://openalex.org/W2171165037",
+      "abstract": "Background and Purpose— The authors present an overview of the current evidence and management recommendations for evaluation and treatment of adults with acute ischemic stroke. The intended audiences are prehospital care providers, physicians, allied health professionals, and hospital administrators responsible for the care of acute ischemic stroke patients within the first 48 hours from stroke onset. These guidelines supersede the prior 2007 guidelines and 2009 updates. Methods— Members of the...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9025216698646545
+        },
+        {
+          "name": "Stroke (engine)",
+          "score": 0.7484742403030396
+        },
+        {
+          "name": "Guideline",
+          "score": 0.6038033962249756
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.5822811126708984
+        },
+        {
+          "name": "Triage",
+          "score": 0.5541080832481384
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Power failure: why small sample size undermines the reliability of neuroscience",
+      "authors": "Button, K. S., Ioannidis, J. P. A., Mokrysz, C., Nosek, B. A., Flint, J., Robinson, E., & Munafò, M. R.",
+      "year": 2013,
+      "journal": "Nature reviews. Neuroscience",
+      "doi": "https://doi.org/10.1038/nrn3475",
+      "cited_by_count": 7517,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/nrn3475.pdf",
+      "apa_citation": "Button, K. S., Ioannidis, J. P. A., Mokrysz, C., Nosek, B. A., Flint, J., Robinson, E., & Munafò, M. R. (2013). Power failure: why small sample size undermines the reliability of neuroscience. *Nature reviews. Neuroscience*. https://doi.org/10.1038/nrn3475",
+      "openalex_id": "https://openalex.org/W2105824687",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Statistical power",
+          "score": 0.7749153971672058
+        },
+        {
+          "name": "Sample size determination",
+          "score": 0.7387526035308838
+        },
+        {
+          "name": "Reproducibility",
+          "score": 0.7184339165687561
+        },
+        {
+          "name": "Reliability (semiconductor)",
+          "score": 0.711624264717102
+        },
+        {
+          "name": "Power (physics)",
+          "score": 0.6095647811889648
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Simple statistical gradient-following algorithms for connectionist reinforcement learning",
+      "authors": "Williams, R. J.",
+      "year": 1992,
+      "journal": "Machine Learning",
+      "doi": "https://doi.org/10.1007/bf00992696",
+      "cited_by_count": 7334,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/BF00992696.pdf",
+      "apa_citation": "Williams, R. J. (1992). Simple statistical gradient-following algorithms for connectionist reinforcement learning. *Machine Learning*. https://doi.org/10.1007/bf00992696",
+      "openalex_id": "https://openalex.org/W2119717200",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Reinforcement learning",
+          "score": 0.8258216977119446
+        },
+        {
+          "name": "Connectionism",
+          "score": 0.7855746746063232
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6905362606048584
+        },
+        {
+          "name": "Simple (philosophy)",
+          "score": 0.5880454182624817
+        },
+        {
+          "name": "Reinforcement",
+          "score": 0.5560203194618225
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Dissociable Intrinsic Connectivity Networks for Salience Processing and Executive Control",
+      "authors": "Seeley, W. W., Menon, V., Schatzberg, A. F., Keller, J., Glover, G. H., Kenna, H. A., Reiss, A. L., & Greicius, M. D.",
+      "year": 2007,
+      "journal": "Journal of Neuroscience",
+      "doi": "https://doi.org/10.1523/jneurosci.5587-06.2007",
+      "cited_by_count": 7284,
+      "is_open_access": true,
+      "oa_url": "https://www.jneurosci.org/content/jneuro/27/9/2349.full.pdf",
+      "apa_citation": "Seeley, W. W., Menon, V., Schatzberg, A. F., Keller, J., Glover, G. H., Kenna, H. A., Reiss, A. L., & Greicius, M. D. (2007). Dissociable Intrinsic Connectivity Networks for Salience Processing and Executive Control. *Journal of Neuroscience*. https://doi.org/10.1523/jneurosci.5587-06.2007",
+      "openalex_id": "https://openalex.org/W2116658855",
+      "abstract": "Variations in neural circuitry, inherited or acquired, may underlie important individual differences in thought, feeling, and action patterns. Here, we used task-free connectivity analyses to isolate and characterize two distinct networks typically coactivated during functional MRI tasks. We identified a “salience network,” anchored by dorsal anterior cingulate (dACC) and orbital frontoinsular cortices with robust connectivity to subcortical and limbic structures, and an “executive-control netwo...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.6867843866348267
+        },
+        {
+          "name": "Task-positive network",
+          "score": 0.6830155849456787
+        },
+        {
+          "name": "Salience (neuroscience)",
+          "score": 0.6770708560943604
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.6656752824783325
+        },
+        {
+          "name": "Anterior cingulate cortex",
+          "score": 0.6025440096855164
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Behavior Change Technique Taxonomy (v1) of 93 Hierarchically Clustered Techniques: Building an International Consensus for the Reporting of Behavior Change Interventions",
+      "authors": "Michie, S., Richardson, M., Johnston, M., Abraham, C., Francis, J., Hardeman, W., Eccles, M., Cane, J. E., & Wood, C. E.",
+      "year": 2013,
+      "journal": "Annals of Behavioral Medicine",
+      "doi": "https://doi.org/10.1007/s12160-013-9486-6",
+      "cited_by_count": 7273,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/abm/article-pdf/46/1/81/21982931/12160_2013_article_9486.pdf",
+      "apa_citation": "Michie, S., Richardson, M., Johnston, M., Abraham, C., Francis, J., Hardeman, W., Eccles, M., Cane, J. E., & Wood, C. E. (2013). The Behavior Change Technique Taxonomy (v1) of 93 Hierarchically Clustered Techniques: Building an International Consensus for the Reporting of Behavior Change Interventions. *Annals of Behavioral Medicine*. https://doi.org/10.1007/s12160-013-9486-6",
+      "openalex_id": "https://openalex.org/W2169434152",
+      "abstract": "\"BCT taxonomy v1,\" an extensive taxonomy of 93 consensually agreed, distinct BCTs, offers a step change as a method for specifying interventions, but we anticipate further development and evaluation based on international, interdisciplinary consensus.",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.7144111394882202
+        },
+        {
+          "name": "Behavior change methods",
+          "score": 0.6245788931846619
+        },
+        {
+          "name": "Taxonomy (biology)",
+          "score": 0.5883184671401978
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5869238376617432
+        },
+        {
+          "name": "Behaviour change",
+          "score": 0.5309635400772095
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Technology Acceptance Model 3 and a Research Agenda on Interventions",
+      "authors": "Venkatesh, V., & Bala, H.",
+      "year": 2008,
+      "journal": "Decision Sciences",
+      "doi": "https://doi.org/10.1111/j.1540-5915.2008.00192.x",
+      "cited_by_count": 7253,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-5915.2008.00192.x",
+      "apa_citation": "Venkatesh, V., & Bala, H. (2008). Technology Acceptance Model 3 and a Research Agenda on Interventions. *Decision Sciences*. https://doi.org/10.1111/j.1540-5915.2008.00192.x",
+      "openalex_id": "https://openalex.org/W2112042732",
+      "abstract": "ABSTRACT Prior research has provided valuable insights into how and why employees make a decision about the adoption and use of information technologies (ITs) in the workplace. From an organizational point of view, however, the more important issue is how managers make informed decisions about interventions that can lead to greater acceptance and effective utilization of IT. There is limited research in the IT implementation literature that deals with the role of interventions to aid such manage...",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.7976393103599548
+        },
+        {
+          "name": "Nomological network",
+          "score": 0.6860319972038269
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.6177396774291992
+        },
+        {
+          "name": "Technology acceptance model",
+          "score": 0.6134281158447266
+        },
+        {
+          "name": "Work (physics)",
+          "score": 0.5097834467887878
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "International consensus statement on an update of the classification criteria for definite antiphospholipid syndrome (APS)",
+      "authors": "Miyakis, S., Lockshin, M. D., Atsumi, T., Branch, D. W., Brey, R. L., Cervera, R., Derksen, R. H. W. M., Groot, P. G. d., Koike, T., Meroni, P. L., Reber, G., Shoenfeld, Y., Tincani, A., Vlachoyiannopoulos, P. G., & Krilis, S. A.",
+      "year": 2006,
+      "journal": "Journal of Thrombosis and Haemostasis",
+      "doi": "https://doi.org/10.1111/j.1538-7836.2006.01753.x",
+      "cited_by_count": 6981,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1538-7836.2006.01753.x",
+      "apa_citation": "Miyakis, S., Lockshin, M. D., Atsumi, T., Branch, D. W., Brey, R. L., Cervera, R., Derksen, R. H. W. M., Groot, P. G. d., Koike, T., Meroni, P. L., Reber, G., Shoenfeld, Y., Tincani, A., Vlachoyiannopoulos, P. G., & Krilis, S. A. (2006). International consensus statement on an update of the classification criteria for definite antiphospholipid syndrome (APS). *Journal of Thrombosis and Haemostasis*. https://doi.org/10.1111/j.1538-7836.2006.01753.x",
+      "openalex_id": "https://openalex.org/W2054330426",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Antiphospholipid syndrome",
+          "score": 0.874158501625061
+        },
+        {
+          "name": "Statement (logic)",
+          "score": 0.6640807390213013
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5525569319725037
+        },
+        {
+          "name": "Eleventh",
+          "score": 0.4643782675266266
+        },
+        {
+          "name": "Consensus conference",
+          "score": 0.4500735402107239
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+      "authors": "Holt‐Lunstad, J., Smith, T. B., & Layton, J. B.",
+      "year": 2010,
+      "journal": "PLoS Medicine",
+      "doi": "https://doi.org/10.1371/journal.pmed.1000316",
+      "cited_by_count": 6854,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1000316&type=printable",
+      "apa_citation": "Holt‐Lunstad, J., Smith, T. B., & Layton, J. B. (2010). Social Relationships and Mortality Risk: A Meta-analytic Review. *PLoS Medicine*. https://doi.org/10.1371/journal.pmed.1000316",
+      "openalex_id": "https://openalex.org/W2003490123",
+      "abstract": "The influence of social relationships on risk for mortality is comparable with well-established risk factors for mortality. Please see later in the article for the Editors' Summary.",
+      "concepts": [
+        {
+          "name": "Demography",
+          "score": 0.6796959042549133
+        },
+        {
+          "name": "Meta-analysis",
+          "score": 0.5600282549858093
+        },
+        {
+          "name": "Social determinants of health",
+          "score": 0.45898401737213135
+        },
+        {
+          "name": "Medicine",
+          "score": 0.4472426772117615
+        },
+        {
+          "name": "Social risk",
+          "score": 0.4156704545021057
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+      "authors": "Alzubaidi, L., Zhang, J., Humaidi, A. J., Al-Dujaili, A. Q., Duan, Y., Al-Shamma, O., Santamaría, J., Fadhel, M. A., Al‐Amidie, M., & Farhan, L.",
+      "year": 2021,
+      "journal": "Journal Of Big Data",
+      "doi": "https://doi.org/10.1186/s40537-021-00444-8",
+      "cited_by_count": 6768,
+      "is_open_access": true,
+      "oa_url": "https://journalofbigdata.springeropen.com/counter/pdf/10.1186/s40537-021-00444-8",
+      "apa_citation": "Alzubaidi, L., Zhang, J., Humaidi, A. J., Al-Dujaili, A. Q., Duan, Y., Al-Shamma, O., Santamaría, J., Fadhel, M. A., Al‐Amidie, M., & Farhan, L. (2021). Review of deep learning: concepts, CNN architectures, challenges, applications, future directions. *Journal Of Big Data*. https://doi.org/10.1186/s40537-021-00444-8",
+      "openalex_id": "https://openalex.org/W3140854437",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.818892240524292
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.7149686813354492
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.6821712851524353
+        },
+        {
+          "name": "Deep learning",
+          "score": 0.6407015323638916
+        },
+        {
+          "name": "Convolutional neural network",
+          "score": 0.5075205564498901
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The magical number 4 in short-term memory: A reconsideration of mental storage capacity",
+      "authors": "Cowan, N.",
+      "year": 2001,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/s0140525x01003922",
+      "cited_by_count": 6613,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/44023F1147D4A1D44BDC0AD226838496/S0140525X01003922a.pdf/div-class-title-the-magical-number-4-in-short-term-memory-a-reconsideration-of-mental-storage-capacity-div.pdf",
+      "apa_citation": "Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. *Behavioral and Brain Sciences*. https://doi.org/10.1017/s0140525x01003922",
+      "openalex_id": "https://openalex.org/W2166667242",
+      "abstract": "Miller (1956) summarized evidence that people can remember about seven chunks in short-term memory (STM) tasks. However, that number was meant more as a rough estimate and a rhetorical device than as a real capacity limit. Others have since suggested that there is a more precise capacity limit, but that it is only three to five chunks. The present target article brings together a wide variety of data on capacity limits suggesting that the smaller capacity limit is real. Capacity limits will be u...",
+      "concepts": [
+        {
+          "name": "Mental capacity",
+          "score": 0.6309714317321777
+        },
+        {
+          "name": "Limit (mathematics)",
+          "score": 0.5640126466751099
+        },
+        {
+          "name": "Stimulus (psychology)",
+          "score": 0.5066710114479065
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4985945224761963
+        },
+        {
+          "name": "Short-term memory",
+          "score": 0.4834654927253723
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "SPIRIT 2013 explanation and elaboration: guidance for protocols of clinical trials",
+      "authors": "Chan, A., Tetzlaff, J., Gøtzsche, P. C., Altman, D. G., Mann, H., Berlin, J. A., Dickersin, K., Hrobjartsson, A., Schulz, K. F., Parulekar, W. R., Krleža-Jerić, K., Laupacis, A., & Moher, D.",
+      "year": 2013,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj.e7586",
+      "cited_by_count": 6509,
+      "is_open_access": true,
+      "oa_url": "https://www.bmj.com/content/bmj/346/bmj.e7586.full.pdf",
+      "apa_citation": "Chan, A., Tetzlaff, J., Gøtzsche, P. C., Altman, D. G., Mann, H., Berlin, J. A., Dickersin, K., Hrobjartsson, A., Schulz, K. F., Parulekar, W. R., Krleža-Jerić, K., Laupacis, A., & Moher, D. (2013). SPIRIT 2013 explanation and elaboration: guidance for protocols of clinical trials. *BMJ*. https://doi.org/10.1136/bmj.e7586",
+      "openalex_id": "https://openalex.org/W2171811563",
+      "abstract": "High quality protocols facilitate proper conduct, reporting, and external review of clinical trials. However, the completeness of trial protocols is often inadequate. To help improve the content and quality of protocols, an international group of stakeholders developed the SPIRIT 2013 Statement (Standard Protocol Items: Recommendations for Interventional Trials). The SPIRIT Statement provides guidance in the form of a checklist of recommended items to include in a clinical trial protocol. This S...",
+      "concepts": [
+        {
+          "name": "Checklist",
+          "score": 0.8536877632141113
+        },
+        {
+          "name": "Protocol (science)",
+          "score": 0.8125178813934326
+        },
+        {
+          "name": "Elaboration",
+          "score": 0.7109631299972534
+        },
+        {
+          "name": "Documentation",
+          "score": 0.6479257345199585
+        },
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.6336609125137329
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Physical Activity and Public Health",
+      "authors": "Haskell, W. L., Lee, I., Pate, R. R., Powell, K. E., Blair, S. N., Franklin, B. A., Macera, C. A., Heath, G. W., Thompson, P. D., Bauman, A., , & ",
+      "year": 2007,
+      "journal": "Circulation",
+      "doi": "https://doi.org/10.1161/circulationaha.107.185649",
+      "cited_by_count": 6501,
+      "is_open_access": true,
+      "oa_url": "https://www.ahajournals.org/doi/pdf/10.1161/CIRCULATIONAHA.107.185649",
+      "apa_citation": "Haskell, W. L., Lee, I., Pate, R. R., Powell, K. E., Blair, S. N., Franklin, B. A., Macera, C. A., Heath, G. W., Thompson, P. D., Bauman, A., , &  (2007). Physical Activity and Public Health. *Circulation*. https://doi.org/10.1161/circulationaha.107.185649",
+      "openalex_id": "https://openalex.org/W2135375808",
+      "abstract": "To promote and maintain health, all healthy adults aged 18 to 65 yr need moderate-intensity aerobic (endurance) physical activity for a minimum of 30 min on five days each week or vigorous-intensity aerobic physical activity for a minimum of 20 min on three days each week. [I (A)] Combinations of moderate- and vigorous-intensity activity can be performed to meet this recommendation. [IIa (B)] For example, a person can meet the recommendation by walking briskly for 30 min twice during the week an...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.768501877784729
+        },
+        {
+          "name": "Physical activity",
+          "score": 0.5729411840438843
+        },
+        {
+          "name": "Public health",
+          "score": 0.5697137713432312
+        },
+        {
+          "name": "Interim",
+          "score": 0.5446299314498901
+        },
+        {
+          "name": "Sports medicine",
+          "score": 0.4844208061695099
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Nonparametric permutation tests for functional neuroimaging: A primer with examples",
+      "authors": "Nichols, T. E., & Holmes, A. P.",
+      "year": 2001,
+      "journal": "Human Brain Mapping",
+      "doi": "https://doi.org/10.1002/hbm.1058",
+      "cited_by_count": 6341,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hbm.1058?download=true",
+      "apa_citation": "Nichols, T. E., & Holmes, A. P. (2001). Nonparametric permutation tests for functional neuroimaging: A primer with examples. *Human Brain Mapping*. https://doi.org/10.1002/hbm.1058",
+      "openalex_id": "https://openalex.org/W2138790588",
+      "abstract": "Abstract Requiring only minimal assumptions for validity, nonparametric permutation testing provides a flexible and intuitive methodology for the statistical analysis of data from functional neuroimaging experiments, at some computational expense. Introduced into the functional neuroimaging literature by Holmes et al. ([ 1996 ]: J Cereb Blood Flow Metab 16:7–22), the permutation approach readily accounts for the multiple comparisons problem implicit in the standard voxel‐by‐voxel hypothesis test...",
+      "concepts": [
+        {
+          "name": "Nonparametric statistics",
+          "score": 0.8218101263046265
+        },
+        {
+          "name": "Permutation (music)",
+          "score": 0.74658203125
+        },
+        {
+          "name": "Resampling",
+          "score": 0.6667491793632507
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6010597348213196
+        },
+        {
+          "name": "Parametric statistics",
+          "score": 0.559528648853302
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Partial Least Squares Structural Equation Modeling (PLS-SEM) Using R",
+      "authors": "Hair, J. F., Hult, G. T. M., Ringle, C. M., Sarstedt, M., Danks, N. P., & Ray, S.",
+      "year": 2021,
+      "journal": "Classroom companion: business",
+      "doi": "https://doi.org/10.1007/978-3-030-80519-7",
+      "cited_by_count": 6303,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007%2F978-3-030-80519-7.pdf",
+      "apa_citation": "Hair, J. F., Hult, G. T. M., Ringle, C. M., Sarstedt, M., Danks, N. P., & Ray, S. (2021). Partial Least Squares Structural Equation Modeling (PLS-SEM) Using R. *Classroom companion: business*. https://doi.org/10.1007/978-3-030-80519-7",
+      "openalex_id": "https://openalex.org/W3210383951",
+      "abstract": "A Primer on Partial Least Squares Structural Equation Modeling (PLS-SEM) was published (Hair, Hult, Ringle, & Sarstedt",
+      "concepts": [
+        {
+          "name": "Partial least squares regression",
+          "score": 0.9119930267333984
+        },
+        {
+          "name": "Structural equation modeling",
+          "score": 0.8530136942863464
+        },
+        {
+          "name": "Mathematics",
+          "score": 0.42993465065956116
+        },
+        {
+          "name": "Statistics",
+          "score": 0.3672962188720703
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Infectious Diseases Society of America/American Thoracic Society Consensus Guidelines on the Management of Community-Acquired Pneumonia in Adults",
+      "authors": "Mandell, L. A., Wunderink, R. G., Anzueto, A., Bartlett, J. G., Campbell, G. D., Dean, N. C., Dowell, S. F., File, T. M., Musher, D. M., Niederman, M. S., Torres, A., & Whitney, C. G.",
+      "year": 2007,
+      "journal": "Clinical Infectious Diseases",
+      "doi": "https://doi.org/10.1086/511159",
+      "cited_by_count": 6143,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/cid/article-pdf/44/Supplement_2/S27/20907377/44-Supplement_2-S27.pdf",
+      "apa_citation": "Mandell, L. A., Wunderink, R. G., Anzueto, A., Bartlett, J. G., Campbell, G. D., Dean, N. C., Dowell, S. F., File, T. M., Musher, D. M., Niederman, M. S., Torres, A., & Whitney, C. G. (2007). Infectious Diseases Society of America/American Thoracic Society Consensus Guidelines on the Management of Community-Acquired Pneumonia in Adults. *Clinical Infectious Diseases*. https://doi.org/10.1086/511159",
+      "openalex_id": "https://openalex.org/W2133979383",
+      "abstract": "priate starting point for consultation by specialists.Substantial overlap exists among the patients whom these guidelines address and those discussed in the recently published guidelines for health care-associated pneumonia (HCAP).Pneumonia in nonambulatory residents of nursing homes and other long-term care facilities epidemiologically mirrors hospital-acquired pneumonia and should be treated according to the HCAP guidelines.However, certain other patients whose conditions are included in the d...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9269676208496094
+        },
+        {
+          "name": "Pneumonia",
+          "score": 0.6844500303268433
+        },
+        {
+          "name": "Community-acquired pneumonia",
+          "score": 0.6144927144050598
+        },
+        {
+          "name": "Intensive care medicine",
+          "score": 0.5561229586601257
+        },
+        {
+          "name": "Consensus conference",
+          "score": 0.517848551273346
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global, regional, and national burden of chronic kidney disease, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017",
+      "authors": "Bikbov, B., Purcell, C., Levey, A. S., Smith, M., Abdoli, A., Abebe, M., Adebayo, O., Afarideh, M., Agarwal, S. K., Agudelo‐Botero, M., Ahmadian, E., Al‐Aly, Z., Alipour, V., Almasi‐Hashiani, A., Al‐Raddadi, R., Alvis‐Guzmán, N., Mini, G., Andrei, T., Andrei, C. L., ... Andualem, Z.",
+      "year": 2020,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(20)30045-3",
+      "cited_by_count": 6064,
+      "is_open_access": true,
+      "oa_url": "https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(20)30045-3.pdf",
+      "apa_citation": "Bikbov, B., Purcell, C., Levey, A. S., Smith, M., Abdoli, A., Abebe, M., Adebayo, O., Afarideh, M., Agarwal, S. K., Agudelo‐Botero, M., Ahmadian, E., Al‐Aly, Z., Alipour, V., Almasi‐Hashiani, A., Al‐Raddadi, R., Alvis‐Guzmán, N., Mini, G., Andrei, T., Andrei, C. L., ... Andualem, Z. (2020). Global, regional, and national burden of chronic kidney disease, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017. *The Lancet*. https://doi.org/10.1016/s0140-6736(20)30045-3",
+      "openalex_id": "https://openalex.org/W3005957464",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Kidney disease",
+          "score": 0.8431363105773926
+        },
+        {
+          "name": "Medicine",
+          "score": 0.8358414769172668
+        },
+        {
+          "name": "Epidemiology",
+          "score": 0.5477544069290161
+        },
+        {
+          "name": "Renal function",
+          "score": 0.5319457650184631
+        },
+        {
+          "name": "Disease",
+          "score": 0.5147371292114258
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Open for innovation: the role of openness in explaining innovation performance among U.K. manufacturing firms",
+      "authors": "Laursen, K., & Salter, A.",
+      "year": 2005,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/smj.507",
+      "cited_by_count": 6018,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.507",
+      "apa_citation": "Laursen, K., & Salter, A. (2005). Open for innovation: the role of openness in explaining innovation performance among U.K. manufacturing firms. *Strategic Management Journal*. https://doi.org/10.1002/smj.507",
+      "openalex_id": "https://openalex.org/W2087712586",
+      "abstract": "Abstract A central part of the innovation process concerns the way firms go about organizing search for new ideas that have commercial potential. New models of innovation have suggested that many innovative firms have changed the way they search for new ideas, adopting open search strategies that involve the use of a wide range of external actors and sources to help them achieve and sustain innovation. Using a large‐scale sample of industrial firms, this paper links search strategy to innovative...",
+      "concepts": [
+        {
+          "name": "Openness to experience",
+          "score": 0.8846822381019592
+        },
+        {
+          "name": "Open innovation",
+          "score": 0.7327545285224915
+        },
+        {
+          "name": "Industrial organization",
+          "score": 0.6020145416259766
+        },
+        {
+          "name": "Sample (material)",
+          "score": 0.5598258972167969
+        },
+        {
+          "name": "Business",
+          "score": 0.5310526490211487
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Multidisciplinary research priorities for the COVID-19 pandemic: a call for action for mental health science",
+      "authors": "Holmes, E. A., O’Connor, R. C., Perry, V. H., Tracey, I., Wessely, S., Arseneault, L., Ballard, C., Christensen, H., Silver, R. C., Everall, I., Ford, T., John, A., Kabir, T., King, K., Madan, I., Michie, S., Przybylski, A. K., Shafran, R., Sweeney, A., ... Worthman, C. M.",
+      "year": 2020,
+      "journal": "The Lancet Psychiatry",
+      "doi": "https://doi.org/10.1016/s2215-0366(20)30168-1",
+      "cited_by_count": 5954,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2215036620301681/pdf",
+      "apa_citation": "Holmes, E. A., O’Connor, R. C., Perry, V. H., Tracey, I., Wessely, S., Arseneault, L., Ballard, C., Christensen, H., Silver, R. C., Everall, I., Ford, T., John, A., Kabir, T., King, K., Madan, I., Michie, S., Przybylski, A. K., Shafran, R., Sweeney, A., ... Worthman, C. M. (2020). Multidisciplinary research priorities for the COVID-19 pandemic: a call for action for mental health science. *The Lancet Psychiatry*. https://doi.org/10.1016/s2215-0366(20)30168-1",
+      "openalex_id": "https://openalex.org/W3015197879",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.8572162389755249
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.822684645652771
+        },
+        {
+          "name": "Call to action",
+          "score": 0.7803834676742554
+        },
+        {
+          "name": "Multidisciplinary approach",
+          "score": 0.7586584091186523
+        },
+        {
+          "name": "2019-20 coronavirus outbreak",
+          "score": 0.7468132972717285
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "2016 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure",
+      "authors": "Ponikowski, P., Voors, A. A., Anker, S. D., Bueno, H., Cleland, J. G., Coats, A. J., Falk, V., González‐Juanatey, J. R., Harjola, V., Jankowska, E. A., Jessup, M., Linde, C., Nihoyannopoulos, P., Parissis, J., Pieske, B., Riley, J., Rosano, G., Ruilope, L. M., Ruschitzka, F., ... Rutten, F. H.",
+      "year": 2016,
+      "journal": "European Journal of Heart Failure",
+      "doi": "https://doi.org/10.1002/ejhf.592",
+      "cited_by_count": 5814,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ejhf.592",
+      "apa_citation": "Ponikowski, P., Voors, A. A., Anker, S. D., Bueno, H., Cleland, J. G., Coats, A. J., Falk, V., González‐Juanatey, J. R., Harjola, V., Jankowska, E. A., Jessup, M., Linde, C., Nihoyannopoulos, P., Parissis, J., Pieske, B., Riley, J., Rosano, G., Ruilope, L. M., Ruschitzka, F., ... Rutten, F. H. (2016). 2016 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. *European Journal of Heart Failure*. https://doi.org/10.1002/ejhf.592",
+      "openalex_id": "https://openalex.org/W4293860347",
+      "abstract": "he ESC Guidelines represent the views of the ESC and were produced after careful consideration of the scientific and medical knowledge and the evidence available at the time of their publication. The ESC is not responsible in the event of any contradiction, discrepancy and/or ambiguity between the ESC Guidelines and any other official recommendations or guidelines issued by the relevant public health authorities, in particular in relation to good use of healthcare or therapeutic strategies. Heal...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9357264041900635
+        },
+        {
+          "name": "Heart failure",
+          "score": 0.8689613938331604
+        },
+        {
+          "name": "Intensive care medicine",
+          "score": 0.5701459646224976
+        },
+        {
+          "name": "Cardiology",
+          "score": 0.42988884449005127
+        },
+        {
+          "name": "Internal medicine",
+          "score": 0.4136011302471161
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Lipid Peroxidation: Production, Metabolism, and Signaling Mechanisms of Malondialdehyde and 4-Hydroxy-2-Nonenal",
+      "authors": "Ayala, A., Muñoz, M., & Argüelles, S.",
+      "year": 2014,
+      "journal": "Oxidative Medicine and Cellular Longevity",
+      "doi": "https://doi.org/10.1155/2014/360438",
+      "cited_by_count": 5777,
+      "is_open_access": true,
+      "oa_url": "https://downloads.hindawi.com/journals/omcl/2014/360438.pdf",
+      "apa_citation": "Ayala, A., Muñoz, M., & Argüelles, S. (2014). Lipid Peroxidation: Production, Metabolism, and Signaling Mechanisms of Malondialdehyde and 4-Hydroxy-2-Nonenal. *Oxidative Medicine and Cellular Longevity*. https://doi.org/10.1155/2014/360438",
+      "openalex_id": "https://openalex.org/W2025639892",
+      "abstract": "Lipid peroxidation can be described generally as a process under which oxidants such as free radicals attack lipids containing carbon-carbon double bond(s), especially polyunsaturated fatty acids (PUFAs). Over the last four decades, an extensive body of literature regarding lipid peroxidation has shown its important role in cell biology and human health. Since the early 1970s, the total published research articles on the topic of lipid peroxidation was 98 (1970–1974) and has been increasing at a...",
+      "concepts": [
+        {
+          "name": "Lipid peroxidation",
+          "score": 0.9506546258926392
+        },
+        {
+          "name": "Malondialdehyde",
+          "score": 0.8342529535293579
+        },
+        {
+          "name": "Polyunsaturated fatty acid",
+          "score": 0.6625320911407471
+        },
+        {
+          "name": "Lipid metabolism",
+          "score": 0.6183245182037354
+        },
+        {
+          "name": "Biochemistry",
+          "score": 0.5614087581634521
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Global physical activity levels: surveillance progress, pitfalls, and prospects",
+      "authors": "Hallal, P. C., Andersen, L. B., Bull, F., Guthold, R., Haskell, W., & Ekelund, U.",
+      "year": 2012,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(12)60646-1",
+      "cited_by_count": 5671,
+      "is_open_access": true,
+      "oa_url": "https://research-repository.uwa.edu.au/en/publications/40f0c3d1-39d1-441f-b893-4617f1caa365",
+      "apa_citation": "Hallal, P. C., Andersen, L. B., Bull, F., Guthold, R., Haskell, W., & Ekelund, U. (2012). Global physical activity levels: surveillance progress, pitfalls, and prospects. *The Lancet*. https://doi.org/10.1016/s0140-6736(12)60646-1",
+      "openalex_id": "https://openalex.org/W2114538920",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.41492849588394165
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.3652808964252472
+        },
+        {
+          "name": "Intensive care medicine",
+          "score": 0.3425142168998718
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "2021 ESC Guidelines on cardiovascular disease prevention in clinical practice",
+      "authors": "Visseren, F. L., Mach, F., Smulders, Y. M., Carballo, D., Koskinas, K. C., Bäck, M., Bénétos, A., Biffi, A., Boavida, J., Capodanno, D., Cosyns, B., Crawford, C., Davos, C. H., Désormais, I., Angelantonio, E. D., Franco, O. H., Halvorsen, S., Hobbs, R., Hollander, M., ... Jankowska, E. A.",
+      "year": 2021,
+      "journal": "European Heart Journal",
+      "doi": "https://doi.org/10.1093/eurheartj/ehab484",
+      "cited_by_count": 5592,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/eurheartj/article-pdf/42/34/3227/45752329/ehab484.pdf",
+      "apa_citation": "Visseren, F. L., Mach, F., Smulders, Y. M., Carballo, D., Koskinas, K. C., Bäck, M., Bénétos, A., Biffi, A., Boavida, J., Capodanno, D., Cosyns, B., Crawford, C., Davos, C. H., Désormais, I., Angelantonio, E. D., Franco, O. H., Halvorsen, S., Hobbs, R., Hollander, M., ... Jankowska, E. A. (2021). 2021 ESC Guidelines on cardiovascular disease prevention in clinical practice. *European Heart Journal*. https://doi.org/10.1093/eurheartj/ehab484",
+      "openalex_id": "https://openalex.org/W3197233987",
+      "abstract": "International audience",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.8456151485443115
+        },
+        {
+          "name": "Medical prescription",
+          "score": 0.5726954936981201
+        },
+        {
+          "name": "Health professionals",
+          "score": 0.5053744912147522
+        },
+        {
+          "name": "Health care",
+          "score": 0.503964364528656
+        },
+        {
+          "name": "Ambiguity",
+          "score": 0.49366864562034607
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Whatever next? Predictive brains, situated agents, and the future of cognitive science",
+      "authors": "Clark, A.",
+      "year": 2013,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/s0140525x12000477",
+      "cited_by_count": 5550,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/33542C736E17E3D1D44E8D03BE5F4CD9/S0140525X12000477a.pdf/div-class-title-whatever-next-predictive-brains-situated-agents-and-the-future-of-cognitive-science-div.pdf",
+      "apa_citation": "Clark, A. (2013). Whatever next? Predictive brains, situated agents, and the future of cognitive science. *Behavioral and Brain Sciences*. https://doi.org/10.1017/s0140525x12000477",
+      "openalex_id": "https://openalex.org/W2153791616",
+      "abstract": "Abstract Brains, it has recently been argued, are essentially prediction machines. They are bundles of cells that support perception and action by constantly attempting to match incoming sensory inputs with top-down expectations or predictions. This is achieved using a hierarchical generative model that aims to minimize prediction error within a bidirectional cascade of cortical processing. Such accounts offer a unifying model of perception and action, illuminate the functional role of attention...",
+      "concepts": [
+        {
+          "name": "Situated",
+          "score": 0.8502755165100098
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.5035807490348816
+        },
+        {
+          "name": "Cognition",
+          "score": 0.4762461483478546
+        },
+        {
+          "name": "Psychology",
+          "score": 0.45377662777900696
+        },
+        {
+          "name": "Computer science",
+          "score": 0.36660236120224
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Sensitivity of revised diagnostic criteria for the behavioural variant of frontotemporal dementia",
+      "authors": "Rascovsky, K., Hodges, J. R., Knopman, D. S., Mendez, M. F., Kramer, J. H., Neuhaus, J., Swieten, J. C. v., Seelaar, H., Dopper, E. G., Onyike, C. U., Hillis, A. E., Josephs, K. A., Boeve, B. F., Kertesz, A., Seeley, W. W., Rankin, K. P., Johnson, J. K., Gorno-Tempini, M., Rosen, H. J., ... Prioleau-Latham, C. E.",
+      "year": 2011,
+      "journal": "Brain",
+      "doi": "https://doi.org/10.1093/brain/awr179",
+      "cited_by_count": 5059,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/brain/article-pdf/134/9/2456/17346405/awr179.pdf",
+      "apa_citation": "Rascovsky, K., Hodges, J. R., Knopman, D. S., Mendez, M. F., Kramer, J. H., Neuhaus, J., Swieten, J. C. v., Seelaar, H., Dopper, E. G., Onyike, C. U., Hillis, A. E., Josephs, K. A., Boeve, B. F., Kertesz, A., Seeley, W. W., Rankin, K. P., Johnson, J. K., Gorno-Tempini, M., Rosen, H. J., ... Prioleau-Latham, C. E. (2011). Sensitivity of revised diagnostic criteria for the behavioural variant of frontotemporal dementia. *Brain*. https://doi.org/10.1093/brain/awr179",
+      "openalex_id": "https://openalex.org/W2128030851",
+      "abstract": "Based on the recent literature and collective experience, an international consortium developed revised guidelines for the diagnosis of behavioural variant frontotemporal dementia. The validation process retrospectively reviewed clinical records and compared the sensitivity of proposed and earlier criteria in a multi-site sample of patients with pathologically verified frontotemporal lobar degeneration. According to the revised criteria, 'possible' behavioural variant frontotemporal dementia req...",
+      "concepts": [
+        {
+          "name": "Frontotemporal dementia",
+          "score": 0.938435435295105
+        },
+        {
+          "name": "Frontotemporal lobar degeneration",
+          "score": 0.849124014377594
+        },
+        {
+          "name": "Apathy",
+          "score": 0.6638215184211731
+        },
+        {
+          "name": "Dementia",
+          "score": 0.6343274116516113
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6326439380645752
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "4 Research Methods: Quantitative and Qualitative Approaches",
+      "authors": "Mugenda, O. M., & Cenoz, J.",
+      "year": 2023,
+      "journal": "Multilingual Matters eBooks",
+      "doi": "https://doi.org/10.21832/9781800417151-006",
+      "cited_by_count": 5005,
+      "is_open_access": true,
+      "oa_url": "https://www.degruyter.com/document/doi/10.21832/9781800417151-006/pdf",
+      "apa_citation": "Mugenda, O. M., & Cenoz, J. (2023). 4 Research Methods: Quantitative and Qualitative Approaches. *Multilingual Matters eBooks*. https://doi.org/10.21832/9781800417151-006",
+      "openalex_id": "https://openalex.org/W2136893259",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.4244786202907562
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "Astrocytes: biology and pathology",
+      "authors": "Sofroniew, M. V., & Vinters, H. V.",
+      "year": 2009,
+      "journal": "Acta Neuropathologica",
+      "doi": "https://doi.org/10.1007/s00401-009-0619-8",
+      "cited_by_count": 4993,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00401-009-0619-8.pdf",
+      "apa_citation": "Sofroniew, M. V., & Vinters, H. V. (2009). Astrocytes: biology and pathology. *Acta Neuropathologica*. https://doi.org/10.1007/s00401-009-0619-8",
+      "openalex_id": "https://openalex.org/W2074661552",
+      "abstract": "Astrocytes are specialized glial cells that outnumber neurons by over fivefold. They contiguously tile the entire central nervous system (CNS) and exert many essential complex functions in the healthy CNS. Astrocytes respond to all forms of CNS insults through a process referred to as reactive astrogliosis, which has become a pathological hallmark of CNS structural lesions. Substantial progress has been made recently in determining functions and mechanisms of reactive astrogliosis and in identif...",
+      "concepts": [
+        {
+          "name": "Astrogliosis",
+          "score": 0.985110342502594
+        },
+        {
+          "name": "Astrocyte",
+          "score": 0.7934867143630981
+        },
+        {
+          "name": "Glial scar",
+          "score": 0.7367653250694275
+        },
+        {
+          "name": "Biology",
+          "score": 0.6204601526260376
+        },
+        {
+          "name": "Gliosis",
+          "score": 0.6172537803649902
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "2021 ESC/EACTS Guidelines for the management of valvular heart disease",
+      "authors": "Vahanian, A., Beyersdorf, F., Praz, F., Milojevic, M., Baldus, S., Bauersachs, J., Capodanno, D., Conradi, L., Bonis, M. D., Paulis, R. D., Delgado, V., Freemantle, N., Gilard, M., Haugaa, K. H., Jeppsson, A., Jüni, P., Piérard, L., Prendergast, B., Sádaba, R., ... Tribouilloy, C.",
+      "year": 2021,
+      "journal": "European Heart Journal",
+      "doi": "https://doi.org/10.1093/eurheartj/ehab395",
+      "cited_by_count": 4990,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/eurheartj/advance-article-pdf/doi/10.1093/eurheartj/ehab395/40340593/ehab395.pdf",
+      "apa_citation": "Vahanian, A., Beyersdorf, F., Praz, F., Milojevic, M., Baldus, S., Bauersachs, J., Capodanno, D., Conradi, L., Bonis, M. D., Paulis, R. D., Delgado, V., Freemantle, N., Gilard, M., Haugaa, K. H., Jeppsson, A., Jüni, P., Piérard, L., Prendergast, B., Sádaba, R., ... Tribouilloy, C. (2021). 2021 ESC/EACTS Guidelines for the management of valvular heart disease. *European Heart Journal*. https://doi.org/10.1093/eurheartj/ehab395",
+      "openalex_id": "https://openalex.org/W3195842247",
+      "abstract": "International audience",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9853593111038208
+        },
+        {
+          "name": "valvular heart disease",
+          "score": 0.650096595287323
+        },
+        {
+          "name": "Internal medicine",
+          "score": 0.533362090587616
+        },
+        {
+          "name": "Cardiology",
+          "score": 0.49245938658714294
+        },
+        {
+          "name": "Disease management",
+          "score": 0.435813844203949
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations",
+      "authors": "Krishna, R., Zhu, Y., Groth, O., Johnson, J., Hata, K., Kravitz, J., Chen, S., Kalantidis, Y., Li, L., Shamma, D. A., Bernstein, M. S., & Fei-Fei, L.",
+      "year": 2017,
+      "journal": "International Journal of Computer Vision",
+      "doi": "https://doi.org/10.1007/s11263-016-0981-7",
+      "cited_by_count": 4966,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007%2Fs11263-016-0981-7.pdf",
+      "apa_citation": "Krishna, R., Zhu, Y., Groth, O., Johnson, J., Hata, K., Kravitz, J., Chen, S., Kalantidis, Y., Li, L., Shamma, D. A., Bernstein, M. S., & Fei-Fei, L. (2017). Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations. *International Journal of Computer Vision*. https://doi.org/10.1007/s11263-016-0981-7",
+      "openalex_id": "https://openalex.org/W2277195237",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Artificial intelligence",
+          "score": 0.678102970123291
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6264960169792175
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.4825536608695984
+        },
+        {
+          "name": "Genome",
+          "score": 0.478769451379776
+        },
+        {
+          "name": "Image (mathematics)",
+          "score": 0.4668370485305786
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The World Mental Health (WMH) Survey Initiative version of the World Health Organization (WHO) Composite International Diagnostic Interview (CIDI)",
+      "authors": "Kessler, R. C., & Üstün, T. B.",
+      "year": 2004,
+      "journal": "International Journal of Methods in Psychiatric Research",
+      "doi": "https://doi.org/10.1002/mpr.168",
+      "cited_by_count": 4749,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mpr.168",
+      "apa_citation": "Kessler, R. C., & Üstün, T. B. (2004). The World Mental Health (WMH) Survey Initiative version of the World Health Organization (WHO) Composite International Diagnostic Interview (CIDI). *International Journal of Methods in Psychiatric Research*. https://doi.org/10.1002/mpr.168",
+      "openalex_id": "https://openalex.org/W2115609473",
+      "abstract": "Abstract This paper presents an overview of the World Mental Health (WMH) Survey Initiative version of the World Health Organization (WHO) Composite International Diagnostic Interview (CIDI) and a discussion of the methodological research on which the development of the instrument was based. The WMH‐CIDI includes a screening module and 40 sections that focus on diagnoses (22 sections), functioning (four sections), treatment (two sections), risk factors (four sections), socio‐demographic correlat...",
+      "concepts": [
+        {
+          "name": "CIDI",
+          "score": 0.9687669277191162
+        },
+        {
+          "name": "Mental health",
+          "score": 0.6566365361213684
+        },
+        {
+          "name": "Medical diagnosis",
+          "score": 0.6031153202056885
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5609548091888428
+        },
+        {
+          "name": "Focus group",
+          "score": 0.4937330186367035
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Flavonoids: an overview",
+      "authors": "Panche, A., Diwan, A. D., & Chandra, S.",
+      "year": 2016,
+      "journal": "Journal of Nutritional Science",
+      "doi": "https://doi.org/10.1017/jns.2016.41",
+      "cited_by_count": 4733,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C0E91D3851345CEF4746B10406908F52/S2048679016000410a.pdf/div-class-title-flavonoids-an-overview-div.pdf",
+      "apa_citation": "Panche, A., Diwan, A. D., & Chandra, S. (2016). Flavonoids: an overview. *Journal of Nutritional Science*. https://doi.org/10.1017/jns.2016.41",
+      "openalex_id": "https://openalex.org/W2565383127",
+      "abstract": "Abstract Flavonoids, a group of natural substances with variable phenolic structures, are found in fruits, vegetables, grains, bark, roots, stems, flowers, tea and wine. These natural products are well known for their beneficial effects on health and efforts are being made to isolate the ingredients so called flavonoids. Flavonoids are now considered as an indispensable component in a variety of nutraceutical, pharmaceutical, medicinal and cosmetic applications. This is attributed to their anti-...",
+      "concepts": [
+        {
+          "name": "Nutraceutical",
+          "score": 0.7320171594619751
+        },
+        {
+          "name": "Flavonoid",
+          "score": 0.5637349486351013
+        },
+        {
+          "name": "Broad spectrum",
+          "score": 0.5031613707542419
+        },
+        {
+          "name": "Health benefits",
+          "score": 0.46303853392601013
+        },
+        {
+          "name": "Traditional medicine",
+          "score": 0.4471012353897095
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Fuzzy Logic with Engineering Applications",
+      "authors": "Ross, T. J.",
+      "year": 2010,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1002/9781119994374",
+      "cited_by_count": 4708,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Ross, T. J. (2010). Fuzzy Logic with Engineering Applications. *Unknown Source*. https://doi.org/10.1002/9781119994374",
+      "openalex_id": "https://openalex.org/W1485268022",
+      "abstract": "About the Author.  Preface to the Third Edition.  1 Introduction.  The Case for Imprecision.  A Historical Perspective.  The Utility of Fuzzy Systems.  Limitations of Fuzzy Systems.  The Illusion: Ignoring Uncertainty and Accuracy.  Uncertainty and Information.  The Unknown.  Fuzzy Sets and Membership.  Chance Versus Fuzziness.  Sets as Points in Hypercubes.  Summary.  References.  Problems.  2 Classical Sets and Fuzzy Sets.  Classical Sets.  Operations on Classical Sets.  Properties of Classica...",
+      "concepts": [
+        {
+          "name": "Defuzzification",
+          "score": 0.8683234453201294
+        },
+        {
+          "name": "Fuzzy set operations",
+          "score": 0.7753247022628784
+        },
+        {
+          "name": "Fuzzy classification",
+          "score": 0.7694108486175537
+        },
+        {
+          "name": "Fuzzy number",
+          "score": 0.7425081729888916
+        },
+        {
+          "name": "Type-2 fuzzy sets and systems",
+          "score": 0.730980396270752
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "DNA Methylation and Its Basic Function",
+      "authors": "Moore, L., Le, T. T., & Fan, G.",
+      "year": 2012,
+      "journal": "Neuropsychopharmacology",
+      "doi": "https://doi.org/10.1038/npp.2012.112",
+      "cited_by_count": 4639,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/npp2012112.pdf",
+      "apa_citation": "Moore, L., Le, T. T., & Fan, G. (2012). DNA Methylation and Its Basic Function. *Neuropsychopharmacology*. https://doi.org/10.1038/npp.2012.112",
+      "openalex_id": "https://openalex.org/W2152656267",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "DNA methylation",
+          "score": 0.8617136478424072
+        },
+        {
+          "name": "Epigenetics of physical exercise",
+          "score": 0.7172314524650574
+        },
+        {
+          "name": "Epigenetics",
+          "score": 0.6921359896659851
+        },
+        {
+          "name": "Biology",
+          "score": 0.6791013479232788
+        },
+        {
+          "name": "DNA demethylation",
+          "score": 0.6294663548469543
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Systematic review of the health benefits of physical activity and fitness in school-aged children and youth",
+      "authors": "Janssen, I., & LeBlanc, A. G.",
+      "year": 2010,
+      "journal": "International Journal of Behavioral Nutrition and Physical Activity",
+      "doi": "https://doi.org/10.1186/1479-5868-7-40",
+      "cited_by_count": 4634,
+      "is_open_access": true,
+      "oa_url": "https://ijbnpa.biomedcentral.com/counter/pdf/10.1186/1479-5868-7-40",
+      "apa_citation": "Janssen, I., & LeBlanc, A. G. (2010). Systematic review of the health benefits of physical activity and fitness in school-aged children and youth. *International Journal of Behavioral Nutrition and Physical Activity*. https://doi.org/10.1186/1479-5868-7-40",
+      "openalex_id": "https://openalex.org/W2145702257",
+      "abstract": "The following recommendations were made: 1) Children and youth 5-17 years of age should accumulate an average of at least 60 minutes per day and up to several hours of at least moderate intensity physical activity. Some of the health benefits can be achieved through an average of 30 minutes per day. [Level 2, Grade A]. 2) More vigorous intensity activities should be incorporated or added when possible, including activities that strengthen muscle and bone [Level 3, Grade B]. 3) Aerobic activities...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.6149063110351562
+        },
+        {
+          "name": "Gerontology",
+          "score": 0.5684450268745422
+        },
+        {
+          "name": "Physical fitness",
+          "score": 0.5658653378486633
+        },
+        {
+          "name": "Obesity",
+          "score": 0.5054287910461426
+        },
+        {
+          "name": "Observational study",
+          "score": 0.49136796593666077
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Does Gamification Work? -- A Literature Review of Empirical Studies on Gamification",
+      "authors": "Hamari, J., Koivisto, J., & Sarsa, H.",
+      "year": 2014,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1109/hicss.2014.377",
+      "cited_by_count": 4559,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/6751593/6758592/06758978.pdf",
+      "apa_citation": "Hamari, J., Koivisto, J., & Sarsa, H. (2014). Does Gamification Work? -- A Literature Review of Empirical Studies on Gamification. *Unknown Source*. https://doi.org/10.1109/hicss.2014.377",
+      "openalex_id": "https://openalex.org/W1998933811",
+      "abstract": "This paper reviews peer-reviewed empirical studies on gamification. We create a framework for examining the effects of gamification by drawing from the definitions of gamification and the discussion on motivational affordances. The literature review covers results, independent variables (examined motivational affordances), dependent variables (examined psychological/behavioral outcomes from gamification), the contexts of gamification, and types of studies performed on the gamified systems. The p...",
+      "concepts": [
+        {
+          "name": "Affordance",
+          "score": 0.9395670890808105
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6499987840652466
+        },
+        {
+          "name": "Empirical research",
+          "score": 0.6338926553726196
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4702141582965851
+        },
+        {
+          "name": "Psychology",
+          "score": 0.4198567867279053
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Populist Zeitgeist",
+      "authors": "Mudde, C.",
+      "year": 2004,
+      "journal": "Government and Opposition",
+      "doi": "https://doi.org/10.1111/j.1477-7053.2004.00135.x",
+      "cited_by_count": 4521,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2CD34F8B25C4FFF4F322316833DB94B7/S0017257X00002372a.pdf/div-class-title-the-populist-zeitgeist-div.pdf",
+      "apa_citation": "Mudde, C. (2004). The Populist Zeitgeist. *Government and Opposition*. https://doi.org/10.1111/j.1477-7053.2004.00135.x",
+      "openalex_id": "https://openalex.org/W2080056892",
+      "abstract": "Abstract Since the 1980s the rise of so-called ‘populist parties’ has given rise to thousands of books, articles, columns and editorials. This article aims to make a threefold contribution to the current debate on populism in liberal democracies. First, a clear and new definition of populism is presented. Second, the normal-pathology thesis is rejected; instead it is argued that today populist discourse has become mainstream in the politics of western democracies. Indeed, one can even speak of a...",
+      "concepts": [
+        {
+          "name": "Zeitgeist",
+          "score": 0.9907242059707642
+        },
+        {
+          "name": "Populism",
+          "score": 0.9618274569511414
+        },
+        {
+          "name": "Mainstream",
+          "score": 0.7858465909957886
+        },
+        {
+          "name": "Politics",
+          "score": 0.6016872525215149
+        },
+        {
+          "name": "Political economy",
+          "score": 0.4400617480278015
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Standards of Medical Care in Diabetes—2013",
+      "authors": "",
+      "year": 2012,
+      "journal": "Diabetes Care",
+      "doi": "https://doi.org/10.2337/dc13-s011",
+      "cited_by_count": 4411,
+      "is_open_access": true,
+      "oa_url": "https://care.diabetesjournals.org/content/diacare/36/Supplement_1/S11.full.pdf",
+      "apa_citation": " (2012). Standards of Medical Care in Diabetes—2013. *Diabetes Care*. https://doi.org/10.2337/dc13-s011",
+      "openalex_id": "https://openalex.org/W2510708214",
+      "abstract": "AClear evidence from well-conducted, generalizable RCTs that are adequately powered, including: c Evidence from a well-conducted multicenter trial c Evidence from a meta-analysis that incorporated quality ratings in the analysis Compelling nonexperimental evidence, i.e., \"all or none\" rule developed by the Centre for Evidence-Based Medicine at the University of Oxford Supportive evidence from well-conducted RCTs that are adequately powered, including:c Evidence from a well-conducted trial at one...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9442453980445862
+        },
+        {
+          "name": "Diabetes mellitus",
+          "score": 0.7834304571151733
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.47549259662628174
+        },
+        {
+          "name": "Family medicine",
+          "score": 0.392963171005249
+        },
+        {
+          "name": "Endocrinology",
+          "score": 0.15084826946258545
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Standards for the diagnosis and treatment of patients with COPD: a summary of the ATS/ERS position paper",
+      "authors": "Celli, B. R., MacNee, W., Agustí, À., Anzueto, A., Berg, B. W., Buist, A. S., Calverley, P., Chavannes, N. H., Dillard, T. A., Fahy, B., Fein, A. M., Heffner, J. E., LAREAU, S. C., Meek, P., Martínez, F. J., McNicholas, W. T., Muris, J., Austegard, E. L., Pauwels, R., ... Rennard, S. I.",
+      "year": 2004,
+      "journal": "European Respiratory Journal",
+      "doi": "https://doi.org/10.1183/09031936.04.00014304",
+      "cited_by_count": 4383,
+      "is_open_access": true,
+      "oa_url": "https://erj.ersjournals.com/content/erj/23/6/932.full.pdf",
+      "apa_citation": "Celli, B. R., MacNee, W., Agustí, À., Anzueto, A., Berg, B. W., Buist, A. S., Calverley, P., Chavannes, N. H., Dillard, T. A., Fahy, B., Fein, A. M., Heffner, J. E., LAREAU, S. C., Meek, P., Martínez, F. J., McNicholas, W. T., Muris, J., Austegard, E. L., Pauwels, R., ... Rennard, S. I. (2004). Standards for the diagnosis and treatment of patients with COPD: a summary of the ATS/ERS position paper. *European Respiratory Journal*. https://doi.org/10.1183/09031936.04.00014304",
+      "openalex_id": "https://openalex.org/W2166432084",
+      "abstract": "The Standards for the Diagnosis and Treatment of Patients with COPD document 2004 updates the position papers on chronic obstructive pulmonary disease (COPD) published by the American Thoracic Society (ATS) and the European Respiratory Society (ERS) in 1995 1, 2. Both societies felt the need to update the previous documents due to the following. 1) The prevalence and overall importance of COPD as a health problem is increasing. 2) There have been enough advances in the field to require an update...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.8397401571273804
+        },
+        {
+          "name": "COPD",
+          "score": 0.743874728679657
+        },
+        {
+          "name": "Pulmonary rehabilitation",
+          "score": 0.6252497434616089
+        },
+        {
+          "name": "Multidisciplinary approach",
+          "score": 0.5036970973014832
+        },
+        {
+          "name": "Intensive care medicine",
+          "score": 0.5036949515342712
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Differential Diagnosis of Glomerular Disease: A Systematic and Inclusive Approach",
+      "authors": "Hebert, L. A., Parikh, S. M., Prosek, J., Nádasdy, T., & Rovin, B. H.",
+      "year": 2013,
+      "journal": "American Journal of Nephrology",
+      "doi": "https://doi.org/10.1159/000354390",
+      "cited_by_count": 4375,
+      "is_open_access": true,
+      "oa_url": "https://karger.com/ajn/article-pdf/38/3/253/2207259/000354390.pdf",
+      "apa_citation": "Hebert, L. A., Parikh, S. M., Prosek, J., Nádasdy, T., & Rovin, B. H. (2013). Differential Diagnosis of Glomerular Disease: A Systematic and Inclusive Approach. *American Journal of Nephrology*. https://doi.org/10.1159/000354390",
+      "openalex_id": "https://openalex.org/W2021988356",
+      "abstract": "&lt;b&gt;&lt;i&gt;Background:&lt;/i&gt;&lt;/b&gt; Glomerular disease is a complex and evolving topic. In evaluating a specific case it is not unusual for the clinician to ask: ‘Am I missing something? Should I biopsy? When? Should I treat first, then biopsy?' This work, which is both evidence and experience based, is intended to address each of these concerns and many other issues relevant to the differential diagnosis of glomerular disease. &lt;b&gt;&lt;i&gt;Summary:&lt;/i&gt;&lt;/b&gt; The cen...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.905049741268158
+        },
+        {
+          "name": "Acute kidney injury",
+          "score": 0.7935267686843872
+        },
+        {
+          "name": "Biopsy",
+          "score": 0.7051116228103638
+        },
+        {
+          "name": "Renal biopsy",
+          "score": 0.6548184156417847
+        },
+        {
+          "name": "Kidney disease",
+          "score": 0.6526583433151245
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Six views of embodied cognition",
+      "authors": "Wilson, M.",
+      "year": 2002,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/bf03196322",
+      "cited_by_count": 4321,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/BF03196322.pdf",
+      "apa_citation": "Wilson, M. (2002). Six views of embodied cognition. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/bf03196322",
+      "openalex_id": "https://openalex.org/W2023015865",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Embodied cognition",
+          "score": 0.9245014786720276
+        },
+        {
+          "name": "Psychology",
+          "score": 0.8467237949371338
+        },
+        {
+          "name": "Cognition",
+          "score": 0.7192862033843994
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.5105043649673462
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.44569188356399536
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The coordination of arm movements: an experimentally confirmed mathematical model",
+      "authors": "Flash, T., & Hogan, N.",
+      "year": 1985,
+      "journal": "Journal of Neuroscience",
+      "doi": "https://doi.org/10.1523/jneurosci.05-07-01688.1985",
+      "cited_by_count": 4297,
+      "is_open_access": true,
+      "oa_url": "https://www.jneurosci.org/content/jneuro/5/7/1688.full.pdf",
+      "apa_citation": "Flash, T., & Hogan, N. (1985). The coordination of arm movements: an experimentally confirmed mathematical model. *Journal of Neuroscience*. https://doi.org/10.1523/jneurosci.05-07-01688.1985",
+      "openalex_id": "https://openalex.org/W1885639605",
+      "abstract": "This paper presents studies of the coordination of voluntary human arm movements. A mathematical model is formulated which is shown to predict both the qualitative features and the quantitative details observed experimentally in planar, multijoint arm movements. Coordination is modeled mathematically by defining an objective function, a measure of performance for any possible movement. The unique trajectory which yields the best performance is determined using dynamic optimization theory. In the...",
+      "concepts": [
+        {
+          "name": "Kinematics",
+          "score": 0.7838312387466431
+        },
+        {
+          "name": "Jerk",
+          "score": 0.6881752014160156
+        },
+        {
+          "name": "Curvature",
+          "score": 0.6816390156745911
+        },
+        {
+          "name": "Acceleration",
+          "score": 0.6354619264602661
+        },
+        {
+          "name": "Movement (music)",
+          "score": 0.6347348093986511
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Dimensions of Consumer Expertise",
+      "authors": "Alba, J. W., & Hutchinson, J. W.",
+      "year": 1987,
+      "journal": "Journal of Consumer Research",
+      "doi": "https://doi.org/10.1086/209080",
+      "cited_by_count": 4230,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/jcr/article-pdf/13/4/411/5085434/13-4-411.pdf",
+      "apa_citation": "Alba, J. W., & Hutchinson, J. W. (1987). Dimensions of Consumer Expertise. *Journal of Consumer Research*. https://doi.org/10.1086/209080",
+      "openalex_id": "https://openalex.org/W2108860923",
+      "abstract": "This study aimed to investigate the influence of visual symbols on the perception and evaluation of two fictitious products as well as the effect of demographic characteristics (nationality) on consumers’ evaluations. A sample of 373 participants was split into two groups and two experimental conditions (products with Swiss symbols and products without Swiss symbols). One group of participants rated the packaging without a Swiss flag and the other one rated the same packaging with a Swiss flag. ...",
+      "concepts": [
+        {
+          "name": "Elaboration",
+          "score": 0.7957489490509033
+        },
+        {
+          "name": "Dimension (graph theory)",
+          "score": 0.6279460787773132
+        },
+        {
+          "name": "Cognition",
+          "score": 0.5922806859016418
+        },
+        {
+          "name": "Foundation (evidence)",
+          "score": 0.566056489944458
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5602420568466187
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Microbiota-Gut-Brain Axis",
+      "authors": "Cryan, J. F., O’Riordan, K. J., Cowan, C. S., Sandhu, K. V., Bastiaanssen, T. F. S., Boehme, M., Codagnone, M. G., Cussotto, S., Fülling, C., Golubeva, A. V., Guzzetta, K. E., Jaggar, M., Long-Smith, C. M., Lyte, J. M., Martin, J., Molinero-Perez, A., Moloney, G. M., Morelli, E., Morillas, E., ... O’Connor, R.",
+      "year": 2019,
+      "journal": "Physiological Reviews",
+      "doi": "https://doi.org/10.1152/physrev.00018.2018",
+      "cited_by_count": 4223,
+      "is_open_access": true,
+      "oa_url": "https://journals.physiology.org/doi/pdf/10.1152/physrev.00018.2018",
+      "apa_citation": "Cryan, J. F., O’Riordan, K. J., Cowan, C. S., Sandhu, K. V., Bastiaanssen, T. F. S., Boehme, M., Codagnone, M. G., Cussotto, S., Fülling, C., Golubeva, A. V., Guzzetta, K. E., Jaggar, M., Long-Smith, C. M., Lyte, J. M., Martin, J., Molinero-Perez, A., Moloney, G. M., Morelli, E., Morillas, E., ... O’Connor, R. (2019). The Microbiota-Gut-Brain Axis. *Physiological Reviews*. https://doi.org/10.1152/physrev.00018.2018",
+      "openalex_id": "https://openalex.org/W2970686316",
+      "abstract": "The importance of the gut-brain axis in maintaining homeostasis has long been appreciated. However, the past 15 yr have seen the emergence of the microbiota (the trillions of microorganisms within and on our bodies) as one of the key regulators of gut-brain function and has led to the appreciation of the importance of a distinct microbiota-gut-brain axis. This axis is gaining ever more traction in fields investigating the biological and physiological basis of psychiatric, neurodevelopmental, age...",
+      "concepts": [
+        {
+          "name": "Gut–brain axis",
+          "score": 0.8386270999908447
+        },
+        {
+          "name": "Gut flora",
+          "score": 0.7905737161636353
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.6402548551559448
+        },
+        {
+          "name": "Biology",
+          "score": 0.6304696202278137
+        },
+        {
+          "name": "Microbiome",
+          "score": 0.5615038871765137
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Overweight, Obesity, and Depression",
+      "authors": "Luppino, F. S., Wit, L. d., Bouvy, P. F., Stijnen, T., Cuijpers, P., Penninx, B. W., & Zitman, F. G.",
+      "year": 2010,
+      "journal": "Archives of General Psychiatry",
+      "doi": "https://doi.org/10.1001/archgenpsychiatry.2010.2",
+      "cited_by_count": 4161,
+      "is_open_access": true,
+      "oa_url": "http://archpsyc.ama-assn.org/cgi/reprint/67/3/220?maxtoshow=&hits=10&RESULTFORMAT=&fulltext=bouvy&searchid=1&FIRSTINDEX=0&resourcetype=HWCIT",
+      "apa_citation": "Luppino, F. S., Wit, L. d., Bouvy, P. F., Stijnen, T., Cuijpers, P., Penninx, B. W., & Zitman, F. G. (2010). Overweight, Obesity, and Depression. *Archives of General Psychiatry*. https://doi.org/10.1001/archgenpsychiatry.2010.2",
+      "openalex_id": "https://openalex.org/W2158218002",
+      "abstract": "This meta-analysis confirms a reciprocal link between depression and obesity. Obesity was found to increase the risk of depression, most pronounced among Americans and for clinically diagnosed depression. In addition, depression was found to be predictive of developing obesity.",
+      "concepts": [
+        {
+          "name": "Overweight",
+          "score": 0.8716449737548828
+        },
+        {
+          "name": "Depression (economics)",
+          "score": 0.7645676136016846
+        },
+        {
+          "name": "Obesity",
+          "score": 0.7283627986907959
+        },
+        {
+          "name": "Odds ratio",
+          "score": 0.7162893414497375
+        },
+        {
+          "name": "Medicine",
+          "score": 0.7047754526138306
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Instance-Based Learning Algorithms",
+      "authors": "Aha, D. W., Kibler, D., & Albert, M. K.",
+      "year": 1991,
+      "journal": "Machine Learning",
+      "doi": "https://doi.org/10.1023/a:1022689900470",
+      "cited_by_count": 4082,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1023%2FA%3A1022689900470.pdf",
+      "apa_citation": "Aha, D. W., Kibler, D., & Albert, M. K. (1991). Instance-Based Learning Algorithms. *Machine Learning*. https://doi.org/10.1023/a:1022689900470",
+      "openalex_id": "https://openalex.org/W2147169507",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7863951325416565
+        },
+        {
+          "name": "Decision tree",
+          "score": 0.589474081993103
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.5745313763618469
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5628554821014404
+        },
+        {
+          "name": "Noise (video)",
+          "score": 0.5495402812957764
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Measuring phase synchrony in brain signals",
+      "authors": "Lachaux, J., Rodríguez, E., Martinerie, J., & Varela, F. J.",
+      "year": 1999,
+      "journal": "Human Brain Mapping",
+      "doi": "https://doi.org/10.1002/(sici)1097-0193(1999)8:4<194::aid-hbm4>3.0.co;2-c",
+      "cited_by_count": 3813,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/%28SICI%291097-0193%281999%298%3A4%3C194%3A%3AAID-HBM4%3E3.0.CO%3B2-C",
+      "apa_citation": "Lachaux, J., Rodríguez, E., Martinerie, J., & Varela, F. J. (1999). Measuring phase synchrony in brain signals. *Human Brain Mapping*. https://doi.org/10.1002/(sici)1097-0193(1999)8:4<194::aid-hbm4>3.0.co;2-c",
+      "openalex_id": "https://openalex.org/W2115810652",
+      "abstract": "This article presents, for the first time, a practical method for the direct quantification of frequency-specific synchronization (i.e., transient phase-locking) between two neuroelectric signals. The motivation for its development is to be able to examine the role of neural synchronies as a putative mechanism for long-range neural integration during cognitive tasks. The method, called phase-locking statistics (PLS), measures the significance of the phase covariance between two signals with a re...",
+      "concepts": [
+        {
+          "name": "Coherence (philosophical gambling strategy)",
+          "score": 0.5080044865608215
+        },
+        {
+          "name": "Pattern recognition (psychology)",
+          "score": 0.49706175923347473
+        },
+        {
+          "name": "Psychology",
+          "score": 0.49295663833618164
+        },
+        {
+          "name": "Covariance",
+          "score": 0.4696737229824066
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.46828290820121765
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient",
+      "authors": "McClave, S. A., Taylor, B., Martindale, R. G., Warren, M., Johnson, D. R., Braunschweig, C., McCarthy, M. S., Davanos, E., Rice, T. W., Cresci, G., Gervasio, J. M., Sacks, G. S., Roberts, P. R., Compher, C., Medicine, t. S. o. C. C., & Nutrition, t. A. S. f. P. a. E.",
+      "year": 2016,
+      "journal": "Journal of Parenteral and Enteral Nutrition",
+      "doi": "https://doi.org/10.1177/0148607115621863",
+      "cited_by_count": 3806,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1177/0148607115621863",
+      "apa_citation": "McClave, S. A., Taylor, B., Martindale, R. G., Warren, M., Johnson, D. R., Braunschweig, C., McCarthy, M. S., Davanos, E., Rice, T. W., Cresci, G., Gervasio, J. M., Sacks, G. S., Roberts, P. R., Compher, C., Medicine, t. S. o. C. C., & Nutrition, t. A. S. f. P. a. E. (2016). Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient. *Journal of Parenteral and Enteral Nutrition*. https://doi.org/10.1177/0148607115621863",
+      "openalex_id": "https://openalex.org/W2159519210",
+      "abstract": "This document represents the first collaboration between 2 organizations-the American Society for Parenteral and Enteral Nutrition and the Society of Critical Care Medicine-to describe best practices in nutrition therapy in critically ill children. The target of these guidelines is intended to be the pediatric critically ill patient (>1 month and <18 years) expected to require a length of stay >2-3 days in a PICU admitting medical, surgical, and cardiac patients. In total, 2032 citations were sc...",
+      "concepts": [
+        {
+          "name": "Critically ill",
+          "score": 0.8940554857254028
+        },
+        {
+          "name": "Intensive care medicine",
+          "score": 0.7469823360443115
+        },
+        {
+          "name": "Medicine",
+          "score": 0.605557382106781
+        },
+        {
+          "name": "Parenteral nutrition",
+          "score": 0.586862325668335
+        },
+        {
+          "name": "Medical nutrition therapy",
+          "score": 0.49184584617614746
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Oxidative stress, aging, and diseases",
+      "authors": "Liguori, I., Russo, G., Curcio, F., Bulli, G., Aran, L., Della‐Morte, D., Gargiulo, G., Testa, G., Cacciatore, F., Bonaduce, D., & Abete, P.",
+      "year": 2018,
+      "journal": "Clinical Interventions in Aging",
+      "doi": "https://doi.org/10.2147/cia.s158513",
+      "cited_by_count": 3697,
+      "is_open_access": true,
+      "oa_url": "https://www.dovepress.com/getfile.php?fileID=41740",
+      "apa_citation": "Liguori, I., Russo, G., Curcio, F., Bulli, G., Aran, L., Della‐Morte, D., Gargiulo, G., Testa, G., Cacciatore, F., Bonaduce, D., & Abete, P. (2018). Oxidative stress, aging, and diseases. *Clinical Interventions in Aging*. https://doi.org/10.2147/cia.s158513",
+      "openalex_id": "https://openalex.org/W2799986334",
+      "abstract": "Reactive oxygen and nitrogen species (RONS) are produced by several endogenous and exogenous processes, and their negative effects are neutralized by antioxidant defenses. Oxidative stress occurs from the imbalance between RONS production and these antioxidant defenses. Aging is a process characterized by the progressive loss of tissue and organ function. The oxidative stress theory of aging is based on the hypothesis that age-associated functional losses are due to the accumulation of RONS-indu...",
+      "concepts": [
+        {
+          "name": "Oxidative stress",
+          "score": 0.8781567811965942
+        },
+        {
+          "name": "Medicine",
+          "score": 0.8229032754898071
+        },
+        {
+          "name": "Reactive nitrogen species",
+          "score": 0.6570649743080139
+        },
+        {
+          "name": "Reactive oxygen species",
+          "score": 0.6268592476844788
+        },
+        {
+          "name": "Disease",
+          "score": 0.6184418201446533
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Head and neck squamous cell carcinoma",
+      "authors": "Johnson, D. E., Burtness, B., Leemans, C. R., Lui, V. W. Y., Bauman, J. E., & Grandis, J. R.",
+      "year": 2020,
+      "journal": "Nature Reviews Disease Primers",
+      "doi": "https://doi.org/10.1038/s41572-020-00224-3",
+      "cited_by_count": 3696,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41572-020-00224-3.pdf",
+      "apa_citation": "Johnson, D. E., Burtness, B., Leemans, C. R., Lui, V. W. Y., Bauman, J. E., & Grandis, J. R. (2020). Head and neck squamous cell carcinoma. *Nature Reviews Disease Primers*. https://doi.org/10.1038/s41572-020-00224-3",
+      "openalex_id": "https://openalex.org/W3107533236",
+      "abstract": "Most head and neck cancers are derived from the mucosal epithelium in the oral cavity, pharynx and larynx and are known collectively as head and neck squamous cell carcinoma (HNSCC). Oral cavity and larynx cancers are generally associated with tobacco consumption, alcohol abuse or both, whereas pharynx cancers are increasingly attributed to infection with human papillomavirus (HPV), primarily HPV-16. Thus, HNSCC can be separated into HPV-negative and HPV-positive HNSCC. Despite evidence of histo...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.7837657928466797
+        },
+        {
+          "name": "Head and neck squamous-cell carcinoma",
+          "score": 0.741553008556366
+        },
+        {
+          "name": "Cetuximab",
+          "score": 0.6066696047782898
+        },
+        {
+          "name": "Pembrolizumab",
+          "score": 0.5978461503982544
+        },
+        {
+          "name": "Larynx",
+          "score": 0.5367535352706909
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Vascular Contributions to Cognitive Impairment and Dementia",
+      "authors": "Gorelick, P. B., Scuteri, A., Black, S. E., DeCarli, C., Greenberg, S. M., Iadecola, C., Launer, L. J., Laurent, S., Lopez, L. M., Nyenhuis, D. L., Petersen, R. C., Schneider, J. A., Tzourio, C., Arnett, D. K., Bennett, D. A., Chui, H. C., Higashida, R. T., Lindquist, R., Nilsson, P. M., ... Román, G. C.",
+      "year": 2011,
+      "journal": "Stroke",
+      "doi": "https://doi.org/10.1161/str.0b013e3182299496",
+      "cited_by_count": 3598,
+      "is_open_access": true,
+      "oa_url": "https://www.ahajournals.org/doi/pdf/10.1161/STR.0b013e3182299496",
+      "apa_citation": "Gorelick, P. B., Scuteri, A., Black, S. E., DeCarli, C., Greenberg, S. M., Iadecola, C., Launer, L. J., Laurent, S., Lopez, L. M., Nyenhuis, D. L., Petersen, R. C., Schneider, J. A., Tzourio, C., Arnett, D. K., Bennett, D. A., Chui, H. C., Higashida, R. T., Lindquist, R., Nilsson, P. M., ... Román, G. C. (2011). Vascular Contributions to Cognitive Impairment and Dementia. *Stroke*. https://doi.org/10.1161/str.0b013e3182299496",
+      "openalex_id": "https://openalex.org/W2527609605",
+      "abstract": "Background and Purpose— This scientific statement provides an overview of the evidence on vascular contributions to cognitive impairment and dementia. Vascular contributions to cognitive impairment and dementia of later life are common. Definitions of vascular cognitive impairment (VCI), neuropathology, basic science and pathophysiological aspects, role of neuroimaging and vascular and other associated risk factors, and potential opportunities for prevention and treatment are reviewed. This stat...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.6897264122962952
+        },
+        {
+          "name": "Dementia",
+          "score": 0.6303002834320068
+        },
+        {
+          "name": "Neuropathology",
+          "score": 0.45982009172439575
+        },
+        {
+          "name": "Family medicine",
+          "score": 0.3832501173019409
+        },
+        {
+          "name": "Gerontology",
+          "score": 0.33890312910079956
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Prevalence of stress, anxiety, depression among the general population during the COVID-19 pandemic: a systematic review and meta-analysis",
+      "authors": "Salari, N., Hosseinian‐Far, A., Jalali, R., Vaisi-Raygani, A., Rasoulpoor, S., Mohammadi, M., Rasoulpoor, S., & Khaledi‐Paveh, B.",
+      "year": 2020,
+      "journal": "Globalization and Health",
+      "doi": "https://doi.org/10.1186/s12992-020-00589-w",
+      "cited_by_count": 3591,
+      "is_open_access": true,
+      "oa_url": "https://globalizationandhealth.biomedcentral.com/counter/pdf/10.1186/s12992-020-00589-w",
+      "apa_citation": "Salari, N., Hosseinian‐Far, A., Jalali, R., Vaisi-Raygani, A., Rasoulpoor, S., Mohammadi, M., Rasoulpoor, S., & Khaledi‐Paveh, B. (2020). Prevalence of stress, anxiety, depression among the general population during the COVID-19 pandemic: a systematic review and meta-analysis. *Globalization and Health*. https://doi.org/10.1186/s12992-020-00589-w",
+      "openalex_id": "https://openalex.org/W3039647217",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Meta-analysis",
+          "score": 0.7887985110282898
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.7532522082328796
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.6073882579803467
+        },
+        {
+          "name": "Population",
+          "score": 0.5722426176071167
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5705841779708862
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Guidelines on the management of valvular heart disease (version 2012)",
+      "authors": "Vahanian, A., Alfieri, O., Andreotti, F., Antunes, M. J., Barón‐Esquivias, G., Baumgartner, H., Borger, M. A., Carrel, T., Bonis, M. D., Evangelista, A., Falk, V., Iung, B., Lancellotti, P., Piérard, L., Price, S., Schäfers, H., Schüler, G., Stepińska, J., Swedberg, K., ... Takkenberg, J. J.",
+      "year": 2012,
+      "journal": "European Heart Journal",
+      "doi": "https://doi.org/10.1093/eurheartj/ehs109",
+      "cited_by_count": 3559,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/eurheartj/article-pdf/33/19/2451/17893716/ehs109.pdf",
+      "apa_citation": "Vahanian, A., Alfieri, O., Andreotti, F., Antunes, M. J., Barón‐Esquivias, G., Baumgartner, H., Borger, M. A., Carrel, T., Bonis, M. D., Evangelista, A., Falk, V., Iung, B., Lancellotti, P., Piérard, L., Price, S., Schäfers, H., Schüler, G., Stepińska, J., Swedberg, K., ... Takkenberg, J. J. (2012). Guidelines on the management of valvular heart disease (version 2012). *European Heart Journal*. https://doi.org/10.1093/eurheartj/ehs109",
+      "openalex_id": "https://openalex.org/W1948348644",
+      "abstract": "peer reviewed",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9395182728767395
+        },
+        {
+          "name": "Guardian",
+          "score": 0.7005447745323181
+        },
+        {
+          "name": "Health professionals",
+          "score": 0.696412980556488
+        },
+        {
+          "name": "Judgement",
+          "score": 0.6927114129066467
+        },
+        {
+          "name": "Medical prescription",
+          "score": 0.6215099096298218
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",
+      "authors": "Dwivedi, Y. K., Hughes, L., Ismagilova, E., Aarts, G., Coombs, C., Crick, T., Duan, Y., Dwivedi, R., Edwards, J. S., Eirug, A., Galanos, V., Ilavarasan, P. V., Janssen, M., Jones, P., Kar, A. K., Kizgin, H., Kronemann, B., Lal, B., Lucini, B., ... Medaglia, R.",
+      "year": 2019,
+      "journal": "International Journal of Information Management",
+      "doi": "https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
+      "cited_by_count": 3558,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S026840121930917X",
+      "apa_citation": "Dwivedi, Y. K., Hughes, L., Ismagilova, E., Aarts, G., Coombs, C., Crick, T., Duan, Y., Dwivedi, R., Edwards, J. S., Eirug, A., Galanos, V., Ilavarasan, P. V., Janssen, M., Jones, P., Kar, A. K., Kizgin, H., Kronemann, B., Lal, B., Lucini, B., ... Medaglia, R. (2019). Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy. *International Journal of Information Management*. https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
+      "openalex_id": "https://openalex.org/W2969625533",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Pace",
+          "score": 0.8688945770263672
+        },
+        {
+          "name": "Transformative learning",
+          "score": 0.711154580116272
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.5423853993415833
+        },
+        {
+          "name": "Multidisciplinary approach",
+          "score": 0.5423179268836975
+        },
+        {
+          "name": "Supply chain",
+          "score": 0.44495099782943726
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates",
+      "authors": "Eklund, A., Nichols, T. E., & Knutsson, H.",
+      "year": 2016,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "doi": "https://doi.org/10.1073/pnas.1602413113",
+      "cited_by_count": 3556,
+      "is_open_access": true,
+      "oa_url": "https://www.pnas.org/content/pnas/113/28/7900.full.pdf",
+      "apa_citation": "Eklund, A., Nichols, T. E., & Knutsson, H. (2016). Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates. *Proceedings of the National Academy of Sciences*. https://doi.org/10.1073/pnas.1602413113",
+      "openalex_id": "https://openalex.org/W2134305330",
+      "abstract": "Significance Functional MRI (fMRI) is 25 years old, yet surprisingly its most common statistical methods have not been validated using real data. Here, we used resting-state fMRI data from 499 healthy controls to conduct 3 million task group analyses. Using this null data with different experimental designs, we estimate the incidence of significant results. In theory, we should find 5% false positives (for a significance threshold of 5%), but instead we found that the most common software packag...",
+      "concepts": [
+        {
+          "name": "Inference",
+          "score": 0.6209074258804321
+        },
+        {
+          "name": "Parametric statistics",
+          "score": 0.6036913394927979
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5876820087432861
+        },
+        {
+          "name": "Permutation (music)",
+          "score": 0.5727932453155518
+        },
+        {
+          "name": "Voxel",
+          "score": 0.5578142404556274
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "ESC/EAS Guidelines for the management of dyslipidaemias: The Task Force for the management of dyslipidaemias of the European Society of Cardiology (ESC) and the European Atherosclerosis Society (EAS)",
+      "authors": "Reiner, Ž., Catapano, A. L., Backer, G. D., Graham, I., Taskinen, M., Wiklund, O., Agewall, S., Alegría, E., Chapman, M. J., Durrington, P. N., Erdine, S., Halcox, J., Hobbs, R., Kjekshus, J., Filardi, P. P., Riccardi, G., Storey, R. F., Wood, D. M., Bax, J. J., ... Vahanian, A.",
+      "year": 2011,
+      "journal": "European Heart Journal",
+      "doi": "https://doi.org/10.1093/eurheartj/ehr158",
+      "cited_by_count": 3520,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/eurheartj/article-pdf/32/14/1769/17892982/ehr158.pdf",
+      "apa_citation": "Reiner, Ž., Catapano, A. L., Backer, G. D., Graham, I., Taskinen, M., Wiklund, O., Agewall, S., Alegría, E., Chapman, M. J., Durrington, P. N., Erdine, S., Halcox, J., Hobbs, R., Kjekshus, J., Filardi, P. P., Riccardi, G., Storey, R. F., Wood, D. M., Bax, J. J., ... Vahanian, A. (2011). ESC/EAS Guidelines for the management of dyslipidaemias: The Task Force for the management of dyslipidaemias of the European Society of Cardiology (ESC) and the European Atherosclerosis Society (EAS). *European Heart Journal*. https://doi.org/10.1093/eurheartj/ehr158",
+      "openalex_id": "https://openalex.org/W1972661406",
+      "abstract": "Cardiovascular disease (CVD) due to atherosclerosis of the arterial vessel wall and to thrombosis is the foremost cause of premature mortality and of disability-adjusted life years (DALYs) in Europe, and is also increasingly common in developing countries.1 In the European Union, the economic cost of CVD represents annually E192 billion1 in direct and indirect healthcare costs. The main clinical entities are coronary artery disease (CAD), ischaemic stroke, and peripheral arterial disease (PAD). ...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9676251411437988
+        },
+        {
+          "name": "Task force",
+          "score": 0.763761043548584
+        },
+        {
+          "name": "Cardiology",
+          "score": 0.4184780418872833
+        },
+        {
+          "name": "Intensive care medicine",
+          "score": 0.3846200406551361
+        },
+        {
+          "name": "Public administration",
+          "score": 0.0
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Guided Search 2.0 A revised model of visual search",
+      "authors": "Wolfe, J. M.",
+      "year": 1994,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/bf03200774",
+      "cited_by_count": 3510,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/BF03200774.pdf",
+      "apa_citation": "Wolfe, J. M. (1994). Guided Search 2.0 A revised model of visual search. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/bf03200774",
+      "openalex_id": "https://openalex.org/W2093353037",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Visual search",
+          "score": 0.8695532083511353
+        },
+        {
+          "name": "Software deployment",
+          "score": 0.6560733914375305
+        },
+        {
+          "name": "Visual field",
+          "score": 0.5453930497169495
+        },
+        {
+          "name": "Psychology",
+          "score": 0.4925573468208313
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.47952699661254883
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Internet of things: Vision, applications and research challenges",
+      "authors": "Miorandi, D., Sicari, S., Pellegrini, F. D., & Chlamtac, I.",
+      "year": 2012,
+      "journal": "Ad Hoc Networks",
+      "doi": "https://doi.org/10.1016/j.adhoc.2012.02.016",
+      "cited_by_count": 3504,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S1570870512000674",
+      "apa_citation": "Miorandi, D., Sicari, S., Pellegrini, F. D., & Chlamtac, I. (2012). Internet of things: Vision, applications and research challenges. *Ad Hoc Networks*. https://doi.org/10.1016/j.adhoc.2012.02.016",
+      "openalex_id": "https://openalex.org/W2119046642",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Software deployment",
+          "score": 0.7713974714279175
+        },
+        {
+          "name": "The Internet",
+          "score": 0.7427300214767456
+        },
+        {
+          "name": "Realm",
+          "score": 0.7029637098312378
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6695201396942139
+        },
+        {
+          "name": "Internet of Things",
+          "score": 0.6401377320289612
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Acceptability of healthcare interventions: an overview of reviews and development of a theoretical framework",
+      "authors": "Sekhon, M., Cartwright, M., & Francis, J.",
+      "year": 2017,
+      "journal": "BMC Health Services Research",
+      "doi": "https://doi.org/10.1186/s12913-017-2031-8",
+      "cited_by_count": 3481,
+      "is_open_access": true,
+      "oa_url": "https://bmchealthservres.biomedcentral.com/track/pdf/10.1186/s12913-017-2031-8",
+      "apa_citation": "Sekhon, M., Cartwright, M., & Francis, J. (2017). Acceptability of healthcare interventions: an overview of reviews and development of a theoretical framework. *BMC Health Services Research*. https://doi.org/10.1186/s12913-017-2031-8",
+      "openalex_id": "https://openalex.org/W2582406074",
+      "abstract": "Despite frequent claims that healthcare interventions have assessed acceptability, it is evident that acceptability research could be more robust. The proposed definition of acceptability and the TFA can inform assessment tools and evaluations of the acceptability of new or existing interventions.",
+      "concepts": [
+        {
+          "name": "Nursing research",
+          "score": 0.8561488389968872
+        },
+        {
+          "name": "Health informatics",
+          "score": 0.8357006311416626
+        },
+        {
+          "name": "Health administration",
+          "score": 0.7926139831542969
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6904008984565735
+        },
+        {
+          "name": "Public health",
+          "score": 0.5845615863800049
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Standards of Medical Care in Diabetes—2010",
+      "authors": "",
+      "year": 2009,
+      "journal": "Diabetes Care",
+      "doi": "https://doi.org/10.2337/dc10-s011",
+      "cited_by_count": 3435,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": " (2009). Standards of Medical Care in Diabetes—2010. *Diabetes Care*. https://doi.org/10.2337/dc10-s011",
+      "openalex_id": "https://openalex.org/W2596624061",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9239293336868286
+        },
+        {
+          "name": "Diabetes mellitus",
+          "score": 0.7962737083435059
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.4641040563583374
+        },
+        {
+          "name": "Intensive care medicine",
+          "score": 0.3803635239601135
+        },
+        {
+          "name": "Family medicine",
+          "score": 0.3283102512359619
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Guidelines for the Management of Aneurysmal Subarachnoid Hemorrhage",
+      "authors": "Connolly, E. S., Rabinstein, A. A., Carhuapoma, J. R., Derdeyn, C. P., Dion, J. E., Higashida, R. T., Hoh, B. L., Kirkness, C. J., Naidech, A. M., Ogilvy, C. S., Patel, A. B., Thompson, B. G., & Vespa, P.",
+      "year": 2012,
+      "journal": "Stroke",
+      "doi": "https://doi.org/10.1161/str.0b013e3182587839",
+      "cited_by_count": 3426,
+      "is_open_access": true,
+      "oa_url": "https://www.ahajournals.org/doi/pdf/10.1161/STR.0b013e3182587839",
+      "apa_citation": "Connolly, E. S., Rabinstein, A. A., Carhuapoma, J. R., Derdeyn, C. P., Dion, J. E., Higashida, R. T., Hoh, B. L., Kirkness, C. J., Naidech, A. M., Ogilvy, C. S., Patel, A. B., Thompson, B. G., & Vespa, P. (2012). Guidelines for the Management of Aneurysmal Subarachnoid Hemorrhage. *Stroke*. https://doi.org/10.1161/str.0b013e3182587839",
+      "openalex_id": "https://openalex.org/W2157006832",
+      "abstract": "Purpose— The aim of this guideline is to present current and comprehensive recommendations for the diagnosis and treatment of aneurysmal subarachnoid hemorrhage (aSAH). Methods— A formal literature search of MEDLINE (November 1, 2006, through May 1, 2010) was performed. Data were synthesized with the use of evidence tables. Writing group members met by teleconference to discuss data-derived recommendations. The American Heart Association Stroke Council's Levels of Evidence grading algorithm was ...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9538083076477051
+        },
+        {
+          "name": "Guideline",
+          "score": 0.8071682453155518
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.5708175897598267
+        },
+        {
+          "name": "Subarachnoid hemorrhage",
+          "score": 0.5491358637809753
+        },
+        {
+          "name": "Intensive care medicine",
+          "score": 0.48253437876701355
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A guide to using the Theoretical Domains Framework of behaviour change to investigate implementation problems",
+      "authors": "Atkins, L., Francis, J., Islam, R., O’Connor, D., Patey, A. M., Ivers, N., Foy, R., Duncan, E., Colquhoun, H., Grimshaw, J., Lawton, R., & Michie, S.",
+      "year": 2017,
+      "journal": "Implementation Science",
+      "doi": "https://doi.org/10.1186/s13012-017-0605-9",
+      "cited_by_count": 3424,
+      "is_open_access": true,
+      "oa_url": "https://implementationscience.biomedcentral.com/track/pdf/10.1186/s13012-017-0605-9",
+      "apa_citation": "Atkins, L., Francis, J., Islam, R., O’Connor, D., Patey, A. M., Ivers, N., Foy, R., Duncan, E., Colquhoun, H., Grimshaw, J., Lawton, R., & Michie, S. (2017). A guide to using the Theoretical Domains Framework of behaviour change to investigate implementation problems. *Implementation Science*. https://doi.org/10.1186/s13012-017-0605-9",
+      "openalex_id": "https://openalex.org/W2674995983",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Health informatics",
+          "score": 0.7734062671661377
+        },
+        {
+          "name": "Health services research",
+          "score": 0.6856769323348999
+        },
+        {
+          "name": "Health administration",
+          "score": 0.6835461258888245
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6564823389053345
+        },
+        {
+          "name": "Public health",
+          "score": 0.5642696619033813
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Management of Hyperglycemia in Type 2 Diabetes, 2018. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)",
+      "authors": "Davies, M. J., D’Alessio, D. A., Fradkin, J., Kernan, W. N., Mathieu, C., Mingrone, G., Rossing, P., Τσάπας, Α., Wexler, D. J., & Buse, J. B.",
+      "year": 2018,
+      "journal": "Diabetes Care",
+      "doi": "https://doi.org/10.2337/dci18-0033",
+      "cited_by_count": 3406,
+      "is_open_access": true,
+      "oa_url": "https://care.diabetesjournals.org/content/diacare/41/12/2669.full.pdf",
+      "apa_citation": "Davies, M. J., D’Alessio, D. A., Fradkin, J., Kernan, W. N., Mathieu, C., Mingrone, G., Rossing, P., Τσάπας, Α., Wexler, D. J., & Buse, J. B. (2018). Management of Hyperglycemia in Type 2 Diabetes, 2018. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD). *Diabetes Care*. https://doi.org/10.2337/dci18-0033",
+      "openalex_id": "https://openalex.org/W2894993577",
+      "abstract": "The American Diabetes Association and the European Association for the Study of Diabetes convened a panel to update the prior position statements, published in 2012 and 2015, on the management of type 2 diabetes in adults. A systematic evaluation of the literature since 2014 informed new recommendations. These include additional focus on lifestyle management and diabetes self-management education and support. For those with obesity, efforts targeting weight loss, including lifestyle, medication,...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9381700754165649
+        },
+        {
+          "name": "Diabetes mellitus",
+          "score": 0.7976880073547363
+        },
+        {
+          "name": "Type 2 diabetes",
+          "score": 0.7766242623329163
+        },
+        {
+          "name": "Kidney disease",
+          "score": 0.5493159890174866
+        },
+        {
+          "name": "Diabetes management",
+          "score": 0.4763753116130829
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity MRI",
+      "authors": "Schaefer, A., Kong, R., Gordon, E. M., Laumann, T. O., Zuo, X., Holmes, A. J., Eickhoff, S. B., & Yeo, B. T.",
+      "year": 2017,
+      "journal": "Cerebral Cortex",
+      "doi": "https://doi.org/10.1093/cercor/bhx179",
+      "cited_by_count": 3390,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/cercor/article-pdf/28/9/3095/25696343/bhx179.pdf",
+      "apa_citation": "Schaefer, A., Kong, R., Gordon, E. M., Laumann, T. O., Zuo, X., Holmes, A. J., Eickhoff, S. B., & Yeo, B. T. (2017). Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity MRI. *Cerebral Cortex*. https://doi.org/10.1093/cercor/bhx179",
+      "openalex_id": "https://openalex.org/W2951617899",
+      "abstract": "A central goal in systems neuroscience is the parcellation of the cerebral cortex into discrete neurobiological \"atoms\". Resting-state functional magnetic resonance imaging (rs-fMRI) offers the possibility of in vivo human cortical parcellation. Almost all previous parcellations relied on 1 of 2 approaches. The local gradient approach detects abrupt transitions in functional connectivity patterns. These transitions potentially reflect cortical areal boundaries defined by histology or visuotopic ...",
+      "concepts": [
+        {
+          "name": "Neuroscience",
+          "score": 0.7502650022506714
+        },
+        {
+          "name": "Functional connectivity",
+          "score": 0.6556547284126282
+        },
+        {
+          "name": "Cerebral cortex",
+          "score": 0.6135917901992798
+        },
+        {
+          "name": "Psychology",
+          "score": 0.46444278955459595
+        },
+        {
+          "name": "Human brain",
+          "score": 0.4431428909301758
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The interdisciplinary study of coordination",
+      "authors": "Malone, T. W., & Crowston, K.",
+      "year": 1994,
+      "journal": "ACM Computing Surveys",
+      "doi": "https://doi.org/10.1145/174666.174668",
+      "cited_by_count": 3382,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/174666.174668",
+      "apa_citation": "Malone, T. W., & Crowston, K. (1994). The interdisciplinary study of coordination. *ACM Computing Surveys*. https://doi.org/10.1145/174666.174668",
+      "openalex_id": "https://openalex.org/W2128677857",
+      "abstract": "This survey characterizes an emerging research area, sometimes called coordination theory , that focuses on the interdisciplinary study of coordination. Research in this area uses and extends ideas about coordination from disciplines such as computer science, organization theory, operations research, economics, linguistics, and psychology. A key insight of the framework presented here is that coordination can be seen as the process of managing dependencies among activities. Further progress, the...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7966787815093994
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.6238172054290771
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.5562242269515991
+        },
+        {
+          "name": "Key (lock)",
+          "score": 0.524217963218689
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.5114833116531372
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Efficient multi-scale 3D CNN with fully connected CRF for accurate brain lesion segmentation",
+      "authors": "Kamnitsas, K., Ledig, C., Newcombe, V., Simpson, J., Kane, A. D., Menon, D., Rueckert, D., & Glocker, B.",
+      "year": 2016,
+      "journal": "Medical Image Analysis",
+      "doi": "https://doi.org/10.1016/j.media.2016.10.004",
+      "cited_by_count": 3358,
+      "is_open_access": true,
+      "oa_url": "https://ars.els-cdn.com/content/image/1-s2.0-S1361841516301839-fx1_lrg.jpg",
+      "apa_citation": "Kamnitsas, K., Ledig, C., Newcombe, V., Simpson, J., Kane, A. D., Menon, D., Rueckert, D., & Glocker, B. (2016). Efficient multi-scale 3D CNN with fully connected CRF for accurate brain lesion segmentation. *Medical Image Analysis*. https://doi.org/10.1016/j.media.2016.10.004",
+      "openalex_id": "https://openalex.org/W2301358467",
+      "abstract": "We propose a dual pathway, 11-layers deep, three-dimensional Convolutional Neural Network for the challenging task of brain lesion segmentation. The devised architecture is the result of an in-depth analysis of the limitations of current networks proposed for similar applications. To overcome the computational burden of processing 3D medical scans, we have devised an efficient and effective dense training scheme which joins the processing of adjacent image patches into one pass through the netwo...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7925046682357788
+        },
+        {
+          "name": "Conditional random field",
+          "score": 0.6892216801643372
+        },
+        {
+          "name": "Discriminative model",
+          "score": 0.685951292514801
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.650721549987793
+        },
+        {
+          "name": "Segmentation",
+          "score": 0.6506185531616211
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A manifesto for reproducible science",
+      "authors": "Munafò, M. R., Nosek, B. A., Bishop, D., Button, K. S., Chambers, C., Sert, N. P. d., Simonsohn, U., Wagenmakers, E., Ware, J. J., & Ioannidis, J. P. A.",
+      "year": 2017,
+      "journal": "Nature Human Behaviour",
+      "doi": "https://doi.org/10.1038/s41562-016-0021",
+      "cited_by_count": 3354,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41562-016-0021.pdf",
+      "apa_citation": "Munafò, M. R., Nosek, B. A., Bishop, D., Button, K. S., Chambers, C., Sert, N. P. d., Simonsohn, U., Wagenmakers, E., Ware, J. J., & Ioannidis, J. P. A. (2017). A manifesto for reproducible science. *Nature Human Behaviour*. https://doi.org/10.1038/s41562-016-0021",
+      "openalex_id": "https://openalex.org/W2570760970",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Credibility",
+          "score": 0.8396131992340088
+        },
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.7133787870407104
+        },
+        {
+          "name": "Manifesto",
+          "score": 0.6783797740936279
+        },
+        {
+          "name": "Reliability (semiconductor)",
+          "score": 0.576008677482605
+        },
+        {
+          "name": "Incentive",
+          "score": 0.5660288333892822
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Depression and Pain Comorbidity",
+      "authors": "Bair, M. J., Robinson, R., Katon, W., & Kroenke, K.",
+      "year": 2003,
+      "journal": "Archives of Internal Medicine",
+      "doi": "https://doi.org/10.1001/archinte.163.20.2433",
+      "cited_by_count": 3308,
+      "is_open_access": true,
+      "oa_url": "https://jamanetwork.com/journals/jamainternalmedicine/articlepdf/216320/ira30040_2433_2445.pdf",
+      "apa_citation": "Bair, M. J., Robinson, R., Katon, W., & Kroenke, K. (2003). Depression and Pain Comorbidity. *Archives of Internal Medicine*. https://doi.org/10.1001/archinte.163.20.2433",
+      "openalex_id": "https://openalex.org/W2148694444",
+      "abstract": "Because depression and painful symptoms commonly occur together, we conducted a literature review to determine the prevalence of both conditions and the effects of comorbidity on diagnosis, clinical outcomes, and treatment. The prevalences of pain in depressed cohorts and depression in pain cohorts are higher than when these conditions are individually examined. The presence of pain negatively affects the recognition and treatment of depression. When pain is moderate to severe, impairs function,...",
+      "concepts": [
+        {
+          "name": "Depression (economics)",
+          "score": 0.8724508285522461
+        },
+        {
+          "name": "Comorbidity",
+          "score": 0.7948011755943298
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5937235951423645
+        },
+        {
+          "name": "Depressive symptoms",
+          "score": 0.5675640106201172
+        },
+        {
+          "name": "Quality of life (healthcare)",
+          "score": 0.5540077090263367
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Human Connectome: A Structural Description of the Human Brain",
+      "authors": "Sporns, O., Tononi, G., & Kötter, R.",
+      "year": 2005,
+      "journal": "PLoS Computational Biology",
+      "doi": "https://doi.org/10.1371/journal.pcbi.0010042",
+      "cited_by_count": 3298,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.0010042&type=printable",
+      "apa_citation": "Sporns, O., Tononi, G., & Kötter, R. (2005). The Human Connectome: A Structural Description of the Human Brain. *PLoS Computational Biology*. https://doi.org/10.1371/journal.pcbi.0010042",
+      "openalex_id": "https://openalex.org/W2146693559",
+      "abstract": "The connection matrix of the human brain (the human \"connectome\") represents an indispensable foundation for basic and applied neurobiological research. However, the network of anatomical connections linking the neuronal elements of the human brain is still largely unknown. While some databases or collations of large-scale anatomical connection patterns exist for other mammalian species, there is currently no connection matrix of the human brain, nor is there a coordinated research effort to col...",
+      "concepts": [
+        {
+          "name": "Connectome",
+          "score": 0.8524302244186401
+        },
+        {
+          "name": "Human brain",
+          "score": 0.6933721899986267
+        },
+        {
+          "name": "Connection (principal bundle)",
+          "score": 0.6655476689338684
+        },
+        {
+          "name": "Human Connectome Project",
+          "score": 0.5971658825874329
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5618410110473633
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Neuropsychological assessment.",
+      "authors": "Cipolotti, L., & Warrington, E. K.",
+      "year": 1995,
+      "journal": "Journal of Neurology Neurosurgery & Psychiatry",
+      "doi": "https://doi.org/10.1136/jnnp.58.6.655",
+      "cited_by_count": 3250,
+      "is_open_access": true,
+      "oa_url": "https://jnnp.bmj.com/content/jnnp/58/6/655.full.pdf",
+      "apa_citation": "Cipolotti, L., & Warrington, E. K. (1995). Neuropsychological assessment.. *Journal of Neurology Neurosurgery & Psychiatry*. https://doi.org/10.1136/jnnp.58.6.655",
+      "openalex_id": "https://openalex.org/W4211142904",
+      "abstract": "Neuropsychological assessment",
+      "concepts": [
+        {
+          "name": "Neuropsychology",
+          "score": 0.6393141746520996
+        },
+        {
+          "name": "Neuropsychological assessment",
+          "score": 0.5744800567626953
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5305500626564026
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.22165608406066895
+        },
+        {
+          "name": "Cognition",
+          "score": 0.185777485370636
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Global, regional, and national burden of stroke, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016",
+      "authors": "Johnson, C. O., Nguyen, M., Roth, G. A., Nichols, E., Alam, S., Abate, D., Abd-Allah, F., Abdelalim, A., Abraha, H. N., Abu-Rmeileh, N. M., Adebayo, O., Adeoye, A. M., Agarwal, G., Agrawal, S., Aichour, A. N., Aichour, I., Aichour, M. T. E., Alahdab, F., Ali, R., ... Alvis‐Guzmán, N.",
+      "year": 2019,
+      "journal": "The Lancet Neurology",
+      "doi": "https://doi.org/10.1016/s1474-4422(19)30034-1",
+      "cited_by_count": 3244,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S1474442219300341/pdf",
+      "apa_citation": "Johnson, C. O., Nguyen, M., Roth, G. A., Nichols, E., Alam, S., Abate, D., Abd-Allah, F., Abdelalim, A., Abraha, H. N., Abu-Rmeileh, N. M., Adebayo, O., Adeoye, A. M., Agarwal, G., Agrawal, S., Aichour, A. N., Aichour, I., Aichour, M. T. E., Alahdab, F., Ali, R., ... Alvis‐Guzmán, N. (2019). Global, regional, and national burden of stroke, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016. *The Lancet Neurology*. https://doi.org/10.1016/s1474-4422(19)30034-1",
+      "openalex_id": "https://openalex.org/W2921112006",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Burden of disease",
+          "score": 0.7330924272537231
+        },
+        {
+          "name": "Stroke (engine)",
+          "score": 0.686752200126648
+        },
+        {
+          "name": "Disease",
+          "score": 0.5318987369537354
+        },
+        {
+          "name": "Medicine",
+          "score": 0.47889581322669983
+        },
+        {
+          "name": "Disease burden",
+          "score": 0.4495771825313568
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis",
+      "authors": "Cipriani, A., Furukawa, T. A., Salanti, G., Chaimani, A., Atkinson, L., Ogawa, Y., Leucht, S., Ruhé, H. G., Turner, E. H., Higgins, J. P. T., Egger, M., Takeshima, N., Hayasaka, Y., Imai, H., Shinohara, K., Tajika, A., Ioannidis, J. P. A., & Geddes, J.",
+      "year": 2018,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(17)32802-7",
+      "cited_by_count": 3242,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673617328027/pdf",
+      "apa_citation": "Cipriani, A., Furukawa, T. A., Salanti, G., Chaimani, A., Atkinson, L., Ogawa, Y., Leucht, S., Ruhé, H. G., Turner, E. H., Higgins, J. P. T., Egger, M., Takeshima, N., Hayasaka, Y., Imai, H., Shinohara, K., Tajika, A., Ioannidis, J. P. A., & Geddes, J. (2018). Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis. *The Lancet*. https://doi.org/10.1016/s0140-6736(17)32802-7",
+      "openalex_id": "https://openalex.org/W2788337440",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.6981009244918823
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.611363410949707
+        },
+        {
+          "name": "Meta-analysis",
+          "score": 0.5947096347808838
+        },
+        {
+          "name": "PsycINFO",
+          "score": 0.5828796625137329
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.562221348285675
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Consensus statement on concussion in sport—the 5<sup>th</sup> international conference on concussion in sport held in Berlin, October 2016",
+      "authors": "McCrory, P., Meeuwisse, W., Dvořák, J., Aubry, M., Bailes, J. E., Broglio, S. P., Cantu, R. C., Cassidy, D. J., Echemendía, R. J., Castellani, R. J., Davis, G. A., Ellenbogen, R., Emery, C. A., Engebretsen, L., Feddermann‐Demont, N., Giza, C. C., Guskiewicz, K. M., Herring, S. A., Iverson, G. L., ... Johnston, K. M.",
+      "year": 2017,
+      "journal": "British Journal of Sports Medicine",
+      "doi": "https://doi.org/10.1136/bjsports-2017-097699",
+      "cited_by_count": 3225,
+      "is_open_access": true,
+      "oa_url": "https://bjsm.bmj.com/content/bjsports/51/11/838.full.pdf",
+      "apa_citation": "McCrory, P., Meeuwisse, W., Dvořák, J., Aubry, M., Bailes, J. E., Broglio, S. P., Cantu, R. C., Cassidy, D. J., Echemendía, R. J., Castellani, R. J., Davis, G. A., Ellenbogen, R., Emery, C. A., Engebretsen, L., Feddermann‐Demont, N., Giza, C. C., Guskiewicz, K. M., Herring, S. A., Iverson, G. L., ... Johnston, K. M. (2017). Consensus statement on concussion in sport—the 5<sup>th</sup> international conference on concussion in sport held in Berlin, October 2016. *British Journal of Sports Medicine*. https://doi.org/10.1136/bjsports-2017-097699",
+      "openalex_id": "https://openalex.org/W2610287704",
+      "abstract": "The 2017 Concussion in Sport Group (CISG) consensus statement is designed to build on the principles outlined in the previous statements1–4 and to develop further conceptual understanding of sport-related concussion (SRC) using an expert consensus-based approach. This document is developed for physicians and healthcare providers who are involved in athlete care, whether at a recreational, elite or professional level. While agreement exists on the principal messages conveyed by this document, the...",
+      "concepts": [
+        {
+          "name": "Concussion",
+          "score": 0.9294537305831909
+        },
+        {
+          "name": "Statement (logic)",
+          "score": 0.6257403492927551
+        },
+        {
+          "name": "Medicine",
+          "score": 0.42768242955207825
+        },
+        {
+          "name": "Physical therapy",
+          "score": 0.4123748540878296
+        },
+        {
+          "name": "Poison control",
+          "score": 0.3874359130859375
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "From the Editors: Common method variance in international business research",
+      "authors": "Chang, S., Witteloostuijn, A. v., & Eden, L.",
+      "year": 2010,
+      "journal": "Journal of International Business Studies",
+      "doi": "https://doi.org/10.1057/jibs.2009.88",
+      "cited_by_count": 3215,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1057/jibs.2009.88.pdf",
+      "apa_citation": "Chang, S., Witteloostuijn, A. v., & Eden, L. (2010). From the Editors: Common method variance in international business research. *Journal of International Business Studies*. https://doi.org/10.1057/jibs.2009.88",
+      "openalex_id": "https://openalex.org/W1965354703",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Respondent",
+          "score": 0.8458383083343506
+        },
+        {
+          "name": "International business",
+          "score": 0.8378206491470337
+        },
+        {
+          "name": "Variance (accounting)",
+          "score": 0.5928341746330261
+        },
+        {
+          "name": "Economics",
+          "score": 0.389276921749115
+        },
+        {
+          "name": "Management",
+          "score": 0.36638736724853516
+        }
+      ],
+      "type": "article"
+    }
+  ]
+}

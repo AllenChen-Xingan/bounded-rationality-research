@@ -1,0 +1,3588 @@
+{
+  "query": "decision under uncertainty",
+  "total_count": 16910,
+  "page": 1,
+  "per_page": 100,
+  "total_pages": 170,
+  "search_date": "2026-01-17T13:25:21.886486",
+  "filters": {
+    "concept": "Psychology",
+    "concepts": null,
+    "from_year": 1980,
+    "to_year": null,
+    "cited_by_count": ">50",
+    "open_access": false,
+    "peer_reviewed": false,
+    "type": null
+  },
+  "results": [
+    {
+      "title": "Interrater reliability: the kappa statistic",
+      "authors": "McHugh, M. L.",
+      "year": 2012,
+      "journal": "Biochemia Medica",
+      "doi": "https://doi.org/10.11613/bm.2012.031",
+      "cited_by_count": 16979,
+      "is_open_access": true,
+      "oa_url": "https://www.biochemia-medica.com/assets/images/upload/xml_tif/McHugh_ML_Interrater_reliability.pdf",
+      "apa_citation": "McHugh, M. L. (2012). Interrater reliability: the kappa statistic. *Biochemia Medica*. https://doi.org/10.11613/bm.2012.031",
+      "openalex_id": "https://openalex.org/W4294214983",
+      "abstract": "The kappa statistic is frequently used to test interrater reliability. The importance of rater reliability lies in the fact that it represents the extent to which the data collected in the study are correct representations of the variables measured. Measurement of the extent to which data collectors (raters) assign the same score to the same variable is called interrater reliability. While there have been a variety of methods to measure interrater reliability, traditionally it was measured as pe...",
+      "concepts": [
+        {
+          "name": "Inter-rater reliability",
+          "score": 0.9371601939201355
+        },
+        {
+          "name": "Kappa",
+          "score": 0.9176545143127441
+        },
+        {
+          "name": "Cohen's kappa",
+          "score": 0.8532609939575195
+        },
+        {
+          "name": "Statistics",
+          "score": 0.7385140061378479
+        },
+        {
+          "name": "Statistic",
+          "score": 0.6150709390640259
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 2015: elaboration and explanation",
+      "authors": "Shamseer, L., Moher, D., Clarke, M., Ghersi, D., Liberati, A., Petticrew, M., Shekelle, P., Stewart, L., & Group, t. P.",
+      "year": 2015,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj.g7647",
+      "cited_by_count": 12459,
+      "is_open_access": true,
+      "oa_url": "https://www.bmj.com/content/bmj/349/bmj.g7647.full.pdf",
+      "apa_citation": "Shamseer, L., Moher, D., Clarke, M., Ghersi, D., Liberati, A., Petticrew, M., Shekelle, P., Stewart, L., & Group, t. P. (2015). Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 2015: elaboration and explanation. *BMJ*. https://doi.org/10.1136/bmj.g7647",
+      "openalex_id": "https://openalex.org/W2169205464",
+      "abstract": "Protocols of systematic reviews and meta-analyses allow for planning and documentation of review methods, act as a guard against arbitrary decision making during review conduct, enable readers to assess for the presence of selective reporting against completed reviews, and, when made publicly available, reduce duplication of efforts and potentially prompt collaboration. Evidence documenting the existence of selective reporting and excessive duplication of reviews on the same or similar topics is...",
+      "concepts": [
+        {
+          "name": "Systematic review",
+          "score": 0.878695547580719
+        },
+        {
+          "name": "Checklist",
+          "score": 0.7597661018371582
+        },
+        {
+          "name": "Documentation",
+          "score": 0.6980762481689453
+        },
+        {
+          "name": "Protocol (science)",
+          "score": 0.6539945006370544
+        },
+        {
+          "name": "Guideline",
+          "score": 0.5620622038841248
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The job demands-resources model of burnout.",
+      "authors": "Demerouti, E., Bakker, A. B., Nachreiner, F., & Schaufeli, W. B.",
+      "year": 2001,
+      "journal": "Journal of Applied Psychology",
+      "doi": "https://doi.org/10.1037/0021-9010.86.3.499",
+      "cited_by_count": 10748,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Demerouti, E., Bakker, A. B., Nachreiner, F., & Schaufeli, W. B. (2001). The job demands-resources model of burnout.. *Journal of Applied Psychology*. https://doi.org/10.1037/0021-9010.86.3.499",
+      "openalex_id": "https://openalex.org/W2127625785",
+      "abstract": "The job demands-resources (JD-R) model proposes that working conditions can be categorized into 2 broad categories, job demands and job resources. that are differentially related to specific outcomes. A series of LISREL analyses using self-reports as well as observer ratings of the working conditions provided strong evidence for the JD-R model: Job demands are primarily related to the exhaustion component of burnout, whereas (lack of) job resources are primarily related to disengagement. Highly ...",
+      "concepts": [
+        {
+          "name": "LISREL",
+          "score": 0.8365032076835632
+        },
+        {
+          "name": "Disengagement theory",
+          "score": 0.80501389503479
+        },
+        {
+          "name": "Burnout",
+          "score": 0.7481814622879028
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6993141770362854
+        },
+        {
+          "name": "Occupational burnout",
+          "score": 0.631545901298523
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Untitled",
+      "authors": "Henseler, J., Ringle, C. M., & Sinkovics, R. R.",
+      "year": 2009,
+      "journal": "Research Portal (King's College London)",
+      "doi": "https://doi.org/10.1108/s1474-7979(2009)0000020014",
+      "cited_by_count": 10407,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Henseler, J., Ringle, C. M., & Sinkovics, R. R. (2009). Untitled. *Research Portal (King's College London)*. https://doi.org/10.1108/s1474-7979(2009)0000020014",
+      "openalex_id": "https://openalex.org/W3122877168",
+      "abstract": "\\n Contains fulltext :\\n 82505.pdf (Publisher’s version ) (Closed access)\\n",
+      "concepts": [
+        {
+          "name": "Partial least squares regression",
+          "score": 0.5872072577476501
+        },
+        {
+          "name": "Path analysis (statistics)",
+          "score": 0.5380785465240479
+        },
+        {
+          "name": "Status quo",
+          "score": 0.5248080492019653
+        },
+        {
+          "name": "PsycINFO",
+          "score": 0.5153464674949646
+        },
+        {
+          "name": "International marketing",
+          "score": 0.4650719165802002
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "Saturation in qualitative research: exploring its conceptualization and operationalization",
+      "authors": "Saunders, B., Sim, J., Kingstone, T., Baker, S., Waterfield, J., Bartlam, B., Burroughs, H., & Jinks, C.",
+      "year": 2017,
+      "journal": "Quality & Quantity",
+      "doi": "https://doi.org/10.1007/s11135-017-0574-8",
+      "cited_by_count": 10296,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11135-017-0574-8.pdf",
+      "apa_citation": "Saunders, B., Sim, J., Kingstone, T., Baker, S., Waterfield, J., Bartlam, B., Burroughs, H., & Jinks, C. (2017). Saturation in qualitative research: exploring its conceptualization and operationalization. *Quality & Quantity*. https://doi.org/10.1007/s11135-017-0574-8",
+      "openalex_id": "https://openalex.org/W2754799758",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Operationalization",
+          "score": 0.9004843235015869
+        },
+        {
+          "name": "Conceptualization",
+          "score": 0.8404055237770081
+        },
+        {
+          "name": "Equivocation",
+          "score": 0.6668863296508789
+        },
+        {
+          "name": "Saturation (graph theory)",
+          "score": 0.6586769819259644
+        },
+        {
+          "name": "Epistemology",
+          "score": 0.4767659306526184
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Calculating and reporting effect sizes to facilitate cumulative science: a practical primer for t-tests and ANOVAs",
+      "authors": "Lakens, D.",
+      "year": 2013,
+      "journal": "Frontiers in Psychology",
+      "doi": "https://doi.org/10.3389/fpsyg.2013.00863",
+      "cited_by_count": 9088,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2013.00863/pdf",
+      "apa_citation": "Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: a practical primer for t-tests and ANOVAs. *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2013.00863",
+      "openalex_id": "https://openalex.org/W2137070227",
+      "abstract": "Effect sizes are the most important outcome of empirical studies. Most articles on effect sizes highlight their importance to communicate the practical significance of results. For scientists themselves, effect sizes are most useful because they facilitate cumulative science. Effect sizes can be used to determine the sample size for follow-up studies, or examining effects across studies. This article aims to provide a practical primer on how to calculate and report effect sizes for t-tests and A...",
+      "concepts": [
+        {
+          "name": "Sample size determination",
+          "score": 0.7137646675109863
+        },
+        {
+          "name": "Meta-analysis",
+          "score": 0.5785481929779053
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5245780348777771
+        },
+        {
+          "name": "Statistical power",
+          "score": 0.5112433433532715
+        },
+        {
+          "name": "Analysis of variance",
+          "score": 0.4967814087867737
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "CONSORT 2010 Explanation and Elaboration: updated guidelines for reporting parallel group randomised trials",
+      "authors": "Moher, D., Hopewell, S., Schulz, K. F., Montori, V. M., Gøtzsche, P. C., Devereaux, P., Elbourne, D., Egger, M., & Altman, D.",
+      "year": 2010,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj.c869",
+      "cited_by_count": 8728,
+      "is_open_access": true,
+      "oa_url": "https://www.bmj.com/content/bmj/340/bmj.c869.full.pdf",
+      "apa_citation": "Moher, D., Hopewell, S., Schulz, K. F., Montori, V. M., Gøtzsche, P. C., Devereaux, P., Elbourne, D., Egger, M., & Altman, D. (2010). CONSORT 2010 Explanation and Elaboration: updated guidelines for reporting parallel group randomised trials. *BMJ*. https://doi.org/10.1136/bmj.c869",
+      "openalex_id": "https://openalex.org/W2032541700",
+      "abstract": "Overwhelming evidence shows the quality of reporting of randomised controlled trials (RCTs) is not optimal. Without transparent reporting, readers cannot judge the reliability and validity of trial findings nor extract information for systematic reviews. Recent methodological analyses indicate that inadequate reporting and design are associated with biased estimates of treatment effects. Such systematic error is seriously damaging to RCTs, which are considered the gold standard for evaluating in...",
+      "concepts": [
+        {
+          "name": "Consolidated Standards of Reporting Trials",
+          "score": 0.9361565113067627
+        },
+        {
+          "name": "Checklist",
+          "score": 0.7593505382537842
+        },
+        {
+          "name": "Critical appraisal",
+          "score": 0.5683582425117493
+        },
+        {
+          "name": "Randomized controlled trial",
+          "score": 0.48913055658340454
+        },
+        {
+          "name": "Systematic review",
+          "score": 0.4758041799068451
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Reinforcement Learning: A Survey",
+      "authors": "Kaelbling, L. P., Littman, M. L., & Moore, A.",
+      "year": 1996,
+      "journal": "Journal of Artificial Intelligence Research",
+      "doi": "https://doi.org/10.1613/jair.301",
+      "cited_by_count": 8577,
+      "is_open_access": true,
+      "oa_url": "https://www.jair.org/index.php/jair/article/download/10166/24110",
+      "apa_citation": "Kaelbling, L. P., Littman, M. L., & Moore, A. (1996). Reinforcement Learning: A Survey. *Journal of Artificial Intelligence Research*. https://doi.org/10.1613/jair.301",
+      "openalex_id": "https://openalex.org/W2107726111",
+      "abstract": "This paper surveys the field of reinforcement learning from a computer-science perspective. It is written to be accessible to researchers familiar with machine learning. Both the historical basis of the field and a broad selection of current work are summarized. Reinforcement learning is the problem faced by an agent that learns behavior through trial-and-error interactions with a dynamic environment. The work described here has a resemblance to work in psychology, but differs considerably in th...",
+      "concepts": [
+        {
+          "name": "Reinforcement learning",
+          "score": 0.8780721426010132
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6580080986022949
+        },
+        {
+          "name": "Reinforcement",
+          "score": 0.5217393636703491
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5168231129646301
+        },
+        {
+          "name": "Markov decision process",
+          "score": 0.5127854943275452
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Strengthening the Reporting of Observational Studies in Epidemiology (STROBE): Explanation and Elaboration",
+      "authors": "Vandenbroucke, J. P., Elm, E. v., Altman, D. G., Gøtzsche, P. C., Mulrow, C. D., Pocock, S., Poole, C., Schlesselman, J. J., Egger, M., & Initiative, f. t. S.",
+      "year": 2007,
+      "journal": "PLoS Medicine",
+      "doi": "https://doi.org/10.1371/journal.pmed.0040297",
+      "cited_by_count": 8025,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.0040297&type=printable",
+      "apa_citation": "Vandenbroucke, J. P., Elm, E. v., Altman, D. G., Gøtzsche, P. C., Mulrow, C. D., Pocock, S., Poole, C., Schlesselman, J. J., Egger, M., & Initiative, f. t. S. (2007). Strengthening the Reporting of Observational Studies in Epidemiology (STROBE): Explanation and Elaboration. *PLoS Medicine*. https://doi.org/10.1371/journal.pmed.0040297",
+      "openalex_id": "https://openalex.org/W2116810060",
+      "abstract": "Much medical research is observational. The reporting of observational studies is often of insufficient quality. Poor reporting hampers the assessment of the strengths and weaknesses of a study and the generalisability of its results. Taking into account empirical evidence and theoretical considerations, a group of methodologists, researchers, and editors developed the Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) recommendations to improve the quality of reportin...",
+      "concepts": [
+        {
+          "name": "Strengthening the reporting of observational studies in epidemiology",
+          "score": 0.9577429294586182
+        },
+        {
+          "name": "Observational study",
+          "score": 0.9314926266670227
+        },
+        {
+          "name": "Checklist",
+          "score": 0.7881464958190918
+        },
+        {
+          "name": "Critical appraisal",
+          "score": 0.6143124103546143
+        },
+        {
+          "name": "Statement (logic)",
+          "score": 0.5478562712669373
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Behavior Change Technique Taxonomy (v1) of 93 Hierarchically Clustered Techniques: Building an International Consensus for the Reporting of Behavior Change Interventions",
+      "authors": "Michie, S., Richardson, M., Johnston, M., Abraham, C., Francis, J., Hardeman, W., Eccles, M., Cane, J. E., & Wood, C. E.",
+      "year": 2013,
+      "journal": "Annals of Behavioral Medicine",
+      "doi": "https://doi.org/10.1007/s12160-013-9486-6",
+      "cited_by_count": 7273,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/abm/article-pdf/46/1/81/21982931/12160_2013_article_9486.pdf",
+      "apa_citation": "Michie, S., Richardson, M., Johnston, M., Abraham, C., Francis, J., Hardeman, W., Eccles, M., Cane, J. E., & Wood, C. E. (2013). The Behavior Change Technique Taxonomy (v1) of 93 Hierarchically Clustered Techniques: Building an International Consensus for the Reporting of Behavior Change Interventions. *Annals of Behavioral Medicine*. https://doi.org/10.1007/s12160-013-9486-6",
+      "openalex_id": "https://openalex.org/W2169434152",
+      "abstract": "\"BCT taxonomy v1,\" an extensive taxonomy of 93 consensually agreed, distinct BCTs, offers a step change as a method for specifying interventions, but we anticipate further development and evaluation based on international, interdisciplinary consensus.",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.7144111394882202
+        },
+        {
+          "name": "Behavior change methods",
+          "score": 0.6245788931846619
+        },
+        {
+          "name": "Taxonomy (biology)",
+          "score": 0.5883184671401978
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5869238376617432
+        },
+        {
+          "name": "Behaviour change",
+          "score": 0.5309635400772095
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The magical number 4 in short-term memory: A reconsideration of mental storage capacity",
+      "authors": "Cowan, N.",
+      "year": 2001,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/s0140525x01003922",
+      "cited_by_count": 6613,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/44023F1147D4A1D44BDC0AD226838496/S0140525X01003922a.pdf/div-class-title-the-magical-number-4-in-short-term-memory-a-reconsideration-of-mental-storage-capacity-div.pdf",
+      "apa_citation": "Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. *Behavioral and Brain Sciences*. https://doi.org/10.1017/s0140525x01003922",
+      "openalex_id": "https://openalex.org/W2166667242",
+      "abstract": "Miller (1956) summarized evidence that people can remember about seven chunks in short-term memory (STM) tasks. However, that number was meant more as a rough estimate and a rhetorical device than as a real capacity limit. Others have since suggested that there is a more precise capacity limit, but that it is only three to five chunks. The present target article brings together a wide variety of data on capacity limits suggesting that the smaller capacity limit is real. Capacity limits will be u...",
+      "concepts": [
+        {
+          "name": "Mental capacity",
+          "score": 0.6309714317321777
+        },
+        {
+          "name": "Limit (mathematics)",
+          "score": 0.5640126466751099
+        },
+        {
+          "name": "Stimulus (psychology)",
+          "score": 0.5066710114479065
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4985945224761963
+        },
+        {
+          "name": "Short-term memory",
+          "score": 0.4834654927253723
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "SPIRIT 2013 explanation and elaboration: guidance for protocols of clinical trials",
+      "authors": "Chan, A., Tetzlaff, J., Gøtzsche, P. C., Altman, D. G., Mann, H., Berlin, J. A., Dickersin, K., Hrobjartsson, A., Schulz, K. F., Parulekar, W. R., Krleža-Jerić, K., Laupacis, A., & Moher, D.",
+      "year": 2013,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj.e7586",
+      "cited_by_count": 6509,
+      "is_open_access": true,
+      "oa_url": "https://www.bmj.com/content/bmj/346/bmj.e7586.full.pdf",
+      "apa_citation": "Chan, A., Tetzlaff, J., Gøtzsche, P. C., Altman, D. G., Mann, H., Berlin, J. A., Dickersin, K., Hrobjartsson, A., Schulz, K. F., Parulekar, W. R., Krleža-Jerić, K., Laupacis, A., & Moher, D. (2013). SPIRIT 2013 explanation and elaboration: guidance for protocols of clinical trials. *BMJ*. https://doi.org/10.1136/bmj.e7586",
+      "openalex_id": "https://openalex.org/W2171811563",
+      "abstract": "High quality protocols facilitate proper conduct, reporting, and external review of clinical trials. However, the completeness of trial protocols is often inadequate. To help improve the content and quality of protocols, an international group of stakeholders developed the SPIRIT 2013 Statement (Standard Protocol Items: Recommendations for Interventional Trials). The SPIRIT Statement provides guidance in the form of a checklist of recommended items to include in a clinical trial protocol. This S...",
+      "concepts": [
+        {
+          "name": "Checklist",
+          "score": 0.8536877632141113
+        },
+        {
+          "name": "Protocol (science)",
+          "score": 0.8125178813934326
+        },
+        {
+          "name": "Elaboration",
+          "score": 0.7109631299972534
+        },
+        {
+          "name": "Documentation",
+          "score": 0.6479257345199585
+        },
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.6336609125137329
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Choices, values, and frames.",
+      "authors": "Kahneman, D., & Tversky, A.",
+      "year": 1984,
+      "journal": "American Psychologist",
+      "doi": "https://doi.org/10.1037/0003-066x.39.4.341",
+      "cited_by_count": 6349,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kahneman, D., & Tversky, A. (1984). Choices, values, and frames.. *American Psychologist*. https://doi.org/10.1037/0003-066x.39.4.341",
+      "openalex_id": "https://openalex.org/W3123340585",
+      "abstract": "This book presents the definitive exposition of 'prospect theory', a compelling alternative to the classical utility theory of choice. Building on the 1982 volume, Judgement Under Uncertainty, this book brings together seminal papers on prospect theory from economists, decision theorists, and psychologists, including the work of the late Amos Tversky, whose contributions are collected here for the first time. While remaining within a rational choice framework, prospect theory delivers more accur...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.5627564191818237
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.40416568517684937
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.33104920387268066
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Open for innovation: the role of openness in explaining innovation performance among U.K. manufacturing firms",
+      "authors": "Laursen, K., & Salter, A.",
+      "year": 2005,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/smj.507",
+      "cited_by_count": 6018,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.507",
+      "apa_citation": "Laursen, K., & Salter, A. (2005). Open for innovation: the role of openness in explaining innovation performance among U.K. manufacturing firms. *Strategic Management Journal*. https://doi.org/10.1002/smj.507",
+      "openalex_id": "https://openalex.org/W2087712586",
+      "abstract": "Abstract A central part of the innovation process concerns the way firms go about organizing search for new ideas that have commercial potential. New models of innovation have suggested that many innovative firms have changed the way they search for new ideas, adopting open search strategies that involve the use of a wide range of external actors and sources to help them achieve and sustain innovation. Using a large‐scale sample of industrial firms, this paper links search strategy to innovative...",
+      "concepts": [
+        {
+          "name": "Openness to experience",
+          "score": 0.8846822381019592
+        },
+        {
+          "name": "Open innovation",
+          "score": 0.7327545285224915
+        },
+        {
+          "name": "Industrial organization",
+          "score": 0.6020145416259766
+        },
+        {
+          "name": "Sample (material)",
+          "score": 0.5598258972167969
+        },
+        {
+          "name": "Business",
+          "score": 0.5310526490211487
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Multidisciplinary research priorities for the COVID-19 pandemic: a call for action for mental health science",
+      "authors": "Holmes, E. A., O’Connor, R. C., Perry, V. H., Tracey, I., Wessely, S., Arseneault, L., Ballard, C., Christensen, H., Silver, R. C., Everall, I., Ford, T., John, A., Kabir, T., King, K., Madan, I., Michie, S., Przybylski, A. K., Shafran, R., Sweeney, A., ... Worthman, C. M.",
+      "year": 2020,
+      "journal": "The Lancet Psychiatry",
+      "doi": "https://doi.org/10.1016/s2215-0366(20)30168-1",
+      "cited_by_count": 5954,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2215036620301681/pdf",
+      "apa_citation": "Holmes, E. A., O’Connor, R. C., Perry, V. H., Tracey, I., Wessely, S., Arseneault, L., Ballard, C., Christensen, H., Silver, R. C., Everall, I., Ford, T., John, A., Kabir, T., King, K., Madan, I., Michie, S., Przybylski, A. K., Shafran, R., Sweeney, A., ... Worthman, C. M. (2020). Multidisciplinary research priorities for the COVID-19 pandemic: a call for action for mental health science. *The Lancet Psychiatry*. https://doi.org/10.1016/s2215-0366(20)30168-1",
+      "openalex_id": "https://openalex.org/W3015197879",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.8572162389755249
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.822684645652771
+        },
+        {
+          "name": "Call to action",
+          "score": 0.7803834676742554
+        },
+        {
+          "name": "Multidisciplinary approach",
+          "score": 0.7586584091186523
+        },
+        {
+          "name": "2019-20 coronavirus outbreak",
+          "score": 0.7468132972717285
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Investor Psychology and Security Market Under‐ and Overreactions",
+      "authors": "Daniel, K., Hirshleifer, D., & Subrahmanyam, A.",
+      "year": 1998,
+      "journal": "The Journal of Finance",
+      "doi": "https://doi.org/10.1111/0022-1082.00077",
+      "cited_by_count": 5633,
+      "is_open_access": true,
+      "oa_url": "http://deepblue.lib.umich.edu/bitstream/2027.42/73431/1/0022-1082.00077.pdf",
+      "apa_citation": "Daniel, K., Hirshleifer, D., & Subrahmanyam, A. (1998). Investor Psychology and Security Market Under‐ and Overreactions. *The Journal of Finance*. https://doi.org/10.1111/0022-1082.00077",
+      "openalex_id": "https://openalex.org/W2128633294",
+      "abstract": "ABSTRACT We propose a theory of securities market under‐ and overreactions based on two well‐known psychological biases: investor overconfidence about the precision of private information; and biased self‐attribution, which causes asymmetric shifts in investors' confidence as a function of their investment outcomes. We show that overconfidence implies negative long‐lag autocorrelations, excess volatility, and, when managerial actions are correlated with stock mispricing, public‐event‐based retur...",
+      "concepts": [
+        {
+          "name": "Overconfidence effect",
+          "score": 0.8954295516014099
+        },
+        {
+          "name": "Economics",
+          "score": 0.6268904805183411
+        },
+        {
+          "name": "Predictability",
+          "score": 0.6211004257202148
+        },
+        {
+          "name": "Financial economics",
+          "score": 0.5493466854095459
+        },
+        {
+          "name": "Volatility (finance)",
+          "score": 0.49694326519966125
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Whatever next? Predictive brains, situated agents, and the future of cognitive science",
+      "authors": "Clark, A.",
+      "year": 2013,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/s0140525x12000477",
+      "cited_by_count": 5550,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/33542C736E17E3D1D44E8D03BE5F4CD9/S0140525X12000477a.pdf/div-class-title-whatever-next-predictive-brains-situated-agents-and-the-future-of-cognitive-science-div.pdf",
+      "apa_citation": "Clark, A. (2013). Whatever next? Predictive brains, situated agents, and the future of cognitive science. *Behavioral and Brain Sciences*. https://doi.org/10.1017/s0140525x12000477",
+      "openalex_id": "https://openalex.org/W2153791616",
+      "abstract": "Abstract Brains, it has recently been argued, are essentially prediction machines. They are bundles of cells that support perception and action by constantly attempting to match incoming sensory inputs with top-down expectations or predictions. This is achieved using a hierarchical generative model that aims to minimize prediction error within a bidirectional cascade of cortical processing. Such accounts offer a unifying model of perception and action, illuminate the functional role of attention...",
+      "concepts": [
+        {
+          "name": "Situated",
+          "score": 0.8502755165100098
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.5035807490348816
+        },
+        {
+          "name": "Cognition",
+          "score": 0.4762461483478546
+        },
+        {
+          "name": "Psychology",
+          "score": 0.45377662777900696
+        },
+        {
+          "name": "Computer science",
+          "score": 0.36660236120224
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Risk as feelings.",
+      "authors": "Loewenstein, G., Weber, E. U., Hsee, C. K., & Welch, N.",
+      "year": 2001,
+      "journal": "Psychological Bulletin",
+      "doi": "https://doi.org/10.1037/0033-2909.127.2.267",
+      "cited_by_count": 5541,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Loewenstein, G., Weber, E. U., Hsee, C. K., & Welch, N. (2001). Risk as feelings.. *Psychological Bulletin*. https://doi.org/10.1037/0033-2909.127.2.267",
+      "openalex_id": "https://openalex.org/W3124896223",
+      "abstract": "Virtually all current theories of choice under risk or uncertainty are cognitive and consequentialist. They assume that people assess the desirability and likelihood of possible outcomes of choice alternatives and integrate this information through some type of expectation-based calculus to arrive at a decision. The authors propose an alternative theoretical perspective, the risk-as-feelings hypothesis, that highlights the role of affect experienced at the moment of decision making. Drawing on r...",
+      "concepts": [
+        {
+          "name": "Feeling",
+          "score": 0.8128119111061096
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6729337573051453
+        },
+        {
+          "name": "Cognition",
+          "score": 0.6454187631607056
+        },
+        {
+          "name": "Affect (linguistics)",
+          "score": 0.5549451112747192
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.544181227684021
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+      "authors": "Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T., mulrow, c., Shamseer, L., Tetzlaff, J., Akl, E. A., Brennan, S., Chou, R., Glanville, J., Grimshaw, J., Hróbjartsson, A., Lalu, M. M., Li, T., Loder, E., Mayo‐Wilson, E., McDonald, S., ... McGuinness, L. A.",
+      "year": 2020,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.31222/osf.io/v7gm2",
+      "cited_by_count": 5128,
+      "is_open_access": true,
+      "oa_url": "https://osf.io/v7gm2/download",
+      "apa_citation": "Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T., mulrow, c., Shamseer, L., Tetzlaff, J., Akl, E. A., Brennan, S., Chou, R., Glanville, J., Grimshaw, J., Hróbjartsson, A., Lalu, M. M., Li, T., Loder, E., Mayo‐Wilson, E., McDonald, S., ... McGuinness, L. A. (2020). The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. *Unknown Source*. https://doi.org/10.31222/osf.io/v7gm2",
+      "openalex_id": "https://openalex.org/W4236476849",
+      "abstract": "Background: The Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) Statement, published in 2009, was designed to help systematic reviewers transparently report why the review was done, what the authors did and what they found. Over the last decade, there have been many advances in systematic review methodology and terminology, which have necessitated an update to the guideline.Objectives: To develop the PRISMA 2020 statement for reporting systematic reviews.Methods: We r...",
+      "concepts": [
+        {
+          "name": "Checklist",
+          "score": 0.9033389091491699
+        },
+        {
+          "name": "Systematic review",
+          "score": 0.8759670853614807
+        },
+        {
+          "name": "Guideline",
+          "score": 0.6576951742172241
+        },
+        {
+          "name": "Terminology",
+          "score": 0.6072608828544617
+        },
+        {
+          "name": "Statement (logic)",
+          "score": 0.6054211258888245
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Using social and behavioural science to support COVID-19 pandemic response",
+      "authors": "Bavel, J. J. V., Baicker, K., Boggio, P. S., Capraro, V., Cichocka, A., Cikara, M., Crockett, M. J., Crum, A. J., Douglas, K. M., Druckman, J., Drury, J., Dube, O., Ellemers, N., Finkel, E. J., Fowler, J. H., Gelfand, M. J., Han, S., Haslam, S. A., Jetten, J., ... Kitayama, S.",
+      "year": 2020,
+      "journal": "Nature Human Behaviour",
+      "doi": "https://doi.org/10.1038/s41562-020-0884-z",
+      "cited_by_count": 4945,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41562-020-0884-z.pdf",
+      "apa_citation": "Bavel, J. J. V., Baicker, K., Boggio, P. S., Capraro, V., Cichocka, A., Cikara, M., Crockett, M. J., Crum, A. J., Douglas, K. M., Druckman, J., Drury, J., Dube, O., Ellemers, N., Finkel, E. J., Fowler, J. H., Gelfand, M. J., Han, S., Haslam, S. A., Jetten, J., ... Kitayama, S. (2020). Using social and behavioural science to support COVID-19 pandemic response. *Nature Human Behaviour*. https://doi.org/10.1038/s41562-020-0884-z",
+      "openalex_id": "https://openalex.org/W3016902371",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Pandemic",
+          "score": 0.8052583932876587
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.656110405921936
+        },
+        {
+          "name": "Coping (psychology)",
+          "score": 0.6486135125160217
+        },
+        {
+          "name": "Behavioural sciences",
+          "score": 0.5652469396591187
+        },
+        {
+          "name": "Public health",
+          "score": 0.5182914137840271
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The World Mental Health (WMH) Survey Initiative version of the World Health Organization (WHO) Composite International Diagnostic Interview (CIDI)",
+      "authors": "Kessler, R. C., & Üstün, T. B.",
+      "year": 2004,
+      "journal": "International Journal of Methods in Psychiatric Research",
+      "doi": "https://doi.org/10.1002/mpr.168",
+      "cited_by_count": 4749,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mpr.168",
+      "apa_citation": "Kessler, R. C., & Üstün, T. B. (2004). The World Mental Health (WMH) Survey Initiative version of the World Health Organization (WHO) Composite International Diagnostic Interview (CIDI). *International Journal of Methods in Psychiatric Research*. https://doi.org/10.1002/mpr.168",
+      "openalex_id": "https://openalex.org/W2115609473",
+      "abstract": "Abstract This paper presents an overview of the World Mental Health (WMH) Survey Initiative version of the World Health Organization (WHO) Composite International Diagnostic Interview (CIDI) and a discussion of the methodological research on which the development of the instrument was based. The WMH‐CIDI includes a screening module and 40 sections that focus on diagnoses (22 sections), functioning (four sections), treatment (two sections), risk factors (four sections), socio‐demographic correlat...",
+      "concepts": [
+        {
+          "name": "CIDI",
+          "score": 0.9687669277191162
+        },
+        {
+          "name": "Mental health",
+          "score": 0.6566365361213684
+        },
+        {
+          "name": "Medical diagnosis",
+          "score": 0.6031153202056885
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5609548091888428
+        },
+        {
+          "name": "Focus group",
+          "score": 0.4937330186367035
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Management of hyperglycaemia in type 2 diabetes: a patient-centered approach. Position statement of the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)",
+      "authors": "Inzucchi, S. E., Bergenstal, R. M., Buse, J. B., Diamant, M., Ferrannini, E., Nauck, M., Peters, A. L., Τσάπας, Α., Wender, R., & Matthews, D. R.",
+      "year": 2012,
+      "journal": "Diabetologia",
+      "doi": "https://doi.org/10.1007/s00125-012-2534-0",
+      "cited_by_count": 3928,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007%2Fs00125-012-2534-0.pdf",
+      "apa_citation": "Inzucchi, S. E., Bergenstal, R. M., Buse, J. B., Diamant, M., Ferrannini, E., Nauck, M., Peters, A. L., Τσάπας, Α., Wender, R., & Matthews, D. R. (2012). Management of hyperglycaemia in type 2 diabetes: a patient-centered approach. Position statement of the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD). *Diabetologia*. https://doi.org/10.1007/s00125-012-2534-0",
+      "openalex_id": "https://openalex.org/W2111876001",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Diabetes mellitus",
+          "score": 0.7544676065444946
+        },
+        {
+          "name": "Position statement",
+          "score": 0.6969480514526367
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6890206336975098
+        },
+        {
+          "name": "Association (psychology)",
+          "score": 0.5176580548286438
+        },
+        {
+          "name": "Type 2 diabetes",
+          "score": 0.5168164968490601
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Extensional versus intuitive reasoning: The conjunction fallacy in probability judgment.",
+      "authors": "Tversky, A., & Kahneman, D.",
+      "year": 1983,
+      "journal": "Psychological Review",
+      "doi": "https://doi.org/10.1037/0033-295x.90.4.293",
+      "cited_by_count": 3901,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Tversky, A., & Kahneman, D. (1983). Extensional versus intuitive reasoning: The conjunction fallacy in probability judgment.. *Psychological Review*. https://doi.org/10.1037/0033-295x.90.4.293",
+      "openalex_id": "https://openalex.org/W2162829624",
+      "abstract": "Perhaps the simplest and the most basic qualitative law of probability is the conjunction rule: The probability of a conjunction,  P (A&B) cannot exceed the probabilities of its constituents,  P (A) and  P (B), because the extension (or the possibility set) of the conjunction is included in the extension of its constituents. Judgments under uncertainty, however, are often mediated by intuitive heuristics that are not bound by the conjunction rule. A conjunction can be more representative than on...",
+      "concepts": [
+        {
+          "name": "Extensional definition",
+          "score": 0.76020348072052
+        },
+        {
+          "name": "Fallacy",
+          "score": 0.6932594180107117
+        },
+        {
+          "name": "Conjunction (astronomy)",
+          "score": 0.6566952466964722
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5661890506744385
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.5333661437034607
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Understanding face recognition",
+      "authors": "Bruce, V., & Young, A. W.",
+      "year": 1986,
+      "journal": "British Journal of Psychology",
+      "doi": "https://doi.org/10.1111/j.2044-8295.1986.tb02199.x",
+      "cited_by_count": 3888,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.2044-8295.1986.tb02199.x",
+      "apa_citation": "Bruce, V., & Young, A. W. (1986). Understanding face recognition. *British Journal of Psychology*. https://doi.org/10.1111/j.2044-8295.1986.tb02199.x",
+      "openalex_id": "https://openalex.org/W2019111214",
+      "abstract": "The aim of this paper is to develop a theoretical model and a set of terms for understanding and discussing how we recognize familiar faces, and the relationship between recognition and other aspects of face processing. It is suggested that there are seven distinct types of information that we derive from seen faces; these are labelled pictorial, structural, visually derived semantic, identity‐specific semantic, name, expression and facial speech codes. A functional model is proposed in which st...",
+      "concepts": [
+        {
+          "name": "Facial recognition system",
+          "score": 0.643672525882721
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6385868191719055
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.6221479773521423
+        },
+        {
+          "name": "Identity (music)",
+          "score": 0.6170883774757385
+        },
+        {
+          "name": "Face (sociological concept)",
+          "score": 0.60123211145401
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "INDIVIDUAL RISK ATTITUDES: MEASUREMENT, DETERMINANTS, AND BEHAVIORAL CONSEQUENCES",
+      "authors": "Dohmen, T., Falk, A., Huffman, D., Sunde, U., Schupp, J., & Wagner, G. G.",
+      "year": 2011,
+      "journal": "Journal of the European Economic Association",
+      "doi": "https://doi.org/10.1111/j.1542-4774.2011.01015.x",
+      "cited_by_count": 3789,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/jeea/article-pdf/9/3/522/10314305/jeea0522.pdf",
+      "apa_citation": "Dohmen, T., Falk, A., Huffman, D., Sunde, U., Schupp, J., & Wagner, G. G. (2011). INDIVIDUAL RISK ATTITUDES: MEASUREMENT, DETERMINANTS, AND BEHAVIORAL CONSEQUENCES. *Journal of the European Economic Association*. https://doi.org/10.1111/j.1542-4774.2011.01015.x",
+      "openalex_id": "https://openalex.org/W2106098322",
+      "abstract": "This paper studies risk attitudes using a large representative survey and a complementary experiment conducted with a representative subject pool in subjects' homes. Using a question asking people about their willingness to take risks \"in general\", we find that gender, age, height, and parental background have an economically significant impact on willingness to take risks. The experiment confirms the behavioral validity of this measure, using paid lottery choices. Turning to other questions abo...",
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.573131799697876
+        },
+        {
+          "name": "Behavioral risk",
+          "score": 0.4597184658050537
+        },
+        {
+          "name": "Psychology",
+          "score": 0.39846062660217285
+        },
+        {
+          "name": "Econometrics",
+          "score": 0.34859469532966614
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.27481985092163086
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Reward Circuit: Linking Primate Anatomy and Human Imaging",
+      "authors": "Haber, S. N., & Knutson, B.",
+      "year": 2009,
+      "journal": "Neuropsychopharmacology",
+      "doi": "https://doi.org/10.1038/npp.2009.129",
+      "cited_by_count": 3636,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/npp2009129.pdf",
+      "apa_citation": "Haber, S. N., & Knutson, B. (2009). The Reward Circuit: Linking Primate Anatomy and Human Imaging. *Neuropsychopharmacology*. https://doi.org/10.1038/npp.2009.129",
+      "openalex_id": "https://openalex.org/W2128472904",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Neuroscience",
+          "score": 0.8481152653694153
+        },
+        {
+          "name": "Thalamus",
+          "score": 0.6361579895019531
+        },
+        {
+          "name": "Prefrontal cortex",
+          "score": 0.6030504703521729
+        },
+        {
+          "name": "Dorsal raphe nucleus",
+          "score": 0.5766639709472656
+        },
+        {
+          "name": "Basal ganglia",
+          "score": 0.5483827590942383
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "CEO Overconfidence and Corporate Investment",
+      "authors": "Malmendier, U., & Tate, G. A.",
+      "year": 2005,
+      "journal": "The Journal of Finance",
+      "doi": "https://doi.org/10.1111/j.1540-6261.2005.00813.x",
+      "cited_by_count": 3592,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.2005.00813.x",
+      "apa_citation": "Malmendier, U., & Tate, G. A. (2005). CEO Overconfidence and Corporate Investment. *The Journal of Finance*. https://doi.org/10.1111/j.1540-6261.2005.00813.x",
+      "openalex_id": "https://openalex.org/W3123502919",
+      "abstract": "ABSTRACT We argue that managerial overconfidence can account for corporate investment distortions. Overconfident managers overestimate the returns to their investment projects and view external funds as unduly costly. Thus, they overinvest when they have abundant internal funds, but curtail investment when they require external financing. We test the overconfidence hypothesis, using panel data on personal portfolio and corporate investment decisions of Forbes 500 CEOs. We classify CEOs as overco...",
+      "concepts": [
+        {
+          "name": "Overconfidence effect",
+          "score": 0.9751831293106079
+        },
+        {
+          "name": "Investment (military)",
+          "score": 0.579516589641571
+        },
+        {
+          "name": "Cash flow",
+          "score": 0.5689697265625
+        },
+        {
+          "name": "External financing",
+          "score": 0.5464668273925781
+        },
+        {
+          "name": "Equity (law)",
+          "score": 0.5384755730628967
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Entrepreneurial Orientation and Business Performance: An Assessment of past Research and Suggestions for the Future",
+      "authors": "Rauch, A., Wiklund, J., Lumpkin, G. T., & Fresé, M.",
+      "year": 2009,
+      "journal": "Entrepreneurship Theory and Practice",
+      "doi": "https://doi.org/10.1111/j.1540-6520.2009.00308.x",
+      "cited_by_count": 3359,
+      "is_open_access": true,
+      "oa_url": "http://hdl.handle.net/10036/4249",
+      "apa_citation": "Rauch, A., Wiklund, J., Lumpkin, G. T., & Fresé, M. (2009). Entrepreneurial Orientation and Business Performance: An Assessment of past Research and Suggestions for the Future. *Entrepreneurship Theory and Practice*. https://doi.org/10.1111/j.1540-6520.2009.00308.x",
+      "openalex_id": "https://openalex.org/W2146618193",
+      "abstract": "Entrepreneurial orientation (EO) has received substantial conceptual and empirical attention, representing one of the few areas in entrepreneurship research where a cumulative body of knowledge is developing. The time is therefore ripe to document, to review, and to evaluate the cumulative knowledge on the relationship between EO and business performance. Extending beyond qualitative assessment, we undertook a meta–analysis exploring the magnitude of the EO–performance relationship and assessed ...",
+      "concepts": [
+        {
+          "name": "Entrepreneurial orientation",
+          "score": 0.816650390625
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6043273210525513
+        },
+        {
+          "name": "Entrepreneurship",
+          "score": 0.5946289300918579
+        },
+        {
+          "name": "Empirical research",
+          "score": 0.49924182891845703
+        },
+        {
+          "name": "Orientation (vector space)",
+          "score": 0.46619266271591187
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Collective Classification in Network Data",
+      "authors": "Sen, P., Namata, G., Bilgic, M., Getoor, L., Gallagher, B., & Eliassi‐Rad, T.",
+      "year": 2008,
+      "journal": "AI Magazine",
+      "doi": "https://doi.org/10.1609/aimag.v29i3.2157",
+      "cited_by_count": 3132,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/aimagazine/article/download/2157/2022",
+      "apa_citation": "Sen, P., Namata, G., Bilgic, M., Getoor, L., Gallagher, B., & Eliassi‐Rad, T. (2008). Collective Classification in Network Data. *AI Magazine*. https://doi.org/10.1609/aimag.v29i3.2157",
+      "openalex_id": "https://openalex.org/W2153959628",
+      "abstract": "Many real‐world applications produce networked data such as the worldwide web (hypertext documents connected through hyperlinks), social networks (such as people connected by friendship links), communication networks (computers connected through communication links), and biological networks (such as protein interaction networks). A recent focus in machine‐learning research has been to extend traditional machine‐learning classification techniques to classify nodes in such networks. In this articl...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7650193572044373
+        },
+        {
+          "name": "Hyperlink",
+          "score": 0.6757919788360596
+        },
+        {
+          "name": "Hypertext",
+          "score": 0.6066907644271851
+        },
+        {
+          "name": "Inference",
+          "score": 0.523329496383667
+        },
+        {
+          "name": "Focus (optics)",
+          "score": 0.5123189687728882
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The roads ahead: Narratives for shared socioeconomic pathways describing world futures in the 21st century",
+      "authors": "O’Neill, B. C., Kriegler, E., Ebi, K. L., Kemp‐Benedict, E., Riahi, K., Rothman, D. S., Ruijven, B. v., Vuuren, D. P. v., Birkmann, J., Kok, K., Levy, M. A., & Solecki, W.",
+      "year": 2015,
+      "journal": "Global Environmental Change",
+      "doi": "https://doi.org/10.1016/j.gloenvcha.2015.01.004",
+      "cited_by_count": 3098,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0959378015000060",
+      "apa_citation": "O’Neill, B. C., Kriegler, E., Ebi, K. L., Kemp‐Benedict, E., Riahi, K., Rothman, D. S., Ruijven, B. v., Vuuren, D. P. v., Birkmann, J., Kok, K., Levy, M. A., & Solecki, W. (2015). The roads ahead: Narratives for shared socioeconomic pathways describing world futures in the 21st century. *Global Environmental Change*. https://doi.org/10.1016/j.gloenvcha.2015.01.004",
+      "openalex_id": "https://openalex.org/W1992193293",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Narrative",
+          "score": 0.7228460311889648
+        },
+        {
+          "name": "Futures contract",
+          "score": 0.5740804672241211
+        },
+        {
+          "name": "Vulnerability (computing)",
+          "score": 0.5643236041069031
+        },
+        {
+          "name": "Climate change",
+          "score": 0.5105944275856018
+        },
+        {
+          "name": "Adaptation (eye)",
+          "score": 0.47969648241996765
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "CONSORT 2010 statement: extension to randomised pilot and feasibility trials",
+      "authors": "Eldridge, S., Chan, C., Campbell, M. J., Bond, C., Hopewell, S., Thabane, L., & Lancaster, G.",
+      "year": 2016,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj.i5239",
+      "cited_by_count": 3047,
+      "is_open_access": true,
+      "oa_url": "https://www.bmj.com/content/bmj/355/bmj.i5239.full.pdf",
+      "apa_citation": "Eldridge, S., Chan, C., Campbell, M. J., Bond, C., Hopewell, S., Thabane, L., & Lancaster, G. (2016). CONSORT 2010 statement: extension to randomised pilot and feasibility trials. *BMJ*. https://doi.org/10.1136/bmj.i5239",
+      "openalex_id": "https://openalex.org/W3162993738",
+      "abstract": "The CONSORT Statement (CONsolidated Standards for Reporting Trials) is a reporting guideline designed to improve the transparency and quality of the reporting of randomised controlled trials (RCTs). In this article, we present an extension to the CONSORT Statement for randomised pilot and feasibility trials conducted in advance of a future definitive RCT. The checklist applies to any randomised study in which a future definitive RCT, or a part of it, is conducted on a smaller scale, regardless o...",
+      "concepts": [
+        {
+          "name": "Consolidated Standards of Reporting Trials",
+          "score": 0.8440334796905518
+        },
+        {
+          "name": "Checklist",
+          "score": 0.6993839144706726
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6403539180755615
+        },
+        {
+          "name": "Randomized controlled trial",
+          "score": 0.6375519037246704
+        },
+        {
+          "name": "Research design",
+          "score": 0.5586686730384827
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Interventions for preventing obesity in children",
+      "authors": "Brown, T., Moore, T. H., Hooper, L., Gao, Y., Zayegh, A., Ijaz, S., Elwenspoek, M., Foxen, S. C., Magee, L., O’Malley, C., Waters, E., & Summerbell, C.",
+      "year": 2019,
+      "journal": "Cochrane Database of Systematic Reviews",
+      "doi": "https://doi.org/10.1002/14651858.cd001871.pub4",
+      "cited_by_count": 3000,
+      "is_open_access": true,
+      "oa_url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001871.pub4/pdf/full",
+      "apa_citation": "Brown, T., Moore, T. H., Hooper, L., Gao, Y., Zayegh, A., Ijaz, S., Elwenspoek, M., Foxen, S. C., Magee, L., O’Malley, C., Waters, E., & Summerbell, C. (2019). Interventions for preventing obesity in children. *Cochrane Database of Systematic Reviews*. https://doi.org/10.1002/14651858.cd001871.pub4",
+      "openalex_id": "https://openalex.org/W2772482629",
+      "abstract": "Interventions that include diet combined with physical activity interventions can reduce the risk of obesity (zBMI and BMI) in young children aged 0 to 5 years. There is weaker evidence from a single study that dietary interventions may be beneficial.However, interventions that focus only on physical activity do not appear to be effective in children of this age. In contrast, interventions that only focus on physical activity can reduce the risk of obesity (BMI) in children aged 6 to 12 years, a...",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.7204481959342957
+        },
+        {
+          "name": "Obesity",
+          "score": 0.5004942417144775
+        },
+        {
+          "name": "Medicine",
+          "score": 0.40640178322792053
+        },
+        {
+          "name": "Psychology",
+          "score": 0.3775489926338196
+        },
+        {
+          "name": "Nursing",
+          "score": 0.11093637347221375
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "CONSORT 2010 statement: extension to randomised pilot and feasibility trials",
+      "authors": "Eldridge, S., Chan, C., Campbell, M. J., Bond, C., Hopewell, S., Thabane, L., Lancaster, G., & Lancaster, G. A.",
+      "year": 2016,
+      "journal": "Pilot and Feasibility Studies",
+      "doi": "https://doi.org/10.1186/s40814-016-0105-8",
+      "cited_by_count": 2826,
+      "is_open_access": true,
+      "oa_url": "https://pilotfeasibilitystudies.biomedcentral.com/track/pdf/10.1186/s40814-016-0105-8",
+      "apa_citation": "Eldridge, S., Chan, C., Campbell, M. J., Bond, C., Hopewell, S., Thabane, L., Lancaster, G., & Lancaster, G. A. (2016). CONSORT 2010 statement: extension to randomised pilot and feasibility trials. *Pilot and Feasibility Studies*. https://doi.org/10.1186/s40814-016-0105-8",
+      "openalex_id": "https://openalex.org/W2534656414",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Consolidated Standards of Reporting Trials",
+          "score": 0.7689598202705383
+        },
+        {
+          "name": "Statement (logic)",
+          "score": 0.5588544011116028
+        },
+        {
+          "name": "Extension (predicate logic)",
+          "score": 0.5152197480201721
+        },
+        {
+          "name": "Medicine",
+          "score": 0.3729143738746643
+        },
+        {
+          "name": "Psychology",
+          "score": 0.34424686431884766
+        }
+      ],
+      "type": "editorial"
+    },
+    {
+      "title": "Characterising and justifying sample size sufficiency in interview-based studies: systematic analysis of qualitative health research over a 15-year period",
+      "authors": "Vasileiou, K., Barnett, J., Thorpe, S. J., & Young, T.",
+      "year": 2018,
+      "journal": "BMC Medical Research Methodology",
+      "doi": "https://doi.org/10.1186/s12874-018-0594-7",
+      "cited_by_count": 2792,
+      "is_open_access": true,
+      "oa_url": "https://bmcmedresmethodol.biomedcentral.com/track/pdf/10.1186/s12874-018-0594-7",
+      "apa_citation": "Vasileiou, K., Barnett, J., Thorpe, S. J., & Young, T. (2018). Characterising and justifying sample size sufficiency in interview-based studies: systematic analysis of qualitative health research over a 15-year period. *BMC Medical Research Methodology*. https://doi.org/10.1186/s12874-018-0594-7",
+      "openalex_id": "https://openalex.org/W2900619723",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Sample size determination",
+          "score": 0.8033567667007446
+        },
+        {
+          "name": "Generalizability theory",
+          "score": 0.7193922996520996
+        },
+        {
+          "name": "Sample (material)",
+          "score": 0.6710489988327026
+        },
+        {
+          "name": "Qualitative research",
+          "score": 0.5879037976264954
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5685213208198547
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Preferred Reporting Items for a Systematic Review and Meta-analysis of Diagnostic Test Accuracy Studies",
+      "authors": "McInnes, M. D. F., Moher, D., Thombs, B. D., McGrath, T. A., Bossuyt, P. M., Clifford, T., Cohen, J. F., Deeks, J. J., Gatsonis, C., Hooft, L., Hunt, H., Hyde, C., Korevaar, D. A., Leeflang, M., Macaskill, P., Reitsma, J. B., Rodin, R., Rutjes, A. W., Salameh, J., ... Stevens, A.",
+      "year": 2018,
+      "journal": "JAMA",
+      "doi": "https://doi.org/10.1001/jama.2017.19163",
+      "cited_by_count": 2775,
+      "is_open_access": true,
+      "oa_url": "https://jamanetwork.com/journals/jama/articlepdf/2670259/jama_mcinnes_2018_sc_170005.pdf",
+      "apa_citation": "McInnes, M. D. F., Moher, D., Thombs, B. D., McGrath, T. A., Bossuyt, P. M., Clifford, T., Cohen, J. F., Deeks, J. J., Gatsonis, C., Hooft, L., Hunt, H., Hyde, C., Korevaar, D. A., Leeflang, M., Macaskill, P., Reitsma, J. B., Rodin, R., Rutjes, A. W., Salameh, J., ... Stevens, A. (2018). Preferred Reporting Items for a Systematic Review and Meta-analysis of Diagnostic Test Accuracy Studies. *JAMA*. https://doi.org/10.1001/jama.2017.19163",
+      "openalex_id": "https://openalex.org/W2785704959",
+      "abstract": "The 27-item PRISMA diagnostic test accuracy checklist provides specific guidance for reporting of systematic reviews. The PRISMA diagnostic test accuracy guideline can facilitate the transparent reporting of reviews, and may assist in the evaluation of validity and applicability, enhance replicability of reviews, and make the results from systematic reviews of diagnostic test accuracy studies more useful.",
+      "concepts": [
+        {
+          "name": "Systematic review",
+          "score": 0.7421290874481201
+        },
+        {
+          "name": "Medicine",
+          "score": 0.7033678293228149
+        },
+        {
+          "name": "Checklist",
+          "score": 0.6700072288513184
+        },
+        {
+          "name": "Guideline",
+          "score": 0.6481471657752991
+        },
+        {
+          "name": "Test (biology)",
+          "score": 0.5453526377677917
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Beyond the Turk: Alternative platforms for crowdsourcing behavioral research",
+      "authors": "Peer, E., Brandimarte, L., Samat, S., & Acquisti, A.",
+      "year": 2017,
+      "journal": "Journal of Experimental Social Psychology",
+      "doi": "https://doi.org/10.1016/j.jesp.2017.01.006",
+      "cited_by_count": 2768,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0022103116303201",
+      "apa_citation": "Peer, E., Brandimarte, L., Samat, S., & Acquisti, A. (2017). Beyond the Turk: Alternative platforms for crowdsourcing behavioral research. *Journal of Experimental Social Psychology*. https://doi.org/10.1016/j.jesp.2017.01.006",
+      "openalex_id": "https://openalex.org/W2585292421",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Crowdsourcing",
+          "score": 0.8366889953613281
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7223684787750244
+        },
+        {
+          "name": "Population",
+          "score": 0.5420267581939697
+        },
+        {
+          "name": "Quality (philosophy)",
+          "score": 0.44632479548454285
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.41481274366378784
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Effects of COVID-19 on College Students’ Mental Health in the United States: Interview Survey Study",
+      "authors": "Son, C., Hegde, S., Smith, A., Wang, X., & Sasangohar, F.",
+      "year": 2020,
+      "journal": "Journal of Medical Internet Research",
+      "doi": "https://doi.org/10.2196/21279",
+      "cited_by_count": 2702,
+      "is_open_access": true,
+      "oa_url": "https://www.jmir.org/2020/9/e21279/PDF",
+      "apa_citation": "Son, C., Hegde, S., Smith, A., Wang, X., & Sasangohar, F. (2020). Effects of COVID-19 on College Students’ Mental Health in the United States: Interview Survey Study. *Journal of Medical Internet Research*. https://doi.org/10.2196/21279",
+      "openalex_id": "https://openalex.org/W3049547760",
+      "abstract": "Background Student mental health in higher education has been an increasing concern. The COVID-19 pandemic situation has brought this vulnerable population into renewed focus. Objective Our study aims to conduct a timely assessment of the effects of the COVID-19 pandemic on the mental health of college students. Methods We conducted interview surveys with 195 students at a large public university in the United States to understand the effects of the pandemic on their mental health and well-being...",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.7844269275665283
+        },
+        {
+          "name": "Worry",
+          "score": 0.7426372170448303
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.7116669416427612
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.6954394578933716
+        },
+        {
+          "name": "Stressor",
+          "score": 0.6446273922920227
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Gender Wage Gap: Extent, Trends, and Explanations",
+      "authors": "Blau, F. D., & Kahn, L. M.",
+      "year": 2017,
+      "journal": "Journal of Economic Literature",
+      "doi": "https://doi.org/10.1257/jel.20160995",
+      "cited_by_count": 2700,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jel.20160995",
+      "apa_citation": "Blau, F. D., & Kahn, L. M. (2017). The Gender Wage Gap: Extent, Trends, and Explanations. *Journal of Economic Literature*. https://doi.org/10.1257/jel.20160995",
+      "openalex_id": "https://openalex.org/W3123015728",
+      "abstract": "Using Panel Study of Income Dynamics (PSID) microdata over the 1980–2010 period, we provide new empirical evidence on the extent of and trends in the gender wage gap, which declined considerably during this time. By 2010, conventional human capital variables taken together explained little of the gender wage gap, while gender differences in occupation and industry continued to be important. Moreover, the gender pay gap declined much more slowly at the top of the wage distribution than at the mid...",
+      "concepts": [
+        {
+          "name": "Microdata (statistics)",
+          "score": 0.7895073890686035
+        },
+        {
+          "name": "Wage",
+          "score": 0.6918020248413086
+        },
+        {
+          "name": "Human capital",
+          "score": 0.6822461485862732
+        },
+        {
+          "name": "Economics",
+          "score": 0.6454017162322998
+        },
+        {
+          "name": "Salience (neuroscience)",
+          "score": 0.6093325614929199
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "AIC model selection using Akaike weights",
+      "authors": "Wagenmakers, E., & Farrell, S.",
+      "year": 2004,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/bf03206482",
+      "cited_by_count": 2687,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/BF03206482.pdf",
+      "apa_citation": "Wagenmakers, E., & Farrell, S. (2004). AIC model selection using Akaike weights. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/bf03206482",
+      "openalex_id": "https://openalex.org/W1987464952",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Akaike information criterion",
+          "score": 0.9985811710357666
+        },
+        {
+          "name": "Model selection",
+          "score": 0.6538544297218323
+        },
+        {
+          "name": "Statistics",
+          "score": 0.5421416163444519
+        },
+        {
+          "name": "Bayesian information criterion",
+          "score": 0.5221341252326965
+        },
+        {
+          "name": "Selection (genetic algorithm)",
+          "score": 0.4942016899585724
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Information bias in health research: definition, pitfalls, and adjustment methods",
+      "authors": "Althubaiti, A.",
+      "year": 2016,
+      "journal": "Journal of Multidisciplinary Healthcare",
+      "doi": "https://doi.org/10.2147/jmdh.s104807",
+      "cited_by_count": 2683,
+      "is_open_access": true,
+      "oa_url": "https://www.dovepress.com/getfile.php?fileID=30222",
+      "apa_citation": "Althubaiti, A. (2016). Information bias in health research: definition, pitfalls, and adjustment methods. *Journal of Multidisciplinary Healthcare*. https://doi.org/10.2147/jmdh.s104807",
+      "openalex_id": "https://openalex.org/W2346275821",
+      "abstract": "As with other fields, medical sciences are subject to different sources of bias. While understanding sources of bias is a key element for drawing valid conclusions, bias in health research continues to be a very sensitive issue that can affect the focus and outcome of investigations. Information bias, otherwise known as misclassification, is one of the most common sources of bias that affects the validity of health research. It originates from the approach that is utilized to obtain or confirm s...",
+      "concepts": [
+        {
+          "name": "Observational study",
+          "score": 0.7248590588569641
+        },
+        {
+          "name": "Information bias",
+          "score": 0.7046839594841003
+        },
+        {
+          "name": "Data science",
+          "score": 0.5360949635505676
+        },
+        {
+          "name": "Publication bias",
+          "score": 0.527134895324707
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5269604325294495
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Future Coastal Population Growth and Exposure to Sea-Level Rise and Coastal Flooding - A Global Assessment",
+      "authors": "Neumann, B., Vafeidis, A. T., Zimmermann, J., & Nicholls, R. J.",
+      "year": 2015,
+      "journal": "PLoS ONE",
+      "doi": "https://doi.org/10.1371/journal.pone.0118571",
+      "cited_by_count": 2654,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0118571&type=printable",
+      "apa_citation": "Neumann, B., Vafeidis, A. T., Zimmermann, J., & Nicholls, R. J. (2015). Future Coastal Population Growth and Exposure to Sea-Level Rise and Coastal Flooding - A Global Assessment. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0118571",
+      "openalex_id": "https://openalex.org/W1974527622",
+      "abstract": "Coastal zones are exposed to a range of coastal hazards including sea-level rise with its related effects. At the same time, they are more densely populated than the hinterland and exhibit higher rates of population growth and urbanisation. As this trend is expected to continue into the future, we investigate how coastal populations will be affected by such impacts at global and regional scales by the years 2030 and 2060. Starting from baseline population estimates for the year 2000, we assess f...",
+      "concepts": [
+        {
+          "name": "Urbanization",
+          "score": 0.7583288550376892
+        },
+        {
+          "name": "Coastal flood",
+          "score": 0.7565323710441589
+        },
+        {
+          "name": "Population",
+          "score": 0.6360255479812622
+        },
+        {
+          "name": "Geography",
+          "score": 0.6188546419143677
+        },
+        {
+          "name": "Population growth",
+          "score": 0.6075801849365234
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "CDC Guideline for Prescribing Opioids for Chronic Pain — United States, 2016",
+      "authors": "Dowell, D., Haegerich, T. M., & Chou, R.",
+      "year": 2016,
+      "journal": "MMWR Recommendations and Reports",
+      "doi": "https://doi.org/10.15585/mmwr.rr6501e1",
+      "cited_by_count": 2644,
+      "is_open_access": true,
+      "oa_url": "https://www.cdc.gov/mmwr/volumes/65/rr/pdfs/rr6501e1.pdf",
+      "apa_citation": "Dowell, D., Haegerich, T. M., & Chou, R. (2016). CDC Guideline for Prescribing Opioids for Chronic Pain — United States, 2016. *MMWR Recommendations and Reports*. https://doi.org/10.15585/mmwr.rr6501e1",
+      "openalex_id": "https://openalex.org/W2920592781",
+      "abstract": "This guideline provides recommendations for primary care clinicians who are prescribing opioids for chronic pain outside of active cancer treatment, palliative care, and end-of-life care. The guideline addresses 1) when to initiate or continue opioids for chronic pain; 2) opioid selection, dosage, duration, follow-up, and discontinuation; and 3) assessing risk and addressing harms of opioid use. CDC developed the guideline using the Grading of Recommendations Assessment, Development, and Evaluat...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9142556190490723
+        },
+        {
+          "name": "Guideline",
+          "score": 0.8642328977584839
+        },
+        {
+          "name": "Chronic pain",
+          "score": 0.7202619910240173
+        },
+        {
+          "name": "Checklist",
+          "score": 0.5916255712509155
+        },
+        {
+          "name": "Opioid",
+          "score": 0.5586851239204407
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Differences between entrepreneurs and managers in large organizations: Biases and heuristics in strategic decision-making",
+      "authors": "Busenitz, L. W., & Barney, J. B.",
+      "year": 1997,
+      "journal": "Journal of Business Venturing",
+      "doi": "https://doi.org/10.1016/s0883-9026(96)00003-1",
+      "cited_by_count": 2573,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Busenitz, L. W., & Barney, J. B. (1997). Differences between entrepreneurs and managers in large organizations: Biases and heuristics in strategic decision-making. *Journal of Business Venturing*. https://doi.org/10.1016/s0883-9026(96)00003-1",
+      "openalex_id": "https://openalex.org/W1972918691",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Heuristics",
+          "score": 0.9374056458473206
+        },
+        {
+          "name": "Representativeness heuristic",
+          "score": 0.9107747077941895
+        },
+        {
+          "name": "Overconfidence effect",
+          "score": 0.833580732345581
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.5303533673286438
+        },
+        {
+          "name": "Social heuristics",
+          "score": 0.45219478011131287
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A taxonomy of behavior change techniques used in interventions.",
+      "authors": "Abraham, C., & Michie, S.",
+      "year": 2008,
+      "journal": "Health Psychology",
+      "doi": "https://doi.org/10.1037/0278-6133.27.3.379",
+      "cited_by_count": 2562,
+      "is_open_access": true,
+      "oa_url": "https://ore.exeter.ac.uk/repository/bitstream/10871/13753/2/Abraham%20%20Michie%20_2008_%20Behaviour%20Change%20Techniques%20Taxonomy%20Health%20Psychology.pdf",
+      "apa_citation": "Abraham, C., & Michie, S. (2008). A taxonomy of behavior change techniques used in interventions.. *Health Psychology*. https://doi.org/10.1037/0278-6133.27.3.379",
+      "openalex_id": "https://openalex.org/W2057181385",
+      "abstract": "These findings demonstrate the feasibility of developing standardized definitions of BCTs included in behavioral interventions and highlight problematic variability in the reporting of intervention content.",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.8324392437934875
+        },
+        {
+          "name": "Behavior change methods",
+          "score": 0.582011342048645
+        },
+        {
+          "name": "Replicate",
+          "score": 0.5817832350730896
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5570507645606995
+        },
+        {
+          "name": "Intervention (counseling)",
+          "score": 0.4641972780227661
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A practical solution to the pervasive problems ofp values",
+      "authors": "Wagenmakers, E.",
+      "year": 2007,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/bf03194105",
+      "cited_by_count": 2547,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/BF03194105.pdf",
+      "apa_citation": "Wagenmakers, E. (2007). A practical solution to the pervasive problems ofp values. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/bf03194105",
+      "openalex_id": "https://openalex.org/W2017146523",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.6698604226112366
+        },
+        {
+          "name": "Popularity",
+          "score": 0.6693090796470642
+        },
+        {
+          "name": "Statistical hypothesis testing",
+          "score": 0.6620280742645264
+        },
+        {
+          "name": "Null hypothesis",
+          "score": 0.6459755301475525
+        },
+        {
+          "name": "Bayesian information criterion",
+          "score": 0.636646568775177
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The use of partial least squares path modeling in international marketing",
+      "authors": "Henseler, J., Ringle, C. M., & Sinkovics, R. R.",
+      "year": 2009,
+      "journal": "Advances in international marketing",
+      "doi": "https://doi.org/10.1108/s1474-7979(2009)0000020014",
+      "cited_by_count": 2539,
+      "is_open_access": true,
+      "oa_url": "https://durham-repository.worktribe.com/output/2772860",
+      "apa_citation": "Henseler, J., Ringle, C. M., & Sinkovics, R. R. (2009). The use of partial least squares path modeling in international marketing. *Advances in international marketing*. https://doi.org/10.1108/s1474-7979(2009)0000020014",
+      "openalex_id": "https://openalex.org/W2098419406",
+      "abstract": "The advent of structural equation modeling (SEM) with latent variables has changed the nature of research in international marketing and management. Researchers acknowledge the possibilities of distinguishing between measurement and structural models and explicitly taking measurement error into account. As Gefen, Straub, and Boudreau (2000, p. 6) point out, ``SEM has become de rigueur in validating instruments and testing linkages between constructs. They furthermore distinguish between two fami...",
+      "concepts": [
+        {
+          "name": "Structural equation modeling",
+          "score": 0.8267112970352173
+        },
+        {
+          "name": "Partial least squares regression",
+          "score": 0.7836294174194336
+        },
+        {
+          "name": "Marketing research",
+          "score": 0.5384222865104675
+        },
+        {
+          "name": "Path analysis (statistics)",
+          "score": 0.5137961506843567
+        },
+        {
+          "name": "Strengths and weaknesses",
+          "score": 0.5070934295654297
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Cultivating competence, self-efficacy, and intrinsic interest through proximal self-motivation.",
+      "authors": "Bandura, A., & Schunk, D. H.",
+      "year": 1981,
+      "journal": "Journal of Personality and Social Psychology",
+      "doi": "https://doi.org/10.1037/0022-3514.41.3.586",
+      "cited_by_count": 2507,
+      "is_open_access": true,
+      "oa_url": "http://libres.uncg.edu/ir/uncg/f/D_Schunk_Cultivating_1981.pdf",
+      "apa_citation": "Bandura, A., & Schunk, D. H. (1981). Cultivating competence, self-efficacy, and intrinsic interest through proximal self-motivation.. *Journal of Personality and Social Psychology*. https://doi.org/10.1037/0022-3514.41.3.586",
+      "openalex_id": "https://openalex.org/W2144190976",
+      "abstract": "The present experiment tested the hypothesis that self-motivation through proximal goal setting serves as an effective mechanism for cultivating competencies, self-percepts of efficacy, and intrinsic interest. Children who exhibited gross deficits and disinterest in mathematical tasks pursued a program of self-directed learning under conditions involving either proximal subgoals, distal goals, or no goals. Results of the multifaceted assessment provide support for the superiority of proximal sel...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.8568470478057861
+        },
+        {
+          "name": "Intrinsic motivation",
+          "score": 0.7158094644546509
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.6755902767181396
+        },
+        {
+          "name": "Competence (human resources)",
+          "score": 0.6388709545135498
+        },
+        {
+          "name": "Self-determination theory",
+          "score": 0.5928213000297546
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Quest: A Bayesian adaptive psychometric method",
+      "authors": "Watson, A. B., & Pelli, D. G.",
+      "year": 1983,
+      "journal": "Perception & Psychophysics",
+      "doi": "https://doi.org/10.3758/bf03202828",
+      "cited_by_count": 2451,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/BF03202828.pdf",
+      "apa_citation": "Watson, A. B., & Pelli, D. G. (1983). Quest: A Bayesian adaptive psychometric method. *Perception & Psychophysics*. https://doi.org/10.3758/bf03202828",
+      "openalex_id": "https://openalex.org/W2042036980",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychometric function",
+          "score": 0.7729331254959106
+        },
+        {
+          "name": "Bayesian probability",
+          "score": 0.7472574710845947
+        },
+        {
+          "name": "Computerized adaptive testing",
+          "score": 0.6384890675544739
+        },
+        {
+          "name": "Function (biology)",
+          "score": 0.5085855722427368
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5065780878067017
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "ChatGPT Utility in Healthcare Education, Research, and Practice: Systematic Review on the Promising Perspectives and Valid Concerns",
+      "authors": "Sallam, M.",
+      "year": 2023,
+      "journal": "Healthcare",
+      "doi": "https://doi.org/10.3390/healthcare11060887",
+      "cited_by_count": 2445,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2227-9032/11/6/887/pdf?version=1679359384",
+      "apa_citation": "Sallam, M. (2023). ChatGPT Utility in Healthcare Education, Research, and Practice: Systematic Review on the Promising Perspectives and Valid Concerns. *Healthcare*. https://doi.org/10.3390/healthcare11060887",
+      "openalex_id": "https://openalex.org/W4327946446",
+      "abstract": "ChatGPT is an artificial intelligence (AI)-based conversational large language model (LLM). The potential applications of LLMs in health care education, research, and practice could be promising if the associated valid concerns are proactively examined and addressed. The current systematic review aimed to investigate the utility of ChatGPT in health care education, research, and practice and to highlight its potential limitations. Using the PRIMSA guidelines, a systematic search was conducted to...",
+      "concepts": [
+        {
+          "name": "Health care",
+          "score": 0.6327419281005859
+        },
+        {
+          "name": "Documentation",
+          "score": 0.49680617451667786
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.4834097623825073
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.46689853072166443
+        },
+        {
+          "name": "Medical education",
+          "score": 0.45745033025741577
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Depression Babies: Do Macroeconomic Experiences Affect Risk Taking?*",
+      "authors": "Malmendier, U., & Nagel, S.",
+      "year": 2011,
+      "journal": "The Quarterly Journal of Economics",
+      "doi": "https://doi.org/10.1093/qje/qjq004",
+      "cited_by_count": 2432,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/qje/article-pdf/126/1/373/17088890/qjq004.pdf",
+      "apa_citation": "Malmendier, U., & Nagel, S. (2011). Depression Babies: Do Macroeconomic Experiences Affect Risk Taking?*. *The Quarterly Journal of Economics*. https://doi.org/10.1093/qje/qjq004",
+      "openalex_id": "https://openalex.org/W2156667558",
+      "abstract": "We investigate whether individual experiences of macroeconomic shocks affect financial risk taking, as often suggested for the generation that experienced the Great Depression. Using data from the Survey of Consumer Finances from 1960 to 2007, we find that individuals who have experienced low stock market returns throughout their lives so far report lower willingness to take financial risk, are less likely to participate in the stock market, invest a lower fraction of their liquid assets in stoc...",
+      "concepts": [
+        {
+          "name": "Affect (linguistics)",
+          "score": 0.7628463506698608
+        },
+        {
+          "name": "Depression (economics)",
+          "score": 0.6482491493225098
+        },
+        {
+          "name": "Psychology",
+          "score": 0.40779441595077515
+        },
+        {
+          "name": "Library science",
+          "score": 0.3611851930618286
+        },
+        {
+          "name": "Sociology",
+          "score": 0.3467337489128113
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Systematic Social Observation of Public Spaces: A New Look at Disorder in Urban Neighborhoods",
+      "authors": "Sampson, R. J., & Raudenbush, S. W.",
+      "year": 1999,
+      "journal": "American Journal of Sociology",
+      "doi": "https://doi.org/10.1086/210356",
+      "cited_by_count": 2430,
+      "is_open_access": true,
+      "oa_url": "https://www.journals.uchicago.edu/doi/epdf/10.1086/210356",
+      "apa_citation": "Sampson, R. J., & Raudenbush, S. W. (1999). Systematic Social Observation of Public Spaces: A New Look at Disorder in Urban Neighborhoods. *American Journal of Sociology*. https://doi.org/10.1086/210356",
+      "openalex_id": "https://openalex.org/W2153492338",
+      "abstract": "This article assesses the sources and consequences of public disorder. Based on the videotaping and systematic rating of more than 23,000 street segments in Chicago, highly reliable scales of social and physical disorder for 196 neighborhoods are constructed. Census data, police records, and an independent survey of more than 3,500 residents are then integrated to test a theory of collective efficacy and structural constraints. Defined as cohesion among residents combined with shared expectation...",
+      "concepts": [
+        {
+          "name": "Collective efficacy",
+          "score": 0.7709348201751709
+        },
+        {
+          "name": "Spurious relationship",
+          "score": 0.5703974962234497
+        },
+        {
+          "name": "Cohesion (chemistry)",
+          "score": 0.5411787033081055
+        },
+        {
+          "name": "Social control",
+          "score": 0.48236554861068726
+        },
+        {
+          "name": "Criminology",
+          "score": 0.47773855924606323
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Large language models encode clinical knowledge",
+      "authors": "Singhal, K., Azizi, S., Tu, T., Mahdavi, S. S., Lee, J., Chung, H. W., Scales, N., Tanwani, A. K., Cole-Lewis, H., Pfohl, S., Payne, P. W., Seneviratne, M., Gamble, P., Kelly, C., Babiker, A., Schärli, N., Chowdhery, A., Mansfield, P., Demner‐Fushman, D., ... Arcas, B. A. y.",
+      "year": 2023,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-023-06291-2",
+      "cited_by_count": 2399,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-023-06291-2.pdf",
+      "apa_citation": "Singhal, K., Azizi, S., Tu, T., Mahdavi, S. S., Lee, J., Chung, H. W., Scales, N., Tanwani, A. K., Cole-Lewis, H., Pfohl, S., Payne, P. W., Seneviratne, M., Gamble, P., Kelly, C., Babiker, A., Schärli, N., Chowdhery, A., Mansfield, P., Demner‐Fushman, D., ... Arcas, B. A. y. (2023). Large language models encode clinical knowledge. *Nature*. https://doi.org/10.1038/s41586-023-06291-2",
+      "openalex_id": "https://openalex.org/W4384071683",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7156330347061157
+        },
+        {
+          "name": "Benchmark (surveying)",
+          "score": 0.5696850419044495
+        },
+        {
+          "name": "Language model",
+          "score": 0.5208899974822998
+        },
+        {
+          "name": "Comprehension",
+          "score": 0.5193799138069153
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5067122578620911
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The case study approach",
+      "authors": "Crowe, S., Cresswell, K., Robertson, A., Huby, G., Avery, A., & Sheikh, A.",
+      "year": 2011,
+      "journal": "BMC Medical Research Methodology",
+      "doi": "https://doi.org/10.1186/1471-2288-11-100",
+      "cited_by_count": 2363,
+      "is_open_access": true,
+      "oa_url": "https://bmcmedresmethodol.biomedcentral.com/counter/pdf/10.1186/1471-2288-11-100",
+      "apa_citation": "Crowe, S., Cresswell, K., Robertson, A., Huby, G., Avery, A., & Sheikh, A. (2011). The case study approach. *BMC Medical Research Methodology*. https://doi.org/10.1186/1471-2288-11-100",
+      "openalex_id": "https://openalex.org/W2161013171",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Checklist",
+          "score": 0.7462403178215027
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5949569344520569
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.5554674863815308
+        },
+        {
+          "name": "Management science",
+          "score": 0.523894190788269
+        },
+        {
+          "name": "Key (lock)",
+          "score": 0.5202442407608032
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Cortical substrates for exploratory decisions in humans",
+      "authors": "Daw, N. D., O’Doherty, J. P., Dayan, P., Seymour, B., & Dolan, R. J.",
+      "year": 2006,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/nature04766",
+      "cited_by_count": 2296,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/nature04766.pdf",
+      "apa_citation": "Daw, N. D., O’Doherty, J. P., Dayan, P., Seymour, B., & Dolan, R. J. (2006). Cortical substrates for exploratory decisions in humans. *Nature*. https://doi.org/10.1038/nature04766",
+      "openalex_id": "https://openalex.org/W2077611535",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Curiosity",
+          "score": 0.7935790419578552
+        },
+        {
+          "name": "Functional magnetic resonance imaging",
+          "score": 0.6330645084381104
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.6078338623046875
+        },
+        {
+          "name": "Exploit",
+          "score": 0.5838786959648132
+        },
+        {
+          "name": "Dilemma",
+          "score": 0.555011510848999
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The brain basis of emotion: A meta-analytic review",
+      "authors": "Lindquist, K. A., Wager, T. D., Kober, H., Bliss‐Moreau, E., & Barrett, L. F.",
+      "year": 2012,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/s0140525x11000446",
+      "cited_by_count": 2265,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/80F95F093305C76BA2C66BBA48D4BC8A/S0140525X11000446a.pdf/div-class-title-the-brain-basis-of-emotion-a-meta-analytic-review-div.pdf",
+      "apa_citation": "Lindquist, K. A., Wager, T. D., Kober, H., Bliss‐Moreau, E., & Barrett, L. F. (2012). The brain basis of emotion: A meta-analytic review. *Behavioral and Brain Sciences*. https://doi.org/10.1017/s0140525x11000446",
+      "openalex_id": "https://openalex.org/W2105931454",
+      "abstract": "Abstract Researchers have wondered how the brain creates emotions since the early days of psychological science. With a surge of studies in affective neuroscience in recent decades, scientists are poised to answer this question. In this target article, we present a meta-analytic summary of the neuroimaging literature on human emotion. We compare the locationist approach (i.e., the hypothesis that discrete emotion categories consistently and specifically correspond to distinct brain regions) with...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.6454231142997742
+        },
+        {
+          "name": "Basis (linear algebra)",
+          "score": 0.5922286510467529
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.4171704053878784
+        },
+        {
+          "name": "Mathematics",
+          "score": 0.08810862898826599
+        },
+        {
+          "name": "Geometry",
+          "score": 0.0
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Third-party punishment and social norms",
+      "authors": "Fehr, E., & Fischbacher, U.",
+      "year": 2004,
+      "journal": "Evolution and Human Behavior",
+      "doi": "https://doi.org/10.1016/s1090-5138(04)00005-4",
+      "cited_by_count": 2264,
+      "is_open_access": true,
+      "oa_url": "https://linkinghub.elsevier.com/science/article/pii/S1090513804000054",
+      "apa_citation": "Fehr, E., & Fischbacher, U. (2004). Third-party punishment and social norms. *Evolution and Human Behavior*. https://doi.org/10.1016/s1090-5138(04)00005-4",
+      "openalex_id": "https://openalex.org/W2157228429",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Sanctions",
+          "score": 0.8275167942047119
+        },
+        {
+          "name": "Stochastic game",
+          "score": 0.7143296003341675
+        },
+        {
+          "name": "Norm (philosophy)",
+          "score": 0.7117935419082642
+        },
+        {
+          "name": "Punishment (psychology)",
+          "score": 0.6502133011817932
+        },
+        {
+          "name": "Reciprocity (cultural anthropology)",
+          "score": 0.6101479530334473
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Beyond Adoption: A New Framework for Theorizing and Evaluating Nonadoption, Abandonment, and Challenges to the Scale-Up, Spread, and Sustainability of Health and Care Technologies",
+      "authors": "Greenhalgh, T., Wherton, J., Papoutsi, C., Lynch, J., Hughes, G., A’Court, C., Hinder, S., Fahy, N., Procter, R., & Shaw, S. E.",
+      "year": 2017,
+      "journal": "Journal of Medical Internet Research",
+      "doi": "https://doi.org/10.2196/jmir.8775",
+      "cited_by_count": 2262,
+      "is_open_access": true,
+      "oa_url": "https://www.jmir.org/2017/11/e367/PDF",
+      "apa_citation": "Greenhalgh, T., Wherton, J., Papoutsi, C., Lynch, J., Hughes, G., A’Court, C., Hinder, S., Fahy, N., Procter, R., & Shaw, S. E. (2017). Beyond Adoption: A New Framework for Theorizing and Evaluating Nonadoption, Abandonment, and Challenges to the Scale-Up, Spread, and Sustainability of Health and Care Technologies. *Journal of Medical Internet Research*. https://doi.org/10.2196/jmir.8775",
+      "openalex_id": "https://openalex.org/W2765304416",
+      "abstract": "Subject to further empirical testing, NASSS could be applied across a range of technological innovations in health and social care. It has several potential uses: (1) to inform the design of a new technology; (2) to identify technological solutions that (perhaps despite policy or industry enthusiasm) have a limited chance of achieving large-scale, sustained adoption; (3) to plan the implementation, scale-up, or rollout of a technology program; and (4) to explain and learn from program failures.",
+      "concepts": [
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5411303639411926
+        },
+        {
+          "name": "Health care",
+          "score": 0.5362536311149597
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.5203009247779846
+        },
+        {
+          "name": "Health technology",
+          "score": 0.4267214238643646
+        },
+        {
+          "name": "Psychology",
+          "score": 0.3242886960506439
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Social Determinants of Health: Coming of Age",
+      "authors": "Braveman, P., Egerter, S., & Williams, D. R.",
+      "year": 2011,
+      "journal": "Annual Review of Public Health",
+      "doi": "https://doi.org/10.1146/annurev-publhealth-031210-101218",
+      "cited_by_count": 2261,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-publhealth-031210-101218",
+      "apa_citation": "Braveman, P., Egerter, S., & Williams, D. R. (2011). The Social Determinants of Health: Coming of Age. *Annual Review of Public Health*. https://doi.org/10.1146/annurev-publhealth-031210-101218",
+      "openalex_id": "https://openalex.org/W2164184454",
+      "abstract": "In the United States, awareness is increasing that medical care alone cannot adequately improve health overall or reduce health disparities without also addressing where and how people live. A critical mass of relevant knowledge has accumulated, documenting associations, exploring pathways and biological mechanisms, and providing a previously unavailable scientific foundation for appreciating the role of social factors in health. We review current knowledge about health effects of social (includ...",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.691132664680481
+        },
+        {
+          "name": "Social determinants of health",
+          "score": 0.6720584630966187
+        },
+        {
+          "name": "Action (physics)",
+          "score": 0.5242640972137451
+        },
+        {
+          "name": "Upstream (networking)",
+          "score": 0.5108742117881775
+        },
+        {
+          "name": "Health equity",
+          "score": 0.478387713432312
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Causal inference in statistics: An overview",
+      "authors": "Pearl, J.",
+      "year": 2009,
+      "journal": "Statistics Surveys",
+      "doi": "https://doi.org/10.1214/09-ss057",
+      "cited_by_count": 2198,
+      "is_open_access": true,
+      "oa_url": "https://projecteuclid.org/journals/statistics-surveys/volume-3/issue-none/Causal-inference-in-statistics-An-overview/10.1214/09-SS057.pdf",
+      "apa_citation": "Pearl, J. (2009). Causal inference in statistics: An overview. *Statistics Surveys*. https://doi.org/10.1214/09-ss057",
+      "openalex_id": "https://openalex.org/W2143117649",
+      "abstract": "This review presents empirical researchers with recent advances in causal inference, and stresses the paradigmatic shifts that must be undertaken in moving from traditional statistical analysis to causal analysis of multivariate data. Special emphasis is placed on the assumptions that underly all causal inferences, the languages used in formulating those assumptions, the conditional nature of all causal and counterfactual claims, and the methods that have been developed for the assessment of suc...",
+      "concepts": [
+        {
+          "name": "Counterfactual conditional",
+          "score": 0.8366566896438599
+        },
+        {
+          "name": "Counterfactual thinking",
+          "score": 0.7904646396636963
+        },
+        {
+          "name": "Causal inference",
+          "score": 0.7704548239707947
+        },
+        {
+          "name": "Causation",
+          "score": 0.7051606178283691
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5627472996711731
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Rankings and Reactivity: How Public Measures Recreate Social Worlds",
+      "authors": "Espeland, W. N., & Sauder, M.",
+      "year": 2007,
+      "journal": "American Journal of Sociology",
+      "doi": "https://doi.org/10.1086/517897",
+      "cited_by_count": 2196,
+      "is_open_access": true,
+      "oa_url": "https://openresearch-repository.anu.edu.au/bitstreams/71a502d6-5f93-4c8e-9a4c-53cbdca3f784/download",
+      "apa_citation": "Espeland, W. N., & Sauder, M. (2007). Rankings and Reactivity: How Public Measures Recreate Social Worlds. *American Journal of Sociology*. https://doi.org/10.1086/517897",
+      "openalex_id": "https://openalex.org/W1945197361",
+      "abstract": "Recently, there has been a proliferation of measures responding to demands for accountability and transparency. Using the example of media rankings of law schools, this article argues that the methodological concept of reactivity - the idea that people change their behavior in reaction to being evaluated, observed, or measured- offers a useful lens for disclosing how these measures effect change. A framework is proposed for investigating the consequences, both intended and unintended, of public ...",
+      "concepts": [
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.8307380676269531
+        },
+        {
+          "name": "Reactivity (psychology)",
+          "score": 0.8055602312088013
+        },
+        {
+          "name": "Accountability",
+          "score": 0.6338003277778625
+        },
+        {
+          "name": "Unintended consequences",
+          "score": 0.4787137508392334
+        },
+        {
+          "name": "Through-the-lens metering",
+          "score": 0.4672028720378876
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Common Neural Basis of Autobiographical Memory, Prospection, Navigation, Theory of Mind, and the Default Mode: A Quantitative Meta-analysis",
+      "authors": "Spreng, R. N., Mar, R. A., & Kim, A. S. N.",
+      "year": 2008,
+      "journal": "Journal of Cognitive Neuroscience",
+      "doi": "https://doi.org/10.1162/jocn.2008.21029",
+      "cited_by_count": 2146,
+      "is_open_access": true,
+      "oa_url": "https://direct.mit.edu/jocn/article-pdf/21/3/489/1937467/jocn.2008.21029.pdf",
+      "apa_citation": "Spreng, R. N., Mar, R. A., & Kim, A. S. N. (2008). The Common Neural Basis of Autobiographical Memory, Prospection, Navigation, Theory of Mind, and the Default Mode: A Quantitative Meta-analysis. *Journal of Cognitive Neuroscience*. https://doi.org/10.1162/jocn.2008.21029",
+      "openalex_id": "https://openalex.org/W2144421443",
+      "abstract": "Abstract A core brain network has been proposed to underlie a number of different processes, including remembering, prospection, navigation, and theory of mind [Buckner, R. L., &amp; Carroll, D. C. Self-projection and the brain. Trends in Cognitive Sciences, 11, 49–57, 2007]. This purported network—medial prefrontal, medial-temporal, and medial and lateral parietal regions—is similar to that observed during default-mode processing and has been argued to represent self-projection [Buckner, R. L.,...",
+      "concepts": [
+        {
+          "name": "Precuneus",
+          "score": 0.8456919193267822
+        },
+        {
+          "name": "Default mode network",
+          "score": 0.8258559703826904
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7714273929595947
+        },
+        {
+          "name": "Autobiographical memory",
+          "score": 0.7361950874328613
+        },
+        {
+          "name": "Posterior cingulate",
+          "score": 0.7091251611709595
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Unified Theory of Acceptance and Use of Technology: A Synthesis and the Road Ahead",
+      "authors": "Venkatesh, V., Thong, J. Y., & Xin, X.",
+      "year": 2016,
+      "journal": "Journal of the Association for Information Systems",
+      "doi": "https://doi.org/10.17705/1jais.00428",
+      "cited_by_count": 2083,
+      "is_open_access": true,
+      "oa_url": "https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1743&context=jais",
+      "apa_citation": "Venkatesh, V., Thong, J. Y., & Xin, X. (2016). Unified Theory of Acceptance and Use of Technology: A Synthesis and the Road Ahead. *Journal of the Association for Information Systems*. https://doi.org/10.17705/1jais.00428",
+      "openalex_id": "https://openalex.org/W3122947385",
+      "abstract": "The unified theory of acceptance and use of technology (UTAUT) is a little over a decade old and has been used extensively in information systems (IS) and other fields, as the large number of citations to the original paper that introduced the theory evidences. In this paper, we review and synthesize the IS literature on UTAUT from September 2003 until December 2014, perform a theoretical analysis of UTAUT and its extensions, and chart an agenda for research going forward. Based on Weber's (2012...",
+      "concepts": [
+        {
+          "name": "Unified theory of acceptance and use of technology",
+          "score": 0.8105391263961792
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.717178225517273
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6515926122665405
+        },
+        {
+          "name": "Management science",
+          "score": 0.4737582802772522
+        },
+        {
+          "name": "Data science",
+          "score": 0.3599448800086975
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Concept of Fit in Strategy Research: Towards Verbal and Statistical Correspondence",
+      "authors": "Venkatraman, N.",
+      "year": 2018,
+      "journal": "Internet Archive (Internet Archive)",
+      "doi": "",
+      "cited_by_count": 2057,
+      "is_open_access": true,
+      "oa_url": "http://archive.org/details/conceptoffitinstx00venk",
+      "apa_citation": "Venkatraman, N. (2018). The Concept of Fit in Strategy Research: Towards Verbal and Statistical Correspondence. *Internet Archive (Internet Archive)*.",
+      "openalex_id": "https://openalex.org/W1968381288",
+      "abstract": "Strategic management relationships are increasingly specified by invoking a general conceptualization of fit &amp;apos; (alternately termed as contingency, congruency, coalignment, consistency, etc.), but with inadequate correspondence between theoretical statements and operationalization schemes. This paper develops a conceptual framework and identifies six different perspectives-- fit as moderation; fit as mediation; fit as matching; fit as gestalts; fit as profile-deviation; and fit as covari...",
+      "concepts": [
+        {
+          "name": "Moderation",
+          "score": 0.7226323485374451
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.6079209446907043
+        },
+        {
+          "name": "Mediation",
+          "score": 0.516323983669281
+        },
+        {
+          "name": "Matching (statistics)",
+          "score": 0.5035752654075623
+        },
+        {
+          "name": "Epistemology",
+          "score": 0.48889079689979553
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Using Bayes to get the most out of non-significant results",
+      "authors": "Dienes, Z.",
+      "year": 2014,
+      "journal": "Frontiers in Psychology",
+      "doi": "https://doi.org/10.3389/fpsyg.2014.00781",
+      "cited_by_count": 2035,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2014.00781/pdf",
+      "apa_citation": "Dienes, Z. (2014). Using Bayes to get the most out of non-significant results. *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2014.00781",
+      "openalex_id": "https://openalex.org/W2167796542",
+      "abstract": "No scientific conclusion follows automatically from a statistically non-significant result, yet people routinely use non-significant results to guide conclusions about the status of theories (or the effectiveness of practices). To know whether a non-significant result counts against a theory, or if it just indicates data insensitivity, researchers must use one of: power, intervals (such as confidence or credibility intervals), or else an indicator of the relative evidence for one theory over ano...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.7296460270881653
+        },
+        {
+          "name": "Naive Bayes classifier",
+          "score": 0.4305216670036316
+        },
+        {
+          "name": "Bayes' theorem",
+          "score": 0.4285159707069397
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.3228759765625
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.2805526852607727
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Corporate responsibility and financial performance: the role of intangible resources",
+      "authors": "Surroca, J., Tribó, J. A., & Waddock, S.",
+      "year": 2009,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/smj.820",
+      "cited_by_count": 2034,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.820",
+      "apa_citation": "Surroca, J., Tribó, J. A., & Waddock, S. (2009). Corporate responsibility and financial performance: the role of intangible resources. *Strategic Management Journal*. https://doi.org/10.1002/smj.820",
+      "openalex_id": "https://openalex.org/W2493849050",
+      "abstract": "Abstract This paper examines the effects of a firm's intangible resources in mediating the relationship between corporate responsibility and financial performance. We hypothesize that previous empirical findings of a positive relationship between social and financial performance may be spurious because the researchers failed to account for the mediating effects of intangible resources. Our results indicate that there is no direct relationship between corporate responsibility and financial perfor...",
+      "concepts": [
+        {
+          "name": "Corporate social responsibility",
+          "score": 0.741331934928894
+        },
+        {
+          "name": "Spurious relationship",
+          "score": 0.7082135677337646
+        },
+        {
+          "name": "Business",
+          "score": 0.5942302942276001
+        },
+        {
+          "name": "Positive relationship",
+          "score": 0.4293361306190491
+        },
+        {
+          "name": "Intangible good",
+          "score": 0.41837385296821594
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The analysis of visual motion: a comparison of neuronal and psychophysical performance",
+      "authors": "Britten, K., Shadlen, M. N., Newsome, W., & Movshon, J. A.",
+      "year": 1992,
+      "journal": "Journal of Neuroscience",
+      "doi": "https://doi.org/10.1523/jneurosci.12-12-04745.1992",
+      "cited_by_count": 2013,
+      "is_open_access": true,
+      "oa_url": "https://www.jneurosci.org/content/jneuro/12/12/4745.full.pdf",
+      "apa_citation": "Britten, K., Shadlen, M. N., Newsome, W., & Movshon, J. A. (1992). The analysis of visual motion: a comparison of neuronal and psychophysical performance. *Journal of Neuroscience*. https://doi.org/10.1523/jneurosci.12-12-04745.1992",
+      "openalex_id": "https://openalex.org/W2150367061",
+      "abstract": "We compared the ability of psychophysical observers and single cortical neurons to discriminate weak motion signals in a stochastic visual display. All data were obtained from rhesus monkeys trained to perform a direction discrimination task near psychophysical threshold. The conditions for such a comparison were ideal in that both psychophysical and physiological data were obtained in the same animals, on the same sets of trials, and using the same visual display. In addition, the psychophysica...",
+      "concepts": [
+        {
+          "name": "Psychophysics",
+          "score": 0.7751822471618652
+        },
+        {
+          "name": "Psychometric function",
+          "score": 0.5556424260139465
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.5311248302459717
+        },
+        {
+          "name": "Psychology",
+          "score": 0.4977762997150421
+        },
+        {
+          "name": "Motion (physics)",
+          "score": 0.4968419373035431
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Social Norms and Economic Theory",
+      "authors": "Elster, J.",
+      "year": 1989,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.3.4.99",
+      "cited_by_count": 2010,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.3.4.99",
+      "apa_citation": "Elster, J. (1989). Social Norms and Economic Theory. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.3.4.99",
+      "openalex_id": "https://openalex.org/W2081314276",
+      "abstract": "One of the most persistent cleavages in the social sciences is the opposition between two lines of thought conveniently associated with Adam Smith and Emile Durkheim, between homo economicus and homo sociologicus. Of these, the former is supposed to be guided by instrumental rationality, while the behavior of the latter is dictated by social norms. In this paper I characterize this contrast more fully, and discuss attempts by economists to reduce normoriented action to some type of optimizing be...",
+      "concepts": [
+        {
+          "name": "Homo economicus",
+          "score": 0.8492187857627869
+        },
+        {
+          "name": "Rationality",
+          "score": 0.7463430166244507
+        },
+        {
+          "name": "Opposition (politics)",
+          "score": 0.7021504640579224
+        },
+        {
+          "name": "Self-interest",
+          "score": 0.6457674503326416
+        },
+        {
+          "name": "Action (physics)",
+          "score": 0.5269121527671814
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Different Contributions of the Human Amygdala and Ventromedial Prefrontal Cortex to Decision-Making",
+      "authors": "Bechara, A., Damásio, H., Damásio, A. R., & Lee, G. P.",
+      "year": 1999,
+      "journal": "Journal of Neuroscience",
+      "doi": "https://doi.org/10.1523/jneurosci.19-13-05473.1999",
+      "cited_by_count": 1993,
+      "is_open_access": true,
+      "oa_url": "https://www.jneurosci.org/content/jneuro/19/13/5473.full.pdf",
+      "apa_citation": "Bechara, A., Damásio, H., Damásio, A. R., & Lee, G. P. (1999). Different Contributions of the Human Amygdala and Ventromedial Prefrontal Cortex to Decision-Making. *Journal of Neuroscience*. https://doi.org/10.1523/jneurosci.19-13-05473.1999",
+      "openalex_id": "https://openalex.org/W2117141679",
+      "abstract": "The somatic marker hypothesis proposes that decision-making is a process that depends on emotion. Studies have shown that damage of the ventromedial prefrontal (VMF) cortex precludes the ability to use somatic (emotional) signals that are necessary for guiding decisions in the advantageous direction. However, given the role of the amygdala in emotional processing, we asked whether amygdala damage also would interfere with decision-making. Furthermore, we asked whether there might be a difference...",
+      "concepts": [
+        {
+          "name": "Amygdala",
+          "score": 0.940963864326477
+        },
+        {
+          "name": "Ventromedial prefrontal cortex",
+          "score": 0.7291562557220459
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7244465351104736
+        },
+        {
+          "name": "Prefrontal cortex",
+          "score": 0.6836004257202148
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.5723044872283936
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Systematic Review of the Literature on Digital Transformation: Insights and Implications for Strategy and Organizational Change",
+      "authors": "Hanelt, A., Bohnsack, R., Marz, D., & Marante, C.",
+      "year": 2020,
+      "journal": "Journal of Management Studies",
+      "doi": "https://doi.org/10.1111/joms.12639",
+      "cited_by_count": 1917,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/joms.12639",
+      "apa_citation": "Hanelt, A., Bohnsack, R., Marz, D., & Marante, C. (2020). A Systematic Review of the Literature on Digital Transformation: Insights and Implications for Strategy and Organizational Change. *Journal of Management Studies*. https://doi.org/10.1111/joms.12639",
+      "openalex_id": "https://openalex.org/W3088283486",
+      "abstract": "Abstract In this article we provide a systematic review of the extensive yet diverse and fragmented literature on digital transformation (DT), with the goal of clarifying boundary conditions to investigate the phenomenon from the perspective of organizational change. On the basis of 279 articles, we provide a multi‐dimensional framework synthesizing what is known about DT and discern two important thematical patterns: DT is moving firms to malleable organizational designs that enable continuous ...",
+      "concepts": [
+        {
+          "name": "Phenomenon",
+          "score": 0.7754963636398315
+        },
+        {
+          "name": "Digital transformation",
+          "score": 0.629932701587677
+        },
+        {
+          "name": "Adaptation (eye)",
+          "score": 0.5981932282447815
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.5855180621147156
+        },
+        {
+          "name": "Organizational change",
+          "score": 0.5809274911880493
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Decision field theory: A dynamic-cognitive approach to decision making in an uncertain environment.",
+      "authors": "Busemeyer, J. R., & Townsend, J. T.",
+      "year": 1993,
+      "journal": "Psychological Review",
+      "doi": "https://doi.org/10.1037/0033-295x.100.3.432",
+      "cited_by_count": 1907,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Busemeyer, J. R., & Townsend, J. T. (1993). Decision field theory: A dynamic-cognitive approach to decision making in an uncertain environment.. *Psychological Review*. https://doi.org/10.1037/0033-295x.100.3.432",
+      "openalex_id": "https://openalex.org/W2001498147",
+      "abstract": "Decision field theory provides for a mathematical foundation leading to a dynamic, stochastic theory of decision behavior in an uncertain environment. This theory is used to explain (a) violations of stochastic dominance, (b) violations of strong stochastic transitivity, (c) violations of independence between alternatives, (d) serial position effects on preference, (e) speed-accuracy trade-off effects in decision making, (f) the inverse relation between choice probability and decision time, (g) ...",
+      "concepts": [
+        {
+          "name": "Decision field theory",
+          "score": 0.8262060880661011
+        },
+        {
+          "name": "Preference",
+          "score": 0.6727055311203003
+        },
+        {
+          "name": "Stochastic dominance",
+          "score": 0.6019681096076965
+        },
+        {
+          "name": "Preference theory",
+          "score": 0.5851645469665527
+        },
+        {
+          "name": "Expected utility hypothesis",
+          "score": 0.5753461718559265
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Visual attention within and around the field of focal attention: A zoom lens model",
+      "authors": "Eriksen, C. W., & James, J. D. S.",
+      "year": 1986,
+      "journal": "Perception & Psychophysics",
+      "doi": "https://doi.org/10.3758/bf03211502",
+      "cited_by_count": 1891,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/BF03211502.pdf",
+      "apa_citation": "Eriksen, C. W., & James, J. D. S. (1986). Visual attention within and around the field of focal attention: A zoom lens model. *Perception & Psychophysics*. https://doi.org/10.3758/bf03211502",
+      "openalex_id": "https://openalex.org/W2015987438",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Cued speech",
+          "score": 0.7026609778404236
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5213267207145691
+        },
+        {
+          "name": "Zoom lens",
+          "score": 0.5092216730117798
+        },
+        {
+          "name": "Visual field",
+          "score": 0.5061840415000916
+        },
+        {
+          "name": "Focus (optics)",
+          "score": 0.47539910674095154
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A new taxonomy for describing and defining adherence to medications",
+      "authors": "Vrijens, B., Geest, S. D., Hughes, D., Kardas, P., Demonceau, J., Ruppar, T., Dobbels, F., Fargher, E., Morrison, V., Lewek, P., Matyjaszczyk, M., Mshelia, C., Clyne, W., Aronson, J. K., Urquhart, J., & Team, f. t. A. P.",
+      "year": 2012,
+      "journal": "British Journal of Clinical Pharmacology",
+      "doi": "https://doi.org/10.1111/j.1365-2125.2012.04167.x",
+      "cited_by_count": 1889,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1365-2125.2012.04167.x",
+      "apa_citation": "Vrijens, B., Geest, S. D., Hughes, D., Kardas, P., Demonceau, J., Ruppar, T., Dobbels, F., Fargher, E., Morrison, V., Lewek, P., Matyjaszczyk, M., Mshelia, C., Clyne, W., Aronson, J. K., Urquhart, J., & Team, f. t. A. P. (2012). A new taxonomy for describing and defining adherence to medications. *British Journal of Clinical Pharmacology*. https://doi.org/10.1111/j.1365-2125.2012.04167.x",
+      "openalex_id": "https://openalex.org/W1741567663",
+      "abstract": "Interest in patient adherence has increased in recent years, with a growing literature that shows the pervasiveness of poor adherence to appropriately prescribed medications. However, four decades of adherence research has not resulted in uniformity in the terminology used to describe deviations from prescribed therapies. The aim of this review was to propose a new taxonomy, in which adherence to medications is conceptualized, based on behavioural and pharmacological science, and which will supp...",
+      "concepts": [
+        {
+          "name": "Terminology",
+          "score": 0.7993109822273254
+        },
+        {
+          "name": "PsycINFO",
+          "score": 0.76911461353302
+        },
+        {
+          "name": "CINAHL",
+          "score": 0.7635550498962402
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.6584374308586121
+        },
+        {
+          "name": "Taxonomy (biology)",
+          "score": 0.5606926679611206
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Judgment under Uncertainty",
+      "authors": "Morvan, C., & Jenkins, W. J.",
+      "year": 2017,
+      "journal": "Macat Library eBooks",
+      "doi": "https://doi.org/10.4324/9781912282562",
+      "cited_by_count": 1880,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Morvan, C., & Jenkins, W. J. (2017). Judgment under Uncertainty. *Macat Library eBooks*. https://doi.org/10.4324/9781912282562",
+      "openalex_id": "https://openalex.org/W2285786022",
+      "abstract": "Amos Tversky and Daniel Kahneman's 1974 paper 'Judgement Under Uncertainty: Heuristics and Biases' is a landmark in the history of psychology. Though a mere seven pages long, it has helped reshape the study of human rationality, and had a particular impact on economics – where Tversky and Kahneman's work helped shape the entirely new sub discipline of 'behavioral economics.' The paper investigates human decision-making, specifically what human brains tend to do when we are forced to deal with un...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.37735626101493835
+        },
+        {
+          "name": "Psychology",
+          "score": 0.328821063041687
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Conjoint Analysis Applications in Health—a Checklist: A Report of the ISPOR Good Research Practices for Conjoint Analysis Task Force",
+      "authors": "Bridges, J. F. P., Hauber, B., Marshall, D. A., Lloyd, A., Prosser, L. A., Regier, D. A., Johnson, F. R., & Mauskopf, J.",
+      "year": 2011,
+      "journal": "Value in Health",
+      "doi": "https://doi.org/10.1016/j.jval.2010.11.013",
+      "cited_by_count": 1880,
+      "is_open_access": true,
+      "oa_url": "http://www.valueinhealthjournal.com/article/S1098301510000835/pdf",
+      "apa_citation": "Bridges, J. F. P., Hauber, B., Marshall, D. A., Lloyd, A., Prosser, L. A., Regier, D. A., Johnson, F. R., & Mauskopf, J. (2011). Conjoint Analysis Applications in Health—a Checklist: A Report of the ISPOR Good Research Practices for Conjoint Analysis Task Force. *Value in Health*. https://doi.org/10.1016/j.jval.2010.11.013",
+      "openalex_id": "https://openalex.org/W2121619367",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Conjoint analysis",
+          "score": 0.9478747844696045
+        },
+        {
+          "name": "Checklist",
+          "score": 0.7507387399673462
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.5178744792938232
+        },
+        {
+          "name": "Preference",
+          "score": 0.49205583333969116
+        },
+        {
+          "name": "Preference elicitation",
+          "score": 0.4789622128009796
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Impact of COVID-19 Epidemic Declaration on Psychological Consequences: A Study on Active Weibo Users",
+      "authors": "Li, S., Wang, Y., Xue, J., Zhao, N., & Zhu, T.",
+      "year": 2020,
+      "journal": "International Journal of Environmental Research and Public Health",
+      "doi": "https://doi.org/10.3390/ijerph17062032",
+      "cited_by_count": 1875,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1660-4601/17/6/2032/pdf?version=1584624068",
+      "apa_citation": "Li, S., Wang, Y., Xue, J., Zhao, N., & Zhu, T. (2020). The Impact of COVID-19 Epidemic Declaration on Psychological Consequences: A Study on Active Weibo Users. *International Journal of Environmental Research and Public Health*. https://doi.org/10.3390/ijerph17062032",
+      "openalex_id": "https://openalex.org/W3011642264",
+      "abstract": "COVID-19 (Corona Virus Disease 2019) has significantly resulted in a large number of psychological consequences. The aim of this study is to explore the impacts of COVID-19 on people’s mental health, to assist policy makers to develop actionable policies, and help clinical practitioners (e.g., social workers, psychiatrists, and psychologists) provide timely services to affected populations. We sample and analyze the Weibo posts from 17,865 active Weibo users using the approach of Online Ecologic...",
+      "concepts": [
+        {
+          "name": "Declaration",
+          "score": 0.7224833965301514
+        },
+        {
+          "name": "Indignation",
+          "score": 0.6814533472061157
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5967181921005249
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.5878414511680603
+        },
+        {
+          "name": "Happiness",
+          "score": 0.5851601958274841
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "How mental health care should change as a consequence of the COVID-19 pandemic",
+      "authors": "Moreno, C., Wykes, T., Galderisi, S., Nordentoft, M., Crossley, N., Jones, N., Cannon, M., Correll, C. U., Byrne, L., Carr, S., Chen, E., Gorwood, P., Johnson, S., Kärkkäinen, H., Krystal, J. H., Lee, J., Lieberman, J. A., López‐Jaramillo, C., Männikkö, M., ... Phillips, M. R.",
+      "year": 2020,
+      "journal": "The Lancet Psychiatry",
+      "doi": "https://doi.org/10.1016/s2215-0366(20)30307-2",
+      "cited_by_count": 1845,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2215036620303072/pdf",
+      "apa_citation": "Moreno, C., Wykes, T., Galderisi, S., Nordentoft, M., Crossley, N., Jones, N., Cannon, M., Correll, C. U., Byrne, L., Carr, S., Chen, E., Gorwood, P., Johnson, S., Kärkkäinen, H., Krystal, J. H., Lee, J., Lieberman, J. A., López‐Jaramillo, C., Männikkö, M., ... Phillips, M. R. (2020). How mental health care should change as a consequence of the COVID-19 pandemic. *The Lancet Psychiatry*. https://doi.org/10.1016/s2215-0366(20)30307-2",
+      "openalex_id": "https://openalex.org/W3043299460",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.8247226476669312
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.8098582029342651
+        },
+        {
+          "name": "2019-20 coronavirus outbreak",
+          "score": 0.7355583310127258
+        },
+        {
+          "name": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)",
+          "score": 0.6675628423690796
+        },
+        {
+          "name": "Mental health",
+          "score": 0.5400868058204651
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "CONSORT 2010 Explanation and Elaboration: updated guidelines for reporting parallel group randomised trials",
+      "authors": "Moher, D., Hopewell, S., Schulz, K. F., Montori, V. M., Gøtzsche, P. C., Devereaux, P., Elbourne, D., Egger, M., & Altman, D. G.",
+      "year": 2010,
+      "journal": "Journal of Clinical Epidemiology",
+      "doi": "https://doi.org/10.1016/j.jclinepi.2010.03.004",
+      "cited_by_count": 1802,
+      "is_open_access": true,
+      "oa_url": "http://www.jclinepi.com/article/S0895435610001034/pdf",
+      "apa_citation": "Moher, D., Hopewell, S., Schulz, K. F., Montori, V. M., Gøtzsche, P. C., Devereaux, P., Elbourne, D., Egger, M., & Altman, D. G. (2010). CONSORT 2010 Explanation and Elaboration: updated guidelines for reporting parallel group randomised trials. *Journal of Clinical Epidemiology*. https://doi.org/10.1016/j.jclinepi.2010.03.004",
+      "openalex_id": "https://openalex.org/W4235092737",
+      "abstract": "Overwhelming evidence shows the quality of reporting of randomised controlled trials (RCTs) is not optimal. Without transparent reporting, readers cannot judge the reliability and validity of trial findings nor extract information for systematic reviews. Recent methodological analyses indicate that inadequate reporting and design are associated with biased estimates of treatment effects. Such systematic error is seriously damaging to RCTs, which are considered the gold standard for evaluating in...",
+      "concepts": [
+        {
+          "name": "Consolidated Standards of Reporting Trials",
+          "score": 0.9403181076049805
+        },
+        {
+          "name": "Checklist",
+          "score": 0.7619367837905884
+        },
+        {
+          "name": "Critical appraisal",
+          "score": 0.5724804997444153
+        },
+        {
+          "name": "Randomized controlled trial",
+          "score": 0.5258810520172119
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5196706056594849
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Resilience across Cultures",
+      "authors": "Ungar, M.",
+      "year": 2006,
+      "journal": "The British Journal of Social Work",
+      "doi": "https://doi.org/10.1093/bjsw/bcl343",
+      "cited_by_count": 1793,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/bjsw/article-pdf/38/2/218/4719916/bcl343.pdf",
+      "apa_citation": "Ungar, M. (2006). Resilience across Cultures. *The British Journal of Social Work*. https://doi.org/10.1093/bjsw/bcl343",
+      "openalex_id": "https://openalex.org/W2122062477",
+      "abstract": "Findings from a 14 site mixed methods study of over 1500 youth globally support four propositions that underlie a more culturally and contextually embedded understanding of resilience: 1) there are global, as well as culturally and contextually specific aspects to young people’s lives that contribute to their resilience; 2) aspects of resilience exert differing amounts of influence on a child’s life depending on the specific culture and context in which resilience is realized; 3) aspects of chil...",
+      "concepts": [
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6657253503799438
+        },
+        {
+          "name": "Resilience (materials science)",
+          "score": 0.6260520219802856
+        },
+        {
+          "name": "Psychological resilience",
+          "score": 0.538912832736969
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.5323361158370972
+        },
+        {
+          "name": "Psychology",
+          "score": 0.525887668132782
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Social cognition and the brain: A meta‐analysis",
+      "authors": "Overwalle, F. V.",
+      "year": 2008,
+      "journal": "Human Brain Mapping",
+      "doi": "https://doi.org/10.1002/hbm.20547",
+      "cited_by_count": 1773,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hbm.20547?download=true",
+      "apa_citation": "Overwalle, F. V. (2008). Social cognition and the brain: A meta‐analysis. *Human Brain Mapping*. https://doi.org/10.1002/hbm.20547",
+      "openalex_id": "https://openalex.org/W2118796430",
+      "abstract": "Abstract This meta‐analysis explores the location and function of brain areas involved in social cognition, or the capacity to understand people's behavioral intentions, social beliefs, and personality traits. On the basis of over 200 fMRI studies, it tests alternative theoretical proposals that attempt to explain how several brain areas process information relevant for social cognition. The results suggest that inferring temporary states such as goals, intentions, and desires of other people—ev...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.8311722278594971
+        },
+        {
+          "name": "Social cognition",
+          "score": 0.7740694284439087
+        },
+        {
+          "name": "Temporoparietal junction",
+          "score": 0.662705659866333
+        },
+        {
+          "name": "Theory of mind",
+          "score": 0.6506918668746948
+        },
+        {
+          "name": "Cognition",
+          "score": 0.6449884176254272
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades",
+      "authors": "Bikhchandani, S., Welch, I., & Hirshleifer, D.",
+      "year": 1992,
+      "journal": "Journal of Political Economy",
+      "doi": "https://doi.org/10.1086/261849",
+      "cited_by_count": 1763,
+      "is_open_access": true,
+      "oa_url": "http://www.dklevine.com/archive/refs41193.pdf",
+      "apa_citation": "Bikhchandani, S., Welch, I., & Hirshleifer, D. (1992). A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades. *Journal of Political Economy*. https://doi.org/10.1086/261849",
+      "openalex_id": "https://openalex.org/W2091087160",
+      "abstract": "An informational cascade occurs when it is optimal for an individual, having observed the actions of those ahead of him, to follow the behavior of the preceding individual without regard to his own information. We argue that localized conformity of behavior and the fragility of mass behaviors can be explained by informational cascades.",
+      "concepts": [
+        {
+          "name": "Conformity",
+          "score": 0.7749871015548706
+        },
+        {
+          "name": "Information cascade",
+          "score": 0.7641292810440063
+        },
+        {
+          "name": "Fragility",
+          "score": 0.6415401697158813
+        },
+        {
+          "name": "Cascade",
+          "score": 0.5073456168174744
+        },
+        {
+          "name": "Psychology",
+          "score": 0.4410092234611511
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Homo Heuristicus: Why Biased Minds Make Better Inferences",
+      "authors": "Gigerenzer, G., & Brighton, H.",
+      "year": 2009,
+      "journal": "Topics in Cognitive Science",
+      "doi": "https://doi.org/10.1111/j.1756-8765.2008.01006.x",
+      "cited_by_count": 1754,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1756-8765.2008.01006.x",
+      "apa_citation": "Gigerenzer, G., & Brighton, H. (2009). Homo Heuristicus: Why Biased Minds Make Better Inferences. *Topics in Cognitive Science*. https://doi.org/10.1111/j.1756-8765.2008.01006.x",
+      "openalex_id": "https://openalex.org/W2157581667",
+      "abstract": "Abstract Heuristics are efficient cognitive processes that ignore information. In contrast to the widely held view that less processing reduces accuracy, the study of heuristics shows that less information, computation, and time can in fact improve accuracy. We review the major progress made so far: (a) the discovery of less‐is‐more effects; (b) the study of the ecological rationality of heuristics, which examines in which environments a given strategy succeeds or fails, and why; (c) an advancem...",
+      "concepts": [
+        {
+          "name": "Heuristics",
+          "score": 0.9267294406890869
+        },
+        {
+          "name": "Exploit",
+          "score": 0.6826470494270325
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6625975966453552
+        },
+        {
+          "name": "Toolbox",
+          "score": 0.6198055148124695
+        },
+        {
+          "name": "Social heuristics",
+          "score": 0.6071785688400269
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Human and Rodent Homologies in Action Control: Corticostriatal Determinants of Goal-Directed and Habitual Action",
+      "authors": "Balleine, B. W., & O’Doherty, J. P.",
+      "year": 2009,
+      "journal": "Neuropsychopharmacology",
+      "doi": "https://doi.org/10.1038/npp.2009.131",
+      "cited_by_count": 1749,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/npp2009131.pdf",
+      "apa_citation": "Balleine, B. W., & O’Doherty, J. P. (2009). Human and Rodent Homologies in Action Control: Corticostriatal Determinants of Goal-Directed and Habitual Action. *Neuropsychopharmacology*. https://doi.org/10.1038/npp.2009.131",
+      "openalex_id": "https://openalex.org/W2057001461",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Neuroscience",
+          "score": 0.8077060580253601
+        },
+        {
+          "name": "Striatum",
+          "score": 0.7683411836624146
+        },
+        {
+          "name": "Basal ganglia",
+          "score": 0.6840402483940125
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6538569927215576
+        },
+        {
+          "name": "Prefrontal cortex",
+          "score": 0.5984549522399902
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The validity of self-reported smoking: a review and meta-analysis.",
+      "authors": "Patrick, D. L., Cheadle, A., Thompson, D. C., Diehr, P., Koepsell, T. D., & Kinne, S.",
+      "year": 1994,
+      "journal": "American Journal of Public Health",
+      "doi": "https://doi.org/10.2105/ajph.84.7.1086",
+      "cited_by_count": 1729,
+      "is_open_access": true,
+      "oa_url": "http://ajph.aphapublications.org/doi/pdf/10.2105/AJPH.84.7.1086",
+      "apa_citation": "Patrick, D. L., Cheadle, A., Thompson, D. C., Diehr, P., Koepsell, T. D., & Kinne, S. (1994). The validity of self-reported smoking: a review and meta-analysis.. *American Journal of Public Health*. https://doi.org/10.2105/ajph.84.7.1086",
+      "openalex_id": "https://openalex.org/W2085191348",
+      "abstract": "OBJECTIVES. The purpose of this study was to identify circumstances in which biochemical assessments of smoking produce systematically higher or lower estimates of smoking than self-reports. A secondary aim was to evaluate different statistical approaches to analyzing variation in validity estimates. METHODS. Literature searches and personal inquiries identified 26 published reports containing 51 comparisons between self-reported behavior and biochemical measures. The sensitivity and specificity...",
+      "concepts": [
+        {
+          "name": "Cotinine",
+          "score": 0.8478130102157593
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5713852643966675
+        },
+        {
+          "name": "Observational study",
+          "score": 0.5372476577758789
+        },
+        {
+          "name": "Meta-analysis",
+          "score": 0.4999697208404541
+        },
+        {
+          "name": "Clinical psychology",
+          "score": 0.4962349534034729
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Consolidated Health Economic Evaluation Reporting Standards (CHEERS) statement",
+      "authors": "Husereau, D., Drummond, M., Petrou, S., Carswell, C., Moher, D., Greenberg, D., Augustovski, F., Briggs, A., Mauskopf, J., Loder, E., & Force, o. b. o. t. C. T.",
+      "year": 2013,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj.f1049",
+      "cited_by_count": 1714,
+      "is_open_access": true,
+      "oa_url": "https://www.bmj.com/content/bmj/346/bmj.f1049.full.pdf",
+      "apa_citation": "Husereau, D., Drummond, M., Petrou, S., Carswell, C., Moher, D., Greenberg, D., Augustovski, F., Briggs, A., Mauskopf, J., Loder, E., & Force, o. b. o. t. C. T. (2013). Consolidated Health Economic Evaluation Reporting Standards (CHEERS) statement. *BMJ*. https://doi.org/10.1136/bmj.f1049",
+      "openalex_id": "https://openalex.org/W2128911553",
+      "abstract": "Economic evaluations of health interventions pose a particular challenge for reporting. There is also a need to consolidate and update existing guidelines and promote their use in a user friendly manner. The Consolidated Health Economic Evaluation Reporting Standards (CHEERS) statement is an attempt to consolidate and update previous health economic evaluation guidelines efforts into one current, useful reporting guidance. The primary audiences for the CHEERS statement are researchers reporting ...",
+      "concepts": [
+        {
+          "name": "Checklist",
+          "score": 0.8364971876144409
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.5492968559265137
+        },
+        {
+          "name": "Statement (logic)",
+          "score": 0.5422698855400085
+        },
+        {
+          "name": "Delphi method",
+          "score": 0.4693991243839264
+        },
+        {
+          "name": "Consolidated Standards of Reporting Trials",
+          "score": 0.4567990303039551
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Social identity theory: past achievements, current problems and future challenges",
+      "authors": "Brown, R.",
+      "year": 2000,
+      "journal": "European Journal of Social Psychology",
+      "doi": "https://doi.org/10.1002/1099-0992(200011/12)30:6<745::aid-ejsp24>3.0.co;2-o",
+      "cited_by_count": 1695,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/1099-0992%28200011/12%2930%3A6%3C745%3A%3AAID-EJSP24%3E3.0.CO%3B2-O",
+      "apa_citation": "Brown, R. (2000). Social identity theory: past achievements, current problems and future challenges. *European Journal of Social Psychology*. https://doi.org/10.1002/1099-0992(200011/12)30:6<745::aid-ejsp24>3.0.co;2-o",
+      "openalex_id": "https://openalex.org/W1969333510",
+      "abstract": "This article presents a critical review of Social Identify Theory. Its major contributions to the study of intel group relations are discussed, focusing on its powerful explanations of such phenomena as ingroup bias, responses of subordinate groups to their unequal status position, and intragroup homogeneity and stereotyping. In addition, its stimulative role for theoretical elaborations of the Contact Hypothesis as a strategy for improving intergroup attitudes is noted. Then five issues which h...",
+      "concepts": [
+        {
+          "name": "Social identity theory",
+          "score": 0.8600574731826782
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7681835889816284
+        },
+        {
+          "name": "In-group favoritism",
+          "score": 0.7442813515663147
+        },
+        {
+          "name": "Ingroups and outgroups",
+          "score": 0.7390836477279663
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.7186251878738403
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "When and Why Incentives (Don't) Work to Modify Behavior",
+      "authors": "Gneezy, U., Meier, S., & Rey‐Biel, P.",
+      "year": 2011,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.25.4.191",
+      "cited_by_count": 1682,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.25.4.191",
+      "apa_citation": "Gneezy, U., Meier, S., & Rey‐Biel, P. (2011). When and Why Incentives (Don't) Work to Modify Behavior. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.25.4.191",
+      "openalex_id": "https://openalex.org/W2146868725",
+      "abstract": "First we discuss how extrinsic incentives may come into conflict with other motivations. For example, monetary incentives from principals may change how tasks are perceived by agents, with negative effects on behavior. In other cases, incentives might have the desired effects in the short term, but they still weaken intrinsic motivations. To put it in concrete terms, an incentive for a child to learn to read might achieve that goal in the short term, but then be counterproductive as an incentive...",
+      "concepts": [
+        {
+          "name": "Incentive",
+          "score": 0.9565603733062744
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6183110475540161
+        },
+        {
+          "name": "Work (physics)",
+          "score": 0.6116780638694763
+        },
+        {
+          "name": "Economics",
+          "score": 0.5168052911758423
+        },
+        {
+          "name": "Public economics",
+          "score": 0.5083314776420593
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Meta-analytic evidence for a superordinate cognitive control network subserving diverse executive functions",
+      "authors": "Niendam, T. A., Laird, A. R., Ray, K. L., Dean, Y. M., Glahn, D. C., & Carter, C. S.",
+      "year": 2012,
+      "journal": "Cognitive Affective & Behavioral Neuroscience",
+      "doi": "https://doi.org/10.3758/s13415-011-0083-5",
+      "cited_by_count": 1673,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758%2Fs13415-011-0083-5.pdf",
+      "apa_citation": "Niendam, T. A., Laird, A. R., Ray, K. L., Dean, Y. M., Glahn, D. C., & Carter, C. S. (2012). Meta-analytic evidence for a superordinate cognitive control network subserving diverse executive functions. *Cognitive Affective & Behavioral Neuroscience*. https://doi.org/10.3758/s13415-011-0083-5",
+      "openalex_id": "https://openalex.org/W2019930104",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.7272452712059021
+        },
+        {
+          "name": "Executive functions",
+          "score": 0.6474623680114746
+        },
+        {
+          "name": "Cognitive flexibility",
+          "score": 0.641115665435791
+        },
+        {
+          "name": "Cognition",
+          "score": 0.5937516689300537
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.5642792582511902
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Trust as a mediator of the relationship between organizational justice and work outcomes: test of a social exchange model",
+      "authors": "Aryee, S., Budhwar, P., & Chen, Z. X.",
+      "year": 2002,
+      "journal": "Journal of Organizational Behavior",
+      "doi": "https://doi.org/10.1002/job.138",
+      "cited_by_count": 1669,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/job.138",
+      "apa_citation": "Aryee, S., Budhwar, P., & Chen, Z. X. (2002). Trust as a mediator of the relationship between organizational justice and work outcomes: test of a social exchange model. *Journal of Organizational Behavior*. https://doi.org/10.1002/job.138",
+      "openalex_id": "https://openalex.org/W2072525628",
+      "abstract": "Abstract Data obtained from full‐time employees of a public sector organization in India were used to test a social exchange model of employee work attitudes and behaviors. LISREL results revealed that whereas the three organizational justice dimensions (distributive, procedural and interactional) were related to trust in organization only interactional justice was related to trust in supervisor. The results further revealed that relative to the hypothesized fully mediated model a partially medi...",
+      "concepts": [
+        {
+          "name": "Interactional justice",
+          "score": 0.8670374155044556
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7049757838249207
+        },
+        {
+          "name": "Social exchange theory",
+          "score": 0.6962897777557373
+        },
+        {
+          "name": "Organizational citizenship behavior",
+          "score": 0.6893852949142456
+        },
+        {
+          "name": "LISREL",
+          "score": 0.6798514127731323
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Fifteen Years of Research on Business Model Innovation",
+      "authors": "Foss, N. J., & Saebi, T.",
+      "year": 2016,
+      "journal": "Journal of Management",
+      "doi": "https://doi.org/10.1177/0149206316675927",
+      "cited_by_count": 1661,
+      "is_open_access": true,
+      "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/0149206316675927",
+      "apa_citation": "Foss, N. J., & Saebi, T. (2016). Fifteen Years of Research on Business Model Innovation. *Journal of Management*. https://doi.org/10.1177/0149206316675927",
+      "openalex_id": "https://openalex.org/W2553227351",
+      "abstract": "Over the last 15 years, business model innovation (BMI) has gained an increasing amount of attention in management research and among practitioners. The emerging BMI literature addresses an important phenomenon but lacks theoretical underpinning, and empirical inquiry is not cumulative. Thus, a concerted research effort seems warranted. Accordingly, we take stock of the extant literature on BMI. We identify and analyze 150 peer-reviewed scholarly articles on BMI published between 2000 and 2015. ...",
+      "concepts": [
+        {
+          "name": "CLARITY",
+          "score": 0.7259615659713745
+        },
+        {
+          "name": "Extant taxon",
+          "score": 0.6934263110160828
+        },
+        {
+          "name": "Underpinning",
+          "score": 0.6587644815444946
+        },
+        {
+          "name": "Construct (python library)",
+          "score": 0.5921143889427185
+        },
+        {
+          "name": "Phenomenon",
+          "score": 0.49693039059638977
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Effectiveness of brief alcohol interventions in primary care populations",
+      "authors": "Kaner, E., Beyer, F., Muirhead, C. R., Campbell, F., Pienaar, E., Bertholet, N., Daeppen, J., Saunders, J. B., & Burnand, B.",
+      "year": 2018,
+      "journal": "Cochrane Database of Systematic Reviews",
+      "doi": "https://doi.org/10.1002/14651858.cd004148.pub4",
+      "cited_by_count": 1650,
+      "is_open_access": true,
+      "oa_url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004148.pub4/pdf/full",
+      "apa_citation": "Kaner, E., Beyer, F., Muirhead, C. R., Campbell, F., Pienaar, E., Bertholet, N., Daeppen, J., Saunders, J. B., & Burnand, B. (2018). Effectiveness of brief alcohol interventions in primary care populations. *Cochrane Database of Systematic Reviews*. https://doi.org/10.1002/14651858.cd004148.pub4",
+      "openalex_id": "https://openalex.org/W2136175013",
+      "abstract": "We found moderate-quality evidence that brief interventions can reduce alcohol consumption in hazardous and harmful drinkers compared to minimal or no intervention. Longer counselling duration probably has little additional effect. Future studies should focus on identifying the components of interventions which are most closely associated with effectiveness.",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.7194498181343079
+        },
+        {
+          "name": "Primary care",
+          "score": 0.6875240802764893
+        },
+        {
+          "name": "Alcohol",
+          "score": 0.5006577968597412
+        },
+        {
+          "name": "Psychology",
+          "score": 0.44564804434776306
+        },
+        {
+          "name": "Medicine",
+          "score": 0.41768592596054077
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS): A dynamic, multimodal set of facial and vocal expressions in North American English",
+      "authors": "Livingstone, S. R., & Russo, F.",
+      "year": 2018,
+      "journal": "PLoS ONE",
+      "doi": "https://doi.org/10.1371/journal.pone.0196391",
+      "cited_by_count": 1650,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0196391&type=printable",
+      "apa_citation": "Livingstone, S. R., & Russo, F. (2018). The Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS): A dynamic, multimodal set of facial and vocal expressions in North American English. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0196391",
+      "openalex_id": "https://openalex.org/W2803193013",
+      "abstract": "The RAVDESS is a validated multimodal database of emotional speech and song. The database is gender balanced consisting of 24 professional actors, vocalizing lexically-matched statements in a neutral North American accent. Speech includes calm, happy, sad, angry, fearful, surprise, and disgust expressions, and song contains calm, happy, sad, angry, and fearful emotions. Each expression is produced at two levels of emotional intensity, with an additional neutral expression. All conditions are ava...",
+      "concepts": [
+        {
+          "name": "Disgust",
+          "score": 0.8193690180778503
+        },
+        {
+          "name": "Surprise",
+          "score": 0.692646861076355
+        },
+        {
+          "name": "Facial expression",
+          "score": 0.6827528476715088
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5981888771057129
+        },
+        {
+          "name": "Emotional expression",
+          "score": 0.5472358465194702
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Behavioral Theories and the Neurophysiology of Reward",
+      "authors": "Schultz, W.",
+      "year": 2005,
+      "journal": "Annual Review of Psychology",
+      "doi": "https://doi.org/10.1146/annurev.psych.56.091103.070229",
+      "cited_by_count": 1644,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Schultz, W. (2005). Behavioral Theories and the Neurophysiology of Reward. *Annual Review of Psychology*. https://doi.org/10.1146/annurev.psych.56.091103.070229",
+      "openalex_id": "https://openalex.org/W2164509516",
+      "abstract": "The functions of rewards are based primarily on their effects on behavior and are less directly governed by the physics and chemistry of input events as in sensory systems. Therefore, the investigation of neural mechanisms underlying reward functions requires behavioral theories that can conceptualize the different effects of rewards on behavior. The scientific investigation of behavioral processes by animal learning theory and economic utility theory has produced a theoretical framework that ca...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.7166731357574463
+        },
+        {
+          "name": "Contingency",
+          "score": 0.5565506815910339
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.5258460640907288
+        },
+        {
+          "name": "Neurophysiology",
+          "score": 0.5013623237609863
+        },
+        {
+          "name": "Orbitofrontal cortex",
+          "score": 0.49623924493789673
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Monitoring Training Load to Understand Fatigue in Athletes",
+      "authors": "Halson, S. L.",
+      "year": 2014,
+      "journal": "Sports Medicine",
+      "doi": "https://doi.org/10.1007/s40279-014-0253-z",
+      "cited_by_count": 1636,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s40279-014-0253-z.pdf",
+      "apa_citation": "Halson, S. L. (2014). Monitoring Training Load to Understand Fatigue in Athletes. *Sports Medicine*. https://doi.org/10.1007/s40279-014-0253-z",
+      "openalex_id": "https://openalex.org/W2020287812",
+      "abstract": "Many athletes, coaches, and support staff are taking an increasingly scientific approach to both designing and monitoring training programs. Appropriate load monitoring can aid in determining whether an athlete is adapting to a training program and in minimizing the risk of developing non-functional overreaching, illness, and/or injury. In order to gain an understanding of the training load and its effect on the athlete, a number of potential markers are available for use. However, very few of t...",
+      "concepts": [
+        {
+          "name": "Athletes",
+          "score": 0.5230763554573059
+        },
+        {
+          "name": "Sports medicine",
+          "score": 0.5121116638183594
+        },
+        {
+          "name": "Physical medicine and rehabilitation",
+          "score": 0.4731808006763458
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4156058430671692
+        },
+        {
+          "name": "Applied psychology",
+          "score": 0.3931800127029419
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Machine Learning Interpretability: A Survey on Methods and Metrics",
+      "authors": "Carvalho, D. V., Pereira, E. M., & Cardoso, J. S.",
+      "year": 2019,
+      "journal": "Electronics",
+      "doi": "https://doi.org/10.3390/electronics8080832",
+      "cited_by_count": 1622,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2079-9292/8/8/832/pdf?version=1564134847",
+      "apa_citation": "Carvalho, D. V., Pereira, E. M., & Cardoso, J. S. (2019). Machine Learning Interpretability: A Survey on Methods and Metrics. *Electronics*. https://doi.org/10.3390/electronics8080832",
+      "openalex_id": "https://openalex.org/W2964303497",
+      "abstract": "Machine learning systems are becoming increasingly ubiquitous. These systems’s adoption has been expanding, accelerating the shift towards a more algorithmic society, meaning that algorithmically informed decisions have greater potential for significant social impact. However, most of these accurate decision support systems remain complex black boxes, meaning their internal logic and inner workings are hidden to the user and even experts cannot fully understand the rationale behind their predict...",
+      "concepts": [
+        {
+          "name": "Interpretability",
+          "score": 0.9701313972473145
+        },
+        {
+          "name": "Computer science",
+          "score": 0.659199059009552
+        },
+        {
+          "name": "Meaning (existential)",
+          "score": 0.6587560772895813
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6230239272117615
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5974628925323486
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Bayesian inference for psychology. Part I: Theoretical advantages and practical ramifications",
+      "authors": "Wagenmakers, E., Marsman, M., Jamil, T., Ly, A., Verhagen, J., Love, J., Selker, R., Gronau, Q. F., Šmíra, M., Epskamp, S., Matzke, D., Rouder, J. N., & Morey, R. D.",
+      "year": 2017,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/s13423-017-1343-3",
+      "cited_by_count": 1618,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/s13423-017-1343-3.pdf",
+      "apa_citation": "Wagenmakers, E., Marsman, M., Jamil, T., Ly, A., Verhagen, J., Love, J., Selker, R., Gronau, Q. F., Šmíra, M., Epskamp, S., Matzke, D., Rouder, J. N., & Morey, R. D. (2017). Bayesian inference for psychology. Part I: Theoretical advantages and practical ramifications. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/s13423-017-1343-3",
+      "openalex_id": "https://openalex.org/W2742569683",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Bayesian probability",
+          "score": 0.728711724281311
+        },
+        {
+          "name": "Bayesian statistics",
+          "score": 0.679722249507904
+        },
+        {
+          "name": "Bayesian inference",
+          "score": 0.6388046741485596
+        },
+        {
+          "name": "Inference",
+          "score": 0.6344190239906311
+        },
+        {
+          "name": "Bayesian experimental design",
+          "score": 0.5881004333496094
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "International Journal of Design",
+      "authors": "Pirinen, A., Savolainen, K., Hyysalo, S., Mattelmki, T., Arnstein, S., Bailey, S., Bailey, J., Lloyd, P., Bason, C., Bason, C., Schneider, A., Berglund, E., Bjrklund, T., Hannukainen, P., Manninen, T., Blomkamp, E., Botero, A., Hyysalo, S., Kohtala, C., ... Whalen, J.",
+      "year": 2021,
+      "journal": "International Journal of Design",
+      "doi": "https://doi.org/10.34010/injudes",
+      "cited_by_count": 1613,
+      "is_open_access": true,
+      "oa_url": "https://ojs.unikom.ac.id/index.php/injudes/article/download/4824/2318/14780",
+      "apa_citation": "Pirinen, A., Savolainen, K., Hyysalo, S., Mattelmki, T., Arnstein, S., Bailey, S., Bailey, J., Lloyd, P., Bason, C., Bason, C., Schneider, A., Berglund, E., Bjrklund, T., Hannukainen, P., Manninen, T., Blomkamp, E., Botero, A., Hyysalo, S., Kohtala, C., ... Whalen, J. (2021). International Journal of Design. *International Journal of Design*. https://doi.org/10.34010/injudes",
+      "openalex_id": "https://openalex.org/W4200005433",
+      "abstract": "Design is increasingly deployed by governments and cities to address social and policy-related problems and to develop public services and organizations towards more citizen centeredness.Design activities in complex and hierarchic public organizations easily meet challenges, making their impact elusive.More knowledge is needed on the organizational requisites of public sector design.This article provides an empirical analysis of the challenges and opportunities of embedding design in a large pub...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.4091055393218994
+        },
+        {
+          "name": "Computer science",
+          "score": 0.34909379482269287
+        }
+      ],
+      "type": "paratext"
+    },
+    {
+      "title": "A conceptual framework for integrated STEM education",
+      "authors": "Kelley, T. R., & Knowles, J. G.",
+      "year": 2016,
+      "journal": "International Journal of STEM Education",
+      "doi": "https://doi.org/10.1186/s40594-016-0046-z",
+      "cited_by_count": 1605,
+      "is_open_access": true,
+      "oa_url": "https://stemeducationjournal.springeropen.com/track/pdf/10.1186/s40594-016-0046-z",
+      "apa_citation": "Kelley, T. R., & Knowles, J. G. (2016). A conceptual framework for integrated STEM education. *International Journal of STEM Education*. https://doi.org/10.1186/s40594-016-0046-z",
+      "openalex_id": "https://openalex.org/W2475426101",
+      "abstract": "The global urgency to improve STEM education may be driven by environmental and social impacts of the twenty-first century which in turn jeopardizes global security and economic stability. The complexity of these global factors reach beyond just helping students achieve high scores in math and science assessments. Friedman (The world is flat: A brief history of the twenty-first century, 2005) helped illustrate the complexity of a global society, and educators must help students prepare for this ...",
+      "concepts": [
+        {
+          "name": "Operationalization",
+          "score": 0.8407905101776123
+        },
+        {
+          "name": "Science education",
+          "score": 0.6625263690948486
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.4429861605167389
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.4369831085205078
+        },
+        {
+          "name": "Educational technology",
+          "score": 0.4159681499004364
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Dopamine-dependent prediction errors underpin reward-seeking behaviour in humans",
+      "authors": "Pessiglione, M., Seymour, B., Flandin, G., Dolan, R. J., & Frith, C.",
+      "year": 2006,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/nature05051",
+      "cited_by_count": 1601,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/nature05051.pdf",
+      "apa_citation": "Pessiglione, M., Seymour, B., Flandin, G., Dolan, R. J., & Frith, C. (2006). Dopamine-dependent prediction errors underpin reward-seeking behaviour in humans. *Nature*. https://doi.org/10.1038/nature05051",
+      "openalex_id": "https://openalex.org/W2046713808",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Dopamine",
+          "score": 0.7774117588996887
+        },
+        {
+          "name": "Haloperidol",
+          "score": 0.683832585811615
+        },
+        {
+          "name": "Mean squared prediction error",
+          "score": 0.6718190908432007
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.6113817095756531
+        },
+        {
+          "name": "Dopaminergic",
+          "score": 0.5904365181922913
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Cognitive Architecture and Instructional Design: 20 Years Later",
+      "authors": "Sweller, J., Merriënboer, J. J. G. v., & Paas, F.",
+      "year": 2019,
+      "journal": "Educational Psychology Review",
+      "doi": "https://doi.org/10.1007/s10648-019-09465-5",
+      "cited_by_count": 1598,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10648-019-09465-5.pdf",
+      "apa_citation": "Sweller, J., Merriënboer, J. J. G. v., & Paas, F. (2019). Cognitive Architecture and Instructional Design: 20 Years Later. *Educational Psychology Review*. https://doi.org/10.1007/s10648-019-09465-5",
+      "openalex_id": "https://openalex.org/W2913144876",
+      "abstract": "Cognitive load theory was introduced in the 1980s as an instructional design theory based on several uncontroversial aspects of human cognitive architecture. Our knowledge of many of the characteristics of working memory, long-term memory and the relations between them had been well-established for many decades prior to the introduction of the theory. Curiously, this knowledge had had a limited impact on the field of instructional design with most instructional design recommendations proceeding ...",
+      "concepts": [
+        {
+          "name": "Working memory",
+          "score": 0.737207293510437
+        },
+        {
+          "name": "Educational psychology",
+          "score": 0.6860669255256653
+        },
+        {
+          "name": "Cognitive load",
+          "score": 0.6715652346611023
+        },
+        {
+          "name": "Cognitive architecture",
+          "score": 0.6480993032455444
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.6037322282791138
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Neurocircuitry of Mood Disorders",
+      "authors": "Price, J. L., & Drevets, W. C.",
+      "year": 2009,
+      "journal": "Neuropsychopharmacology",
+      "doi": "https://doi.org/10.1038/npp.2009.104",
+      "cited_by_count": 1594,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/npp2009104.pdf",
+      "apa_citation": "Price, J. L., & Drevets, W. C. (2009). Neurocircuitry of Mood Disorders. *Neuropsychopharmacology*. https://doi.org/10.1038/npp.2009.104",
+      "openalex_id": "https://openalex.org/W2122384242",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.6482062935829163
+        },
+        {
+          "name": "Mood disorders",
+          "score": 0.620689868927002
+        },
+        {
+          "name": "Mood",
+          "score": 0.5191930532455444
+        },
+        {
+          "name": "Clinical psychology",
+          "score": 0.4181958734989166
+        },
+        {
+          "name": "Psychotherapist",
+          "score": 0.3856487274169922
+        }
+      ],
+      "type": "review"
+    }
+  ]
+}

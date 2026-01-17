@@ -1,0 +1,1820 @@
+{
+  "query": "adolescent mental health anxiety depression",
+  "total_count": 92192,
+  "page": 1,
+  "per_page": 50,
+  "total_pages": 1844,
+  "search_date": "2025-12-25T09:49:45.096872",
+  "filters": {
+    "concept": "Psychology",
+    "concepts": null,
+    "from_year": 2020,
+    "to_year": 2024,
+    "cited_by_count": null,
+    "open_access": false,
+    "peer_reviewed": false,
+    "type": null
+  },
+  "results": [
+    {
+      "title": "Multidisciplinary research priorities for the COVID-19 pandemic: a call for action for mental health science",
+      "authors": "Holmes, E. A., O’Connor, R. C., Perry, V. H., Tracey, I., Wessely, S., Arseneault, L., Ballard, C., Christensen, H., Silver, R. C., Everall, I., Ford, T., John, A., Kabir, T., King, K., Madan, I., Michie, S., Przybylski, A. K., Shafran, R., Sweeney, A., ... Worthman, C. M.",
+      "year": 2020,
+      "journal": "The Lancet Psychiatry",
+      "doi": "https://doi.org/10.1016/s2215-0366(20)30168-1",
+      "cited_by_count": 5937,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2215036620301681/pdf",
+      "apa_citation": "Holmes, E. A., O’Connor, R. C., Perry, V. H., Tracey, I., Wessely, S., Arseneault, L., Ballard, C., Christensen, H., Silver, R. C., Everall, I., Ford, T., John, A., Kabir, T., King, K., Madan, I., Michie, S., Przybylski, A. K., Shafran, R., Sweeney, A., ... Worthman, C. M. (2020). Multidisciplinary research priorities for the COVID-19 pandemic: a call for action for mental health science. *The Lancet Psychiatry*. https://doi.org/10.1016/s2215-0366(20)30168-1",
+      "openalex_id": "https://openalex.org/W3015197879",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.8572162389755249
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.822684645652771
+        },
+        {
+          "name": "Call to action",
+          "score": 0.7803834676742554
+        },
+        {
+          "name": "Multidisciplinary approach",
+          "score": 0.7586584091186523
+        },
+        {
+          "name": "2019-20 coronavirus outbreak",
+          "score": 0.7468132972717285
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Rapid Systematic Review: The Impact of Social Isolation and Loneliness on the Mental Health of Children and Adolescents in the Context of COVID-19",
+      "authors": "Loades, M., Chatburn, E., Higson‐Sweeney, N., Reynolds, S., Shafran, R., Brigden, A., Linney, C., McManus, M., Borwick, C., & Crawley, E.",
+      "year": 2020,
+      "journal": "Journal of the American Academy of Child & Adolescent Psychiatry",
+      "doi": "https://doi.org/10.1016/j.jaac.2020.05.009",
+      "cited_by_count": 2758,
+      "is_open_access": true,
+      "oa_url": "http://www.jaacap.org/article/S0890856720303373/pdf",
+      "apa_citation": "Loades, M., Chatburn, E., Higson‐Sweeney, N., Reynolds, S., Shafran, R., Brigden, A., Linney, C., McManus, M., Borwick, C., & Crawley, E. (2020). Rapid Systematic Review: The Impact of Social Isolation and Loneliness on the Mental Health of Children and Adolescents in the Context of COVID-19. *Journal of the American Academy of Child & Adolescent Psychiatry*. https://doi.org/10.1016/j.jaac.2020.05.009",
+      "openalex_id": "https://openalex.org/W3032994313",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Loneliness",
+          "score": 0.9594224095344543
+        },
+        {
+          "name": "Social isolation",
+          "score": 0.8220338821411133
+        },
+        {
+          "name": "Mental health",
+          "score": 0.7530707120895386
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.6933245062828064
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6581847667694092
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Mental health before and during the COVID-19 pandemic: a longitudinal probability sample survey of the UK population",
+      "authors": "Pierce, M., Hope, H., Ford, T., Hatch, S. L., Hotopf, M., John, A., Kontopantelis, E., Webb, R. T., Wessely, S., McManus, S., & Abel, K. M.",
+      "year": 2020,
+      "journal": "The Lancet Psychiatry",
+      "doi": "https://doi.org/10.1016/s2215-0366(20)30308-4",
+      "cited_by_count": 2707,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2215036620303084/pdf",
+      "apa_citation": "Pierce, M., Hope, H., Ford, T., Hatch, S. L., Hotopf, M., John, A., Kontopantelis, E., Webb, R. T., Wessely, S., McManus, S., & Abel, K. M. (2020). Mental health before and during the COVID-19 pandemic: a longitudinal probability sample survey of the UK population. *The Lancet Psychiatry*. https://doi.org/10.1016/s2215-0366(20)30308-4",
+      "openalex_id": "https://openalex.org/W3044137491",
+      "abstract": "None.",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.7638765573501587
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.6127327084541321
+        },
+        {
+          "name": "Population",
+          "score": 0.5907395482063293
+        },
+        {
+          "name": "Demography",
+          "score": 0.5687580704689026
+        },
+        {
+          "name": "Longitudinal study",
+          "score": 0.559252917766571
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Life’s Essential 8: Updating and Enhancing the American Heart Association’s Construct of Cardiovascular Health: A Presidential Advisory From the American Heart Association",
+      "authors": "Lloyd‐Jones, D. M., Allen, N. B., Anderson, C. A., Black, T., Brewer, L. C., Foraker, R. E., Grandner, M. A., Lavretsky, H., Perak, A. M., Sharma, G., & Rosamond, W. D.",
+      "year": 2022,
+      "journal": "Circulation",
+      "doi": "https://doi.org/10.1161/cir.0000000000001078",
+      "cited_by_count": 2132,
+      "is_open_access": true,
+      "oa_url": "https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001078",
+      "apa_citation": "Lloyd‐Jones, D. M., Allen, N. B., Anderson, C. A., Black, T., Brewer, L. C., Foraker, R. E., Grandner, M. A., Lavretsky, H., Perak, A. M., Sharma, G., & Rosamond, W. D. (2022). Life’s Essential 8: Updating and Enhancing the American Heart Association’s Construct of Cardiovascular Health: A Presidential Advisory From the American Heart Association. *Circulation*. https://doi.org/10.1161/cir.0000000000001078",
+      "openalex_id": "https://openalex.org/W4283695295",
+      "abstract": "In 2010, the American Heart Association defined a novel construct of cardiovascular health to promote a paradigm shift from a focus solely on disease treatment to one inclusive of positive health promotion and preservation across the life course in populations and individuals. Extensive subsequent evidence has provided insights into strengths and limitations of the original approach to defining and quantifying cardiovascular health. In response, the American Heart Association convened a writing ...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.7312625050544739
+        },
+        {
+          "name": "Cardiovascular health",
+          "score": 0.7256184220314026
+        },
+        {
+          "name": "Health promotion",
+          "score": 0.6245627999305725
+        },
+        {
+          "name": "Construct (python library)",
+          "score": 0.5702768564224243
+        },
+        {
+          "name": "Gerontology",
+          "score": 0.5393794178962708
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Psychological interventions for people affected by the COVID-19 epidemic",
+      "authors": "Duan, L., & Zhu, G.",
+      "year": 2020,
+      "journal": "The Lancet Psychiatry",
+      "doi": "https://doi.org/10.1016/s2215-0366(20)30073-0",
+      "cited_by_count": 1928,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2215036620300730/pdf",
+      "apa_citation": "Duan, L., & Zhu, G. (2020). Psychological interventions for people affected by the COVID-19 epidemic. *The Lancet Psychiatry*. https://doi.org/10.1016/s2215-0366(20)30073-0",
+      "openalex_id": "https://openalex.org/W3007314898",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.8461532592773438
+        },
+        {
+          "name": "2019-20 coronavirus outbreak",
+          "score": 0.7273480296134949
+        },
+        {
+          "name": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)",
+          "score": 0.6747698187828064
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.6470162272453308
+        },
+        {
+          "name": "Betacoronavirus",
+          "score": 0.5530282258987427
+        }
+      ],
+      "type": "letter"
+    },
+    {
+      "title": "How mental health care should change as a consequence of the COVID-19 pandemic",
+      "authors": "Moreno, C., Wykes, T., Galderisi, S., Nordentoft, M., Crossley, N., Jones, N., Cannon, M., Correll, C. U., Byrne, L., Carr, S., Chen, E., Gorwood, P., Johnson, S., Kärkkäinen, H., Krystal, J. H., Lee, J., Lieberman, J. A., López‐Jaramillo, C., Männikkö, M., ... Phillips, M. R.",
+      "year": 2020,
+      "journal": "The Lancet Psychiatry",
+      "doi": "https://doi.org/10.1016/s2215-0366(20)30307-2",
+      "cited_by_count": 1830,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2215036620303072/pdf",
+      "apa_citation": "Moreno, C., Wykes, T., Galderisi, S., Nordentoft, M., Crossley, N., Jones, N., Cannon, M., Correll, C. U., Byrne, L., Carr, S., Chen, E., Gorwood, P., Johnson, S., Kärkkäinen, H., Krystal, J. H., Lee, J., Lieberman, J. A., López‐Jaramillo, C., Männikkö, M., ... Phillips, M. R. (2020). How mental health care should change as a consequence of the COVID-19 pandemic. *The Lancet Psychiatry*. https://doi.org/10.1016/s2215-0366(20)30307-2",
+      "openalex_id": "https://openalex.org/W3043299460",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.8247226476669312
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.8098582029342651
+        },
+        {
+          "name": "2019-20 coronavirus outbreak",
+          "score": 0.7355583310127258
+        },
+        {
+          "name": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)",
+          "score": 0.6675628423690796
+        },
+        {
+          "name": "Mental health",
+          "score": 0.5400868058204651
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Challenges and burden of the Coronavirus 2019 (COVID-19) pandemic for child and adolescent mental health: a narrative review to highlight clinical and research needs in the acute phase and the long return to normality",
+      "authors": "Fegert, J. M., Vitiello, B., Plener, P. L., & Clemens, V.",
+      "year": 2020,
+      "journal": "Child and Adolescent Psychiatry and Mental Health",
+      "doi": "https://doi.org/10.1186/s13034-020-00329-3",
+      "cited_by_count": 1814,
+      "is_open_access": true,
+      "oa_url": "https://capmh.biomedcentral.com/counter/pdf/10.1186/s13034-020-00329-3",
+      "apa_citation": "Fegert, J. M., Vitiello, B., Plener, P. L., & Clemens, V. (2020). Challenges and burden of the Coronavirus 2019 (COVID-19) pandemic for child and adolescent mental health: a narrative review to highlight clinical and research needs in the acute phase and the long return to normality. *Child and Adolescent Psychiatry and Mental Health*. https://doi.org/10.1186/s13034-020-00329-3",
+      "openalex_id": "https://openalex.org/W3024082351",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.7593446373939514
+        },
+        {
+          "name": "Child and adolescent psychiatry",
+          "score": 0.5639509558677673
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.5524175763130188
+        },
+        {
+          "name": "Psychosocial",
+          "score": 0.5126844644546509
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.47515082359313965
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Sex and gender: modifiers of health, disease, and medicine",
+      "authors": "Mauvais‐Jarvis, F., Merz, C. N. B., Barnes, P. J., Brinton, R. D., Carrero, J. J., DeMeo, D. L., Vries, G. J. D., Epperson, C. N., Govindan, R., Klein, S. L., Lonardo, A., Maki, P. M., McCullough, L. D., Regitz‐Zagrosek, V., Regensteiner, J. G., Rubin, J. B., Sandberg, K., & Suzuki, A.",
+      "year": 2020,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(20)31561-0",
+      "cited_by_count": 1812,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673620315610/pdf",
+      "apa_citation": "Mauvais‐Jarvis, F., Merz, C. N. B., Barnes, P. J., Brinton, R. D., Carrero, J. J., DeMeo, D. L., Vries, G. J. D., Epperson, C. N., Govindan, R., Klein, S. L., Lonardo, A., Maki, P. M., McCullough, L. D., Regitz‐Zagrosek, V., Regensteiner, J. G., Rubin, J. B., Sandberg, K., & Suzuki, A. (2020). Sex and gender: modifiers of health, disease, and medicine. *The Lancet*. https://doi.org/10.1016/s0140-6736(20)31561-0",
+      "openalex_id": "https://openalex.org/W3057302762",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Disease",
+          "score": 0.7045359015464783
+        },
+        {
+          "name": "Biological sex",
+          "score": 0.6401963829994202
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6161178350448608
+        },
+        {
+          "name": "Affect (linguistics)",
+          "score": 0.6107933521270752
+        },
+        {
+          "name": "Epidemiology",
+          "score": 0.5979527235031128
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Mental Health Surveillance Among Children — United States, 2013–2019",
+      "authors": "Bitsko, R. H., Claussen, A. H., Lichstein, J. C., Black, L. I., Jones, S. E., Danielson, M. L., Hoenig, J. M., Jack, S. P., Brody, D. J., Gyawali, S., Maenner, M. J., Warner, M., Holland, K. M., Perou, R., Crosby, A. E., Blumberg, S. J., Avenevoli, S., Kaminski, J. W., Ghandour, R. M., & Meyer, L. N.",
+      "year": 2022,
+      "journal": "MMWR Supplements",
+      "doi": "https://doi.org/10.15585/mmwr.su7102a1",
+      "cited_by_count": 1584,
+      "is_open_access": true,
+      "oa_url": "https://www.cdc.gov/mmwr/volumes/71/su/pdfs/su7102a1-H.pdf",
+      "apa_citation": "Bitsko, R. H., Claussen, A. H., Lichstein, J. C., Black, L. I., Jones, S. E., Danielson, M. L., Hoenig, J. M., Jack, S. P., Brody, D. J., Gyawali, S., Maenner, M. J., Warner, M., Holland, K. M., Perou, R., Crosby, A. E., Blumberg, S. J., Avenevoli, S., Kaminski, J. W., Ghandour, R. M., & Meyer, L. N. (2022). Mental Health Surveillance Among Children — United States, 2013–2019. *MMWR Supplements*. https://doi.org/10.15585/mmwr.su7102a1",
+      "openalex_id": "https://openalex.org/W4213436352",
+      "abstract": "Mental health encompasses a range of mental, emotional, social, and behavioral functioning and occurs along a continuum from good to poor. Previous research has documented that mental health among children and adolescents is associated with immediate and long-term physical health and chronic disease, health risk behaviors, social relationships, education, and employment. Public health surveillance of children's mental health can be used to monitor trends in prevalence across populations, increas...",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.7648463249206543
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.5459999442100525
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.5329948663711548
+        },
+        {
+          "name": "Public health",
+          "score": 0.5273217558860779
+        },
+        {
+          "name": "Suicide prevention",
+          "score": 0.5218145251274109
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The experiences of health-care providers during the COVID-19 crisis in China: a qualitative study",
+      "authors": "Liu, Q., Luo, D., Haase, J. E., Guo, Q., Wang, X. Q., Liu, S., Xia, L., Liu, Z., Yang, J., & Yang, B. X.",
+      "year": 2020,
+      "journal": "The Lancet Global Health",
+      "doi": "https://doi.org/10.1016/s2214-109x(20)30204-7",
+      "cited_by_count": 1570,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2214109X20302047/pdf",
+      "apa_citation": "Liu, Q., Luo, D., Haase, J. E., Guo, Q., Wang, X. Q., Liu, S., Xia, L., Liu, Z., Yang, J., & Yang, B. X. (2020). The experiences of health-care providers during the COVID-19 crisis in China: a qualitative study. *The Lancet Global Health*. https://doi.org/10.1016/s2214-109x(20)30204-7",
+      "openalex_id": "https://openalex.org/W3017527030",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Snowball sampling",
+          "score": 0.8644635677337646
+        },
+        {
+          "name": "Qualitative research",
+          "score": 0.6169572472572327
+        },
+        {
+          "name": "Health care",
+          "score": 0.5936325192451477
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5355818867683411
+        },
+        {
+          "name": "Nursing",
+          "score": 0.5152580738067627
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Suicide risk and prevention during the COVID-19 pandemic",
+      "authors": "Gunnell, D., Appleby, L., Arensman, E., Hawton, K., John, A., Kapur, N., Khan, M. M., O’Connor, R. C., Pirkis, J., Appleby, L., Arensman, E., Caine, E. D., Chan, L. F., Chang, S., Chen, Y., Christensen, H., Dandona, R., Eddleston, M., Erlangsen, A., ... Gunnell, D.",
+      "year": 2020,
+      "journal": "The Lancet Psychiatry",
+      "doi": "https://doi.org/10.1016/s2215-0366(20)30171-1",
+      "cited_by_count": 1536,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2215036620301711/pdf",
+      "apa_citation": "Gunnell, D., Appleby, L., Arensman, E., Hawton, K., John, A., Kapur, N., Khan, M. M., O’Connor, R. C., Pirkis, J., Appleby, L., Arensman, E., Caine, E. D., Chan, L. F., Chang, S., Chen, Y., Christensen, H., Dandona, R., Eddleston, M., Erlangsen, A., ... Gunnell, D. (2020). Suicide risk and prevention during the COVID-19 pandemic. *The Lancet Psychiatry*. https://doi.org/10.1016/s2215-0366(20)30171-1",
+      "openalex_id": "https://openalex.org/W3017170519",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Pandemic",
+          "score": 0.6985300779342651
+        },
+        {
+          "name": "Mental health",
+          "score": 0.6409754157066345
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6115156412124634
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.5345629453659058
+        },
+        {
+          "name": "Suicide prevention",
+          "score": 0.5145835280418396
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Prevalence and socio-demographic correlates of psychological health problems in Chinese adolescents during the outbreak of COVID-19",
+      "authors": "Zhou, S., Zhang, L., Wang, L., Guo, Z., Wang, J., Chen, J., Liu, M., Chen, X., & Chen, J.",
+      "year": 2020,
+      "journal": "European Child & Adolescent Psychiatry",
+      "doi": "https://doi.org/10.1007/s00787-020-01541-4",
+      "cited_by_count": 1475,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00787-020-01541-4.pdf",
+      "apa_citation": "Zhou, S., Zhang, L., Wang, L., Guo, Z., Wang, J., Chen, J., Liu, M., Chen, X., & Chen, J. (2020). Prevalence and socio-demographic correlates of psychological health problems in Chinese adolescents during the outbreak of COVID-19. *European Child & Adolescent Psychiatry*. https://doi.org/10.1007/s00787-020-01541-4",
+      "openalex_id": "https://openalex.org/W3021560368",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Anxiety",
+          "score": 0.8119642734527588
+        },
+        {
+          "name": "Clinical psychology",
+          "score": 0.558103084564209
+        },
+        {
+          "name": "Patient Health Questionnaire",
+          "score": 0.5543691515922546
+        },
+        {
+          "name": "Mental health",
+          "score": 0.5334838628768921
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.5082125663757324
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Functional Fear Predicts Public Health Compliance in the COVID-19 Pandemic",
+      "authors": "Harper, C. A., Satchell, L., Fido, D., & Latzman, R. D.",
+      "year": 2020,
+      "journal": "International Journal of Mental Health and Addiction",
+      "doi": "https://doi.org/10.1007/s11469-020-00281-5",
+      "cited_by_count": 1455,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11469-020-00281-5.pdf",
+      "apa_citation": "Harper, C. A., Satchell, L., Fido, D., & Latzman, R. D. (2020). Functional Fear Predicts Public Health Compliance in the COVID-19 Pandemic. *International Journal of Mental Health and Addiction*. https://doi.org/10.1007/s11469-020-00281-5",
+      "openalex_id": "https://openalex.org/W3017894014",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Health psychology",
+          "score": 0.7953375577926636
+        },
+        {
+          "name": "Public health",
+          "score": 0.759701132774353
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.7097058892250061
+        },
+        {
+          "name": "Framing (construction)",
+          "score": 0.5167405009269714
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.5012598037719727
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Depression, Anxiety and Stress during COVID-19: Associations with Changes in Physical Activity, Sleep, Tobacco and Alcohol Use in Australian Adults",
+      "authors": "Stanton, R., To, Q. G., Khalesi, S., Williams, S. L., Alley, S., Thwaite, T. L., Fenning, A., & Vandelanotte, C.",
+      "year": 2020,
+      "journal": "International Journal of Environmental Research and Public Health",
+      "doi": "https://doi.org/10.3390/ijerph17114065",
+      "cited_by_count": 1401,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1660-4601/17/11/4065/pdf?version=1591509300",
+      "apa_citation": "Stanton, R., To, Q. G., Khalesi, S., Williams, S. L., Alley, S., Thwaite, T. L., Fenning, A., & Vandelanotte, C. (2020). Depression, Anxiety and Stress during COVID-19: Associations with Changes in Physical Activity, Sleep, Tobacco and Alcohol Use in Australian Adults. *International Journal of Environmental Research and Public Health*. https://doi.org/10.3390/ijerph17114065",
+      "openalex_id": "https://openalex.org/W3033503208",
+      "abstract": "The novel coronavirus (COVID-19) has enforced dramatic changes to daily living including economic and health impacts. Evidence for the impact of these changes on our physical and mental health and health behaviors is limited. We examined the associations between psychological distress and changes in selected health behaviors since the onset of COVID-19 in Australia. An online survey was distributed in April 2020 and included measures of depression, anxiety, stress, physical activity, sleep, alco...",
+      "concepts": [
+        {
+          "name": "Anxiety",
+          "score": 0.7831841707229614
+        },
+        {
+          "name": "Depression (economics)",
+          "score": 0.6180823445320129
+        },
+        {
+          "name": "Mental health",
+          "score": 0.5413545966148376
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.5302823185920715
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5243611335754395
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Changes in physical activity and sedentary behaviours from before to during the COVID-19 pandemic lockdown: a systematic review",
+      "authors": "Stockwell, S., Trott, M., Tully, M. A., Shin, J. I., Barnett, Y., Butler, L. T., McDermott, D. T., Schuch, F. B., & Smith, L.",
+      "year": 2021,
+      "journal": "BMJ Open Sport & Exercise Medicine",
+      "doi": "https://doi.org/10.1136/bmjsem-2020-000960",
+      "cited_by_count": 1378,
+      "is_open_access": true,
+      "oa_url": "https://bmjopensem.bmj.com/content/bmjosem/7/1/e000960.full.pdf",
+      "apa_citation": "Stockwell, S., Trott, M., Tully, M. A., Shin, J. I., Barnett, Y., Butler, L. T., McDermott, D. T., Schuch, F. B., & Smith, L. (2021). Changes in physical activity and sedentary behaviours from before to during the COVID-19 pandemic lockdown: a systematic review. *BMJ Open Sport & Exercise Medicine*. https://doi.org/10.1136/bmjsem-2020-000960",
+      "openalex_id": "https://openalex.org/W3128856334",
+      "abstract": "Objective In March 2020, several countries banned unnecessary outdoor activities during COVID-19, commonly called ‘lockdowns. These lockdowns have the potential to impact associated levels of physical activity and sedentary behaviour. Given the numerous health outcomes associated with physical activity and sedentary behaviour, the aim of this review was to summarise literature that investigated differences in physical activity and sedentary behaviour before vs during the COVID-19 lockdown. Desig...",
+      "concepts": [
+        {
+          "name": "Physical activity",
+          "score": 0.7591284513473511
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.6221930384635925
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.5739727020263672
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.5190373063087463
+        },
+        {
+          "name": "Sedentary lifestyle",
+          "score": 0.5133060812950134
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Risk and Protective Factors for Prospective Changes in Adolescent Mental Health during the COVID-19 Pandemic",
+      "authors": "Magson, N. R., Freeman, J. Y. A., Rapee, R. M., Richardson, C., Oar, E. L., & Fardouly, J.",
+      "year": 2020,
+      "journal": "Journal of Youth and Adolescence",
+      "doi": "https://doi.org/10.1007/s10964-020-01332-9",
+      "cited_by_count": 1351,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10964-020-01332-9.pdf",
+      "apa_citation": "Magson, N. R., Freeman, J. Y. A., Rapee, R. M., Richardson, C., Oar, E. L., & Fardouly, J. (2020). Risk and Protective Factors for Prospective Changes in Adolescent Mental Health during the COVID-19 Pandemic. *Journal of Youth and Adolescence*. https://doi.org/10.1007/s10964-020-01332-9",
+      "openalex_id": "https://openalex.org/W3095673945",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.795376181602478
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6772007346153259
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.6248157024383545
+        },
+        {
+          "name": "Social isolation",
+          "score": 0.5456382632255554
+        },
+        {
+          "name": "Moderation",
+          "score": 0.5144231915473938
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Students under lockdown: Comparisons of students’ social networks and mental health before and during the COVID-19 crisis in Switzerland",
+      "authors": "Elmer, T., Mepham, K., & Stadtfeld, C.",
+      "year": 2020,
+      "journal": "PLoS ONE",
+      "doi": "https://doi.org/10.1371/journal.pone.0236337",
+      "cited_by_count": 1342,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0236337&type=printable",
+      "apa_citation": "Elmer, T., Mepham, K., & Stadtfeld, C. (2020). Students under lockdown: Comparisons of students’ social networks and mental health before and during the COVID-19 crisis in Switzerland. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0236337",
+      "openalex_id": "https://openalex.org/W3045484639",
+      "abstract": "This study investigates students' social networks and mental health before and at the time of the COVID-19 pandemic in April 2020, using longitudinal data collected since 2018. We analyze change on multiple dimensions of social networks (interaction, friendship, social support, co-studying) and mental health indicators (depression, anxiety, stress, loneliness) within two cohorts of Swiss undergraduate students experiencing the crisis (N = 212), and make additional comparisons to an earlier cohor...",
+      "concepts": [
+        {
+          "name": "Loneliness",
+          "score": 0.9325158596038818
+        },
+        {
+          "name": "Mental health",
+          "score": 0.8533735275268555
+        },
+        {
+          "name": "Social isolation",
+          "score": 0.7319946885108948
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6493766903877258
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.6187433004379272
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The role of prefrontal cortex in cognitive control and executive function",
+      "authors": "Friedman, N. P., & Robbins, T. W.",
+      "year": 2021,
+      "journal": "Neuropsychopharmacology",
+      "doi": "https://doi.org/10.1038/s41386-021-01132-0",
+      "cited_by_count": 1319,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41386-021-01132-0.pdf",
+      "apa_citation": "Friedman, N. P., & Robbins, T. W. (2021). The role of prefrontal cortex in cognitive control and executive function. *Neuropsychopharmacology*. https://doi.org/10.1038/s41386-021-01132-0",
+      "openalex_id": "https://openalex.org/W3195973239",
+      "abstract": "Abstract Concepts of cognitive control (CC) and executive function (EF) are defined in terms of their relationships with goal-directed behavior versus habits and controlled versus automatic processing, and related to the functions of the prefrontal cortex (PFC) and related regions and networks. A psychometric approach shows unity and diversity in CC constructs, with 3 components in the most commonly studied constructs: general or common CC and components specific to mental set shifting and worki...",
+      "concepts": [
+        {
+          "name": "Prefrontal cortex",
+          "score": 0.7919737100601196
+        },
+        {
+          "name": "Psychology",
+          "score": 0.633362889289856
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.619007408618927
+        },
+        {
+          "name": "Cognition",
+          "score": 0.6061456203460693
+        },
+        {
+          "name": "Executive functions",
+          "score": 0.47756701707839966
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Progression of Mental Health Services during the COVID-19 Outbreak in China",
+      "authors": "Li, W., Yang, Y., Liu, Z., Zhao, Y., Zhang, Q., Zhang, L., Cheung, T., & Xiang, Y.",
+      "year": 2020,
+      "journal": "International Journal of Biological Sciences",
+      "doi": "https://doi.org/10.7150/ijbs.45120",
+      "cited_by_count": 1223,
+      "is_open_access": true,
+      "oa_url": "https://www.ijbs.com/v16p1732.pdf",
+      "apa_citation": "Li, W., Yang, Y., Liu, Z., Zhao, Y., Zhang, Q., Zhang, L., Cheung, T., & Xiang, Y. (2020). Progression of Mental Health Services during the COVID-19 Outbreak in China. *International Journal of Biological Sciences*. https://doi.org/10.7150/ijbs.45120",
+      "openalex_id": "https://openalex.org/W3012875109",
+      "abstract": "The novel coronavirus disease (COVID-19) has been rapidly transmitted in China, Macau, Hong Kong, and other Asian and European counterparts. This COVID-19 epidemic has aroused increasing attention nationwide. Patients, health professionals, and the general public are under insurmountable psychological pressure which may lead to various psychological problems, such as anxiety, fear, depression, and insomnia. Psychological crisis intervention plays a pivotal role in the overall deployment of the d...",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.8371479511260986
+        },
+        {
+          "name": "Public health",
+          "score": 0.610442578792572
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.5612061023712158
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5362671613693237
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.5076273679733276
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Factors associated with depression, anxiety, and PTSD symptomatology during the COVID-19 pandemic: Clinical implications for U.S. young adult mental health",
+      "authors": "Liu, C. H., Zhang, E., Wong, G. T. F., Hyun, S., & Hahm, H. C.",
+      "year": 2020,
+      "journal": "Psychiatry Research",
+      "doi": "https://doi.org/10.1016/j.psychres.2020.113172",
+      "cited_by_count": 1162,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0165178120311185?via%3Dihub",
+      "apa_citation": "Liu, C. H., Zhang, E., Wong, G. T. F., Hyun, S., & Hahm, H. C. (2020). Factors associated with depression, anxiety, and PTSD symptomatology during the COVID-19 pandemic: Clinical implications for U.S. young adult mental health. *Psychiatry Research*. https://doi.org/10.1016/j.psychres.2020.113172",
+      "openalex_id": "https://openalex.org/W3030361728",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Loneliness",
+          "score": 0.8979411125183105
+        },
+        {
+          "name": "Worry",
+          "score": 0.8265908360481262
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.7690534591674805
+        },
+        {
+          "name": "Mental health",
+          "score": 0.6725961565971375
+        },
+        {
+          "name": "Depression (economics)",
+          "score": 0.6633431911468506
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The effects of social deprivation on adolescent development and mental health",
+      "authors": "Orben, A., Tomova, L., & Blakemore, S.",
+      "year": 2020,
+      "journal": "The Lancet Child & Adolescent Health",
+      "doi": "https://doi.org/10.1016/s2352-4642(20)30186-3",
+      "cited_by_count": 1103,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2352464220301863/pdf",
+      "apa_citation": "Orben, A., Tomova, L., & Blakemore, S. (2020). The effects of social deprivation on adolescent development and mental health. *The Lancet Child & Adolescent Health*. https://doi.org/10.1016/s2352-4642(20)30186-3",
+      "openalex_id": "https://openalex.org/W3034871545",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Social deprivation",
+          "score": 0.6972545385360718
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6822366118431091
+        },
+        {
+          "name": "Social distance",
+          "score": 0.6768118143081665
+        },
+        {
+          "name": "Social isolation",
+          "score": 0.6617234945297241
+        },
+        {
+          "name": "Developmental psychology",
+          "score": 0.5707404613494873
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Impact of Climate Change on Mental Health: A Systematic Descriptive Review",
+      "authors": "Cianconi, P., Betrò, S., & Janiri, L.",
+      "year": 2020,
+      "journal": "Frontiers in Psychiatry",
+      "doi": "https://doi.org/10.3389/fpsyt.2020.00074",
+      "cited_by_count": 1102,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyt.2020.00074/pdf",
+      "apa_citation": "Cianconi, P., Betrò, S., & Janiri, L. (2020). The Impact of Climate Change on Mental Health: A Systematic Descriptive Review. *Frontiers in Psychiatry*. https://doi.org/10.3389/fpsyt.2020.00074",
+      "openalex_id": "https://openalex.org/W3009280600",
+      "abstract": "The effects of climate change can be direct or indirect, short-term or long-term. Acute events can act through mechanisms similar to that of traumatic stress, leading to well-understood psychopathological patterns. In addition, the consequences of exposure to extreme or prolonged weather-related events can also be delayed, encompassing disorders such as posttraumatic stress, or even transmitted to later generations.",
+      "concepts": [
+        {
+          "name": "Climate change",
+          "score": 0.7307237386703491
+        },
+        {
+          "name": "Mental health",
+          "score": 0.6672696471214294
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.5279912948608398
+        },
+        {
+          "name": "Population",
+          "score": 0.46273359656333923
+        },
+        {
+          "name": "Mood",
+          "score": 0.43102794885635376
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Impact of the COVID-19 virus outbreak on movement and play behaviours of Canadian children and youth: a national survey",
+      "authors": "Moore, S. A., Faulkner, G., Rhodes, R. E., Brussoni, M., Chulak-Bozzer, T., Ferguson, L. J., Mitra, R., O’Reilly, N., Spence, J. C., Vanderloo, L. M., & Tremblay, M. S.",
+      "year": 2020,
+      "journal": "International Journal of Behavioral Nutrition and Physical Activity",
+      "doi": "https://doi.org/10.1186/s12966-020-00987-8",
+      "cited_by_count": 1099,
+      "is_open_access": true,
+      "oa_url": "https://ijbnpa.biomedcentral.com/counter/pdf/10.1186/s12966-020-00987-8",
+      "apa_citation": "Moore, S. A., Faulkner, G., Rhodes, R. E., Brussoni, M., Chulak-Bozzer, T., Ferguson, L. J., Mitra, R., O’Reilly, N., Spence, J. C., Vanderloo, L. M., & Tremblay, M. S. (2020). Impact of the COVID-19 virus outbreak on movement and play behaviours of Canadian children and youth: a national survey. *International Journal of Behavioral Nutrition and Physical Activity*. https://doi.org/10.1186/s12966-020-00987-8",
+      "openalex_id": "https://openalex.org/W3038513886",
+      "abstract": "Abstract Background Healthy childhood development is fostered through sufficient physical activity (PA; including time outdoors), limiting sedentary behaviours (SB), and adequate sleep; collectively known as movement behaviours. Though the COVID-19 virus outbreak has changed the daily lives of children and youth, it is unknown to what extent related restrictions may compromise the ability to play and meet movement behaviour recommendations. This secondary data analysis examined the immediate imp...",
+      "concepts": [
+        {
+          "name": "Screen time",
+          "score": 0.7194203734397888
+        },
+        {
+          "name": "Psychology",
+          "score": 0.49636226892471313
+        },
+        {
+          "name": "Demographics",
+          "score": 0.470394492149353
+        },
+        {
+          "name": "Outbreak",
+          "score": 0.4218706786632538
+        },
+        {
+          "name": "Developmental psychology",
+          "score": 0.3965708315372467
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "2020 WHO guidelines on physical activity and sedentary behaviour for children and adolescents aged 5–17 years: summary of the evidence",
+      "authors": "Chaput, J., Willumsen, J., Bull, F., Chou, R., Ekelund, U., Firth, J., Jago, R., Ortega, F. B., & Katzmarzyk, P. T.",
+      "year": 2020,
+      "journal": "International Journal of Behavioral Nutrition and Physical Activity",
+      "doi": "https://doi.org/10.1186/s12966-020-01037-z",
+      "cited_by_count": 1040,
+      "is_open_access": true,
+      "oa_url": "https://ijbnpa.biomedcentral.com/track/pdf/10.1186/s12966-020-01037-z",
+      "apa_citation": "Chaput, J., Willumsen, J., Bull, F., Chou, R., Ekelund, U., Firth, J., Jago, R., Ortega, F. B., & Katzmarzyk, P. T. (2020). 2020 WHO guidelines on physical activity and sedentary behaviour for children and adolescents aged 5–17 years: summary of the evidence. *International Journal of Behavioral Nutrition and Physical Activity*. https://doi.org/10.1186/s12966-020-01037-z",
+      "openalex_id": "https://openalex.org/W3109916242",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Systematic review",
+          "score": 0.6365188360214233
+        },
+        {
+          "name": "Physical activity",
+          "score": 0.5957762002944946
+        },
+        {
+          "name": "Guideline",
+          "score": 0.5754030346870422
+        },
+        {
+          "name": "Limiting",
+          "score": 0.5200973749160767
+        },
+        {
+          "name": "Medicine",
+          "score": 0.46665382385253906
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Adolescent psychiatric disorders during the COVID-19 pandemic and lockdown",
+      "authors": "Guessoum, S. B., Lachal, J., Radjack, R., Carretier, É., Minassian, S., Benoit, L., & Moro, M. R.",
+      "year": 2020,
+      "journal": "Psychiatry Research",
+      "doi": "https://doi.org/10.1016/j.psychres.2020.113264",
+      "cited_by_count": 1032,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0165178120318382?via%3Dihub",
+      "apa_citation": "Guessoum, S. B., Lachal, J., Radjack, R., Carretier, É., Minassian, S., Benoit, L., & Moro, M. R. (2020). Adolescent psychiatric disorders during the COVID-19 pandemic and lockdown. *Psychiatry Research*. https://doi.org/10.1016/j.psychres.2020.113264",
+      "openalex_id": "https://openalex.org/W3037105315",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychiatry",
+          "score": 0.7474902868270874
+        },
+        {
+          "name": "Mental health",
+          "score": 0.7433992624282837
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.664679765701294
+        },
+        {
+          "name": "Grief",
+          "score": 0.6411259770393372
+        },
+        {
+          "name": "Coping (psychology)",
+          "score": 0.5833431482315063
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Impact of the COVID-19 pandemic on quality of life and mental health in children and adolescents in Germany",
+      "authors": "Ravens‐Sieberer, U., Kaman, A., Erhart, M., Devine, J., Schlack, R., & Otto, C.",
+      "year": 2021,
+      "journal": "European Child & Adolescent Psychiatry",
+      "doi": "https://doi.org/10.1007/s00787-021-01726-5",
+      "cited_by_count": 1021,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00787-021-01726-5.pdf",
+      "apa_citation": "Ravens‐Sieberer, U., Kaman, A., Erhart, M., Devine, J., Schlack, R., & Otto, C. (2021). Impact of the COVID-19 pandemic on quality of life and mental health in children and adolescents in Germany. *European Child & Adolescent Psychiatry*. https://doi.org/10.1007/s00787-021-01726-5",
+      "openalex_id": "https://openalex.org/W3122397547",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.8039795756340027
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.6145801544189453
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5941028594970703
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.5937921404838562
+        },
+        {
+          "name": "Quality of life (healthcare)",
+          "score": 0.5638390779495239
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Parents' Stress and Children's Psychological Problems in Families Facing the COVID-19 Outbreak in Italy",
+      "authors": "Spinelli, M., Lionetti, F., Pastore, M., & Fasolo, M.",
+      "year": 2020,
+      "journal": "Frontiers in Psychology",
+      "doi": "https://doi.org/10.3389/fpsyg.2020.01713",
+      "cited_by_count": 1012,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.01713/pdf",
+      "apa_citation": "Spinelli, M., Lionetti, F., Pastore, M., & Fasolo, M. (2020). Parents' Stress and Children's Psychological Problems in Families Facing the COVID-19 Outbreak in Italy. *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2020.01713",
+      "openalex_id": "https://openalex.org/W3038783115",
+      "abstract": "<b>Objectives:</b> The present study aimed to explore the effect of risk factors associated with the COVID-19 outbreak experience on parents' and children's well-being. <b>Methods:</b> Parents of children aged between 2- and 14-years-old completed an online survey reporting their home environment conditions, any relation they had to the pandemic consequences, their difficulties experienced due to the quarantine, their perception of individual and parent-child dyadic stress, and their children's ...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.7520264387130737
+        },
+        {
+          "name": "Distress",
+          "score": 0.5906715393066406
+        },
+        {
+          "name": "Perception",
+          "score": 0.5349411368370056
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.4546705484390259
+        },
+        {
+          "name": "Developmental psychology",
+          "score": 0.45222124457359314
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Effect of COVID-19 on Youth Mental Health",
+      "authors": "Liang, L., Ren, H., Cao, R., Hu, Y., Qin, Z., Li, C., & Mei, S.",
+      "year": 2020,
+      "journal": "Psychiatric Quarterly",
+      "doi": "https://doi.org/10.1007/s11126-020-09744-3",
+      "cited_by_count": 994,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11126-020-09744-3.pdf",
+      "apa_citation": "Liang, L., Ren, H., Cao, R., Hu, Y., Qin, Z., Li, C., & Mei, S. (2020). The Effect of COVID-19 on Youth Mental Health. *Psychiatric Quarterly*. https://doi.org/10.1007/s11126-020-09744-3",
+      "openalex_id": "https://openalex.org/W3017093464",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.7928097248077393
+        },
+        {
+          "name": "Logistic regression",
+          "score": 0.6139919757843018
+        },
+        {
+          "name": "Public health",
+          "score": 0.6036895513534546
+        },
+        {
+          "name": "Coping (psychology)",
+          "score": 0.5349093079566956
+        },
+        {
+          "name": "Cross-sectional study",
+          "score": 0.5309134721755981
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Dealing with sleep problems during home confinement due to the COVID‐19 outbreak: Practical recommendations from a task force of the European CBT‐I Academy",
+      "authors": "Altena, E., Baglioni, C., Espie, C. A., Ellis, J., Gavriloff, D., Holzinger, B., Schlarb, A., Frase, L., Jernelöv, S., & Riemann, D.",
+      "year": 2020,
+      "journal": "Journal of Sleep Research",
+      "doi": "https://doi.org/10.1111/jsr.13052",
+      "cited_by_count": 989,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jsr.13052",
+      "apa_citation": "Altena, E., Baglioni, C., Espie, C. A., Ellis, J., Gavriloff, D., Holzinger, B., Schlarb, A., Frase, L., Jernelöv, S., & Riemann, D. (2020). Dealing with sleep problems during home confinement due to the COVID‐19 outbreak: Practical recommendations from a task force of the European CBT‐I Academy. *Journal of Sleep Research*. https://doi.org/10.1111/jsr.13052",
+      "openalex_id": "https://openalex.org/W3015126389",
+      "abstract": "ABSTRACT In the current global home confinement situation due to the COVID‐19 outbreak, most individuals are exposed to an unprecedented stressful situation of unknown duration. This may not only increase daytime stress, anxiety and depression levels, but also disrupt sleep. Importantly, because of the fundamental role that sleep plays in emotion regulation, sleep disturbance can have direct consequences upon next day emotional functioning. In this paper, we summarize what is known about the str...",
+      "concepts": [
+        {
+          "name": "Anxiety",
+          "score": 0.6900322437286377
+        },
+        {
+          "name": "Sleep (system call)",
+          "score": 0.555367648601532
+        },
+        {
+          "name": "Insomnia",
+          "score": 0.5430750846862793
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5204334855079651
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.4703524112701416
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The impact of COVID-19 lockdown on child and adolescent mental health: systematic review",
+      "authors": "Panchal, U., Pablo, G. S. d., Franco, M., Moreno, C., Parellada, M., Arango, C., & Fusar‐Poli, P.",
+      "year": 2021,
+      "journal": "European Child & Adolescent Psychiatry",
+      "doi": "https://doi.org/10.1007/s00787-021-01856-w",
+      "cited_by_count": 951,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00787-021-01856-w.pdf",
+      "apa_citation": "Panchal, U., Pablo, G. S. d., Franco, M., Moreno, C., Parellada, M., Arango, C., & Fusar‐Poli, P. (2021). The impact of COVID-19 lockdown on child and adolescent mental health: systematic review. *European Child & Adolescent Psychiatry*. https://doi.org/10.1007/s00787-021-01856-w",
+      "openalex_id": "https://openalex.org/W3188471381",
+      "abstract": "Abstract COVID-19 was declared a pandemic in March 2020, resulting in many countries worldwide calling for lockdowns. This study aimed to review the existing literature on the effects of the lockdown measures established as a response to the COVID-19 pandemic on the mental health of children and adolescents. Embase, Ovid, Global Health, PsycINFO, Web of Science, and pre-print databases were searched in this PRISMA-compliant systematic review (PROSPERO: CRD42021225604). We included individual stu...",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.7921514511108398
+        },
+        {
+          "name": "Child and adolescent psychiatry",
+          "score": 0.7095187902450562
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.6877866983413696
+        },
+        {
+          "name": "PsycINFO",
+          "score": 0.6797201633453369
+        },
+        {
+          "name": "Irritability",
+          "score": 0.6740829348564148
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Barriers to and Facilitators of User Engagement With Digital Mental Health Interventions: Systematic Review",
+      "authors": "Borghouts, J., Eikey, E. V., Mark, G., Leon, C. D., Schueller, S. M., Schneider, M., Stadnick, N. A., Zheng, K., Mukamel, D. B., & Sorkin, D. H.",
+      "year": 2021,
+      "journal": "Journal of Medical Internet Research",
+      "doi": "https://doi.org/10.2196/24387",
+      "cited_by_count": 945,
+      "is_open_access": true,
+      "oa_url": "https://www.jmir.org/2021/3/e24387/PDF",
+      "apa_citation": "Borghouts, J., Eikey, E. V., Mark, G., Leon, C. D., Schueller, S. M., Schneider, M., Stadnick, N. A., Zheng, K., Mukamel, D. B., & Sorkin, D. H. (2021). Barriers to and Facilitators of User Engagement With Digital Mental Health Interventions: Systematic Review. *Journal of Medical Internet Research*. https://doi.org/10.2196/24387",
+      "openalex_id": "https://openalex.org/W3128534511",
+      "abstract": "Background Digital mental health interventions (DMHIs), which deliver mental health support via technologies such as mobile apps, can increase access to mental health support, and many studies have demonstrated their effectiveness in improving symptoms. However, user engagement varies, with regard to a user’s uptake and sustained interactions with these interventions. Objective This systematic review aims to identify common barriers and facilitators that influence user engagement with DMHIs. Met...",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.7004013657569885
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.6973384618759155
+        },
+        {
+          "name": "PsycINFO",
+          "score": 0.6875535249710083
+        },
+        {
+          "name": "Scopus",
+          "score": 0.5328484177589417
+        },
+        {
+          "name": "Personalization",
+          "score": 0.4609419107437134
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Joint international consensus statement for ending stigma of obesity",
+      "authors": "Rubino, F., Puhl, R. M., Cummings, D. E., Eckel, R. H., Ryan, D. H., Mechanick, J. I., Nadglowski, J., Salas, X. R., Schauer, P. R., Twenefour, D., Apovian, C. M., Aronne, L. J., Batterham, R. L., Berthoud, H., Boza, C., Busetto, L., Dicker, D., Groot, M. d., Eisenberg, D., ... Flint, S. W.",
+      "year": 2020,
+      "journal": "Nature Medicine",
+      "doi": "https://doi.org/10.1038/s41591-020-0803-x",
+      "cited_by_count": 941,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41591-020-0803-x.pdf",
+      "apa_citation": "Rubino, F., Puhl, R. M., Cummings, D. E., Eckel, R. H., Ryan, D. H., Mechanick, J. I., Nadglowski, J., Salas, X. R., Schauer, P. R., Twenefour, D., Apovian, C. M., Aronne, L. J., Batterham, R. L., Berthoud, H., Boza, C., Busetto, L., Dicker, D., Groot, M. d., Eisenberg, D., ... Flint, S. W. (2020). Joint international consensus statement for ending stigma of obesity. *Nature Medicine*. https://doi.org/10.1038/s41591-020-0803-x",
+      "openalex_id": "https://openalex.org/W3010547780",
+      "abstract": "Abstract People with obesity commonly face a pervasive, resilient form of social stigma. They are often subject to discrimination in the workplace as well as in educational and healthcare settings. Research indicates that weight stigma can cause physical and psychological harm, and that affected individuals are less likely to receive adequate care. For these reasons, weight stigma damages health, undermines human and social rights, and is unacceptable in modern societies. To inform healthcare pr...",
+      "concepts": [
+        {
+          "name": "Stigma (botany)",
+          "score": 0.7445101141929626
+        },
+        {
+          "name": "Weight stigma",
+          "score": 0.5631306767463684
+        },
+        {
+          "name": "Harm",
+          "score": 0.5542704463005066
+        },
+        {
+          "name": "Public relations",
+          "score": 0.5363430380821228
+        },
+        {
+          "name": "Health care",
+          "score": 0.48278510570526123
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Why do children and adolescents (not) seek and access professional help for their mental health problems? A systematic review of quantitative and qualitative studies",
+      "authors": "Radež, J., Reardon, T., Creswell, C., Lawrence, P. J., Evdoka-Burton, G., & Waite, P.",
+      "year": 2020,
+      "journal": "European Child & Adolescent Psychiatry",
+      "doi": "https://doi.org/10.1007/s00787-019-01469-4",
+      "cited_by_count": 933,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00787-019-01469-4.pdf",
+      "apa_citation": "Radež, J., Reardon, T., Creswell, C., Lawrence, P. J., Evdoka-Burton, G., & Waite, P. (2020). Why do children and adolescents (not) seek and access professional help for their mental health problems? A systematic review of quantitative and qualitative studies. *European Child & Adolescent Psychiatry*. https://doi.org/10.1007/s00787-019-01469-4",
+      "openalex_id": "https://openalex.org/W3002205706",
+      "abstract": "Abstract Mental health disorders in children and adolescents are highly prevalent yet undertreated. A detailed understanding of the reasons for not seeking or accessing help as perceived by young people is crucial to address this gap. We conducted a systematic review (PROSPERO 42018088591) of quantitative and qualitative studies reporting barriers and facilitators to children and adolescents seeking and accessing professional help for mental health problems. We identified 53 eligible studies; 22...",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.7516771554946899
+        },
+        {
+          "name": "Facilitator",
+          "score": 0.7164315581321716
+        },
+        {
+          "name": "Embarrassment",
+          "score": 0.671844482421875
+        },
+        {
+          "name": "Confidentiality",
+          "score": 0.5900402665138245
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.5850856304168701
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Social Capital and Sleep Quality in Individuals Who Self-Isolated for 14 Days During the Coronavirus Disease 2019 (COVID-19) Outbreak in January 2020 in China",
+      "authors": "Xiao, H., Zhang, Y., Kong, D., Li, S., & Yang, N.",
+      "year": 2020,
+      "journal": "Medical Science Monitor",
+      "doi": "https://doi.org/10.12659/msm.923921",
+      "cited_by_count": 933,
+      "is_open_access": true,
+      "oa_url": "https://medscimonit.com/download/index/idArt/923921",
+      "apa_citation": "Xiao, H., Zhang, Y., Kong, D., Li, S., & Yang, N. (2020). Social Capital and Sleep Quality in Individuals Who Self-Isolated for 14 Days During the Coronavirus Disease 2019 (COVID-19) Outbreak in January 2020 in China. *Medical Science Monitor*. https://doi.org/10.12659/msm.923921",
+      "openalex_id": "https://openalex.org/W3012363620",
+      "abstract": "BACKGROUND From the end of December 2019, coronavirus disease 2019 (COVID-19) began to spread in central China. Social capital is a measure of social trust, belonging, and participation. This study aimed to investigate the effects of social capital on sleep quality and the mechanisms involved in people who self-isolated at home for 14 days in January 2020 during the COVID-19 epidemic in central China. MATERIAL AND METHODS Individuals (n=170) who self-isolated at home for 14 days in central China...",
+      "concepts": [
+        {
+          "name": "Pittsburgh Sleep Quality Index",
+          "score": 0.8066556453704834
+        },
+        {
+          "name": "Social capital",
+          "score": 0.7256630659103394
+        },
+        {
+          "name": "Structural equation modeling",
+          "score": 0.5890941023826599
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.5545281767845154
+        },
+        {
+          "name": "Social isolation",
+          "score": 0.5249188542366028
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Autism spectrum disorder: definition, epidemiology, causes, and clinical evaluation",
+      "authors": "Hodges, H., Fealko, C., & Soares, N.",
+      "year": 2020,
+      "journal": "Translational Pediatrics",
+      "doi": "https://doi.org/10.21037/tp.2019.09.09",
+      "cited_by_count": 896,
+      "is_open_access": true,
+      "oa_url": "https://tp.amegroups.com/article/viewFile/30253/pdf",
+      "apa_citation": "Hodges, H., Fealko, C., & Soares, N. (2020). Autism spectrum disorder: definition, epidemiology, causes, and clinical evaluation. *Translational Pediatrics*. https://doi.org/10.21037/tp.2019.09.09",
+      "openalex_id": "https://openalex.org/W2981275956",
+      "abstract": "Autism spectrum disorder (ASD) is a neurodevelopmental disorder characterized by deficits in social communication and the presence of restricted interests and repetitive behaviors. There have been recent concerns about increased prevalence, and this article seeks to elaborate on factors that may influence prevalence rates, including recent changes to the diagnostic criteria. The authors review evidence that ASD is a neurobiological disorder influenced by both genetic and environmental factors af...",
+      "concepts": [
+        {
+          "name": "Autism spectrum disorder",
+          "score": 0.8497207164764404
+        },
+        {
+          "name": "Medicine",
+          "score": 0.7297355532646179
+        },
+        {
+          "name": "Referral",
+          "score": 0.6679555177688599
+        },
+        {
+          "name": "Autism",
+          "score": 0.5080718994140625
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.49063172936439514
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Psychological impacts from COVID-19 among university students: Risk factors across seven states in the United States",
+      "authors": "Browning, M. H. E. M., Larson, L. R., Sharaievska, I., Rigolon, A., McAnirlin, O., Mullenbach, L. E., Cloutier, S., Vu, T. M., Thomsen, J., Reigner, N., Metcalf, E. C., D’Antonio, A., Helbich, M., Bratman, G. N., & Olvera‐Alvarez, H. A.",
+      "year": 2021,
+      "journal": "PLoS ONE",
+      "doi": "https://doi.org/10.1371/journal.pone.0245327",
+      "cited_by_count": 881,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0245327&type=printable",
+      "apa_citation": "Browning, M. H. E. M., Larson, L. R., Sharaievska, I., Rigolon, A., McAnirlin, O., Mullenbach, L. E., Cloutier, S., Vu, T. M., Thomsen, J., Reigner, N., Metcalf, E. C., D’Antonio, A., Helbich, M., Bratman, G. N., & Olvera‐Alvarez, H. A. (2021). Psychological impacts from COVID-19 among university students: Risk factors across seven states in the United States. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0245327",
+      "openalex_id": "https://openalex.org/W3118613563",
+      "abstract": "Background University students are increasingly recognized as a vulnerable population, suffering from higher levels of anxiety, depression, substance abuse, and disordered eating compared to the general population. Therefore, when the nature of their educational experience radically changes—such as sheltering in place during the COVID-19 pandemic—the burden on the mental health of this vulnerable population is amplified. The objectives of this study are to 1) identify the array of psychological ...",
+      "concepts": [
+        {
+          "name": "Population",
+          "score": 0.5857649445533752
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.559871256351471
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.5507388114929199
+        },
+        {
+          "name": "Mental health",
+          "score": 0.5408698916435242
+        },
+        {
+          "name": "Psychology",
+          "score": 0.460279643535614
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Mental Health of Children and Adolescents Amidst COVID-19 and Past Pandemics: A Rapid Systematic Review",
+      "authors": "Meherali, S., Punjani, N. S., Louie‐Poon, S., Rahim, K. A., Das, J. K., Salam, R. A., & Lassi, Z. S.",
+      "year": 2021,
+      "journal": "International Journal of Environmental Research and Public Health",
+      "doi": "https://doi.org/10.3390/ijerph18073432",
+      "cited_by_count": 852,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1660-4601/18/7/3432/pdf?version=1617936870",
+      "apa_citation": "Meherali, S., Punjani, N. S., Louie‐Poon, S., Rahim, K. A., Das, J. K., Salam, R. A., & Lassi, Z. S. (2021). Mental Health of Children and Adolescents Amidst COVID-19 and Past Pandemics: A Rapid Systematic Review. *International Journal of Environmental Research and Public Health*. https://doi.org/10.3390/ijerph18073432",
+      "openalex_id": "https://openalex.org/W3134099070",
+      "abstract": "Background: The COVID‑19 pandemic and associated public health measures have disrupted the lives of people around the world. It is already evident that the direct and indirect psychological and social effects of the COVID‑19 pandemic are insidious and affect the mental health of young children and adolescents now and will in the future. The aim and objectives of this knowledge-synthesis study were to identify the impact of the pandemic on children’s and adolescent’s mental health and to evaluate...",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.7652039527893066
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.6195090413093567
+        },
+        {
+          "name": "Psychosocial",
+          "score": 0.6175304055213928
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.5785253643989563
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.563368558883667
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport–Amsterdam, October 2022",
+      "authors": "Patricios, J., Schneider, K., Dvořák, J., Ahmed, O. H., Blauwet, C., Cantu, R. C., Davis, G. A., Echemendía, R. J., Makdissi, M., McNamee, M., Broglio, S. P., Emery, C. A., Feddermann‐Demont, N., Fuller, G., Giza, C. C., Guskiewicz, K. M., Hainline, B., Iverson, G. L., Kutcher, J. S., ... Leddy, J. J.",
+      "year": 2023,
+      "journal": "British Journal of Sports Medicine",
+      "doi": "https://doi.org/10.1136/bjsports-2023-106898",
+      "cited_by_count": 852,
+      "is_open_access": true,
+      "oa_url": "https://bjsm.bmj.com/content/bjsports/57/11/695.full.pdf",
+      "apa_citation": "Patricios, J., Schneider, K., Dvořák, J., Ahmed, O. H., Blauwet, C., Cantu, R. C., Davis, G. A., Echemendía, R. J., Makdissi, M., McNamee, M., Broglio, S. P., Emery, C. A., Feddermann‐Demont, N., Fuller, G., Giza, C. C., Guskiewicz, K. M., Hainline, B., Iverson, G. L., Kutcher, J. S., ... Leddy, J. J. (2023). Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport–Amsterdam, October 2022. *British Journal of Sports Medicine*. https://doi.org/10.1136/bjsports-2023-106898",
+      "openalex_id": "https://openalex.org/W4380574892",
+      "abstract": "For over two decades, the Concussion in Sport Group has held meetings and developed five international statements on concussion in sport. This 6th statement summarises the processes and outcomes of the 6th International Conference on Concussion in Sport held in Amsterdam on 27–30 October 2022 and should be read in conjunction with the (1) methodology paper that outlines the consensus process in detail and (2) 10 systematic reviews that informed the conference outcomes. Over 3½ years, author grou...",
+      "concepts": [
+        {
+          "name": "Concussion",
+          "score": 0.9229377508163452
+        },
+        {
+          "name": "Statement (logic)",
+          "score": 0.64979088306427
+        },
+        {
+          "name": "Medicine",
+          "score": 0.4601929485797882
+        },
+        {
+          "name": "Physical therapy",
+          "score": 0.3856484889984131
+        },
+        {
+          "name": "Injury prevention",
+          "score": 0.3776334822177887
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Impact of COVID-19 on Mental Health in Adolescents: A Systematic Review",
+      "authors": "Jones, E. A., Mitra, A. K., & Bhuiyan, A. R.",
+      "year": 2021,
+      "journal": "International Journal of Environmental Research and Public Health",
+      "doi": "https://doi.org/10.3390/ijerph18052470",
+      "cited_by_count": 851,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1660-4601/18/5/2470/pdf?version=1614758686",
+      "apa_citation": "Jones, E. A., Mitra, A. K., & Bhuiyan, A. R. (2021). Impact of COVID-19 on Mental Health in Adolescents: A Systematic Review. *International Journal of Environmental Research and Public Health*. https://doi.org/10.3390/ijerph18052470",
+      "openalex_id": "https://openalex.org/W3134683097",
+      "abstract": "Due to lack of sufficient data on the psychological toll of the COVID-19 pandemic on adolescent mental health, this systematic analysis aims to evaluate the impact of the pandemic on adolescent mental health. This study follows the PRISMA guidelines for systematic reviews of 16 quantitative studies conducted in 2019–2021 with 40,076 participants. Globally, adolescents of varying backgrounds experience higher rates of anxiety, depression, and stress due to the pandemic. Secondly, adolescents also...",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.8337184190750122
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.7368675470352173
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.66322922706604
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5782405138015747
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.5504985451698303
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Neurotrophic Factor BDNF, Physiological Functions and Therapeutic Potential in Depression, Neurodegeneration and Brain Cancer",
+      "authors": "Colucci-D’Amato, L., Speranza, L., & Volpicelli, F.",
+      "year": 2020,
+      "journal": "International Journal of Molecular Sciences",
+      "doi": "https://doi.org/10.3390/ijms21207777",
+      "cited_by_count": 848,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1422-0067/21/20/7777/pdf?version=1603268987",
+      "apa_citation": "Colucci-D’Amato, L., Speranza, L., & Volpicelli, F. (2020). Neurotrophic Factor BDNF, Physiological Functions and Therapeutic Potential in Depression, Neurodegeneration and Brain Cancer. *International Journal of Molecular Sciences*. https://doi.org/10.3390/ijms21207777",
+      "openalex_id": "https://openalex.org/W3094053673",
+      "abstract": "Brain-derived neurotrophic factor (BDNF) is one of the most distributed and extensively studied neurotrophins in the mammalian brain. BDNF signals through the tropomycin receptor kinase B (TrkB) and the low affinity p75 neurotrophin receptor (p75NTR). BDNF plays an important role in proper growth, development, and plasticity of glutamatergic and GABAergic synapses and through modulation of neuronal differentiation, it influences serotonergic and dopaminergic neurotransmission. BDNF acts as parac...",
+      "concepts": [
+        {
+          "name": "Neuroscience",
+          "score": 0.7887842655181885
+        },
+        {
+          "name": "Neurotrophic factors",
+          "score": 0.7000566124916077
+        },
+        {
+          "name": "Neurogenesis",
+          "score": 0.6675291657447815
+        },
+        {
+          "name": "Tropomyosin receptor kinase B",
+          "score": 0.6440565586090088
+        },
+        {
+          "name": "Synaptic plasticity",
+          "score": 0.5860291719436646
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Depression and anxiety among university students during the COVID-19 pandemic in Bangladesh: A web-based cross-sectional survey",
+      "authors": "Islam, M. A., Barna, S. D., Raihan, H., Khan, M. N. A., & Hossain, M. T.",
+      "year": 2020,
+      "journal": "PLoS ONE",
+      "doi": "https://doi.org/10.1371/journal.pone.0238162",
+      "cited_by_count": 821,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0238162&type=printable",
+      "apa_citation": "Islam, M. A., Barna, S. D., Raihan, H., Khan, M. N. A., & Hossain, M. T. (2020). Depression and anxiety among university students during the COVID-19 pandemic in Bangladesh: A web-based cross-sectional survey. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0238162",
+      "openalex_id": "https://openalex.org/W3081367520",
+      "abstract": "The purpose of this study was to investigate the prevalence of depression and anxiety among Bangladeshi university students during the COVID-19 pandemic. It also aimed at identifying the determinants of depression and anxiety. A total of 476 university students living in Bangladesh participated in this cross-sectional web-based survey. A standardized e-questionnaire was generated using the Google Form, and the link was shared through social media-Facebook. The information was analyzed in three c...",
+      "concepts": [
+        {
+          "name": "Anxiety",
+          "score": 0.7935378551483154
+        },
+        {
+          "name": "Depression (economics)",
+          "score": 0.7314238548278809
+        },
+        {
+          "name": "Cross-sectional study",
+          "score": 0.7281083464622498
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.5936352610588074
+        },
+        {
+          "name": "Logistic regression",
+          "score": 0.546926736831665
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Annual Research Review: Adolescent mental health in the digital age: facts, fears, and future directions",
+      "authors": "Odgers, C. L., & Jensen, M.",
+      "year": 2020,
+      "journal": "Journal of Child Psychology and Psychiatry",
+      "doi": "https://doi.org/10.1111/jcpp.13190",
+      "cited_by_count": 820,
+      "is_open_access": true,
+      "oa_url": "http://libres.uncg.edu/ir/uncg/f/M_Jensen_Annual_2020.pdf",
+      "apa_citation": "Odgers, C. L., & Jensen, M. (2020). Annual Research Review: Adolescent mental health in the digital age: facts, fears, and future directions. *Journal of Child Psychology and Psychiatry*. https://doi.org/10.1111/jcpp.13190",
+      "openalex_id": "https://openalex.org/W2998834126",
+      "abstract": "Adolescents are spending an increasing amount of their time online and connected to each other via digital technologies. Mobile device ownership and social media usage have reached unprecedented levels, and concerns have been raised that this constant connectivity is harming adolescents’ mental health. This review synthesized data from three sources: (a) narrative reviews and meta‐analyses conducted between 2014 and 2019, (b) large‐scale preregistered cohort studies and (c) intensive longitudina...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.7897502183914185
+        },
+        {
+          "name": "Mental health",
+          "score": 0.653977632522583
+        },
+        {
+          "name": "Developmental psychology",
+          "score": 0.4772917330265045
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.34853750467300415
+        },
+        {
+          "name": "Clinical psychology",
+          "score": 0.32332879304885864
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Social Media Use for Health Purposes: Systematic Review",
+      "authors": "Chen, J., & Wang, Y.",
+      "year": 2021,
+      "journal": "Journal of Medical Internet Research",
+      "doi": "https://doi.org/10.2196/17917",
+      "cited_by_count": 812,
+      "is_open_access": true,
+      "oa_url": "https://www.jmir.org/2021/5/e17917/PDF",
+      "apa_citation": "Chen, J., & Wang, Y. (2021). Social Media Use for Health Purposes: Systematic Review. *Journal of Medical Internet Research*. https://doi.org/10.2196/17917",
+      "openalex_id": "https://openalex.org/W3155976349",
+      "abstract": "Background Social media has been widely used for health-related purposes, especially during the COVID-19 pandemic. Previous reviews have summarized social media uses for a specific health purpose such as health interventions, health campaigns, medical education, and disease outbreak surveillance. The most recent comprehensive review of social media uses for health purposes, however, was conducted in 2013. A systematic review that covers various health purposes is needed to reveal the new usages ...",
+      "concepts": [
+        {
+          "name": "Social media",
+          "score": 0.6449371576309204
+        },
+        {
+          "name": "Internet privacy",
+          "score": 0.43129411339759827
+        },
+        {
+          "name": "Computer science",
+          "score": 0.3852834105491638
+        },
+        {
+          "name": "Psychology",
+          "score": 0.3681674301624298
+        },
+        {
+          "name": "Data science",
+          "score": 0.34185752272605896
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The psychological impact of COVID-19 pandemic lockdowns: a review and meta-analysis of longitudinal studies and natural experiments",
+      "authors": "Prati, G., & Mancini, A. D.",
+      "year": 2021,
+      "journal": "Psychological Medicine",
+      "doi": "https://doi.org/10.1017/s0033291721000015",
+      "cited_by_count": 789,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/04BBA90C535107A90B851DFCE8D4693C/S0033291721000015a.pdf/div-class-title-the-psychological-impact-of-covid-19-pandemic-lockdowns-a-review-and-meta-analysis-of-longitudinal-studies-and-natural-experiments-div.pdf",
+      "apa_citation": "Prati, G., & Mancini, A. D. (2021). The psychological impact of COVID-19 pandemic lockdowns: a review and meta-analysis of longitudinal studies and natural experiments. *Psychological Medicine*. https://doi.org/10.1017/s0033291721000015",
+      "openalex_id": "https://openalex.org/W3119512063",
+      "abstract": "Abstract Lockdowns to control the spread of the coronavirus disease 2019 (COVID-19) have had profound effects on everyday life worldwide, but their effect on mental health remains unclear because available meta-analyses and reviews rely mostly on cross-sectional studies. We conducted a rapid review and meta-analysis of longitudinal studies and natural experiments investigating the relationship between COVID-19 lockdowns and mental health. A total of 25 studies involving 72 004 participants and 5...",
+      "concepts": [
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.7765167355537415
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.7617248296737671
+        },
+        {
+          "name": "Meta-analysis",
+          "score": 0.7516171932220459
+        },
+        {
+          "name": "2019-20 coronavirus outbreak",
+          "score": 0.6531901955604553
+        },
+        {
+          "name": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)",
+          "score": 0.6072190403938293
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "COVID-19 mental health impact and responses in low-income and middle-income countries: reimagining global mental health",
+      "authors": "Kola, L., Kohrt, B. A., Hanlon, C., Naslund, J. A., Sikander, S., Balaji, M., Benjet, C., Cheung, E., Eaton, J., Gonsalves, P. P., Hailemariam, M., Luitel, N. P., Machado, D. B., Misganaw, E., Omigbodun, O., Roberts, T., Salisbury, T. T., Shidhaye, R., Sunkel, C., ... Ugo, V.",
+      "year": 2021,
+      "journal": "The Lancet Psychiatry",
+      "doi": "https://doi.org/10.1016/s2215-0366(21)00025-0",
+      "cited_by_count": 788,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2215036621000250/pdf",
+      "apa_citation": "Kola, L., Kohrt, B. A., Hanlon, C., Naslund, J. A., Sikander, S., Balaji, M., Benjet, C., Cheung, E., Eaton, J., Gonsalves, P. P., Hailemariam, M., Luitel, N. P., Machado, D. B., Misganaw, E., Omigbodun, O., Roberts, T., Salisbury, T. T., Shidhaye, R., Sunkel, C., ... Ugo, V. (2021). COVID-19 mental health impact and responses in low-income and middle-income countries: reimagining global mental health. *The Lancet Psychiatry*. https://doi.org/10.1016/s2215-0366(21)00025-0",
+      "openalex_id": "https://openalex.org/W3129779558",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.8505324125289917
+        },
+        {
+          "name": "Global mental health",
+          "score": 0.6121726632118225
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.6034912467002869
+        },
+        {
+          "name": "Psychosocial",
+          "score": 0.5864476561546326
+        },
+        {
+          "name": "Global health",
+          "score": 0.5673797726631165
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Immediate Psychological Effects of the COVID-19 Quarantine in Youth From Italy and Spain",
+      "authors": "Orgilés, M., Morales, A., Delvecchio, E., Mazzeschi, C., & Espada, J. P.",
+      "year": 2020,
+      "journal": "Frontiers in Psychology",
+      "doi": "https://doi.org/10.3389/fpsyg.2020.579038",
+      "cited_by_count": 778,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.579038/pdf",
+      "apa_citation": "Orgilés, M., Morales, A., Delvecchio, E., Mazzeschi, C., & Espada, J. P. (2020). Immediate Psychological Effects of the COVID-19 Quarantine in Youth From Italy and Spain. *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2020.579038",
+      "openalex_id": "https://openalex.org/W3049295143",
+      "abstract": "The COVID-19 quarantine has affected more than 860 million children and adolescents worldwide, but to date, no study has been developed within Western countries to examine the psychological impact on their lives. The present study aims to examine for the first time the emotional impact of the quarantine on children and adolescents from Italy and Spain, two of the countries most affected by COVID-19. Participants were 1,143 parents of Italian and Spanish children aged 3 to 18 years who completed ...",
+      "concepts": [
+        {
+          "name": "Quarantine",
+          "score": 0.8814079761505127
+        },
+        {
+          "name": "Boredom",
+          "score": 0.8046926259994507
+        },
+        {
+          "name": "Loneliness",
+          "score": 0.7596303224563599
+        },
+        {
+          "name": "Feeling",
+          "score": 0.702338695526123
+        },
+        {
+          "name": "Irritability",
+          "score": 0.6986174583435059
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "How is COVID-19 pandemic impacting mental health of children and adolescents?",
+      "authors": "Miranda, D. M. d., Athanasio, B. d. S., Oliveira, A. C. d. S., & Silva, A. C. S. e.",
+      "year": 2020,
+      "journal": "International Journal of Disaster Risk Reduction",
+      "doi": "https://doi.org/10.1016/j.ijdrr.2020.101845",
+      "cited_by_count": 765,
+      "is_open_access": true,
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/7481176",
+      "apa_citation": "Miranda, D. M. d., Athanasio, B. d. S., Oliveira, A. C. d. S., & Silva, A. C. S. e. (2020). How is COVID-19 pandemic impacting mental health of children and adolescents?. *International Journal of Disaster Risk Reduction*. https://doi.org/10.1016/j.ijdrr.2020.101845",
+      "openalex_id": "https://openalex.org/W3084283140",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.8071559071540833
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.7874538898468018
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.720389187335968
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.6020373702049255
+        },
+        {
+          "name": "Depression (economics)",
+          "score": 0.5965251922607422
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Mental Health and Behavior of College Students During the Early Phases of the COVID-19 Pandemic: Longitudinal Smartphone and Ecological Momentary Assessment Study",
+      "authors": "Huckins, J. F., DaSilva, A. W., Wang, W., Hedlund, E., Rogers, C., Nepal, S., Wu, J., Obuchi, M., Murphy, E. I., Meyer, M. L., Wagner, D. D., Holtzheimer, P. E., & Campbell, A. T.",
+      "year": 2020,
+      "journal": "Journal of Medical Internet Research",
+      "doi": "https://doi.org/10.2196/20185",
+      "cited_by_count": 760,
+      "is_open_access": true,
+      "oa_url": "https://www.jmir.org/2020/6/e20185/PDF",
+      "apa_citation": "Huckins, J. F., DaSilva, A. W., Wang, W., Hedlund, E., Rogers, C., Nepal, S., Wu, J., Obuchi, M., Murphy, E. I., Meyer, M. L., Wagner, D. D., Holtzheimer, P. E., & Campbell, A. T. (2020). Mental Health and Behavior of College Students During the Early Phases of the COVID-19 Pandemic: Longitudinal Smartphone and Ecological Momentary Assessment Study. *Journal of Medical Internet Research*. https://doi.org/10.2196/20185",
+      "openalex_id": "https://openalex.org/W3033293557",
+      "abstract": "Background The vast majority of people worldwide have been impacted by coronavirus disease (COVID-19). In addition to the millions of individuals who have been infected with the disease, billions of individuals have been asked or required by local and national governments to change their behavioral patterns. Previous research on epidemics or traumatic events suggests that this can lead to profound behavioral and mental health changes; however, researchers are rarely able to track these changes w...",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.7967556715011597
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.6404263377189636
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.6200703978538513
+        },
+        {
+          "name": "Phone",
+          "score": 0.6057223081588745
+        },
+        {
+          "name": "Longitudinal study",
+          "score": 0.5903913378715515
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Accuracy of the Edinburgh Postnatal Depression Scale (EPDS) for screening to detect major depression among pregnant and postpartum women: systematic review and meta-analysis of individual participant data",
+      "authors": "Levis, B., Negeri, Z., Su, K., Benedetti, A., & Thombs, B. D.",
+      "year": 2020,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj.m4022",
+      "cited_by_count": 750,
+      "is_open_access": true,
+      "oa_url": "https://www.bmj.com/content/bmj/371/bmj.m4022.full.pdf",
+      "apa_citation": "Levis, B., Negeri, Z., Su, K., Benedetti, A., & Thombs, B. D. (2020). Accuracy of the Edinburgh Postnatal Depression Scale (EPDS) for screening to detect major depression among pregnant and postpartum women: systematic review and meta-analysis of individual participant data. *BMJ*. https://doi.org/10.1136/bmj.m4022",
+      "openalex_id": "https://openalex.org/W3093810429",
+      "abstract": "Abstract Objective To evaluate the Edinburgh Postnatal Depression Scale (EPDS) for screening to detect major depression in pregnant and postpartum women. Design Individual participant data meta-analysis. Data sources Medline, Medline In-Process and Other Non-Indexed Citations, PsycINFO, and Web of Science (from inception to 3 October 2018). Eligibility criteria for selecting studies Eligible datasets included EPDS scores and major depression classification based on validated diagnostic interview...",
+      "concepts": [
+        {
+          "name": "Edinburgh Postnatal Depression Scale",
+          "score": 0.7617398500442505
+        },
+        {
+          "name": "Meta-analysis",
+          "score": 0.7558332681655884
+        },
+        {
+          "name": "PsycINFO",
+          "score": 0.7349890470504761
+        },
+        {
+          "name": "Confidence interval",
+          "score": 0.6004055142402649
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5560817718505859
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Factors Associated With Mental Health Disorders Among University Students in France Confined During the COVID-19 Pandemic",
+      "authors": "Wathelet, M., Duhem, S., Vaiva, G., Baubet, T., Habran, E., Veerapa, É., Debien, C., Molenda, S., Horn, M., Grandgenèvre, P., Notredame, C., & D’Hondt, F.",
+      "year": 2020,
+      "journal": "JAMA Network Open",
+      "doi": "https://doi.org/10.1001/jamanetworkopen.2020.25591",
+      "cited_by_count": 743,
+      "is_open_access": true,
+      "oa_url": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2772154/wathelet_2020_oi_200839_1602793994.49937.pdf",
+      "apa_citation": "Wathelet, M., Duhem, S., Vaiva, G., Baubet, T., Habran, E., Veerapa, É., Debien, C., Molenda, S., Horn, M., Grandgenèvre, P., Notredame, C., & D’Hondt, F. (2020). Factors Associated With Mental Health Disorders Among University Students in France Confined During the COVID-19 Pandemic. *JAMA Network Open*. https://doi.org/10.1001/jamanetworkopen.2020.25591",
+      "openalex_id": "https://openalex.org/W3094311767",
+      "abstract": "The results of this survey study suggest a high prevalence of mental health issues among students who experienced quarantine, underlining the need to reinforce prevention, surveillance, and access to care.",
+      "concepts": [
+        {
+          "name": "Anxiety",
+          "score": 0.6255615949630737
+        },
+        {
+          "name": "Mental health",
+          "score": 0.60423743724823
+        },
+        {
+          "name": "Population",
+          "score": 0.5536518692970276
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.5159855484962463
+        },
+        {
+          "name": "Medicine",
+          "score": 0.4825993776321411
+        }
+      ],
+      "type": "article"
+    }
+  ]
+}

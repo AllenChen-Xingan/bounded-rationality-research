@@ -1,0 +1,3492 @@
+{
+  "query": "nudge choice architecture",
+  "total_count": 1412,
+  "page": 1,
+  "per_page": 100,
+  "total_pages": 15,
+  "search_date": "2026-01-17T13:25:51.890094",
+  "filters": {
+    "concept": null,
+    "concepts": null,
+    "from_year": 2008,
+    "to_year": null,
+    "cited_by_count": ">30",
+    "open_access": false,
+    "peer_reviewed": false,
+    "type": null
+  },
+  "results": [
+    {
+      "title": "QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials",
+      "authors": "Giannozzi, P., Baroni, S., Bonini, N., Calandra, M., Car, R., Cavazzoni, C., Ceresoli, D., Chiarotti, G., Cococcioni, M., Dabo, I., Corso, A. D., Gironcoli, S. d., Fabris, S., Fratesi, G., Gebauer, R., Gerstmann, U., Gougoussis, C., Kokalj, A., Lazzeri, M., ... Martin‐Samos, L.",
+      "year": 2009,
+      "journal": "Journal of Physics Condensed Matter",
+      "doi": "https://doi.org/10.1088/0953-8984/21/39/395502",
+      "cited_by_count": 27771,
+      "is_open_access": true,
+      "oa_url": "https://iopscience.iop.org/article/10.1088/0953-8984/21/39/395502/pdf",
+      "apa_citation": "Giannozzi, P., Baroni, S., Bonini, N., Calandra, M., Car, R., Cavazzoni, C., Ceresoli, D., Chiarotti, G., Cococcioni, M., Dabo, I., Corso, A. D., Gironcoli, S. d., Fabris, S., Fratesi, G., Gebauer, R., Gerstmann, U., Gougoussis, C., Kokalj, A., Lazzeri, M., ... Martin‐Samos, L. (2009). QUANTUM ESPRESSO: a modular and open-source software project for quantum simulations of materials. *Journal of Physics Condensed Matter*. https://doi.org/10.1088/0953-8984/21/39/395502",
+      "openalex_id": "https://openalex.org/W2120145199",
+      "abstract": "QUANTUM ESPRESSO is an integrated suite of computer codes for electronic-structure calculations and materials modeling, based on density-functional theory, plane waves, and pseudopotentials (norm-conserving, ultrasoft, and projector-augmented wave). The acronym ESPRESSO stands for opEn Source Package for Research in Electronic Structure, Simulation, and Optimization. It is freely available to researchers around the world under the terms of the GNU General Public License. QUANTUM ESPRESSO builds ...",
+      "concepts": [
+        {
+          "name": "Interoperability",
+          "score": 0.6203193068504333
+        },
+        {
+          "name": "Computer science",
+          "score": 0.607652485370636
+        },
+        {
+          "name": "Computational science",
+          "score": 0.4592907130718231
+        },
+        {
+          "name": "Modular design",
+          "score": 0.4279100298881531
+        },
+        {
+          "name": "World Wide Web",
+          "score": 0.2113894820213318
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Nudge: improving decisions about health, wealth, and happiness",
+      "authors": "Unknown Author",
+      "year": 2008,
+      "journal": "Choice Reviews Online",
+      "doi": "https://doi.org/10.5860/choice.46-0977",
+      "cited_by_count": 11808,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Unknown Author (2008). Nudge: improving decisions about health, wealth, and happiness. *Choice Reviews Online*. https://doi.org/10.5860/choice.46-0977",
+      "openalex_id": "https://openalex.org/W1481908410",
+      "abstract": "A groundbreaking discussion of how we can apply the new science of   to nudge people toward decisions that will improve their lives by making them healthier, wealthier, and more free Every day, we make decisions on topics ranging from personal investments to schools for our children to the meals we eat to the causes we champion. Unfortunately, we often choose poorly. Nobel laureate Richard Thaler and legal scholar and bestselling author Cass Sunstein explain in this important exploration of   th...",
+      "concepts": [
+        {
+          "name": "Happiness",
+          "score": 0.8834559917449951
+        },
+        {
+          "name": "Nudge theory",
+          "score": 0.5493074655532837
+        },
+        {
+          "name": "Economics",
+          "score": 0.39593565464019775
+        },
+        {
+          "name": "Public economics",
+          "score": 0.37471631169319153
+        },
+        {
+          "name": "Psychology",
+          "score": 0.33019590377807617
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Using social and behavioural science to support COVID-19 pandemic response",
+      "authors": "Bavel, J. J. V., Baicker, K., Boggio, P. S., Capraro, V., Cichocka, A., Cikara, M., Crockett, M. J., Crum, A. J., Douglas, K. M., Druckman, J., Drury, J., Dube, O., Ellemers, N., Finkel, E. J., Fowler, J. H., Gelfand, M. J., Han, S., Haslam, S. A., Jetten, J., ... Kitayama, S.",
+      "year": 2020,
+      "journal": "Nature Human Behaviour",
+      "doi": "https://doi.org/10.1038/s41562-020-0884-z",
+      "cited_by_count": 4945,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41562-020-0884-z.pdf",
+      "apa_citation": "Bavel, J. J. V., Baicker, K., Boggio, P. S., Capraro, V., Cichocka, A., Cikara, M., Crockett, M. J., Crum, A. J., Douglas, K. M., Druckman, J., Drury, J., Dube, O., Ellemers, N., Finkel, E. J., Fowler, J. H., Gelfand, M. J., Han, S., Haslam, S. A., Jetten, J., ... Kitayama, S. (2020). Using social and behavioural science to support COVID-19 pandemic response. *Nature Human Behaviour*. https://doi.org/10.1038/s41562-020-0884-z",
+      "openalex_id": "https://openalex.org/W3016902371",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Pandemic",
+          "score": 0.8052583932876587
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.656110405921936
+        },
+        {
+          "name": "Coping (psychology)",
+          "score": 0.6486135125160217
+        },
+        {
+          "name": "Behavioural sciences",
+          "score": 0.5652469396591187
+        },
+        {
+          "name": "Public health",
+          "score": 0.5182914137840271
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The potential for artificial intelligence in healthcare",
+      "authors": "Davenport, T. H., & Kalakota, R.",
+      "year": 2019,
+      "journal": "Future Healthcare Journal",
+      "doi": "https://doi.org/10.7861/futurehosp.6-2-94",
+      "cited_by_count": 3338,
+      "is_open_access": true,
+      "oa_url": "https://www.rcpjournals.org/content/futurehosp/6/2/94.full.pdf",
+      "apa_citation": "Davenport, T. H., & Kalakota, R. (2019). The potential for artificial intelligence in healthcare. *Future Healthcare Journal*. https://doi.org/10.7861/futurehosp.6-2-94",
+      "openalex_id": "https://openalex.org/W2953532875",
+      "abstract": "The complexity and rise of data in healthcare means that artificial intelligence (AI) will increasingly be applied within the field. Several types of AI are already being employed by payers and providers of care, and life sciences companies. The key categories of applications involve diagnosis and treatment recommendations, patient engagement and adherence, and administrative activities. Although there are many instances in which AI can perform healthcare tasks as well or better than humans, imp...",
+      "concepts": [
+        {
+          "name": "Health care",
+          "score": 0.7766681909561157
+        },
+        {
+          "name": "Key (lock)",
+          "score": 0.5480865836143494
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.4626738727092743
+        },
+        {
+          "name": "Automation",
+          "score": 0.4619389772415161
+        },
+        {
+          "name": "Scale (ratio)",
+          "score": 0.4557807147502899
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",
+      "authors": "Dwivedi, Y. K., Kshetri, N., Hughes, L., Slade, E., Jeyaraj, A., Kar, A. K., Baabdullah, A. M., Koohang, A., Raghavan, V., Ahuja, M., Albanna, H., Albashrawi, M. A., Al-Busaidi, A. S., Balakrishnan, J., Barlette, Y., Basu, S., Bose, I., Brooks, L., Buhalis, D., ... Carter, L.",
+      "year": 2023,
+      "journal": "International Journal of Information Management",
+      "doi": "https://doi.org/10.1016/j.ijinfomgt.2023.102642",
+      "cited_by_count": 3089,
+      "is_open_access": true,
+      "oa_url": "https://linkinghub.elsevier.com/science/article/pii/S0268401223000233/pdfft?md5=492895056a2fa29b1cb81876a1c57544&pid=1-s2.0-S0268401223000233-main.pdf",
+      "apa_citation": "Dwivedi, Y. K., Kshetri, N., Hughes, L., Slade, E., Jeyaraj, A., Kar, A. K., Baabdullah, A. M., Koohang, A., Raghavan, V., Ahuja, M., Albanna, H., Albashrawi, M. A., Al-Busaidi, A. S., Balakrishnan, J., Barlette, Y., Basu, S., Bose, I., Brooks, L., Buhalis, D., ... Carter, L. (2023). Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy. *International Journal of Information Management*. https://doi.org/10.1016/j.ijinfomgt.2023.102642",
+      "openalex_id": "https://openalex.org/W4360620450",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Transformative learning",
+          "score": 0.5683612823486328
+        },
+        {
+          "name": "Generative grammar",
+          "score": 0.5672178268432617
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.5133361220359802
+        },
+        {
+          "name": "Hospitality",
+          "score": 0.4980478286743164
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.42870399355888367
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Effects of Exposure to Better Neighborhoods on Children: New Evidence from the Moving to Opportunity Experiment",
+      "authors": "Chetty, R., Hendren, N., & Katz, L. F.",
+      "year": 2016,
+      "journal": "American Economic Review",
+      "doi": "https://doi.org/10.1257/aer.20150572",
+      "cited_by_count": 2166,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/aer.20150572",
+      "apa_citation": "Chetty, R., Hendren, N., & Katz, L. F. (2016). The Effects of Exposure to Better Neighborhoods on Children: New Evidence from the Moving to Opportunity Experiment. *American Economic Review*. https://doi.org/10.1257/aer.20150572",
+      "openalex_id": "https://openalex.org/W1484598383",
+      "abstract": "The Moving to Opportunity (MTO) experiment offered randomly selected families housing vouchers to move from high-poverty housing projects to lower-poverty neighborhoods. We analyze MTO's impacts on children's long-term outcomes using tax data. We find that moving to a lower-poverty neighborhood when young (before age 13) increases college attendance and earnings and reduces single parenthood rates. Moving as an adolescent has slightly negative impacts, perhaps because of disruption effects. The ...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.37720388174057007
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.3503308892250061
+        },
+        {
+          "name": "Medicine",
+          "score": 0.1678062081336975
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Understanding deep learning (still) requires rethinking generalization",
+      "authors": "Zhang, C., Bengio, S., Hardt, M., Recht, B., & Vinyals, O.",
+      "year": 2021,
+      "journal": "Communications of the ACM",
+      "doi": "https://doi.org/10.1145/3446776",
+      "cited_by_count": 2084,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3446776",
+      "apa_citation": "Zhang, C., Bengio, S., Hardt, M., Recht, B., & Vinyals, O. (2021). Understanding deep learning (still) requires rethinking generalization. *Communications of the ACM*. https://doi.org/10.1145/3446776",
+      "openalex_id": "https://openalex.org/W2566079294",
+      "abstract": "Despite their massive size, successful deep artificial neural networks can exhibit a remarkably small gap between training and test performance. Conventional wisdom attributes small generalization error either to properties of the model family or to the regularization techniques used during training. Through extensive systematic experiments, we show how these traditional approaches fail to explain why large neural networks generalize well in practice. Specifically, our experiments establish that...",
+      "concepts": [
+        {
+          "name": "Regularization (linguistics)",
+          "score": 0.7545468807220459
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7414992451667786
+        },
+        {
+          "name": "Generalization",
+          "score": 0.6969637274742126
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6522877216339111
+        },
+        {
+          "name": "Artificial neural network",
+          "score": 0.5938319563865662
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Beyond misinformation: Understanding and coping with the “post-truth” era.",
+      "authors": "Lewandowsky, S., Ecker, U. K. H., & Cook, J.",
+      "year": 2017,
+      "journal": "Journal of Applied Research in Memory and Cognition",
+      "doi": "https://doi.org/10.1016/j.jarmac.2017.07.008",
+      "cited_by_count": 1766,
+      "is_open_access": true,
+      "oa_url": "https://research-repository.uwa.edu.au/en/publications/d1dffe1f-9d10-4f59-a0e9-fa6679f7b18b",
+      "apa_citation": "Lewandowsky, S., Ecker, U. K. H., & Cook, J. (2017). Beyond misinformation: Understanding and coping with the “post-truth” era.. *Journal of Applied Research in Memory and Cognition*. https://doi.org/10.1016/j.jarmac.2017.07.008",
+      "openalex_id": "https://openalex.org/W2760944227",
+      "abstract": "The terms \"post-truth\" and \"fake news\" have become increasingly prevalent in public discourse over the last year. This article explores the growing abundance of misinformation, how it influences people, and how to counter it. We examine the ways in which misinformation can have an adverse impact on society. We summarize how people respond to corrections of misinformation, and what kinds of corrections are most effective. We argue that to be effective, scientific research into misinformation must...",
+      "concepts": [
+        {
+          "name": "Misinformation",
+          "score": 0.9687964916229248
+        },
+        {
+          "name": "Post truth",
+          "score": 0.7400872111320496
+        },
+        {
+          "name": "Social media",
+          "score": 0.5437189340591431
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5278361439704895
+        },
+        {
+          "name": "Politics",
+          "score": 0.5179687738418579
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Why Do Management Practices Differ across Firms and Countries?",
+      "authors": "Bloom, N., & Reenen, J. V.",
+      "year": 2010,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.24.1.203",
+      "cited_by_count": 1440,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.24.1.203",
+      "apa_citation": "Bloom, N., & Reenen, J. V. (2010). Why Do Management Practices Differ across Firms and Countries?. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.24.1.203",
+      "openalex_id": "https://openalex.org/W2164505476",
+      "abstract": "Economists have long puzzled over the astounding differences in productivity between firms and countries. In this paper, we present evidence on a possible explanation for persistent differences in productivity at the firm and the national level—namely, that such differences largely reflect variations in management practices. We have, over the last decade, undertaken a large survey research program to systematically measure management practices across firms, industries, and countries. Our survey ...",
+      "concepts": [
+        {
+          "name": "Productivity",
+          "score": 0.7518969774246216
+        },
+        {
+          "name": "Incentive",
+          "score": 0.7091517448425293
+        },
+        {
+          "name": "Business",
+          "score": 0.5471030473709106
+        },
+        {
+          "name": "Survey data collection",
+          "score": 0.49067509174346924
+        },
+        {
+          "name": "Measure (data warehouse)",
+          "score": 0.4126242399215698
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials",
+      "authors": "Batzner, S., Musaelian, A., Sun, L., Geiger, M., Mailoa, J. P., Kornbluth, M., Molinari, N., Smidt, T., & Kozinsky, B.",
+      "year": 2022,
+      "journal": "Nature Communications",
+      "doi": "https://doi.org/10.1038/s41467-022-29939-5",
+      "cited_by_count": 1380,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41467-022-29939-5.pdf",
+      "apa_citation": "Batzner, S., Musaelian, A., Sun, L., Geiger, M., Mailoa, J. P., Kornbluth, M., Molinari, N., Smidt, T., & Kozinsky, B. (2022). E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials. *Nature Communications*. https://doi.org/10.1038/s41467-022-29939-5",
+      "openalex_id": "https://openalex.org/W4225405705",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Equivariant map",
+          "score": 0.8001776933670044
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6852332353591919
+        },
+        {
+          "name": "Invariant (physics)",
+          "score": 0.5698229670524597
+        },
+        {
+          "name": "Artificial neural network",
+          "score": 0.5389896035194397
+        },
+        {
+          "name": "Representation (politics)",
+          "score": 0.5109376311302185
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A review on regional convection‐permitting climate modeling: Demonstrations, prospects, and challenges",
+      "authors": "Prein, A. F., Langhans, W., Fosser, G., Ferrone, A., Ban, N., Goergen, K., Keller, M., Tölle, M., Gutjahr, O., Feser, F., Brisson, E., Kollet, S., Schmidli, J., Lipzig, N. V., & Leung, L. R.",
+      "year": 2015,
+      "journal": "Reviews of Geophysics",
+      "doi": "https://doi.org/10.1002/2014rg000475",
+      "cited_by_count": 1370,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/2014RG000475",
+      "apa_citation": "Prein, A. F., Langhans, W., Fosser, G., Ferrone, A., Ban, N., Goergen, K., Keller, M., Tölle, M., Gutjahr, O., Feser, F., Brisson, E., Kollet, S., Schmidli, J., Lipzig, N. V., & Leung, L. R. (2015). A review on regional convection‐permitting climate modeling: Demonstrations, prospects, and challenges. *Reviews of Geophysics*. https://doi.org/10.1002/2014rg000475",
+      "openalex_id": "https://openalex.org/W1831098712",
+      "abstract": "Abstract Regional climate modeling using convection‐permitting models (CPMs; horizontal grid spacing &lt;4 km) emerges as a promising framework to provide more reliable climate information on regional to local scales compared to traditionally used large‐scale models (LSMs; horizontal grid spacing &gt;10 km). CPMs no longer rely on convection parameterization schemes, which had been identified as a major source of errors and uncertainties in LSMs. Moreover, CPMs allow for a more accurate represen...",
+      "concepts": [
+        {
+          "name": "Climate model",
+          "score": 0.6806612014770508
+        },
+        {
+          "name": "Snowpack",
+          "score": 0.6032737493515015
+        },
+        {
+          "name": "Grid",
+          "score": 0.5654576420783997
+        },
+        {
+          "name": "Meteorology",
+          "score": 0.5611143112182617
+        },
+        {
+          "name": "Orography",
+          "score": 0.5265061259269714
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Data Feminism",
+      "authors": "D’Ignazio, C., & Klein, L.",
+      "year": 2020,
+      "journal": "The MIT Press eBooks",
+      "doi": "https://doi.org/10.7551/mitpress/11805.001.0001",
+      "cited_by_count": 1283,
+      "is_open_access": true,
+      "oa_url": "https://direct.mit.edu/books/book-pdf/2390355/book_9780262358521.pdf",
+      "apa_citation": "D’Ignazio, C., & Klein, L. (2020). Data Feminism. *The MIT Press eBooks*. https://doi.org/10.7551/mitpress/11805.001.0001",
+      "openalex_id": "https://openalex.org/W4242918116",
+      "abstract": "A new way of thinking about data science and data ethics that is informed by the ideas of intersectional feminism. Today, data science is a form of power. It has been used to expose injustice, improve health outcomes, and topple governments. But it has also been used to discriminate, police, and surveil. This potential for good, on the one hand, and harm, on the other, makes it essential to ask: Data science by whom? Data science for whom? Data science with whose interests in mind? The narrative...",
+      "concepts": [
+        {
+          "name": "Feminism",
+          "score": 0.8395800590515137
+        },
+        {
+          "name": "Big data",
+          "score": 0.5084356665611267
+        },
+        {
+          "name": "Injustice",
+          "score": 0.44801682233810425
+        },
+        {
+          "name": "Sociology",
+          "score": 0.3876326084136963
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.33319342136383057
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "The psychological drivers of misinformation belief and its resistance to correction",
+      "authors": "Ecker, U. K. H., Lewandowsky, S., Cook, J., Schmid, P., Fazio, L. K., Brashier, N. M., Kendeou, P., Vraga, E. K., & Amazeen, M. A.",
+      "year": 2022,
+      "journal": "Nature Reviews Psychology",
+      "doi": "https://doi.org/10.1038/s44159-021-00006-y",
+      "cited_by_count": 1119,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Ecker, U. K. H., Lewandowsky, S., Cook, J., Schmid, P., Fazio, L. K., Brashier, N. M., Kendeou, P., Vraga, E. K., & Amazeen, M. A. (2022). The psychological drivers of misinformation belief and its resistance to correction. *Nature Reviews Psychology*. https://doi.org/10.1038/s44159-021-00006-y",
+      "openalex_id": "https://openalex.org/W4206236567",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Misinformation",
+          "score": 0.9878683090209961
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.6368964910507202
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5994070172309875
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.49063840508461
+        },
+        {
+          "name": "Cognition",
+          "score": 0.4877532124519348
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Toward a Rational and Mechanistic Account of Mental Effort",
+      "authors": "Shenhav, A., Musslick, S., Lieder, F., Kool, W., Griffiths, T. L., Cohen, J. D., & Botvinick, M.",
+      "year": 2017,
+      "journal": "Annual Review of Neuroscience",
+      "doi": "https://doi.org/10.1146/annurev-neuro-072116-031526",
+      "cited_by_count": 1069,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-neuro-072116-031526",
+      "apa_citation": "Shenhav, A., Musslick, S., Lieder, F., Kool, W., Griffiths, T. L., Cohen, J. D., & Botvinick, M. (2017). Toward a Rational and Mechanistic Account of Mental Effort. *Annual Review of Neuroscience*. https://doi.org/10.1146/annurev-neuro-072116-031526",
+      "openalex_id": "https://openalex.org/W2600886565",
+      "abstract": "In spite of its familiar phenomenology, the mechanistic basis for mental effort remains poorly understood. Although most researchers agree that mental effort is aversive and stems from limitations in our capacity to exercise cognitive control, it is unclear what gives rise to those limitations and why they result in an experience of control as costly. The presence of these control costs also raises further questions regarding how best to allocate mental effort to minimize those costs and maximiz...",
+      "concepts": [
+        {
+          "name": "Cognition",
+          "score": 0.628386914730072
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6107609272003174
+        },
+        {
+          "name": "Mental effort",
+          "score": 0.5743327140808105
+        },
+        {
+          "name": "Mechanism (biology)",
+          "score": 0.5352082848548889
+        },
+        {
+          "name": "Control (management)",
+          "score": 0.5043078660964966
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Junior: The Stanford entry in the Urban Challenge",
+      "authors": "Montemerlo, M., Becker, J., Bhat, S., Dahlkamp, H., Dolgov, D., Ettinger, S., Haehnel, D., Hilden, T., Hoffmann, G., Huhnke, B., Johnston, D., Klumpp, S., Langer, D., Levandowski, A., Levinson, J., Marcil, J., Orenstein, D., Paefgen, J., Penny, I., ... Petrovskaya, A.",
+      "year": 2008,
+      "journal": "Journal of Field Robotics",
+      "doi": "https://doi.org/10.1002/rob.20258",
+      "cited_by_count": 991,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rob.20258",
+      "apa_citation": "Montemerlo, M., Becker, J., Bhat, S., Dahlkamp, H., Dolgov, D., Ettinger, S., Haehnel, D., Hilden, T., Hoffmann, G., Huhnke, B., Johnston, D., Klumpp, S., Langer, D., Levandowski, A., Levinson, J., Marcil, J., Orenstein, D., Paefgen, J., Penny, I., ... Petrovskaya, A. (2008). Junior: The Stanford entry in the Urban Challenge. *Journal of Field Robotics*. https://doi.org/10.1002/rob.20258",
+      "openalex_id": "https://openalex.org/W4293682399",
+      "abstract": "Abstract This article presents the architecture of Junior, a robotic vehicle capable of navigating urban environments autonomously. In doing so, the vehicle is able to select its own routes, perceive and interact with other traffic, and execute various urban driving skills including lane changes, U‐turns, parking, and merging into moving traffic. The vehicle successfully finished and won second place in the DARPA Urban Challenge, a robot competition organized by the U.S. Government. © 2008 Wiley...",
+      "concepts": [
+        {
+          "name": "Architecture",
+          "score": 0.6390321850776672
+        },
+        {
+          "name": "Competition (biology)",
+          "score": 0.619929313659668
+        },
+        {
+          "name": "Robot",
+          "score": 0.5765303373336792
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.5244941115379333
+        },
+        {
+          "name": "Transport engineering",
+          "score": 0.5242300629615784
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Machine behaviour",
+      "authors": "Rahwan, I., Cebrián, M., Obradovich, N., Bongard, J., Bonnefon, J., Breazeal, C., Crandall, J. W., Christakis, N. A., Couzin, I. D., Jackson, M. O., Jennings, N. R., Kamar, E., Kloumann, I. M., Larochelle, H., Lazer, D., McElreath, R., Mislove, A., Parkes, D. C., Pentland, A., ... Roberts, M. E.",
+      "year": 2019,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-019-1138-y",
+      "cited_by_count": 961,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-019-1138-y.pdf",
+      "apa_citation": "Rahwan, I., Cebrián, M., Obradovich, N., Bongard, J., Bonnefon, J., Breazeal, C., Crandall, J. W., Christakis, N. A., Couzin, I. D., Jackson, M. O., Jennings, N. R., Kamar, E., Kloumann, I. M., Larochelle, H., Lazer, D., McElreath, R., Mislove, A., Parkes, D. C., Pentland, A., ... Roberts, M. E. (2019). Machine behaviour. *Nature*. https://doi.org/10.1038/s41586-019-1138-y",
+      "openalex_id": "https://openalex.org/W4211017739",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Field (mathematics)",
+          "score": 0.6271737217903137
+        },
+        {
+          "name": "Control (management)",
+          "score": 0.5083619952201843
+        },
+        {
+          "name": "Politics",
+          "score": 0.4893872141838074
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.47927945852279663
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4771970212459564
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The description–experience gap in risky choice",
+      "authors": "Hertwig, R., & Erev, I.",
+      "year": 2009,
+      "journal": "Trends in Cognitive Sciences",
+      "doi": "https://doi.org/10.1016/j.tics.2009.09.004",
+      "cited_by_count": 933,
+      "is_open_access": true,
+      "oa_url": "http://www.cell.com/article/S1364661309002125/pdf",
+      "apa_citation": "Hertwig, R., & Erev, I. (2009). The description–experience gap in risky choice. *Trends in Cognitive Sciences*. https://doi.org/10.1016/j.tics.2009.09.004",
+      "openalex_id": "https://openalex.org/W2120492617",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.8493630886077881
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.4995908737182617
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.3224918246269226
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Unmasking Clever Hans predictors and assessing what machines really learn",
+      "authors": "Lapuschkin, S., Wäldchen, S., Binder, A., Montavon, G., Samek, W., & Müller, K.",
+      "year": 2019,
+      "journal": "Nature Communications",
+      "doi": "https://doi.org/10.1038/s41467-019-08987-4",
+      "cited_by_count": 926,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41467-019-08987-4.pdf",
+      "apa_citation": "Lapuschkin, S., Wäldchen, S., Binder, A., Montavon, G., Samek, W., & Müller, K. (2019). Unmasking Clever Hans predictors and assessing what machines really learn. *Nature Communications*. https://doi.org/10.1038/s41467-019-08987-4",
+      "openalex_id": "https://openalex.org/W2921802966",
+      "abstract": "",
+      "concepts": [],
+      "type": "article"
+    },
+    {
+      "title": "Multimodal biomedical AI",
+      "authors": "Acosta, J., Falcone, G. J., Rajpurkar, P., & Topol, E. J.",
+      "year": 2022,
+      "journal": "Nature Medicine",
+      "doi": "https://doi.org/10.1038/s41591-022-01981-2",
+      "cited_by_count": 901,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41591-022-01981-2.pdf",
+      "apa_citation": "Acosta, J., Falcone, G. J., Rajpurkar, P., & Topol, E. J. (2022). Multimodal biomedical AI. *Nature Medicine*. https://doi.org/10.1038/s41591-022-01981-2",
+      "openalex_id": "https://openalex.org/W4295951577",
+      "abstract": "The increasing availability of biomedical data from large biobanks, electronic health records, medical imaging, wearable and ambient biosensors, and the lower cost of genome and microbiome sequencing have set the stage for the development of multimodal artificial intelligence solutions that capture the complexity of human health and disease. In this Review, we outline the key applications enabled, along with the technical and analytical challenges. We explore opportunities in personalized medici...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6056309342384338
+        },
+        {
+          "name": "Digital health",
+          "score": 0.5962930917739868
+        },
+        {
+          "name": "Biobank",
+          "score": 0.5927948355674744
+        },
+        {
+          "name": "Data science",
+          "score": 0.5037252306938171
+        },
+        {
+          "name": "Wearable computer",
+          "score": 0.4682615399360657
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Economic Importance of Financial Literacy: Theory and Evidence",
+      "authors": "Lusardi, A., & Mitchell, O. S.",
+      "year": 2013,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w18952",
+      "cited_by_count": 810,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w18952",
+      "apa_citation": "Lusardi, A., & Mitchell, O. S. (2013). The Economic Importance of Financial Literacy: Theory and Evidence. *Unknown Source*. https://doi.org/10.3386/w18952",
+      "openalex_id": "https://openalex.org/W4298042184",
+      "abstract": "In this paper, we undertake an assessment of the rapidly growing body of research on financial literacy.We start with an overview of theoretical research which casts financial knowledge as a form of investment in human capital.Endogenizing financial knowledge has important implications for welfare as well as policies intended to enhance levels of financial knowledge in the larger population.Next, we draw on recent surveys to establish how much (or how little) people know and identify the least f...",
+      "concepts": [
+        {
+          "name": "Financial literacy",
+          "score": 0.8534917831420898
+        },
+        {
+          "name": "Economics",
+          "score": 0.4626527428627014
+        },
+        {
+          "name": "Literacy",
+          "score": 0.42498332262039185
+        },
+        {
+          "name": "Finance",
+          "score": 0.34037962555885315
+        },
+        {
+          "name": "Economic growth",
+          "score": 0.1376684606075287
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Algorithmic management and app‐work in the gig economy: A research agenda for employment relations and HRM",
+      "authors": "Duggan, J., Sherman, U., Carbery, R., & McDonnell, A.",
+      "year": 2019,
+      "journal": "Human Resource Management Journal",
+      "doi": "https://doi.org/10.1111/1748-8583.12258",
+      "cited_by_count": 766,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1748-8583.12258",
+      "apa_citation": "Duggan, J., Sherman, U., Carbery, R., & McDonnell, A. (2019). Algorithmic management and app‐work in the gig economy: A research agenda for employment relations and HRM. *Human Resource Management Journal*. https://doi.org/10.1111/1748-8583.12258",
+      "openalex_id": "https://openalex.org/W2972413052",
+      "abstract": "Abstract Current understanding of what constitutes work in the growing gig economy is heavily conflated, ranging from conceptualisations of independent contracting to other forms of contingent labour. This article calls for a move away from problematic aggregations by proposing a classification of gig work into three variants, all based strongly upon key technological features: app‐work, crowdwork, and capital platform work. Focusing specifically on the app‐work variant, this article's more deli...",
+      "concepts": [
+        {
+          "name": "Gig economy",
+          "score": 0.9048334956169128
+        },
+        {
+          "name": "Work (physics)",
+          "score": 0.7616976499557495
+        },
+        {
+          "name": "Conflation",
+          "score": 0.7410848736763
+        },
+        {
+          "name": "Mediation",
+          "score": 0.7205228805541992
+        },
+        {
+          "name": "Human resource management",
+          "score": 0.5741382837295532
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "PISCES-v2: an ocean biogeochemical model for carbon and ecosystem studies",
+      "authors": "Aumont, O., Éthé, C., Tagliabue, A., Bopp, L., & Gehlen, M.",
+      "year": 2015,
+      "journal": "Geoscientific model development",
+      "doi": "https://doi.org/10.5194/gmd-8-2465-2015",
+      "cited_by_count": 755,
+      "is_open_access": true,
+      "oa_url": "https://gmd.copernicus.org/articles/8/2465/2015/gmd-8-2465-2015.pdf",
+      "apa_citation": "Aumont, O., Éthé, C., Tagliabue, A., Bopp, L., & Gehlen, M. (2015). PISCES-v2: an ocean biogeochemical model for carbon and ecosystem studies. *Geoscientific model development*. https://doi.org/10.5194/gmd-8-2465-2015",
+      "openalex_id": "https://openalex.org/W2114631056",
+      "abstract": "Abstract. PISCES-v2 (Pelagic Interactions Scheme for Carbon and Ecosystem Studies volume 2) is a biogeochemical model which simulates the lower trophic levels of marine ecosystems (phytoplankton, microzooplankton and mesozooplankton) and the biogeochemical cycles of carbon and of the main nutrients (P, N, Fe, and Si). The model is intended to be used for both regional and global configurations at high or low spatial resolutions as well as for short-term (seasonal, interannual) and long-term (cli...",
+      "concepts": [
+        {
+          "name": "Biogeochemical cycle",
+          "score": 0.9069247245788574
+        },
+        {
+          "name": "Phytoplankton",
+          "score": 0.8510034084320068
+        },
+        {
+          "name": "Oceanography",
+          "score": 0.6603659987449646
+        },
+        {
+          "name": "Environmental science",
+          "score": 0.6218600869178772
+        },
+        {
+          "name": "Trophic level",
+          "score": 0.6174569725990295
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Nudging and Boosting: Steering or Empowering Good Decisions",
+      "authors": "Hertwig, R., & Grüne‐Yanoff, T.",
+      "year": 2017,
+      "journal": "Perspectives on Psychological Science",
+      "doi": "https://doi.org/10.1177/1745691617702496",
+      "cited_by_count": 753,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Hertwig, R., & Grüne‐Yanoff, T. (2017). Nudging and Boosting: Steering or Empowering Good Decisions. *Perspectives on Psychological Science*. https://doi.org/10.1177/1745691617702496",
+      "openalex_id": "https://openalex.org/W2743157434",
+      "abstract": "In recent years, policy makers worldwide have begun to acknowledge the potential value of insights from psychology and behavioral economics into how people make decisions. These insights can inform the design of nonregulatory and nonmonetary policy interventions—as well as more traditional fiscal and coercive measures. To date, much of the discussion of behaviorally informed approaches has emphasized “nudges,” that is, interventions designed to steer people in a particular direction while preser...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.935416579246521
+        },
+        {
+          "name": "Choice architecture",
+          "score": 0.8609037399291992
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.6791859269142151
+        },
+        {
+          "name": "Normative",
+          "score": 0.6778231859207153
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.6032374501228333
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Thirty Years of Regional Climate Modeling: Where Are We and Where Are We Going next?",
+      "authors": "Giorgi, F.",
+      "year": 2019,
+      "journal": "Journal of Geophysical Research Atmospheres",
+      "doi": "https://doi.org/10.1029/2018jd030094",
+      "cited_by_count": 739,
+      "is_open_access": true,
+      "oa_url": "https://agupubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2018JD030094",
+      "apa_citation": "Giorgi, F. (2019). Thirty Years of Regional Climate Modeling: Where Are We and Where Are We Going next?. *Journal of Geophysical Research Atmospheres*. https://doi.org/10.1029/2018jd030094",
+      "openalex_id": "https://openalex.org/W2944818169",
+      "abstract": "Abstract The year 2019 marks the thirtieth anniversary of the development of the first regional climate model (RCM), and here an overview is provided of the progress in regional modeling research and of the main challenges lying ahead. RCMs were primarily developed to provide fine‐scale climate information for impact studies, but they have evolved into general and multipurpose modeling tools. Among the main achievements in RCM research the focus is on: the development of community RCMs applicabl...",
+      "concepts": [
+        {
+          "name": "Downscaling",
+          "score": 0.9571828842163086
+        },
+        {
+          "name": "Climate model",
+          "score": 0.7499480247497559
+        },
+        {
+          "name": "Climate change",
+          "score": 0.5546450018882751
+        },
+        {
+          "name": "Coupled model intercomparison project",
+          "score": 0.5385625958442688
+        },
+        {
+          "name": "Climatology",
+          "score": 0.4737076461315155
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Nudge and the Manipulation of Choice",
+      "authors": "Hansen, P. G., & Jespersen, A. M.",
+      "year": 2013,
+      "journal": "European Journal of Risk Regulation",
+      "doi": "https://doi.org/10.1017/s1867299x00002762",
+      "cited_by_count": 728,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D1ED64479FF868BD79FFE90E76A4AB54/S1867299X00002762a.pdf/div-class-title-nudge-and-the-manipulation-of-choice-div.pdf",
+      "apa_citation": "Hansen, P. G., & Jespersen, A. M. (2013). Nudge and the Manipulation of Choice. *European Journal of Risk Regulation*. https://doi.org/10.1017/s1867299x00002762",
+      "openalex_id": "https://openalex.org/W3123463080",
+      "abstract": "In Nudge (2008) Richard Thaler and Cass Sunstein suggested that public policy–makers arrange decision–making contexts in ways to promote behaviour change in the interest of individual citizens as well as that of society. However, in the public sphere and Academia alike widespread discussions have appeared concerning the public acceptability of nudgebased behavioural policy. Thaler and Sunstein's own position is that the anti–nudge position is a literal non–starter, because citizens are always in...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.8984081745147705
+        },
+        {
+          "name": "Publicity",
+          "score": 0.7207590341567993
+        },
+        {
+          "name": "Normative",
+          "score": 0.634093165397644
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5313176512718201
+        },
+        {
+          "name": "Behavioural economics",
+          "score": 0.529437780380249
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Two bits: the cultural significance of free software",
+      "authors": "Kelty, C.",
+      "year": 2008,
+      "journal": "Choice Reviews Online",
+      "doi": "https://doi.org/10.5860/choice.46-2158",
+      "cited_by_count": 728,
+      "is_open_access": true,
+      "oa_url": "https://evols.library.manoa.hawaii.edu/bitstreams/2fcdaed4-bc58-4588-ba72-f094446dd574/download",
+      "apa_citation": "Kelty, C. (2008). Two bits: the cultural significance of free software. *Choice Reviews Online*. https://doi.org/10.5860/choice.46-2158",
+      "openalex_id": "https://openalex.org/W602224805",
+      "abstract": "In Two Bits, Christopher M. Kelty investigates the history and cultural significance of Free Software, revealing the people and practices that have transformed not only software but also music, film, science, and education. Free Software is a set of practices devoted to the collaborative creation of software source code that is made openly and freely available through an unconventional use of copyright law. Kelty explains how these specific practices have reoriented the relations of power around...",
+      "concepts": [
+        {
+          "name": "Hacker",
+          "score": 0.6414462327957153
+        },
+        {
+          "name": "Software",
+          "score": 0.5668153166770935
+        },
+        {
+          "name": "Public relations",
+          "score": 0.4818233549594879
+        },
+        {
+          "name": "Software development",
+          "score": 0.4595555067062378
+        },
+        {
+          "name": "Openness to experience",
+          "score": 0.4576683044433594
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "‘Hypernudge’: Big Data as a mode of regulation by design",
+      "authors": "Yeung, K.",
+      "year": 2016,
+      "journal": "Information Communication & Society",
+      "doi": "https://doi.org/10.1080/1369118x.2016.1186713",
+      "cited_by_count": 703,
+      "is_open_access": true,
+      "oa_url": "https://kclpure.kcl.ac.uk/portal/en/publications/0ed5558e-0e46-4c63-a2a1-affa182839a9",
+      "apa_citation": "Yeung, K. (2016). ‘Hypernudge’: Big Data as a mode of regulation by design. *Information Communication & Society*. https://doi.org/10.1080/1369118x.2016.1186713",
+      "openalex_id": "https://openalex.org/W2396457900",
+      "abstract": "This paper draws on regulatory governance scholarship to argue that the analytic phenomenon currently known as ‘Big Data’ can be understood as a mode of ‘design-based’ regulation. Although Big Data decision-making technologies can take the form of automated decision-making systems, this paper focuses on algorithmic decision-guidance techniques. By highlighting correlations between data items that would not otherwise be observable, these techniques are being used to shape the informational choice...",
+      "concepts": [
+        {
+          "name": "Big data",
+          "score": 0.6592618227005005
+        },
+        {
+          "name": "Mode (computer interface)",
+          "score": 0.5940231084823608
+        },
+        {
+          "name": "Sociology",
+          "score": 0.4006447196006775
+        },
+        {
+          "name": "Computer science",
+          "score": 0.3994544744491577
+        },
+        {
+          "name": "Data science",
+          "score": 0.38919395208358765
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Development cycle 2 of the Modular Earth Submodel System (MESSy2)",
+      "authors": "Jöckel, P., Kerkweg, A., Pozzer, A., Sander, R., Tost, H., Riede, H., Baumgaertner, A., Gromov, S., & Kern, B.",
+      "year": 2010,
+      "journal": "Geoscientific model development",
+      "doi": "https://doi.org/10.5194/gmd-3-717-2010",
+      "cited_by_count": 674,
+      "is_open_access": true,
+      "oa_url": "https://gmd.copernicus.org/articles/3/717/2010/gmd-3-717-2010.pdf",
+      "apa_citation": "Jöckel, P., Kerkweg, A., Pozzer, A., Sander, R., Tost, H., Riede, H., Baumgaertner, A., Gromov, S., & Kern, B. (2010). Development cycle 2 of the Modular Earth Submodel System (MESSy2). *Geoscientific model development*. https://doi.org/10.5194/gmd-3-717-2010",
+      "openalex_id": "https://openalex.org/W2042694696",
+      "abstract": "Abstract. The Modular Earth Submodel System (MESSy) is an open, multi-institutional project providing a strategy for developing comprehensive Earth System Models (ESMs) with highly flexible complexity. The first version of the MESSy infrastructure and process submodels, mainly focusing on atmospheric chemistry, has been successfully coupled to an atmospheric General Circulation Model (GCM) expanding it into an Atmospheric Chemistry GCM (AC-GCM) for nudged simulations and into a Chemistry Climate...",
+      "concepts": [
+        {
+          "name": "GCM transcription factors",
+          "score": 0.7961344718933105
+        },
+        {
+          "name": "Modular design",
+          "score": 0.7561615705490112
+        },
+        {
+          "name": "General Circulation Model",
+          "score": 0.6742040514945984
+        },
+        {
+          "name": "Earth system science",
+          "score": 0.6236381530761719
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.5280293226242065
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Superiority of Economists",
+      "authors": "Fourcade, M., Ollion, É., & Algan, Y.",
+      "year": 2015,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.29.1.89",
+      "cited_by_count": 660,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.29.1.89",
+      "apa_citation": "Fourcade, M., Ollion, É., & Algan, Y. (2015). The Superiority of Economists. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.29.1.89",
+      "openalex_id": "https://openalex.org/W2159141474",
+      "abstract": "In this essay, we analyze the dominant position of economics within the network of the social sciences in the United States. We begin by documenting the relative insularity of economics, using bibliometric data. Next we analyze the tight management of the field from the top down, which gives economics its characteristic hierarchical structure. Economists also distinguish themselves from other social scientists through their much better material situation (many teach in business schools, have ext...",
+      "concepts": [
+        {
+          "name": "Entitlement (fair division)",
+          "score": 0.7845091819763184
+        },
+        {
+          "name": "Individualism",
+          "score": 0.6393203139305115
+        },
+        {
+          "name": "Position (finance)",
+          "score": 0.5963637828826904
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5758559107780457
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.5709185004234314
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Review of the Role of Artificial Intelligence in Healthcare",
+      "authors": "Kuwaiti, A. A., Nazer, K., Alreedy, A. H., AlShehri, S. D., Almuhanna, A., Subbarayalu, A. V., Muhanna, D. A., & Al‐Muhanna, F.",
+      "year": 2023,
+      "journal": "Journal of Personalized Medicine",
+      "doi": "https://doi.org/10.3390/jpm13060951",
+      "cited_by_count": 656,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2075-4426/13/6/951/pdf?version=1685933257",
+      "apa_citation": "Kuwaiti, A. A., Nazer, K., Alreedy, A. H., AlShehri, S. D., Almuhanna, A., Subbarayalu, A. V., Muhanna, D. A., & Al‐Muhanna, F. (2023). A Review of the Role of Artificial Intelligence in Healthcare. *Journal of Personalized Medicine*. https://doi.org/10.3390/jpm13060951",
+      "openalex_id": "https://openalex.org/W4379470483",
+      "abstract": "Artificial intelligence (AI) applications have transformed healthcare. This study is based on a general literature review uncovering the role of AI in healthcare and focuses on the following key aspects: (i) medical imaging and diagnostics, (ii) virtual patient care, (iii) medical research and drug discovery, (iv) patient engagement and compliance, (v) rehabilitation, and (vi) other administrative applications. The impact of AI is observed in detecting clinical conditions in medical imaging and ...",
+      "concepts": [
+        {
+          "name": "Health care",
+          "score": 0.7100725769996643
+        },
+        {
+          "name": "Corporate governance",
+          "score": 0.44168710708618164
+        },
+        {
+          "name": "Medicine",
+          "score": 0.43177440762519836
+        },
+        {
+          "name": "Accountability",
+          "score": 0.42319634556770325
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.33050286769866943
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "ChauffeurNet: Learning to Drive by Imitating the Best and Synthesizing the Worst",
+      "authors": "Bansal, M., Krizhevsky, A., & Ogale, A. S.",
+      "year": 2019,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.15607/rss.2019.xv.031",
+      "cited_by_count": 650,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.15607/rss.2019.xv.031",
+      "apa_citation": "Bansal, M., Krizhevsky, A., & Ogale, A. S. (2019). ChauffeurNet: Learning to Drive by Imitating the Best and Synthesizing the Worst. *Unknown Source*. https://doi.org/10.15607/rss.2019.xv.031",
+      "openalex_id": "https://openalex.org/W2905173465",
+      "abstract": "Our goal is to train a policy for autonomous driving via imitation learning that is robust enough to drive a real vehicle.We find that standard behavior cloning is insufficient for handling complex driving scenarios, even when we leverage a perception system for preprocessing the input and a controller for executing the output on the car: 30 million examples are still not enough.We propose exposing the learner to synthesized data in the form of perturbations to the expert's driving, which create...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.725200891494751
+        },
+        {
+          "name": "Robustness (evolution)",
+          "score": 0.677463173866272
+        },
+        {
+          "name": "Leverage (statistics)",
+          "score": 0.6509928703308105
+        },
+        {
+          "name": "Perception",
+          "score": 0.43669408559799194
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.43419256806373596
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "NWChem: Past, present, and future",
+      "authors": "Aprà, E., Bylaska, E. J., Jong, W. A. d., Govind, N., Kowalski, K., Straatsma, T. P., Valiev, M., Dam, H. J. J. v., Alexeev, Y., Anchell, J., Anisimov, V., Aquino, F. W., Atta-Fynn, R., Autschbach, J., Bauman, N. P., Becca, J. C., Bernholdt, D. E., Bhaskaran-Nair, K., Bogatko, S., ... Borowski, P.",
+      "year": 2020,
+      "journal": "The Journal of Chemical Physics",
+      "doi": "https://doi.org/10.1063/5.0004997",
+      "cited_by_count": 643,
+      "is_open_access": true,
+      "oa_url": "https://aip.scitation.org/doi/pdf/10.1063/5.0004997",
+      "apa_citation": "Aprà, E., Bylaska, E. J., Jong, W. A. d., Govind, N., Kowalski, K., Straatsma, T. P., Valiev, M., Dam, H. J. J. v., Alexeev, Y., Anchell, J., Anisimov, V., Aquino, F. W., Atta-Fynn, R., Autschbach, J., Bauman, N. P., Becca, J. C., Bernholdt, D. E., Bhaskaran-Nair, K., Bogatko, S., ... Borowski, P. (2020). NWChem: Past, present, and future. *The Journal of Chemical Physics*. https://doi.org/10.1063/5.0004997",
+      "openalex_id": "https://openalex.org/W3020638658",
+      "abstract": "Specialized computational chemistry packages have permanently reshaped the landscape of chemical and materials science by providing tools to support and guide experimental efforts and for the prediction of atomistic and electronic properties. In this regard, electronic structure packages have played a special role by using first-principle-driven methodologies to model complex chemical and materials processes. Over the past few decades, the rapid development of computing technologies and the trem...",
+      "concepts": [],
+      "type": "article"
+    },
+    {
+      "title": "The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains",
+      "authors": "Mertens, S., Herberz, M., Hahnel, U. J., & Brosch, T.",
+      "year": 2021,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "doi": "https://doi.org/10.1073/pnas.2107346118",
+      "cited_by_count": 613,
+      "is_open_access": true,
+      "oa_url": "https://www.pnas.org/content/pnas/119/1/e2107346118.full.pdf",
+      "apa_citation": "Mertens, S., Herberz, M., Hahnel, U. J., & Brosch, T. (2021). The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. *Proceedings of the National Academy of Sciences*. https://doi.org/10.1073/pnas.2107346118",
+      "openalex_id": "https://openalex.org/W4205744578",
+      "abstract": "Significance Changing individuals’ behavior is key to tackling some of today’s most pressing societal challenges such as the COVID-19 pandemic or climate change. Choice architecture interventions aim to nudge people toward personally and socially desirable behavior through the design of choice environments. Although increasingly popular, little is known about the overall effectiveness of choice architecture interventions and the conditions under which they facilitate behavior change. Here we qua...",
+      "concepts": [
+        {
+          "name": "Choice architecture",
+          "score": 0.8795844912528992
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.837450385093689
+        },
+        {
+          "name": "Nudge theory",
+          "score": 0.739154577255249
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.5109761953353882
+        },
+        {
+          "name": "Psychology",
+          "score": 0.49630337953567505
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Judging nudging: can nudging improve population health?",
+      "authors": "Marteau, T. M., Ogilvie, D., Roland, M., Suhrcke, M., & Kelly, M. P.",
+      "year": 2011,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj.d228",
+      "cited_by_count": 612,
+      "is_open_access": true,
+      "oa_url": "https://www.repository.cam.ac.uk/handle/1810/296695",
+      "apa_citation": "Marteau, T. M., Ogilvie, D., Roland, M., Suhrcke, M., & Kelly, M. P. (2011). Judging nudging: can nudging improve population health?. *BMJ*. https://doi.org/10.1136/bmj.d228",
+      "openalex_id": "https://openalex.org/W2065772465",
+      "abstract": "If people didn’t smoke, drank less, ate healthier diets and were more active, the huge burden of chronic diseases such as cancer, heart disease, and type 2 diabetes would be much reduced.1 The prospect of being able to nudge populations into changing their behaviour has generated great interest among policymakers worldwide, including the UK government.2 We explore what nudging is and assess the prospect of nudging our way to a healthier population.",
+      "concepts": [
+        {
+          "name": "Scrutiny",
+          "score": 0.9018185138702393
+        },
+        {
+          "name": "Ask price",
+          "score": 0.6576974987983704
+        },
+        {
+          "name": "Political science",
+          "score": 0.4731922149658203
+        },
+        {
+          "name": "Population",
+          "score": 0.4671482443809509
+        },
+        {
+          "name": "Public health",
+          "score": 0.4290335774421692
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Internet-of-Things: Review and research directions",
+      "authors": "Ng, I. C. L., & Wakenshaw, S. Y. L.",
+      "year": 2016,
+      "journal": "International Journal of Research in Marketing",
+      "doi": "https://doi.org/10.1016/j.ijresmar.2016.11.003",
+      "cited_by_count": 604,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0167811615301890",
+      "apa_citation": "Ng, I. C. L., & Wakenshaw, S. Y. L. (2016). The Internet-of-Things: Review and research directions. *International Journal of Research in Marketing*. https://doi.org/10.1016/j.ijresmar.2016.11.003",
+      "openalex_id": "https://openalex.org/W2560286635",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Extant taxon",
+          "score": 0.807839035987854
+        },
+        {
+          "name": "Internet of Things",
+          "score": 0.8069515824317932
+        },
+        {
+          "name": "Materiality (auditing)",
+          "score": 0.6866867542266846
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5865882635116577
+        },
+        {
+          "name": "Service (business)",
+          "score": 0.5088467597961426
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Prejudice Reduction: Progress and Challenges",
+      "authors": "Paluck, E. L., Porat, R., Clark, C. S., & Green, D. P.",
+      "year": 2020,
+      "journal": "Annual Review of Psychology",
+      "doi": "https://doi.org/10.1146/annurev-psych-071620-030619",
+      "cited_by_count": 600,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-psych-071620-030619",
+      "apa_citation": "Paluck, E. L., Porat, R., Clark, C. S., & Green, D. P. (2020). Prejudice Reduction: Progress and Challenges. *Annual Review of Psychology*. https://doi.org/10.1146/annurev-psych-071620-030619",
+      "openalex_id": "https://openalex.org/W3085414015",
+      "abstract": "The past decade has seen rapid growth in research that evaluates methods for reducing prejudice. This essay reviews 418 experiments reported in 309 manuscripts from 2007 to 2019 to assess which approaches work best and why. Our quantitative assessment uses meta-analysis to estimate average effects. Our qualitative assessment calls attention to landmark studies that are noteworthy for sustained interventions, imaginative measurement, and transparency. However, 76% of all studies evaluate light to...",
+      "concepts": [
+        {
+          "name": "Prejudice (legal term)",
+          "score": 0.8285778760910034
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.7812572717666626
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7067872285842896
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.5228329300880432
+        },
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.5070362091064453
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Digital Twins in Health Care: Ethical Implications of an Emerging Engineering Paradigm",
+      "authors": "Bruynseels, K., Sio, F. S. d., & Hoven, J. v. d.",
+      "year": 2018,
+      "journal": "Frontiers in Genetics",
+      "doi": "https://doi.org/10.3389/fgene.2018.00031",
+      "cited_by_count": 557,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fgene.2018.00031/pdf",
+      "apa_citation": "Bruynseels, K., Sio, F. S. d., & Hoven, J. v. d. (2018). Digital Twins in Health Care: Ethical Implications of an Emerging Engineering Paradigm. *Frontiers in Genetics*. https://doi.org/10.3389/fgene.2018.00031",
+      "openalex_id": "https://openalex.org/W2786689981",
+      "abstract": "Personalized medicine uses fine grained information on individual persons, to pinpoint deviations from the normal. 'Digital Twins' in engineering provide a conceptual framework to analyze these emerging data-driven health care practices, as well as their conceptual and ethical implications for therapy, preventative care and human enhancement. Digital Twins stand for a specific engineering paradigm, where individual physical artifacts are paired with digital models that dynamically reflects the s...",
+      "concepts": [
+        {
+          "name": "Normality",
+          "score": 0.6030313372612
+        },
+        {
+          "name": "Meaning (existential)",
+          "score": 0.6029797196388245
+        },
+        {
+          "name": "Possession (linguistics)",
+          "score": 0.541498601436615
+        },
+        {
+          "name": "Digital health",
+          "score": 0.5376355051994324
+        },
+        {
+          "name": "Health care",
+          "score": 0.49962735176086426
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Mobilizing Policy (In)Capacity to Fight COVID-19: Understanding Variations in State Responses",
+      "authors": "Capano, G., Howlett, M., Jarvis, D. S. L., Ramesh, M., & Goyal, N.",
+      "year": 2020,
+      "journal": "Policy and Society",
+      "doi": "https://doi.org/10.1080/14494035.2020.1787628",
+      "cited_by_count": 541,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/policyandsociety/article-pdf/39/3/285/42561004/14494035.2020.1787628.pdf",
+      "apa_citation": "Capano, G., Howlett, M., Jarvis, D. S. L., Ramesh, M., & Goyal, N. (2020). Mobilizing Policy (In)Capacity to Fight COVID-19: Understanding Variations in State Responses. *Policy and Society*. https://doi.org/10.1080/14494035.2020.1787628",
+      "openalex_id": "https://openalex.org/W3038709602",
+      "abstract": "ABSTRACT The objective of this collection of essays is to gain insights into the different national-level state responses to COVID-19 around the world and the conditions that shaped them. The pandemic offers a natural experiment wherein the policy problem governments faced was the same but the responses they made were different, creating opportunities for comparison of both the kinds of policy tools being used and the factors that accounted for their choice. Accordingly, after surveying on-line ...",
+      "concepts": [
+        {
+          "name": "Operationalization",
+          "score": 0.7896296977996826
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.6679989099502563
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.5978894829750061
+        },
+        {
+          "name": "Politics",
+          "score": 0.5259197950363159
+        },
+        {
+          "name": "Political science",
+          "score": 0.5257143378257751
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Agriculture, Forestry and Other Land Use (AFOLU)",
+      "authors": "Smith, P., Bustamante, M., Ahammad, H., Clark, H., Dong, H., Elsiddig, E. A., Haberl, H., Harper, R., House, J. I., Jafari, M., Masera, O., Mbow, C., Ravindranath, N. H., Rice, C. W., Abad, C. R., Romanovskaya, A. A., Sperling, F., & Tubiello, F. N.",
+      "year": 2014,
+      "journal": "Murdoch Research Repository (Murdoch University)",
+      "doi": "",
+      "cited_by_count": 538,
+      "is_open_access": true,
+      "oa_url": "https://researchrepository.murdoch.edu.au/id/eprint/30628/",
+      "apa_citation": "Smith, P., Bustamante, M., Ahammad, H., Clark, H., Dong, H., Elsiddig, E. A., Haberl, H., Harper, R., House, J. I., Jafari, M., Masera, O., Mbow, C., Ravindranath, N. H., Rice, C. W., Abad, C. R., Romanovskaya, A. A., Sperling, F., & Tubiello, F. N. (2014). Agriculture, Forestry and Other Land Use (AFOLU). *Murdoch Research Repository (Murdoch University)*.",
+      "openalex_id": "https://openalex.org/W2581648439",
+      "abstract": "Agriculture, Forestry, and Other Land Use (AFOLU) is unique among the sectors considered in this volume, since the mitigation potential is derived from both an enhancement of removals of greenhouse gases (GHG), as well as reduction of emissions through management of land and livestock (robust evidence; high agreement). The land provides food that feeds the Earth’s human population of ca. 7 billion, fibre for a variety of purposes, livelihoods for billions of people worldwide, and is a critical r...",
+      "concepts": [
+        {
+          "name": "Livelihood",
+          "score": 0.7172971963882446
+        },
+        {
+          "name": "Agriculture",
+          "score": 0.6872960329055786
+        },
+        {
+          "name": "Natural resource economics",
+          "score": 0.6181773543357849
+        },
+        {
+          "name": "Business",
+          "score": 0.580659031867981
+        },
+        {
+          "name": "Greenhouse gas",
+          "score": 0.5794673562049866
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Fake news, disinformation and misinformation in social media: a review",
+      "authors": "Aı̈meur, E., Amri, S., & Brassard, G.",
+      "year": 2023,
+      "journal": "Social Network Analysis and Mining",
+      "doi": "https://doi.org/10.1007/s13278-023-01028-5",
+      "cited_by_count": 537,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s13278-023-01028-5.pdf",
+      "apa_citation": "Aı̈meur, E., Amri, S., & Brassard, G. (2023). Fake news, disinformation and misinformation in social media: a review. *Social Network Analysis and Mining*. https://doi.org/10.1007/s13278-023-01028-5",
+      "openalex_id": "https://openalex.org/W4319983294",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Disinformation",
+          "score": 0.8740564584732056
+        },
+        {
+          "name": "Misinformation",
+          "score": 0.8621121644973755
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7553320527076721
+        },
+        {
+          "name": "Fake news",
+          "score": 0.7381752133369446
+        },
+        {
+          "name": "Social media",
+          "score": 0.6476104259490967
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The malicious use of artificial intelligence: Forecasting, prevention, and mitigation",
+      "authors": "Brundage, M., Avin, S., Clark, J., Toner, H., Eckersley, P., Garfinkel, B., Dafoe, A., Scharre, P., Zeitzoff, T., Filar, B., Anderson, H. S., Roff, H. M., Allen, G. C., Steinhardt, J., Flynn, C., hÉigeartaigh, S. Ó., Beard, S., Belfield, H., Farquhar, S., ... Lyle, C.",
+      "year": 2018,
+      "journal": "Apollo (University of Cambridge)",
+      "doi": "https://doi.org/10.17863/cam.22520",
+      "cited_by_count": 524,
+      "is_open_access": true,
+      "oa_url": "https://www.repository.cam.ac.uk/handle/1810/275332",
+      "apa_citation": "Brundage, M., Avin, S., Clark, J., Toner, H., Eckersley, P., Garfinkel, B., Dafoe, A., Scharre, P., Zeitzoff, T., Filar, B., Anderson, H. S., Roff, H. M., Allen, G. C., Steinhardt, J., Flynn, C., hÉigeartaigh, S. Ó., Beard, S., Belfield, H., Farquhar, S., ... Lyle, C. (2018). The malicious use of artificial intelligence: Forecasting, prevention, and mitigation. *Apollo (University of Cambridge)*. https://doi.org/10.17863/cam.22520",
+      "openalex_id": "https://openalex.org/W2787887017",
+      "abstract": "This report surveys the landscape of potential security threats from malicious uses of AI, and proposes ways to better forecast, prevent, and mitigate these threats. After analyzing the ways in which AI may influence the threat landscape in the digital, physical, and political domains, we make four high-level recommendations for AI researchers and other stakeholders. We also suggest several promising areas for further research that could expand the portfolio of defenses, or make attacks less eff...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6313128471374512
+        },
+        {
+          "name": "Computer security",
+          "score": 0.5729238986968994
+        },
+        {
+          "name": "Term (time)",
+          "score": 0.5233168601989746
+        },
+        {
+          "name": "Focus (optics)",
+          "score": 0.5147597789764404
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.4705372750759125
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Nudging consumers towards healthier choices: a systematic review of positional influences on food choice",
+      "authors": "Bucher, T., Collins, C. E., Rollo, M. E., McCaffrey, T. A., Vlieger, N. d., Bend, D. V. d., Truby, H., & Pérez-Cueto, F. J.",
+      "year": 2016,
+      "journal": "British Journal Of Nutrition",
+      "doi": "https://doi.org/10.1017/s0007114516001653",
+      "cited_by_count": 514,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3D7DE450C7FEB6844E79D773C92A8B14/S0007114516001653a.pdf/div-class-title-nudging-consumers-towards-healthier-choices-a-systematic-review-of-positional-influences-on-food-choice-div.pdf",
+      "apa_citation": "Bucher, T., Collins, C. E., Rollo, M. E., McCaffrey, T. A., Vlieger, N. d., Bend, D. V. d., Truby, H., & Pérez-Cueto, F. J. (2016). Nudging consumers towards healthier choices: a systematic review of positional influences on food choice. *British Journal Of Nutrition*. https://doi.org/10.1017/s0007114516001653",
+      "openalex_id": "https://openalex.org/W2345863192",
+      "abstract": "Abstract Nudging or ‘choice architecture’ refers to strategic changes in the environment that are anticipated to alter people’s behaviour in a predictable way, without forbidding any options or significantly changing their economic incentives. Nudging strategies may be used to promote healthy eating behaviour. However, to date, the scientific evidence has not been systematically reviewed to enable practitioners and policymakers to implement, or argue for the implementation of, specific measures ...",
+      "concepts": [
+        {
+          "name": "Food choice",
+          "score": 0.6800452470779419
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.40833529829978943
+        },
+        {
+          "name": "Food science",
+          "score": 0.3890436589717865
+        },
+        {
+          "name": "Psychology",
+          "score": 0.35452255606651306
+        },
+        {
+          "name": "Medicine",
+          "score": 0.34576576948165894
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Nudging – A promising tool for sustainable consumption behaviour?",
+      "authors": "Lehner, M., Mont, O., & Heiskanen, E.",
+      "year": 2015,
+      "journal": "Journal of Cleaner Production",
+      "doi": "https://doi.org/10.1016/j.jclepro.2015.11.086",
+      "cited_by_count": 506,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Lehner, M., Mont, O., & Heiskanen, E. (2015). Nudging – A promising tool for sustainable consumption behaviour?. *Journal of Cleaner Production*. https://doi.org/10.1016/j.jclepro.2015.11.086",
+      "openalex_id": "https://openalex.org/W2192163651",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.7757759094238281
+        },
+        {
+          "name": "Choice architecture",
+          "score": 0.694855809211731
+        },
+        {
+          "name": "Sustainability",
+          "score": 0.5674748420715332
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.5459392070770264
+        },
+        {
+          "name": "Legitimacy",
+          "score": 0.5273070335388184
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "How effective is nudging? A quantitative review on the effect sizes and limits of empirical nudging studies",
+      "authors": "Hummel, D., & Maedche, A.",
+      "year": 2019,
+      "journal": "Journal of Behavioral and Experimental Economics",
+      "doi": "https://doi.org/10.1016/j.socec.2019.03.005",
+      "cited_by_count": 486,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Hummel, D., & Maedche, A. (2019). How effective is nudging? A quantitative review on the effect sizes and limits of empirical nudging studies. *Journal of Behavioral and Experimental Economics*. https://doi.org/10.1016/j.socec.2019.03.005",
+      "openalex_id": "https://openalex.org/W2921959179",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.9869499206542969
+        },
+        {
+          "name": "Choice architecture",
+          "score": 0.862262487411499
+        },
+        {
+          "name": "Categorization",
+          "score": 0.6168413758277893
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5531519651412964
+        },
+        {
+          "name": "Popularity",
+          "score": 0.527722954750061
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Taxonomy of Risks posed by Language Models",
+      "authors": "Weidinger, L., Uesato, J., Rauh, M., Griffin, C., Huang, P., Mellor, J., Glaese, A., Cheng, M., Balle, B., Kasirzadeh, A., Biles, C., Brown, S., Kenton, Z., Hawkins, W., Stepleton, T., Birhane, A., Hendricks, L. A., Rimell, L., Isaac, W., ... Haas, J.",
+      "year": 2022,
+      "journal": "2022 ACM Conference on Fairness, Accountability, and Transparency",
+      "doi": "https://doi.org/10.1145/3531146.3533088",
+      "cited_by_count": 478,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3531146.3533088",
+      "apa_citation": "Weidinger, L., Uesato, J., Rauh, M., Griffin, C., Huang, P., Mellor, J., Glaese, A., Cheng, M., Balle, B., Kasirzadeh, A., Biles, C., Brown, S., Kenton, Z., Hawkins, W., Stepleton, T., Birhane, A., Hendricks, L. A., Rimell, L., Isaac, W., ... Haas, J. (2022). Taxonomy of Risks posed by Language Models. *2022 ACM Conference on Fairness, Accountability, and Transparency*. https://doi.org/10.1145/3531146.3533088",
+      "openalex_id": "https://openalex.org/W4283170666",
+      "abstract": "Responsible innovation on large-scale Language Models (LMs) re- quires foresight into and in-depth understanding of the risks these models may pose. This paper develops a comprehensive taxon- omy of ethical and social risks associated with LMs. We identify twenty-one risks, drawing on expertise and literature from com- puter science, linguistics, and the social sciences. We situate these risks in our taxonomy of six risk areas: I. Discrimination, Hate speech and Exclusion, II. Information Hazard...",
+      "concepts": [
+        {
+          "name": "Misinformation",
+          "score": 0.6120871305465698
+        },
+        {
+          "name": "Taxonomy (biology)",
+          "score": 0.5547670125961304
+        },
+        {
+          "name": "Harm",
+          "score": 0.5234474539756775
+        },
+        {
+          "name": "Risk analysis (engineering)",
+          "score": 0.4993419647216797
+        },
+        {
+          "name": "Futures studies",
+          "score": 0.4723920524120331
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Government as a Platform",
+      "authors": "O’Reilly, T.",
+      "year": 2011,
+      "journal": "Innovations Technology Governance Globalization",
+      "doi": "https://doi.org/10.1162/inov_a_00056",
+      "cited_by_count": 475,
+      "is_open_access": true,
+      "oa_url": "http://www.mitpressjournals.org/doi/pdf/10.1162/INOV_a_00056",
+      "apa_citation": "O’Reilly, T. (2011). Government as a Platform. *Innovations Technology Governance Globalization*. https://doi.org/10.1162/inov_a_00056",
+      "openalex_id": "https://openalex.org/W1974511341",
+      "abstract": "During the past 15 years, the World Wide Web has created remarkable new methods for harnessing the creativity of people in groups, and in the process has created powerful business models that are reshaping our economy.As the Web has undermined old media and software companies, it has demonstrated the enormous power of a new approach, often referred to as Web 2.0.In a nutshell: the secret to the success of bellwethers like Google, Amazon, eBay, Craigslist, Wikipedia, Facebook, and Twitter is that...",
+      "concepts": [
+        {
+          "name": "Creativity",
+          "score": 0.7812687158584595
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.7227133512496948
+        },
+        {
+          "name": "World Wide Web",
+          "score": 0.6161155700683594
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.5375850200653076
+        },
+        {
+          "name": "Power (physics)",
+          "score": 0.5300635695457458
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Nudges for Privacy and Security",
+      "authors": "Acquisti, A., Adjerid, I., Balebako, R., Brandimarte, L., Cranor, L. F., Komanduri, S., Leon, P. G., Sadeh, N., Schaub, F., Sleeper, M., Wang, Y., & Wilson, S.",
+      "year": 2017,
+      "journal": "ACM Computing Surveys",
+      "doi": "https://doi.org/10.1145/3054926",
+      "cited_by_count": 469,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3054926",
+      "apa_citation": "Acquisti, A., Adjerid, I., Balebako, R., Brandimarte, L., Cranor, L. F., Komanduri, S., Leon, P. G., Sadeh, N., Schaub, F., Sleeper, M., Wang, Y., & Wilson, S. (2017). Nudges for Privacy and Security. *ACM Computing Surveys*. https://doi.org/10.1145/3054926",
+      "openalex_id": "https://openalex.org/W2545457694",
+      "abstract": "Advancements in information technology often task users with complex and consequential privacy and security decisions. A growing body of research has investigated individuals’ choices in the presence of privacy and information security tradeoffs, the decision-making hurdles affecting those choices, and ways to mitigate such hurdles. This article provides a multi-disciplinary assessment of the literature pertaining to privacy and security decision making. It focuses on research on assisting indiv...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.8722149133682251
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6742270588874817
+        },
+        {
+          "name": "Internet privacy",
+          "score": 0.5523317456245422
+        },
+        {
+          "name": "Computer security",
+          "score": 0.539556622505188
+        },
+        {
+          "name": "Paternalism",
+          "score": 0.5221531391143799
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Toward effective government communication strategies in the era of COVID-19",
+      "authors": "Hyland, B., Gardner, J., Leask, J., & Ecker, U. K. H.",
+      "year": 2021,
+      "journal": "Humanities and Social Sciences Communications",
+      "doi": "https://doi.org/10.1057/s41599-020-00701-w",
+      "cited_by_count": 468,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41599-020-00701-w.pdf",
+      "apa_citation": "Hyland, B., Gardner, J., Leask, J., & Ecker, U. K. H. (2021). Toward effective government communication strategies in the era of COVID-19. *Humanities and Social Sciences Communications*. https://doi.org/10.1057/s41599-020-00701-w",
+      "openalex_id": "https://openalex.org/W3124278966",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Public relations",
+          "score": 0.6957706212997437
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.6697809100151062
+        },
+        {
+          "name": "Crisis communication",
+          "score": 0.6331140995025635
+        },
+        {
+          "name": "Community engagement",
+          "score": 0.5897858142852783
+        },
+        {
+          "name": "Public engagement",
+          "score": 0.5702768564224243
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Recommender systems and their ethical challenges",
+      "authors": "Milano, S., Taddeo, M., & Floridi, L.",
+      "year": 2020,
+      "journal": "AI & Society",
+      "doi": "https://doi.org/10.1007/s00146-020-00950-y",
+      "cited_by_count": 468,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00146-020-00950-y.pdf",
+      "apa_citation": "Milano, S., Taddeo, M., & Floridi, L. (2020). Recommender systems and their ethical challenges. *AI & Society*. https://doi.org/10.1007/s00146-020-00950-y",
+      "openalex_id": "https://openalex.org/W2980951591",
+      "abstract": "Abstract This article presents the first, systematic analysis of the ethical challenges posed by recommender systems through a literature review. The article identifies six areas of concern, and maps them onto a proposed taxonomy of different kinds of ethical impact. The analysis uncovers a gap in the literature: currently user-centred approaches do not consider the interests of a variety of other stakeholders—as opposed to just the receivers of a recommendation—in assessing the ethical impacts ...",
+      "concepts": [
+        {
+          "name": "Recommender system",
+          "score": 0.7778688669204712
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.6807565689086914
+        },
+        {
+          "name": "Taxonomy (biology)",
+          "score": 0.6136212348937988
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5247511863708496
+        },
+        {
+          "name": "Data science",
+          "score": 0.4258808195590973
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Why Are Some Population Interventions for Diet and Obesity More Equitable and Effective Than Others? The Role of Individual Agency",
+      "authors": "Adams, J., Mytton, O., White, M., & Monsivais, P.",
+      "year": 2016,
+      "journal": "PLoS Medicine",
+      "doi": "https://doi.org/10.1371/journal.pmed.1001990",
+      "cited_by_count": 464,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1001990&type=printable",
+      "apa_citation": "Adams, J., Mytton, O., White, M., & Monsivais, P. (2016). Why Are Some Population Interventions for Diet and Obesity More Equitable and Effective Than Others? The Role of Individual Agency. *PLoS Medicine*. https://doi.org/10.1371/journal.pmed.1001990",
+      "openalex_id": "https://openalex.org/W2325559971",
+      "abstract": "[This corrects the article DOI: 10.1371/journal.pmed.1001990.].",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.5645266175270081
+        },
+        {
+          "name": "Obesity",
+          "score": 0.5297188758850098
+        },
+        {
+          "name": "Population",
+          "score": 0.5204572677612305
+        },
+        {
+          "name": "Agency (philosophy)",
+          "score": 0.4991424083709717
+        },
+        {
+          "name": "Medicine",
+          "score": 0.46324315667152405
+        }
+      ],
+      "type": "erratum"
+    },
+    {
+      "title": "S<scp>iesta</scp>: Recent developments and applications",
+      "authors": "García, A., Papior, N., Akhtar, A., Artacho, E., Blum, V., Bosoni, E., Brandimarte, P., Brandbyge, M., Cerdá, J. I., Corsetti, F., Cuadrado, R., Dikan, V., Ferrer, J., Gale, J., García-Fernández, P., García-Suárez, V. M., García, S., Huhs, G., Illera, S., ... Korytár, R.",
+      "year": 2020,
+      "journal": "The Journal of Chemical Physics",
+      "doi": "https://doi.org/10.1063/5.0005077",
+      "cited_by_count": 461,
+      "is_open_access": true,
+      "oa_url": "https://hdl.handle.net/2117/193047",
+      "apa_citation": "García, A., Papior, N., Akhtar, A., Artacho, E., Blum, V., Bosoni, E., Brandimarte, P., Brandbyge, M., Cerdá, J. I., Corsetti, F., Cuadrado, R., Dikan, V., Ferrer, J., Gale, J., García-Fernández, P., García-Suárez, V. M., García, S., Huhs, G., Illera, S., ... Korytár, R. (2020). S<scp>iesta</scp>: Recent developments and applications. *The Journal of Chemical Physics*. https://doi.org/10.1063/5.0005077",
+      "openalex_id": "https://openalex.org/W3030008171",
+      "abstract": "A review of the present status, recent enhancements, and applicability of the Siesta program is presented. Since its debut in the mid-1990s, Siesta’s flexibility, efficiency, and free distribution have given advanced materials simulation capabilities to many groups worldwide. The core methodological scheme of Siesta combines finite-support pseudo-atomic orbitals as basis sets, norm-conserving pseudopotentials, and a real-space grid for the representation of charge density and potentials and the ...",
+      "concepts": [],
+      "type": "article"
+    },
+    {
+      "title": "A Systematic Review of Emoji: Current Research and Future Perspectives",
+      "authors": "Bai, Q., Dan, Q., Mu, Z., & Yang, M.",
+      "year": 2019,
+      "journal": "Frontiers in Psychology",
+      "doi": "https://doi.org/10.3389/fpsyg.2019.02221",
+      "cited_by_count": 459,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2019.02221/pdf",
+      "apa_citation": "Bai, Q., Dan, Q., Mu, Z., & Yang, M. (2019). A Systematic Review of Emoji: Current Research and Future Perspectives. *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2019.02221",
+      "openalex_id": "https://openalex.org/W2980428304",
+      "abstract": "A growing body of research explores emoji, which are visual symbols in computer mediated communication (CMC). In the 20 years since the first set of emoji was released, research on it has been on the increase, albeit in a variety of directions. We reviewed the extant body of research on emoji and noted the development, usage, function, and application of emoji. In this review article, we provide a systematic review of the extant body of work on emoji, reviewing how they have developed, how they ...",
+      "concepts": [
+        {
+          "name": "Emoji",
+          "score": 0.9769656658172607
+        },
+        {
+          "name": "Extant taxon",
+          "score": 0.8616418838500977
+        },
+        {
+          "name": "Psychology",
+          "score": 0.566943883895874
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5574630498886108
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.526061475276947
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Theories of practice and public health: understanding (un)healthy practices",
+      "authors": "Blue, S., Shove, E., Carmona, C., & Kelly, M. P.",
+      "year": 2014,
+      "journal": "Critical Public Health",
+      "doi": "https://doi.org/10.1080/09581596.2014.980396",
+      "cited_by_count": 457,
+      "is_open_access": true,
+      "oa_url": "https://www.tandfonline.com/doi/epdf/10.1080/09581596.2014.980396?needAccess=true&role=button",
+      "apa_citation": "Blue, S., Shove, E., Carmona, C., & Kelly, M. P. (2014). Theories of practice and public health: understanding (un)healthy practices. *Critical Public Health*. https://doi.org/10.1080/09581596.2014.980396",
+      "openalex_id": "https://openalex.org/W2043901001",
+      "abstract": "Psychological understandings and individualistic theories of human behaviour and behaviour change have dominated both academic research and interventions at the 'coalface' of public health. Meanwhile, efforts to understand persistent inequalities in health point to structural factors, but fail to show exactly how these translate into the daily lives (and hence health) of different sectors of the population. In this paper, we suggest that social theories of practice provide an alternative paradig...",
+      "concepts": [
+        {
+          "name": "Public health",
+          "score": 0.6884342432022095
+        },
+        {
+          "name": "Individualism",
+          "score": 0.5772542953491211
+        },
+        {
+          "name": "Life course approach",
+          "score": 0.5132486820220947
+        },
+        {
+          "name": "Public relations",
+          "score": 0.5072829127311707
+        },
+        {
+          "name": "Relevance (law)",
+          "score": 0.49520817399024963
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The 2020 motile active matter roadmap",
+      "authors": "Gompper, G., Winkler, R. G., Speck, T., Solon, A., Nardini, C., Peruani, F., Löwen, H., Golestanian, R., Kaupp, U. B., Álvarez, L., Kiørboe, T., Lauga, E., Poon, W. C. K., DeSimone, A., Muíños-Landín, S., Fischer, A., Söker, N. A., Cichos, F., Kapral, R., ... Gaspard, P.",
+      "year": 2020,
+      "journal": "Journal of Physics Condensed Matter",
+      "doi": "https://doi.org/10.1088/1361-648x/ab6348",
+      "cited_by_count": 452,
+      "is_open_access": true,
+      "oa_url": "https://iopscience.iop.org/article/10.1088/1361-648X/ab6348/pdf",
+      "apa_citation": "Gompper, G., Winkler, R. G., Speck, T., Solon, A., Nardini, C., Peruani, F., Löwen, H., Golestanian, R., Kaupp, U. B., Álvarez, L., Kiørboe, T., Lauga, E., Poon, W. C. K., DeSimone, A., Muíños-Landín, S., Fischer, A., Söker, N. A., Cichos, F., Kapral, R., ... Gaspard, P. (2020). The 2020 motile active matter roadmap. *Journal of Physics Condensed Matter*. https://doi.org/10.1088/1361-648x/ab6348",
+      "openalex_id": "https://openalex.org/W3005821439",
+      "abstract": "Abstract Activity and autonomous motion are fundamental in living and engineering systems. This has stimulated the new field of ‘active matter’ in recent years, which focuses on the physical aspects of propulsion mechanisms, and on motility-induced emergent collective behavior of a larger number of identical agents. The scale of agents ranges from nanomotors and microswimmers, to cells, fish, birds, and people. Inspired by biological microswimmers, various designs of autonomous synthetic nano- a...",
+      "concepts": [
+        {
+          "name": "Active matter",
+          "score": 0.5960384607315063
+        },
+        {
+          "name": "Physics",
+          "score": 0.3561673164367676
+        },
+        {
+          "name": "Biology",
+          "score": 0.13576436042785645
+        },
+        {
+          "name": "Cell biology",
+          "score": 0.0
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Machine Learning a General-Purpose Interatomic Potential for Silicon",
+      "authors": "Bartók, A. P., Kermode, J. R., Bernstein, N., & Csányi, G.",
+      "year": 2018,
+      "journal": "Physical Review X",
+      "doi": "https://doi.org/10.1103/physrevx.8.041048",
+      "cited_by_count": 447,
+      "is_open_access": true,
+      "oa_url": "http://link.aps.org/pdf/10.1103/PhysRevX.8.041048",
+      "apa_citation": "Bartók, A. P., Kermode, J. R., Bernstein, N., & Csányi, G. (2018). Machine Learning a General-Purpose Interatomic Potential for Silicon. *Physical Review X*. https://doi.org/10.1103/physrevx.8.041048",
+      "openalex_id": "https://openalex.org/W2800301423",
+      "abstract": "The success of first-principles electronic-structure calculation for predictive modeling in chemistry, solid-state physics, and materials science is constrained by the limitations on simulated length scales and timescales due to the computational cost and its scaling. Techniques based on machine-learning ideas for interpolating the Born-Oppenheimer potential energy surface without explicitly describing electrons have recently shown great promise, but accurately and efficiently fitting the physic...",
+      "concepts": [
+        {
+          "name": "Interatomic potential",
+          "score": 0.7279565334320068
+        },
+        {
+          "name": "Statistical physics",
+          "score": 0.6040187478065491
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5907681584358215
+        },
+        {
+          "name": "Gaussian process",
+          "score": 0.48781612515449524
+        },
+        {
+          "name": "Observable",
+          "score": 0.4485248625278473
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Behavioural nudges increase COVID-19 vaccinations",
+      "authors": "Dai, H., Saccardo, S., Han, M., Roh, L., Raja, N., Vangala, S., Modi, H., Pandya, S., Sloyan, M., & Croymans, D. M.",
+      "year": 2021,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-021-03843-2",
+      "cited_by_count": 444,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-021-03843-2.pdf",
+      "apa_citation": "Dai, H., Saccardo, S., Han, M., Roh, L., Raja, N., Vangala, S., Modi, H., Pandya, S., Sloyan, M., & Croymans, D. M. (2021). Behavioural nudges increase COVID-19 vaccinations. *Nature*. https://doi.org/10.1038/s41586-021-03843-2",
+      "openalex_id": "https://openalex.org/W3190969019",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Randomized controlled trial",
+          "score": 0.7656575441360474
+        },
+        {
+          "name": "Vaccination",
+          "score": 0.7410875558853149
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.6983310580253601
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6258023977279663
+        },
+        {
+          "name": "Feeling",
+          "score": 0.5931950807571411
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Does food marketing need to make us fat? A review and solutions",
+      "authors": "Chandon, P., & Wansink, B.",
+      "year": 2012,
+      "journal": "Nutrition Reviews",
+      "doi": "https://doi.org/10.1111/j.1753-4887.2012.00518.x",
+      "cited_by_count": 434,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/nutritionreviews/article-pdf/70/10/571/24094560/nutritionreviews70-0571.pdf",
+      "apa_citation": "Chandon, P., & Wansink, B. (2012). Does food marketing need to make us fat? A review and solutions. *Nutrition Reviews*. https://doi.org/10.1111/j.1753-4887.2012.00518.x",
+      "openalex_id": "https://openalex.org/W2151768622",
+      "abstract": "Food marketing is often singled out as the leading cause of the obesity epidemic. The present review examines current food marketing practices to determine how exactly they may be influencing food intake, and how food marketers could meet their business objectives while helping people eat healthier. Particular attention is paid to the insights provided by recently published studies in the areas of marketing and consumer research, and those insights are integrated with findings from studies in nu...",
+      "concepts": [
+        {
+          "name": "Marketing",
+          "score": 0.7906219959259033
+        },
+        {
+          "name": "Food marketing",
+          "score": 0.6524308919906616
+        },
+        {
+          "name": "Business",
+          "score": 0.5719414949417114
+        },
+        {
+          "name": "Salience (neuroscience)",
+          "score": 0.5582289099693298
+        },
+        {
+          "name": "Consumption (sociology)",
+          "score": 0.4785362184047699
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "A Survey of the Connected Vehicle Landscape—Architectures, Enabling Technologies, Applications, and Development Areas",
+      "authors": "Siegel, J., Erb, D. C., & Sarma, S. E.",
+      "year": 2017,
+      "journal": "IEEE Transactions on Intelligent Transportation Systems",
+      "doi": "https://doi.org/10.1109/tits.2017.2749459",
+      "cited_by_count": 432,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/6979/8425132/08058008.pdf",
+      "apa_citation": "Siegel, J., Erb, D. C., & Sarma, S. E. (2017). A Survey of the Connected Vehicle Landscape—Architectures, Enabling Technologies, Applications, and Development Areas. *IEEE Transactions on Intelligent Transportation Systems*. https://doi.org/10.1109/tits.2017.2749459",
+      "openalex_id": "https://openalex.org/W2762158083",
+      "abstract": "This paper summarizes the state of the art in connected vehicles-from the need for vehicle data and applications thereof, to enabling technologies, challenges, and identified opportunities. Connectivity is increasing around the world and its expansion to vehicles is no exception. With improvements in connectivity, sensing, and computation, the future will see vehicles used as development platforms capable of generating rich data, acting based on inference, and effecting great change in transport...",
+      "concepts": [
+        {
+          "name": "Software deployment",
+          "score": 0.7332646250724792
+        },
+        {
+          "name": "Key (lock)",
+          "score": 0.5738316178321838
+        },
+        {
+          "name": "Scalability",
+          "score": 0.5573208928108215
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5164156556129456
+        },
+        {
+          "name": "Emerging technologies",
+          "score": 0.5094025731086731
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Revisiting COVID-19 vaccine hesitancy around the world using data from 23 countries in 2021",
+      "authors": "Lazarus, J. V., Wyka, K., White, T. M., Picchio, C. A., Rabin, K., Ratzan, S. C., Leigh, J. P., Hu, J., & El-Mohandes, A.",
+      "year": 2022,
+      "journal": "Nature Communications",
+      "doi": "https://doi.org/10.1038/s41467-022-31441-x",
+      "cited_by_count": 431,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41467-022-31441-x.pdf",
+      "apa_citation": "Lazarus, J. V., Wyka, K., White, T. M., Picchio, C. A., Rabin, K., Ratzan, S. C., Leigh, J. P., Hu, J., & El-Mohandes, A. (2022). Revisiting COVID-19 vaccine hesitancy around the world using data from 23 countries in 2021. *Nature Communications*. https://doi.org/10.1038/s41467-022-31441-x",
+      "openalex_id": "https://openalex.org/W4283758677",
+      "abstract": "Abstract The COVID-19 pandemic continues to impact daily life, including health system operations, despite the availability of vaccines that are effective in greatly reducing the risks of death and severe disease. Misperceptions of COVID-19 vaccine safety, efficacy, risks, and mistrust in institutions responsible for vaccination campaigns have been reported as factors contributing to vaccine hesitancy. This study investigated COVID-19 vaccine hesitancy globally in June 2021. Nationally represent...",
+      "concepts": [
+        {
+          "name": "Vaccination",
+          "score": 0.7822870016098022
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.684568464756012
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.6227748394012451
+        },
+        {
+          "name": "Medicine",
+          "score": 0.508635401725769
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.5071911811828613
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Digital Nudging",
+      "authors": "Weinmann, M., Schneider, C., & Brocke, J. v.",
+      "year": 2016,
+      "journal": "Business & Information Systems Engineering",
+      "doi": "https://doi.org/10.1007/s12599-016-0453-1",
+      "cited_by_count": 428,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007%2Fs12599-016-0453-1.pdf",
+      "apa_citation": "Weinmann, M., Schneider, C., & Brocke, J. v. (2016). Digital Nudging. *Business & Information Systems Engineering*. https://doi.org/10.1007/s12599-016-0453-1",
+      "openalex_id": "https://openalex.org/W3192963099",
+      "abstract": "Nudging, Information systems design, Human–computer interaction, Online choice architecture",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.44675540924072266
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Equilibrium Propagation: Bridging the Gap between Energy-Based Models and Backpropagation",
+      "authors": "Scellier, B., & Bengio, Y.",
+      "year": 2017,
+      "journal": "Frontiers in Computational Neuroscience",
+      "doi": "https://doi.org/10.3389/fncom.2017.00024",
+      "cited_by_count": 422,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fncom.2017.00024/pdf",
+      "apa_citation": "Scellier, B., & Bengio, Y. (2017). Equilibrium Propagation: Bridging the Gap between Energy-Based Models and Backpropagation. *Frontiers in Computational Neuroscience*. https://doi.org/10.3389/fncom.2017.00024",
+      "openalex_id": "https://openalex.org/W2527798464",
+      "abstract": "We introduce Equilibrium Propagation, a learning framework for energy-based models. It involves only one kind of neural computation, performed in both the first phase (when the prediction is made) and the second phase of training (after the target or prediction error is revealed). Although this algorithm computes the gradient of an objective function just like Backpropagation, it does not need a special computation or circuit for the second phase, where errors are implicitly propagated. Equilibr...",
+      "concepts": [
+        {
+          "name": "Backpropagation",
+          "score": 0.8601889610290527
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6345638632774353
+        },
+        {
+          "name": "Artificial neural network",
+          "score": 0.5574672222137451
+        },
+        {
+          "name": "Propagation of uncertainty",
+          "score": 0.5527787804603577
+        },
+        {
+          "name": "Algorithm",
+          "score": 0.535114586353302
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Demand-side solutions to climate change mitigation consistent with high levels of well-being",
+      "authors": "Creutzig, F., Niamir, L., Bai, X., Callaghan, M., Cullen, J. M., Díaz‐José, J., Figueroa, M. J., Grübler, A., Lamb, W. F., Leip, A., Masanet, E., Mata, É., Mattauch, L., Minx, J. C., Mirasgedis, S., Mulugetta, Y., Nugroho, S. B., Pathak, M., Perkins, P. E., ... Roy, J.",
+      "year": 2021,
+      "journal": "Nature Climate Change",
+      "doi": "https://doi.org/10.1038/s41558-021-01219-y",
+      "cited_by_count": 418,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41558-021-01219-y.pdf",
+      "apa_citation": "Creutzig, F., Niamir, L., Bai, X., Callaghan, M., Cullen, J. M., Díaz‐José, J., Figueroa, M. J., Grübler, A., Lamb, W. F., Leip, A., Masanet, E., Mata, É., Mattauch, L., Minx, J. C., Mirasgedis, S., Mulugetta, Y., Nugroho, S. B., Pathak, M., Perkins, P. E., ... Roy, J. (2021). Demand-side solutions to climate change mitigation consistent with high levels of well-being. *Nature Climate Change*. https://doi.org/10.1038/s41558-021-01219-y",
+      "openalex_id": "https://openalex.org/W3131956693",
+      "abstract": "Mitigation solutions are often evaluated in terms of costs and greenhouse gas reduction potentials, missing out on the consideration of direct effects on human well-being. Here, we systematically assess the mitigation potential of demand-side options categorized into avoid, shift and improve, and their human well-being links. We show that these options, bridging socio-behavioural, infrastructural and technological domains, can reduce counterfactual sectoral emissions by 40–80% in end-use sectors...",
+      "concepts": [
+        {
+          "name": "Climate change",
+          "score": 0.7292715311050415
+        },
+        {
+          "name": "Natural resource economics",
+          "score": 0.5575157403945923
+        },
+        {
+          "name": "Demand side",
+          "score": 0.5534235239028931
+        },
+        {
+          "name": "Environmental science",
+          "score": 0.4886489510536194
+        },
+        {
+          "name": "Climate change mitigation",
+          "score": 0.4589672088623047
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Non-hydrostatic Icosahedral Atmospheric Model: description and development",
+      "authors": "Satoh, M., Tomita, H., Yashiro, H., Miura, H., Kodama, C., Seiki, T., Noda, A., Yamada, Y., Goto, D., Sawada, M., Miyoshi, T., Niwa, Y., 原, 政., Ohno, T., Iga, S., Arakawa, T., Inoue, T., & Kubokawa, H.",
+      "year": 2014,
+      "journal": "Progress in Earth and Planetary Science",
+      "doi": "https://doi.org/10.1186/s40645-014-0018-1",
+      "cited_by_count": 411,
+      "is_open_access": true,
+      "oa_url": "https://progearthplanetsci.springeropen.com/counter/pdf/10.1186/s40645-014-0018-1",
+      "apa_citation": "Satoh, M., Tomita, H., Yashiro, H., Miura, H., Kodama, C., Seiki, T., Noda, A., Yamada, Y., Goto, D., Sawada, M., Miyoshi, T., Niwa, Y., 原, 政., Ohno, T., Iga, S., Arakawa, T., Inoue, T., & Kubokawa, H. (2014). The Non-hydrostatic Icosahedral Atmospheric Model: description and development. *Progress in Earth and Planetary Science*. https://doi.org/10.1186/s40645-014-0018-1",
+      "openalex_id": "https://openalex.org/W2162206658",
+      "abstract": "This article reviews the development of a global non-hydrostatic model, focusing on the pioneering research of the Non-hydrostatic Icosahedral Atmospheric Model (NICAM). Very high resolution global atmospheric circulation simulations with horizontal mesh spacing of approximately O (km) were conducted using recently developed supercomputers. These types of simulations were conducted with a specifically designed atmospheric global model based on a quasi-uniform grid mesh structure and a non-hydros...",
+      "concepts": [
+        {
+          "name": "Hydrostatic equilibrium",
+          "score": 0.7776496410369873
+        },
+        {
+          "name": "Atmospheric model",
+          "score": 0.6789039373397827
+        },
+        {
+          "name": "Atmospheric circulation",
+          "score": 0.43510696291923523
+        },
+        {
+          "name": "Physics",
+          "score": 0.41712403297424316
+        },
+        {
+          "name": "Environmental science",
+          "score": 0.3871220350265503
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "23 Ways to Nudge",
+      "authors": "Caraban, A., Karapanos, E., Gonçalves, D., & Campos, P.",
+      "year": 2019,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3290605.3300733",
+      "cited_by_count": 405,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3290605.3300733",
+      "apa_citation": "Caraban, A., Karapanos, E., Gonçalves, D., & Campos, P. (2019). 23 Ways to Nudge. *Unknown Source*. https://doi.org/10.1145/3290605.3300733",
+      "openalex_id": "https://openalex.org/W2941211423",
+      "abstract": "Ten years ago, Thaler and Sunstein introduced the notion of nudging to talk about how subtle changes in the ‘choice archi tecture’ can alter people's behaviors in predictable ways. This idea was eagerly adopted in HCI and applied in multiple con texts, including health, sustainability and privacy. Despite this, we still lack an understanding of how to design effective technology-mediated nudges. In this paper we present a sys tematic review of the use of nudging in HCI research with the goal of ...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.9975652694702148
+        },
+        {
+          "name": "Choice architecture",
+          "score": 0.9430875778198242
+        },
+        {
+          "name": "Cognition",
+          "score": 0.505929172039032
+        },
+        {
+          "name": "Cognitive bias",
+          "score": 0.47507256269454956
+        },
+        {
+          "name": "Sustainability",
+          "score": 0.45128023624420166
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Automated Identification of Northern Leaf Blight-Infected Maize Plants from Field Imagery Using Deep Learning",
+      "authors": "DeChant, C., Wiesner‐Hanks, T., Chen, S., Stewart, E. L., Yosinski, J., Gore, M. A., Nelson, R., & Lipson, H.",
+      "year": 2017,
+      "journal": "Phytopathology",
+      "doi": "https://doi.org/10.1094/phyto-11-16-0417-r",
+      "cited_by_count": 403,
+      "is_open_access": true,
+      "oa_url": "https://apsjournals.apsnet.org/doi/pdf/10.1094/PHYTO-11-16-0417-R",
+      "apa_citation": "DeChant, C., Wiesner‐Hanks, T., Chen, S., Stewart, E. L., Yosinski, J., Gore, M. A., Nelson, R., & Lipson, H. (2017). Automated Identification of Northern Leaf Blight-Infected Maize Plants from Field Imagery Using Deep Learning. *Phytopathology*. https://doi.org/10.1094/phyto-11-16-0417-r",
+      "openalex_id": "https://openalex.org/W2730129132",
+      "abstract": "Northern leaf blight (NLB) can cause severe yield loss in maize; however, scouting large areas to accurately diagnose the disease is time consuming and difficult. We demonstrate a system capable of automatically identifying NLB lesions in field-acquired images of maize plants with high reliability. This approach uses a computational pipeline of convolutional neural networks (CNNs) that addresses the challenges of limited data and the myriad irregularities that appear in images of field-grown pla...",
+      "concepts": [
+        {
+          "name": "Blight",
+          "score": 0.7246971726417542
+        },
+        {
+          "name": "Convolutional neural network",
+          "score": 0.6890071630477905
+        },
+        {
+          "name": "Biology",
+          "score": 0.59515780210495
+        },
+        {
+          "name": "Pipeline (software)",
+          "score": 0.531141459941864
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.4977989196777344
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Meaningful Human Control over Autonomous Systems: A Philosophical Account",
+      "authors": "Sio, F. S. d., & Hoven, J. v. d.",
+      "year": 2018,
+      "journal": "Frontiers in Robotics and AI",
+      "doi": "https://doi.org/10.3389/frobt.2018.00015",
+      "cited_by_count": 399,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/frobt.2018.00015/pdf",
+      "apa_citation": "Sio, F. S. d., & Hoven, J. v. d. (2018). Meaningful Human Control over Autonomous Systems: A Philosophical Account. *Frontiers in Robotics and AI*. https://doi.org/10.3389/frobt.2018.00015",
+      "openalex_id": "https://openalex.org/W2792435043",
+      "abstract": "Debates on lethal autonomous weapon systems have proliferated in the past 5 years. Ethical concerns have been voiced about a possible raise in the number of wrongs and crimes in military operations and about the creation of a \"responsibility gap\" for harms caused by these systems. To address these concerns, the principle of \"meaningful human control\" has been introduced in the legal-political debate; according to this principle, humans not computers and their algorithms should ultimately remain ...",
+      "concepts": [
+        {
+          "name": "Control (management)",
+          "score": 0.6643944382667542
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5840230584144592
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.5492503643035889
+        },
+        {
+          "name": "TRACE (psycholinguistics)",
+          "score": 0.5203392505645752
+        },
+        {
+          "name": "Tracing",
+          "score": 0.5070233345031738
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Machine learning for a sustainable energy future",
+      "authors": "Yao, Z., Lum, Y., Johnston, A., Mejía-Mendoza, L., Zhou, X., Wen, Y., Aspuru‐Guzik, A., Sargent, E. H., & Seh, Z. W.",
+      "year": 2022,
+      "journal": "Nature Reviews Materials",
+      "doi": "https://doi.org/10.1038/s41578-022-00490-5",
+      "cited_by_count": 395,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41578-022-00490-5.pdf",
+      "apa_citation": "Yao, Z., Lum, Y., Johnston, A., Mejía-Mendoza, L., Zhou, X., Wen, Y., Aspuru‐Guzik, A., Sargent, E. H., & Seh, Z. W. (2022). Machine learning for a sustainable energy future. *Nature Reviews Materials*. https://doi.org/10.1038/s41578-022-00490-5",
+      "openalex_id": "https://openalex.org/W4306698380",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Renewable energy",
+          "score": 0.7011606693267822
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6692740321159363
+        },
+        {
+          "name": "Photovoltaics",
+          "score": 0.5397480726242065
+        },
+        {
+          "name": "Energy engineering",
+          "score": 0.5101316571235657
+        },
+        {
+          "name": "Energy management",
+          "score": 0.4999692440032959
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Definition of Nudge and Libertarian Paternalism: Does the Hand Fit the Glove?",
+      "authors": "Hansen, P. G.",
+      "year": 2016,
+      "journal": "European Journal of Risk Regulation",
+      "doi": "https://doi.org/10.1017/s1867299x00005468",
+      "cited_by_count": 395,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/16D7A1CBCE9928E3E9ED713BF48C315C/S1867299X00005468a.pdf/div-class-title-the-definition-of-nudge-and-libertarian-paternalism-does-the-hand-fit-the-glove-div.pdf",
+      "apa_citation": "Hansen, P. G. (2016). The Definition of Nudge and Libertarian Paternalism: Does the Hand Fit the Glove?. *European Journal of Risk Regulation*. https://doi.org/10.1017/s1867299x00005468",
+      "openalex_id": "https://openalex.org/W2187929566",
+      "abstract": "In recent years the concepts of ‘nudge’ and ‘libertarian paternalism’ have become popular theoretical as well as practical concepts inside as well as outside academia. But in spite of the widespread interest, confusion reigns as to what exactly is to be regarded as a nudge and how the underlying approach to behaviour change relates to libertarian paternalism. This article sets out to improve the clarity and value of the definition of nudge by reconciling it with its theoretical foundations in be...",
+      "concepts": [
+        {
+          "name": "Paternalism",
+          "score": 0.628754734992981
+        },
+        {
+          "name": "Psychology",
+          "score": 0.42467761039733887
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.36002790927886963
+        },
+        {
+          "name": "Economics",
+          "score": 0.34225910902023315
+        },
+        {
+          "name": "Market economy",
+          "score": 0.0527474582195282
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Student Loans: Do College Students Borrow Too Much—Or Not Enough?",
+      "authors": "Avery, C., & Turner, S.",
+      "year": 2012,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.26.1.165",
+      "cited_by_count": 387,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.26.1.165",
+      "apa_citation": "Avery, C., & Turner, S. (2012). Student Loans: Do College Students Borrow Too Much—Or Not Enough?. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.26.1.165",
+      "openalex_id": "https://openalex.org/W2080973810",
+      "abstract": "Total student loan debt rose to over $800 billion in June 2010, overtaking total credit card debt outstanding for the first time. By the time this article sees print, the continually updated Student Loan Debt Clock will show an accumulated total of roughly $1 trillion. Borrowing to finance educational expenditures has been increasing—more than quadrupling in real dollars since the early 1990s. The sheer magnitude of these figures has led to increased public commentary on the level of student bor...",
+      "concepts": [
+        {
+          "name": "Debt",
+          "score": 0.7280957698822021
+        },
+        {
+          "name": "Lottery",
+          "score": 0.7177450656890869
+        },
+        {
+          "name": "Student loan",
+          "score": 0.6924984455108643
+        },
+        {
+          "name": "Student debt",
+          "score": 0.5876731872558594
+        },
+        {
+          "name": "Anecdote",
+          "score": 0.5838594436645508
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Citizens Versus the Internet: Confronting Digital Challenges With Cognitive Tools",
+      "authors": "Kozyreva, A., Lewandowsky, S., & Hertwig, R.",
+      "year": 2020,
+      "journal": "Gothic.net",
+      "doi": "https://doi.org/10.1177/1529100620946707",
+      "cited_by_count": 382,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1177/1529100620946707",
+      "apa_citation": "Kozyreva, A., Lewandowsky, S., & Hertwig, R. (2020). Citizens Versus the Internet: Confronting Digital Challenges With Cognitive Tools. *Gothic.net*. https://doi.org/10.1177/1529100620946707",
+      "openalex_id": "https://openalex.org/W3003606046",
+      "abstract": "The Internet has evolved into a ubiquitous and indispensable digital environment in which people communicate, seek information, and make decisions. Despite offering various benefits, online environments are also replete with smart, highly adaptive choice architectures designed primarily to maximize commercial interests, capture and sustain users’ attention, monetize user data, and predict and influence future behavior. This online landscape holds multiple negative consequences for society, such ...",
+      "concepts": [
+        {
+          "name": "The Internet",
+          "score": 0.5757166147232056
+        },
+        {
+          "name": "Cognition",
+          "score": 0.5260172486305237
+        },
+        {
+          "name": "Psychology",
+          "score": 0.4637160301208496
+        },
+        {
+          "name": "Internet privacy",
+          "score": 0.3842194676399231
+        },
+        {
+          "name": "Computer science",
+          "score": 0.3653821647167206
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Technology, autonomy, and manipulation",
+      "authors": "Susser, D., Roessler, B., & Nissenbaum, H.",
+      "year": 2019,
+      "journal": "Internet Policy Review",
+      "doi": "https://doi.org/10.14763/2019.2.1410",
+      "cited_by_count": 380,
+      "is_open_access": true,
+      "oa_url": "https://policyreview.info/pdf/policyreview-2019-2-1410.pdf",
+      "apa_citation": "Susser, D., Roessler, B., & Nissenbaum, H. (2019). Technology, autonomy, and manipulation. *Internet Policy Review*. https://doi.org/10.14763/2019.2.1410",
+      "openalex_id": "https://openalex.org/W2957505890",
+      "abstract": "Since 2016, when the Facebook/Cambridge Analytica scandal began to emerge, public concern has grown around the threat of “online manipulation”. While these worries are familiar to privacy researchers, this paper aims to make them more salient to policymakers—first, by defining “online manipulation”, thus enabling identification of manipulative practices; and second, by drawing attention to the specific harms online manipulation threatens. We argue that online manipulation is the use of informati...",
+      "concepts": [
+        {
+          "name": "Autonomy",
+          "score": 0.7803314924240112
+        },
+        {
+          "name": "Computer science",
+          "score": 0.41152840852737427
+        },
+        {
+          "name": "Internet privacy",
+          "score": 0.395651251077652
+        },
+        {
+          "name": "Political science",
+          "score": 0.3889797329902649
+        },
+        {
+          "name": "Management science",
+          "score": 0.3589613437652588
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Wind power forecasting : state-of-the-art 2009.",
+      "authors": "Monteiro, C., Bessa, R. J., Miranda, V., Botterud, A., Wang, J., Conzelmann, G., & Porto, I.",
+      "year": 2009,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.2172/968212",
+      "cited_by_count": 376,
+      "is_open_access": true,
+      "oa_url": "https://www.osti.gov/servlets/purl/968212",
+      "apa_citation": "Monteiro, C., Bessa, R. J., Miranda, V., Botterud, A., Wang, J., Conzelmann, G., & Porto, I. (2009). Wind power forecasting : state-of-the-art 2009.. *Unknown Source*. https://doi.org/10.2172/968212",
+      "openalex_id": "https://openalex.org/W1501916037",
+      "abstract": "Many countries and regions are introducing policies aimed at reducing the environmental footprint from the energy sector and increasing the use of renewable energy. In the United States, a number of initiatives have been taken at the state level, from renewable portfolio standards (RPSs) and renewable energy certificates (RECs), to regional greenhouse gas emission control schemes. Within the U.S. Federal government, new energy and environmental policies and goals are also being crafted, and thes...",
+      "concepts": [
+        {
+          "name": "Renewable energy",
+          "score": 0.774168848991394
+        },
+        {
+          "name": "Wind power",
+          "score": 0.717381477355957
+        },
+        {
+          "name": "Environmental economics",
+          "score": 0.5155460834503174
+        },
+        {
+          "name": "Feed-in tariff",
+          "score": 0.4942221939563751
+        },
+        {
+          "name": "Greenhouse gas",
+          "score": 0.4912235140800476
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Improving health outcomes with better patient understanding and education",
+      "authors": "Adams, R. M.",
+      "year": 2010,
+      "journal": "Risk Management and Healthcare Policy",
+      "doi": "https://doi.org/10.2147/rmhp.s7500",
+      "cited_by_count": 375,
+      "is_open_access": true,
+      "oa_url": "https://www.dovepress.com/getfile.php?fileID=7940",
+      "apa_citation": "Adams, R. M. (2010). Improving health outcomes with better patient understanding and education. *Risk Management and Healthcare Policy*. https://doi.org/10.2147/rmhp.s7500",
+      "openalex_id": "https://openalex.org/W2129958862",
+      "abstract": "A central plank of health care reform is an expanded role for educated consumers interacting with responsive health care teams. However, for individuals to realize the benefits of health education also requires a high level of engagement. Population studies have documented a gap between expectations and the actual performance of behaviours related to participation in health care and prevention. Interventions to improve self-care have shown improvements in self-efficacy, patient satisfaction, cop...",
+      "concepts": [
+        {
+          "name": "Health literacy",
+          "score": 0.6062116622924805
+        },
+        {
+          "name": "Health care",
+          "score": 0.5413967370986938
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.5257963538169861
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5011382102966309
+        },
+        {
+          "name": "Nursing",
+          "score": 0.45690077543258667
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Rise of International Regime Complexity",
+      "authors": "Alter, K. J., & Raustiala, K.",
+      "year": 2018,
+      "journal": "Annual Review of Law and Social Science",
+      "doi": "https://doi.org/10.1146/annurev-lawsocsci-101317-030830",
+      "cited_by_count": 375,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-lawsocsci-101317-030830",
+      "apa_citation": "Alter, K. J., & Raustiala, K. (2018). The Rise of International Regime Complexity. *Annual Review of Law and Social Science*. https://doi.org/10.1146/annurev-lawsocsci-101317-030830",
+      "openalex_id": "https://openalex.org/W2783813747",
+      "abstract": "The signature feature of twenty-first-century international cooperation is arguably not the regime but the regime complex. A regime complex is an array of partially overlapping and nonhierarchical institutions that includes more than one international agreement or authority. The institutions and agreements may be functional or territorial in nature. International regime complexity refers to international political systems of global governance that emerge because of the coexistence of rule densit...",
+      "concepts": [
+        {
+          "name": "International regime",
+          "score": 0.7315871715545654
+        },
+        {
+          "name": "Scholarship",
+          "score": 0.6464183330535889
+        },
+        {
+          "name": "International relations",
+          "score": 0.5833004713058472
+        },
+        {
+          "name": "Politics",
+          "score": 0.5823019742965698
+        },
+        {
+          "name": "Regime change",
+          "score": 0.5285070538520813
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The AI gambit: leveraging artificial intelligence to combat climate change—opportunities, challenges, and recommendations",
+      "authors": "Cowls, J., Tsamados, A., Taddeo, M., & Floridi, L.",
+      "year": 2021,
+      "journal": "AI & Society",
+      "doi": "https://doi.org/10.1007/s00146-021-01294-x",
+      "cited_by_count": 370,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00146-021-01294-x.pdf",
+      "apa_citation": "Cowls, J., Tsamados, A., Taddeo, M., & Floridi, L. (2021). The AI gambit: leveraging artificial intelligence to combat climate change—opportunities, challenges, and recommendations. *AI & Society*. https://doi.org/10.1007/s00146-021-01294-x",
+      "openalex_id": "https://openalex.org/W3207559276",
+      "abstract": "Abstract In this article, we analyse the role that artificial intelligence (AI) could play, and is playing, to combat global climate change. We identify two crucial opportunities that AI offers in this domain: it can help improve and expand current understanding of climate change, and it can contribute to combatting the climate crisis effectively. However, the development of AI also raises two sets of problems when considering climate change: the possible exacerbation of social and ethical chall...",
+      "concepts": [
+        {
+          "name": "Greenhouse gas",
+          "score": 0.7437504529953003
+        },
+        {
+          "name": "Climate change",
+          "score": 0.702677309513092
+        },
+        {
+          "name": "Carbon footprint",
+          "score": 0.5899085402488708
+        },
+        {
+          "name": "European union",
+          "score": 0.5540411472320557
+        },
+        {
+          "name": "Corporate governance",
+          "score": 0.44825315475463867
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "It’s real, trust me! Establishing supply chain provenance using blockchain",
+      "authors": "Montecchi, M., Plangger, K., & Etter, M.",
+      "year": 2019,
+      "journal": "Business Horizons",
+      "doi": "https://doi.org/10.1016/j.bushor.2019.01.008",
+      "cited_by_count": 370,
+      "is_open_access": true,
+      "oa_url": "https://kclpure.kcl.ac.uk/ws/files/113820229/Montecchi_Plangger_and_Etter_2019_IT_S_REAL_TRUST_ME_ESTABLISHING_SUPPLY_CHAIN_PROVENANCE_USING_BLOCKCHAIN.pdf",
+      "apa_citation": "Montecchi, M., Plangger, K., & Etter, M. (2019). It’s real, trust me! Establishing supply chain provenance using blockchain. *Business Horizons*. https://doi.org/10.1016/j.bushor.2019.01.008",
+      "openalex_id": "https://openalex.org/W2911938677",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Blockchain",
+          "score": 0.9114742279052734
+        },
+        {
+          "name": "Purchasing",
+          "score": 0.6451980471611023
+        },
+        {
+          "name": "Business",
+          "score": 0.6274948120117188
+        },
+        {
+          "name": "Product (mathematics)",
+          "score": 0.6017885208129883
+        },
+        {
+          "name": "Supply chain",
+          "score": 0.5993040204048157
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Designing Public Policies: Principles and Instruments",
+      "authors": "Howlett, M.",
+      "year": 2010,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.4324/9781315232003",
+      "cited_by_count": 368,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Howlett, M. (2010). Designing Public Policies: Principles and Instruments. *Unknown Source*. https://doi.org/10.4324/9781315232003",
+      "openalex_id": "https://openalex.org/W1578152577",
+      "abstract": "The second edition of this highly regarded book provides a concise and accessible introduction to the principles and elements of policy design in contemporary governance. It examines in detail the range of substantive and procedural policy instruments that together comprise the toolbox from which governments choose tools to resolve policy problems and the principles and practices that lead to their use. Guiding readers through the study of the many different kinds of instruments used by governme...",
+      "concepts": [
+        {
+          "name": "Toolbox",
+          "score": 0.6505362391471863
+        },
+        {
+          "name": "Corporate governance",
+          "score": 0.538995087146759
+        },
+        {
+          "name": "Reading (process)",
+          "score": 0.5245789885520935
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.4623158872127533
+        },
+        {
+          "name": "Management science",
+          "score": 0.44478142261505127
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Assessing the Energy-Efficiency Gap",
+      "authors": "Gerarden, T., Newell, R. G., & Stavins, R. N.",
+      "year": 2017,
+      "journal": "Journal of Economic Literature",
+      "doi": "https://doi.org/10.1257/jel.20161360",
+      "cited_by_count": 365,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jel.20161360",
+      "apa_citation": "Gerarden, T., Newell, R. G., & Stavins, R. N. (2017). Assessing the Energy-Efficiency Gap. *Journal of Economic Literature*. https://doi.org/10.1257/jel.20161360",
+      "openalex_id": "https://openalex.org/W3121579204",
+      "abstract": "Energy-efficient technologies offer considerable promise for reducing the financial costs and environmental damages associated with energy use, but it has long been observed that these technologies may not be adopted by individuals and firms to the degree that might be justified, even on a purely financial basis. We survey the relevant literature on this “energy-efficiency gap” by presenting two complementary frameworks. First, we divide potential explanations for the energy-efficiency gap into ...",
+      "concepts": [
+        {
+          "name": "Efficient energy use",
+          "score": 0.6573171615600586
+        },
+        {
+          "name": "Damages",
+          "score": 0.5942967534065247
+        },
+        {
+          "name": "Product (mathematics)",
+          "score": 0.5831544399261475
+        },
+        {
+          "name": "Energy (signal processing)",
+          "score": 0.5475288033485413
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.5388028621673584
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Politics Of Green Transformations",
+      "authors": "Scoones, I., Newell, P., & Leach, M.",
+      "year": 2015,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.4324/9781315747378-1",
+      "cited_by_count": 361,
+      "is_open_access": true,
+      "oa_url": "https://api.taylorfrancis.com/content/chapters/oa-edit/download?identifierName=doi&identifierValue=10.4324/9781315747378-1&type=chapterpdf",
+      "apa_citation": "Scoones, I., Newell, P., & Leach, M. (2015). The Politics Of Green Transformations. *Unknown Source*. https://doi.org/10.4324/9781315747378-1",
+      "openalex_id": "https://openalex.org/W4293091625",
+      "abstract": "Political analysis is required to understand how modes of governing, deliberating and participating can be adapted to help address the challenges thrown up by green transformations. The contribution of a political analysis of green transformations helps to clarify the trade-offs, highlighting the distributional implications and enabling engagement and support for transformations that seem to be more 'just', 'equitable', 'inclusive' and 'democratic', and consequently sustainable. There are a vari...",
+      "concepts": [
+        {
+          "name": "Politics",
+          "score": 0.6491002440452576
+        },
+        {
+          "name": "Transformation (genetics)",
+          "score": 0.4473768174648285
+        },
+        {
+          "name": "Political science",
+          "score": 0.41072607040405273
+        },
+        {
+          "name": "Law",
+          "score": 0.1217254102230072
+        },
+        {
+          "name": "Biology",
+          "score": 0.06027767062187195
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "Changing children's eating behaviour - A review of experimental research",
+      "authors": "DeCosta, P., Møller, P., Frøst, M. B., & Olsen, A.",
+      "year": 2017,
+      "journal": "Appetite",
+      "doi": "https://doi.org/10.1016/j.appet.2017.03.004",
+      "cited_by_count": 359,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1016/j.appet.2017.03.004",
+      "apa_citation": "DeCosta, P., Møller, P., Frøst, M. B., & Olsen, A. (2017). Changing children's eating behaviour - A review of experimental research. *Appetite*. https://doi.org/10.1016/j.appet.2017.03.004",
+      "openalex_id": "https://openalex.org/W2592183460",
+      "abstract": "The interest in children's eating behaviours and how to change them has been growing in recent years. This review examines the following questions: What strategies have been used to change children's eating behaviours? Have their effects been experimentally demonstrated? And, are the effects transient or enduring? Medline and Cab abstract (Ovid) and Web of Science (Thomson Reuters) were used to identify the experimental studies. A total of 120 experimental studies were identified and they are pr...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.6504228115081787
+        },
+        {
+          "name": "Developmental psychology",
+          "score": 0.48399969935417175
+        },
+        {
+          "name": "Clinical psychology",
+          "score": 0.32701820135116577
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Quantifying resilience of humans and other animals",
+      "authors": "Scheffer, M., Bolhuis, J., Borsboom, D., Buchman, T. G., Gijzel, S. M., Goulson, D., Kammenga, J. E., Kemp, B., Leemput, I. A. v. d., Levin, S. A., Martin, C. M., Melis, R. J. F., Nes, E. H. v., Romero, L. M., & Rikkert, M. G. M. O.",
+      "year": 2018,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "doi": "https://doi.org/10.1073/pnas.1810630115",
+      "cited_by_count": 352,
+      "is_open_access": true,
+      "oa_url": "https://www.pnas.org/content/pnas/115/47/11883.full.pdf",
+      "apa_citation": "Scheffer, M., Bolhuis, J., Borsboom, D., Buchman, T. G., Gijzel, S. M., Goulson, D., Kammenga, J. E., Kemp, B., Leemput, I. A. v. d., Levin, S. A., Martin, C. M., Melis, R. J. F., Nes, E. H. v., Romero, L. M., & Rikkert, M. G. M. O. (2018). Quantifying resilience of humans and other animals. *Proceedings of the National Academy of Sciences*. https://doi.org/10.1073/pnas.1810630115",
+      "openalex_id": "https://openalex.org/W2899329687",
+      "abstract": "All life requires the capacity to recover from challenges that are as inevitable as they are unpredictable. Understanding this resilience is essential for managing the health of humans and their livestock. It has long been difficult to quantify resilience directly, forcing practitioners to rely on indirect static indicators of health. However, measurements from wearable electronics and other sources now allow us to analyze the dynamics of physiology and behavior with unsurpassed resolution. The ...",
+      "concepts": [
+        {
+          "name": "Resilience (materials science)",
+          "score": 0.8048868179321289
+        },
+        {
+          "name": "Risk analysis (engineering)",
+          "score": 0.5549893975257874
+        },
+        {
+          "name": "Flood myth",
+          "score": 0.5407469272613525
+        },
+        {
+          "name": "Psychological resilience",
+          "score": 0.5052383542060852
+        },
+        {
+          "name": "Forcing (mathematics)",
+          "score": 0.5022027492523193
+        }
+      ],
+      "type": "editorial"
+    },
+    {
+      "title": "Positive design: An introduction to design for subjective well-being",
+      "authors": "Desmet, P., & Pohlmeyer, A. E.",
+      "year": 2013,
+      "journal": "Data Archiving and Networked Services (DANS)",
+      "doi": "",
+      "cited_by_count": 351,
+      "is_open_access": true,
+      "oa_url": "http://resolver.tudelft.nl/uuid:06ec60ac-0363-43ea-9ccd-8426ef0d6b64",
+      "apa_citation": "Desmet, P., & Pohlmeyer, A. E. (2013). Positive design: An introduction to design for subjective well-being. *Data Archiving and Networked Services (DANS)*.",
+      "openalex_id": "https://openalex.org/W2097104268",
+      "abstract": "This paper addresses the question of how design can contribute to the happiness of individuals–to their subjective well-being. A framework for positive design is introduced that includes three main components of subjective well-being: pleasure, personal significance and virtue. Each component represents an ingredient of design for happiness, and we propose that design that expressly includes all three ingredients is design that promotes human flourishing. People who flourish are developing as in...",
+      "concepts": [
+        {
+          "name": "Flourishing",
+          "score": 0.9398847818374634
+        },
+        {
+          "name": "Happiness",
+          "score": 0.8896265625953674
+        },
+        {
+          "name": "Pleasure",
+          "score": 0.7475534677505493
+        },
+        {
+          "name": "Relevance (law)",
+          "score": 0.6243482828140259
+        },
+        {
+          "name": "Research design",
+          "score": 0.5358570218086243
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Altering micro-environments to change population health behaviour: towards an evidence base for choice architecture interventions",
+      "authors": "Hollands, G. J., Shemilt, I., Marteau, T. M., Jebb, S. A., Kelly, M. P., Nakamura, R., Suhrcke, M., & Ogilvie, D.",
+      "year": 2013,
+      "journal": "BMC Public Health",
+      "doi": "https://doi.org/10.1186/1471-2458-13-1218",
+      "cited_by_count": 351,
+      "is_open_access": true,
+      "oa_url": "https://bmcpublichealth.biomedcentral.com/counter/pdf/10.1186/1471-2458-13-1218",
+      "apa_citation": "Hollands, G. J., Shemilt, I., Marteau, T. M., Jebb, S. A., Kelly, M. P., Nakamura, R., Suhrcke, M., & Ogilvie, D. (2013). Altering micro-environments to change population health behaviour: towards an evidence base for choice architecture interventions. *BMC Public Health*. https://doi.org/10.1186/1471-2458-13-1218",
+      "openalex_id": "https://openalex.org/W1971422590",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Choice architecture",
+          "score": 0.7553930282592773
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.7098274827003479
+        },
+        {
+          "name": "CLARITY",
+          "score": 0.6589811444282532
+        },
+        {
+          "name": "Population health",
+          "score": 0.6523521542549133
+        },
+        {
+          "name": "Typology",
+          "score": 0.551731526851654
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+      "authors": "Zhao, T. Z., Kumar, V., Levine, S., & Finn, C.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.15607/rss.2023.xix.016",
+      "cited_by_count": 350,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.15607/rss.2023.xix.016",
+      "apa_citation": "Zhao, T. Z., Kumar, V., Levine, S., & Finn, C. (2023). Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware. *Unknown Source*. https://doi.org/10.15607/rss.2023.xix.016",
+      "openalex_id": "https://openalex.org/W4385430674",
+      "abstract": "ALOHA : A Low-cost Open-source Hardware System for Bimanual Teleoperation.The whole system costs <$20k with off-the-shelf robots and 3D printed components.Left: The user teleoperates by backdriving the leader robots, with the follower robots mirroring the motion.Right: ALOHA is capable of precise, contact-rich, and dynamic tasks.We show examples of both teleoperated and learned skills.Abstract-Fine manipulation tasks, such as threading cable ties or slotting a battery, are notoriously difficult ...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7508631348609924
+        },
+        {
+          "name": "Computer hardware",
+          "score": 0.46041589975357056
+        },
+        {
+          "name": "Human–computer interaction",
+          "score": 0.35009390115737915
+        },
+        {
+          "name": "Embedded system",
+          "score": 0.3462226092815399
+        },
+        {
+          "name": "Computer architecture",
+          "score": 0.3273429572582245
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Lancet and Financial Times Commission on governing health futures 2030: growing up in a digital world",
+      "authors": "Kickbusch, I., Piselli, D., Agrawal, A., Balicer, R. D., Banner, O., Adelhardt, M., Capobianco, E., Fabian, C., Gill, A. S., Lupton, D., Medhora, R., Ndili, N., Ryś, A., Sambuli, N., Settle, D., Swaminathan, S., Morales, J. V., Wolpert, M., Wyckoff, A., ... Xue, L.",
+      "year": 2021,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(21)01824-9",
+      "cited_by_count": 348,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673621018249/pdf",
+      "apa_citation": "Kickbusch, I., Piselli, D., Agrawal, A., Balicer, R. D., Banner, O., Adelhardt, M., Capobianco, E., Fabian, C., Gill, A. S., Lupton, D., Medhora, R., Ndili, N., Ryś, A., Sambuli, N., Settle, D., Swaminathan, S., Morales, J. V., Wolpert, M., Wyckoff, A., ... Xue, L. (2021). The Lancet and Financial Times Commission on governing health futures 2030: growing up in a digital world. *The Lancet*. https://doi.org/10.1016/s0140-6736(21)01824-9",
+      "openalex_id": "https://openalex.org/W3209760672",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Digital health",
+          "score": 0.6241517066955566
+        },
+        {
+          "name": "Digital transformation",
+          "score": 0.6027180552482605
+        },
+        {
+          "name": "Futures contract",
+          "score": 0.44239112734794617
+        },
+        {
+          "name": "Health care",
+          "score": 0.4359549880027771
+        },
+        {
+          "name": "Political science",
+          "score": 0.394600510597229
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Multilevel Nature of Customer Experience Research: An Integrative Review and Research Agenda",
+      "authors": "Kranzbühler, A., Kleijnen, M., Morgan, R. E., & Teerling, M.",
+      "year": 2017,
+      "journal": "International Journal of Management Reviews",
+      "doi": "https://doi.org/10.1111/ijmr.12140",
+      "cited_by_count": 348,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ijmr.12140",
+      "apa_citation": "Kranzbühler, A., Kleijnen, M., Morgan, R. E., & Teerling, M. (2017). The Multilevel Nature of Customer Experience Research: An Integrative Review and Research Agenda. *International Journal of Management Reviews*. https://doi.org/10.1111/ijmr.12140",
+      "openalex_id": "https://openalex.org/W2603372140",
+      "abstract": "Abstract Over the last three decades, customer experience (CE) has developed from a burgeoning concept to a widely recognized phenomenon in terms of both research and practice. To account for the complexity of consumption decisions, the CE literature encompasses both the rational information processing approach to consumer decision‐making and the experiential approach, which includes emotions, feelings and sub‐consciousness. The authors classify and examine CE research on two levels. Studies on ...",
+      "concepts": [
+        {
+          "name": "Phenomenon",
+          "score": 0.7646989822387695
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.7192561626434326
+        },
+        {
+          "name": "Construct (python library)",
+          "score": 0.5813323259353638
+        },
+        {
+          "name": "Feeling",
+          "score": 0.561716616153717
+        },
+        {
+          "name": "Consumption (sociology)",
+          "score": 0.5187280774116516
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Atomate: A high-level interface to generate, execute, and analyze computational materials science workflows",
+      "authors": "Mathew, K., Montoya, J. H., Faghaninia, A., Dwarakanath, S., Aykol, M., Tang, H., Chu, I., Smidt, T., Bocklund, B., Horton, M. K., Dagdelen, J., Wood, B. M., Liu, Z., Neaton, J. B., Ong, S. P., Persson, K. A., & Jain, A.",
+      "year": 2017,
+      "journal": "Computational Materials Science",
+      "doi": "https://doi.org/10.1016/j.commatsci.2017.07.030",
+      "cited_by_count": 347,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0927025617303919?via%3Dihub",
+      "apa_citation": "Mathew, K., Montoya, J. H., Faghaninia, A., Dwarakanath, S., Aykol, M., Tang, H., Chu, I., Smidt, T., Bocklund, B., Horton, M. K., Dagdelen, J., Wood, B. M., Liu, Z., Neaton, J. B., Ong, S. P., Persson, K. A., & Jain, A. (2017). Atomate: A high-level interface to generate, execute, and analyze computational materials science workflows. *Computational Materials Science*. https://doi.org/10.1016/j.commatsci.2017.07.030",
+      "openalex_id": "https://openalex.org/W2742492277",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Workflow",
+          "score": 0.8681939244270325
+        },
+        {
+          "name": "Python (programming language)",
+          "score": 0.8214970827102661
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6771626472473145
+        },
+        {
+          "name": "Computational science",
+          "score": 0.6355140805244446
+        },
+        {
+          "name": "Extensibility",
+          "score": 0.4745829105377197
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Overview of the Meso-NH model version 5.4 and its applications",
+      "authors": "Lac, C., Chaboureau, J., Masson, V., Pinty, J., Tulet, P., Escobar, J. J., Leriche, M., Barthe, C., Aouizerats, B., Augros, C., Aumond, P., Auguste, F., Bechtold, P., Berthet, S., Bielli, S., Bosseur, F., Caumont, O., Cohard, J., Colin, J., ... Couvreux, F.",
+      "year": 2018,
+      "journal": "Geoscientific model development",
+      "doi": "https://doi.org/10.5194/gmd-11-1929-2018",
+      "cited_by_count": 346,
+      "is_open_access": true,
+      "oa_url": "https://gmd.copernicus.org/articles/11/1929/2018/gmd-11-1929-2018.pdf",
+      "apa_citation": "Lac, C., Chaboureau, J., Masson, V., Pinty, J., Tulet, P., Escobar, J. J., Leriche, M., Barthe, C., Aouizerats, B., Augros, C., Aumond, P., Auguste, F., Bechtold, P., Berthet, S., Bielli, S., Bosseur, F., Caumont, O., Cohard, J., Colin, J., ... Couvreux, F. (2018). Overview of the Meso-NH model version 5.4 and its applications. *Geoscientific model development*. https://doi.org/10.5194/gmd-11-1929-2018",
+      "openalex_id": "https://openalex.org/W2783422833",
+      "abstract": "Abstract. This paper presents the Meso-NH model version 5.4. Meso-NH is an atmospheric non hydrostatic research model that is applied to a broad range of resolutions, from synoptic to turbulent scales, and is designed for studies of physics and chemistry. It is a limited-area model employing advanced numerical techniques, including monotonic advection schemes for scalar transport and fourth-order centered or odd-order WENO advection schemes for momentum. The model includes state-of-the-art physi...",
+      "concepts": [
+        {
+          "name": "Advection",
+          "score": 0.7316360473632812
+        },
+        {
+          "name": "Meteorology",
+          "score": 0.5956205129623413
+        },
+        {
+          "name": "Turbulence",
+          "score": 0.560011088848114
+        },
+        {
+          "name": "Hydrostatic equilibrium",
+          "score": 0.46908655762672424
+        },
+        {
+          "name": "Mesoscale meteorology",
+          "score": 0.4676092863082886
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Machine learning: Accelerating materials development for energy storage and conversion",
+      "authors": "Chen, A., Zhang, X., & Zhou, Z.",
+      "year": 2020,
+      "journal": "InfoMat",
+      "doi": "https://doi.org/10.1002/inf2.12094",
+      "cited_by_count": 346,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/inf2.12094",
+      "apa_citation": "Chen, A., Zhang, X., & Zhou, Z. (2020). Machine learning: Accelerating materials development for energy storage and conversion. *InfoMat*. https://doi.org/10.1002/inf2.12094",
+      "openalex_id": "https://openalex.org/W3007550778",
+      "abstract": "Abstract With the development of modern society, the requirement for energy has become increasingly important on a global scale. Therefore, the exploration of novel materials for renewable energy technologies is urgently needed. Traditional methods are difficult to meet the requirements for materials science due to long experimental period and high cost. Nowadays, machine learning (ML) is rising as a new research paradigm to revolutionize materials discovery. In this review, we briefly introduce...",
+      "concepts": [
+        {
+          "name": "Renewable energy",
+          "score": 0.6553801894187927
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5566079020500183
+        },
+        {
+          "name": "Development (topology)",
+          "score": 0.48667365312576294
+        },
+        {
+          "name": "Scale (ratio)",
+          "score": 0.48395636677742004
+        },
+        {
+          "name": "Energy storage",
+          "score": 0.4661591947078705
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The TIPPME intervention typology for changing environments to change behaviour",
+      "authors": "Hollands, G. J., Bignardi, G., Johnston, M., Kelly, M. P., Ogilvie, D., Petticrew, M., Prestwich, A., Shemilt, I., Sutton, S., & Marteau, T. M.",
+      "year": 2017,
+      "journal": "Nature Human Behaviour",
+      "doi": "https://doi.org/10.1038/s41562-017-0140",
+      "cited_by_count": 344,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Hollands, G. J., Bignardi, G., Johnston, M., Kelly, M. P., Ogilvie, D., Petticrew, M., Prestwich, A., Shemilt, I., Sutton, S., & Marteau, T. M. (2017). The TIPPME intervention typology for changing environments to change behaviour. *Nature Human Behaviour*. https://doi.org/10.1038/s41562-017-0140",
+      "openalex_id": "https://openalex.org/W2626385727",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.8077334761619568
+        },
+        {
+          "name": "CLARITY",
+          "score": 0.8020210862159729
+        },
+        {
+          "name": "Typology",
+          "score": 0.7885855436325073
+        },
+        {
+          "name": "Choice architecture",
+          "score": 0.6342123746871948
+        },
+        {
+          "name": "Intervention (counseling)",
+          "score": 0.5736116766929626
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Interdependence as a Frame for Assistive Technology Research and Design",
+      "authors": "Bennett, C. L., Brady, E., & Branham, S.",
+      "year": 2018,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3234695.3236348",
+      "cited_by_count": 344,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3234695.3236348",
+      "apa_citation": "Bennett, C. L., Brady, E., & Branham, S. (2018). Interdependence as a Frame for Assistive Technology Research and Design. *Unknown Source*. https://doi.org/10.1145/3234695.3236348",
+      "openalex_id": "https://openalex.org/W2896226941",
+      "abstract": "In this paper, we describe interdependence for assistive technology design, a frame developed to complement the traditional focus on independence in the Assistive Technology field. Interdependence emphasizes collaborative access and people with disabilities' important and often understated contribution in these efforts. We lay the foundation of this frame with literature from the academic discipline of Disability Studies and popular media contributed by contemporary disability justice activists....",
+      "concepts": [
+        {
+          "name": "Frame (networking)",
+          "score": 0.6788787841796875
+        },
+        {
+          "name": "Assistive technology",
+          "score": 0.6652005314826965
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5172324776649475
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.490130752325058
+        },
+        {
+          "name": "Foundation (evidence)",
+          "score": 0.4571440517902374
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The 2020 skyrmionics roadmap",
+      "authors": "Back, C., Cros, V., Ebert, H., Everschor-Sitte, K., Fert, A., Garst, M., Ma, T., Mankovsky, S., Monchesky, T. L., Mostovoy, M., Nagaosa, N., Parkin, S. S. P., Pfleiderer, C., Reyren, N., Rosch, A., Taguchi, Y., Tokura, Y., Bergmann, K. v., & Zang, J.",
+      "year": 2020,
+      "journal": "Journal of Physics D Applied Physics",
+      "doi": "https://doi.org/10.1088/1361-6463/ab8418",
+      "cited_by_count": 342,
+      "is_open_access": true,
+      "oa_url": "https://iopscience.iop.org/article/10.1088/1361-6463/ab8418/pdf",
+      "apa_citation": "Back, C., Cros, V., Ebert, H., Everschor-Sitte, K., Fert, A., Garst, M., Ma, T., Mankovsky, S., Monchesky, T. L., Mostovoy, M., Nagaosa, N., Parkin, S. S. P., Pfleiderer, C., Reyren, N., Rosch, A., Taguchi, Y., Tokura, Y., Bergmann, K. v., & Zang, J. (2020). The 2020 skyrmionics roadmap. *Journal of Physics D Applied Physics*. https://doi.org/10.1088/1361-6463/ab8418",
+      "openalex_id": "https://openalex.org/W2997757629",
+      "abstract": "Abstract The notion of non-trivial topological winding in condensed matter systems represents a major area of present-day theoretical and experimental research. Magnetic materials offer a versatile platform that is particularly amenable for the exploration of topological spin solitons in real space such as skyrmions. First identified in non-centrosymmetric bulk materials, the rapidly growing zoology of materials systems hosting skyrmions and related topological spin solitons includes bulk compou...",
+      "concepts": [],
+      "type": "article"
+    },
+    {
+      "title": "Harnessing Different Motivational Frames via Mobile Phones to Promote Daily Physical Activity and Reduce Sedentary Behavior in Aging Adults",
+      "authors": "King, ­. C., Hekler, E. B., Grieco, L. A., Winter, S. J., Sheats, J. L., Buman, M. P., Banerjee, B., Robinson, T. N., & Cirimele, J.",
+      "year": 2013,
+      "journal": "PLoS ONE",
+      "doi": "https://doi.org/10.1371/journal.pone.0062613",
+      "cited_by_count": 341,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0062613&type=printable",
+      "apa_citation": "King, ­. C., Hekler, E. B., Grieco, L. A., Winter, S. J., Sheats, J. L., Buman, M. P., Banerjee, B., Robinson, T. N., & Cirimele, J. (2013). Harnessing Different Motivational Frames via Mobile Phones to Promote Daily Physical Activity and Reduce Sedentary Behavior in Aging Adults. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0062613",
+      "openalex_id": "https://openalex.org/W1987543638",
+      "abstract": "Mobile devices are a promising channel for delivering just-in-time guidance and support for improving key daily health behaviors. Despite an explosion of mobile phone applications aimed at physical activity and other health behaviors, few have been based on theoretically derived constructs and empirical evidence. Eighty adults ages 45 years and older who were insufficiently physically active, engaged in prolonged daily sitting, and were new to smartphone technology, participated in iterative des...",
+      "concepts": [
+        {
+          "name": "Sitting",
+          "score": 0.6389296650886536
+        },
+        {
+          "name": "Sedentary behavior",
+          "score": 0.6209850907325745
+        },
+        {
+          "name": "Physical activity",
+          "score": 0.521469235420227
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5056462287902832
+        },
+        {
+          "name": "Intervention (counseling)",
+          "score": 0.49738386273384094
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Essence of Dynamic Capabilities and their Measurement",
+      "authors": "Laaksonen, O., & Peltoniemi, M.",
+      "year": 2016,
+      "journal": "International Journal of Management Reviews",
+      "doi": "https://doi.org/10.1111/ijmr.12122",
+      "cited_by_count": 336,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ijmr.12122",
+      "apa_citation": "Laaksonen, O., & Peltoniemi, M. (2016). The Essence of Dynamic Capabilities and their Measurement. *International Journal of Management Reviews*. https://doi.org/10.1111/ijmr.12122",
+      "openalex_id": "https://openalex.org/W2522740612",
+      "abstract": "Abstract The growing popularity of explaining firm performance through dynamic capabilities has motivated plenty of conceptual development in the field. However, empirical approaches to measuring dynamic capabilities have so far not been under comprehensive scrutiny. The authors; purpose is to assess the extent to which different ways of measuring dynamic capabilities in quantitative studies correspond to the theoretical essence of the concept, and develop recommendations for future research. Th...",
+      "concepts": [
+        {
+          "name": "Dynamic capabilities",
+          "score": 0.8329616189002991
+        },
+        {
+          "name": "Scrutiny",
+          "score": 0.7666639089584351
+        },
+        {
+          "name": "Popularity",
+          "score": 0.7455458641052246
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5885383486747742
+        },
+        {
+          "name": "Quality (philosophy)",
+          "score": 0.5365121364593506
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Organizations Driving Positive Social Change",
+      "authors": "Stephan, U., Patterson, M., Kelly, C., & Mair, J.",
+      "year": 2016,
+      "journal": "Journal of Management",
+      "doi": "https://doi.org/10.1177/0149206316633268",
+      "cited_by_count": 335,
+      "is_open_access": true,
+      "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/0149206316633268",
+      "apa_citation": "Stephan, U., Patterson, M., Kelly, C., & Mair, J. (2016). Organizations Driving Positive Social Change. *Journal of Management*. https://doi.org/10.1177/0149206316633268",
+      "openalex_id": "https://openalex.org/W2322424120",
+      "abstract": "Academic and practitioner interest in how market-based organizations can drive positive social change (PSC) is steadily growing. This paper helps to recast how organizations relate to society. It integrates research on projects stimulating PSC—the transformational processes to advance societal well-being—that is fragmented across different streams of research in management and related disciplines. Focusing on the mechanisms at play in how organizations and their projects affect change in targets...",
+      "concepts": [
+        {
+          "name": "Transformational leadership",
+          "score": 0.614784836769104
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.45527878403663635
+        },
+        {
+          "name": "Conceptual framework",
+          "score": 0.43629902601242065
+        },
+        {
+          "name": "Categorization",
+          "score": 0.4271738529205322
+        },
+        {
+          "name": "Business",
+          "score": 0.3681148588657379
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "HESS Opinions: Incubating deep-learning-powered hydrologic science advances as a community",
+      "authors": "Shen, C., Laloy, E., Elshorbagy, A., Albert, A., Bales, J., Chang, F., Ganguly, S., Hsu, K., Kifer, D., Fang, Z., Fang, K., Li, D., Li, X., & Tsai, W.",
+      "year": 2018,
+      "journal": "Hydrology and earth system sciences",
+      "doi": "https://doi.org/10.5194/hess-22-5639-2018",
+      "cited_by_count": 333,
+      "is_open_access": true,
+      "oa_url": "https://hess.copernicus.org/articles/22/5639/2018/hess-22-5639-2018.pdf",
+      "apa_citation": "Shen, C., Laloy, E., Elshorbagy, A., Albert, A., Bales, J., Chang, F., Ganguly, S., Hsu, K., Kifer, D., Fang, Z., Fang, K., Li, D., Li, X., & Tsai, W. (2018). HESS Opinions: Incubating deep-learning-powered hydrologic science advances as a community. *Hydrology and earth system sciences*. https://doi.org/10.5194/hess-22-5639-2018",
+      "openalex_id": "https://openalex.org/W2898661956",
+      "abstract": "Abstract. Recently, deep learning (DL) has emerged as a revolutionary and versatile tool transforming industry applications and generating new and improved capabilities for scientific discovery and model building. The adoption of DL in hydrology has so far been gradual, but the field is now ripe for breakthroughs. This paper suggests that DL-based methods can open up a complementary avenue toward knowledge discovery in hydrologic sciences. In the new avenue, machine-learning algorithms present c...",
+      "concepts": [
+        {
+          "name": "Grassroots",
+          "score": 0.7392803430557251
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5840730667114258
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5824483633041382
+        },
+        {
+          "name": "Data science",
+          "score": 0.572547972202301
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.5185892581939697
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Socio-Demographic and Psychological Predictors of Residential Energy Consumption: A Comprehensive Review",
+      "authors": "Frederiks, E. R., Stenner, K., & Hobman, E. V.",
+      "year": 2015,
+      "journal": "Energies",
+      "doi": "https://doi.org/10.3390/en8010573",
+      "cited_by_count": 332,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1996-1073/8/1/573/pdf?version=1426589685",
+      "apa_citation": "Frederiks, E. R., Stenner, K., & Hobman, E. V. (2015). The Socio-Demographic and Psychological Predictors of Residential Energy Consumption: A Comprehensive Review. *Energies*. https://doi.org/10.3390/en8010573",
+      "openalex_id": "https://openalex.org/W1973823147",
+      "abstract": "This article provides a comprehensive review of theory and research on the individual-level predictors of household energy usage. Drawing on literature from across the social sciences, we examine two broad categories of variables that have been identified as potentially important for explaining variability in energy consumption and conservation: socio-demographic factors (e.g., income, employment status, dwelling type/size, home ownership, household size, stage of family life cycle) and psycholo...",
+      "concepts": [
+        {
+          "name": "Multitude",
+          "score": 0.6207194924354553
+        },
+        {
+          "name": "Consumption (sociology)",
+          "score": 0.5969832539558411
+        },
+        {
+          "name": "Empirical research",
+          "score": 0.5278964638710022
+        },
+        {
+          "name": "Psychology",
+          "score": 0.4968164265155792
+        },
+        {
+          "name": "Energy (signal processing)",
+          "score": 0.4485057592391968
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "AMBITION AND DIFFERENTIATION IN THE 2015 PARIS AGREEMENT: INTERPRETATIVE POSSIBILITIES AND UNDERLYING POLITICS",
+      "authors": "Rajamani, L.",
+      "year": 2016,
+      "journal": "International and Comparative Law Quarterly",
+      "doi": "https://doi.org/10.1017/s0020589316000130",
+      "cited_by_count": 330,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CD4237FABBA8B88854F093BC02453960/S0020589316000130a.pdf/div-class-title-ambition-and-differentiation-in-the-2015-paris-agreement-interpretative-possibilities-and-underlying-politics-div.pdf",
+      "apa_citation": "Rajamani, L. (2016). AMBITION AND DIFFERENTIATION IN THE 2015 PARIS AGREEMENT: INTERPRETATIVE POSSIBILITIES AND UNDERLYING POLITICS. *International and Comparative Law Quarterly*. https://doi.org/10.1017/s0020589316000130",
+      "openalex_id": "https://openalex.org/W2313966001",
+      "abstract": "Abstract The 2015 Paris Agreement represents a historic achievement in multilateral diplomacy. After years of deeply discordant negotiations, Parties harnessed the political will necessary to arrive at a climate change agreement that strikes a careful balance between ambition and differentiation. The Paris Agreement contains aspirational goals, binding obligations of conduct in relation to mitigation, a rigorous system of oversight, and a nuanced form of differentiation between developed and dev...",
+      "concepts": [
+        {
+          "name": "Agreement",
+          "score": 0.8559772968292236
+        },
+        {
+          "name": "Negotiation",
+          "score": 0.8184348344802856
+        },
+        {
+          "name": "Politics",
+          "score": 0.7567355632781982
+        },
+        {
+          "name": "Diplomacy",
+          "score": 0.6811425685882568
+        },
+        {
+          "name": "Political science",
+          "score": 0.6116207838058472
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The politics of decarbonization and the catalytic impact of subnational climate experiments",
+      "authors": "Bernstein, S., & Hoffmann, M. J.",
+      "year": 2018,
+      "journal": "Policy Sciences",
+      "doi": "https://doi.org/10.1007/s11077-018-9314-8",
+      "cited_by_count": 328,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11077-018-9314-8.pdf",
+      "apa_citation": "Bernstein, S., & Hoffmann, M. J. (2018). The politics of decarbonization and the catalytic impact of subnational climate experiments. *Policy Sciences*. https://doi.org/10.1007/s11077-018-9314-8",
+      "openalex_id": "https://openalex.org/W2793216887",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Climate governance",
+          "score": 0.7704281806945801
+        },
+        {
+          "name": "Corporate governance",
+          "score": 0.7170635461807251
+        },
+        {
+          "name": "Politics",
+          "score": 0.6415008902549744
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5468681454658508
+        },
+        {
+          "name": "Normalization (sociology)",
+          "score": 0.5450669527053833
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Nudge, not sludge",
+      "authors": "Thaler, R. H.",
+      "year": 2018,
+      "journal": "Science",
+      "doi": "https://doi.org/10.1126/science.aau9241",
+      "cited_by_count": 324,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Thaler, R. H. (2018). Nudge, not sludge. *Science*. https://doi.org/10.1126/science.aau9241",
+      "openalex_id": "https://openalex.org/W2885758941",
+      "abstract": "For some, the world is becoming increasingly complicated in that there are ever greater responsibilities, from selecting health insurance to figuring out how much to save for retirement. Ten years ago, my friend (and Harvard law professor) Cass Sunstein and I published a book called Nudge: Improving Decisions About Health, Wealth, and Happiness that offered a simple idea. By improving the environment in which people choose—what we call the “choice architecture”—they can make wiser choices withou...",
+      "concepts": [
+        {
+          "name": "Choice architecture",
+          "score": 0.684270977973938
+        },
+        {
+          "name": "Nudge theory",
+          "score": 0.6798370480537415
+        },
+        {
+          "name": "Happiness",
+          "score": 0.6664507389068604
+        },
+        {
+          "name": "Prosocial behavior",
+          "score": 0.5031418204307556
+        },
+        {
+          "name": "Simple (philosophy)",
+          "score": 0.4842493236064911
+        }
+      ],
+      "type": "editorial"
+    }
+  ]
+}

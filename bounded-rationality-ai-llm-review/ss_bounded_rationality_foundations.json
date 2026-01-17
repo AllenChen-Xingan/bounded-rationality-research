@@ -1,0 +1,1042 @@
+{
+  "query": "bounded rationality Herbert Simon satisficing",
+  "total_count": 146,
+  "offset": 0,
+  "limit": 50,
+  "search_date": "2026-01-17T12:49:27.704157",
+  "filters": {
+    "field": "Psychology",
+    "year": null,
+    "min_citations": null,
+    "open_access": false
+  },
+  "results": [
+    {
+      "title": "Mining full‐text journal articles to assess obliteration by incorporation: Herbert A. Simon's concepts of bounded rationality and satisficing in economics, management, and psychology",
+      "authors": "McCain, K.",
+      "year": 2015,
+      "journal": "J. Assoc. Inf. Sci. Technol.",
+      "doi": "https://doi.org/10.1002/asi.23335",
+      "cited_by_count": 16,
+      "influential_citations": 2,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "McCain, K. (2015). Mining full‐text journal articles to assess obliteration by incorporation: Herbert A. Simon's concepts of bounded rationality and satisficing in economics, management, and psychology. *J. Assoc. Inf. Sci. Technol.*. https://doi.org/10.1002/asi.23335",
+      "semantic_scholar_id": "484be4f88d61be30a662f7f5024d0aad21e8f0ac",
+      "url": "https://www.semanticscholar.org/paper/484be4f88d61be30a662f7f5024d0aad21e8f0ac",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Computer Science",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Maps of Bounded Rationality: Psychology for Behavioral Economics",
+      "authors": "Kahneman, D.",
+      "year": 2003,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1257/000282803322655392",
+      "cited_by_count": 5197,
+      "influential_citations": 370,
+      "is_open_access": true,
+      "oa_url": "https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.202.2907&rep=rep1&type=pdf",
+      "apa_citation": "Kahneman, D. (2003). Maps of Bounded Rationality: Psychology for Behavioral Economics. *Unknown Source*. https://doi.org/10.1257/000282803322655392",
+      "semantic_scholar_id": "674aae795b11a895e5fc2699a5b97fcb725cedfa",
+      "url": "https://www.semanticscholar.org/paper/674aae795b11a895e5fc2699a5b97fcb725cedfa",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Decision Making Under Pressure and Constraints: Bounded Rationality",
+      "authors": "Kirlik, A., & Bertel, S.",
+      "year": 2010,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1002/9780470400531.EORMS0229",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kirlik, A., & Bertel, S. (2010). Decision Making Under Pressure and Constraints: Bounded Rationality. *Unknown Source*. https://doi.org/10.1002/9780470400531.EORMS0229",
+      "semantic_scholar_id": "34f596d1f8193b9e1c2ecdd1ba5523061ad51e76",
+      "url": "https://www.semanticscholar.org/paper/34f596d1f8193b9e1c2ecdd1ba5523061ad51e76",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Decision-Making Dynamics in Generative AI Environments",
+      "authors": "Sakunia, D., & Parida, B.",
+      "year": 2025,
+      "journal": "Journal of Innovation Management",
+      "doi": "https://doi.org/10.24840/2183-0606_013.002_l002",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Sakunia, D., & Parida, B. (2025). Decision-Making Dynamics in Generative AI Environments. *Journal of Innovation Management*. https://doi.org/10.24840/2183-0606_013.002_l002",
+      "semantic_scholar_id": "b64222e8d3e873985a473889641bcb47b09790d6",
+      "url": "https://www.semanticscholar.org/paper/b64222e8d3e873985a473889641bcb47b09790d6",
+      "abstract": "This essay examines the shifting nature of decision-making in generative AI environments through a teaching-focused perspective, grounded in real classroom experiences at IIT Delhi. Incorporating interviews, classroom discussions, and foundational theories from consumer behavior and cognitive psychology, the authors explore how individuals interact with AI-generated content under constraints such as time, energy, and situational context. The analysis reveals how users alternate between \"satisfic...",
+      "fields": [
+        "Computer Science",
+        "Education",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Rationality and the True Human Condition",
+      "authors": "Sun, R.",
+      "year": 2016,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1057/9781137442505_5",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Sun, R. (2016). Rationality and the True Human Condition. *Unknown Source*. https://doi.org/10.1057/9781137442505_5",
+      "semantic_scholar_id": "5494dd0b38455301c5f7d66891a6548b9c9571e9",
+      "url": "https://www.semanticscholar.org/paper/5494dd0b38455301c5f7d66891a6548b9c9571e9",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Philosophy",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Modeling fast-and-frugal heuristics.",
+      "authors": "Wang, Y., Luan, S., & Gigerenzer, G.",
+      "year": 2022,
+      "journal": "PsyCh Journal",
+      "doi": "https://doi.org/10.1002/pchj.576",
+      "cited_by_count": 10,
+      "influential_citations": 2,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Wang, Y., Luan, S., & Gigerenzer, G. (2022). Modeling fast-and-frugal heuristics.. *PsyCh Journal*. https://doi.org/10.1002/pchj.576",
+      "semantic_scholar_id": "af04ef6ae50c2c551063f2a60605828304528476",
+      "url": "https://www.semanticscholar.org/paper/af04ef6ae50c2c551063f2a60605828304528476",
+      "abstract": "Heuristics are simple rules that experts and laypeople rely on to make decisions under uncertainty as opposed to situations with calculable risk. The research program on fast-and-frugal heuristics studies formal models of heuristics and is motivated by Herbert Simon's seminal work on bounded rationality and satisficing. In this article, we first introduce the major theoretical principles (e.g., ecological rationality) and research approaches (e.g., competitive testing) that have been adopted in ...",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Book Reviews",
+      "authors": "Comfort, L.",
+      "year": 2008,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1080/13876980701837764",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Comfort, L. (2008). Book Reviews. *Unknown Source*. https://doi.org/10.1080/13876980701837764",
+      "semantic_scholar_id": "d7d311954cf1a673b0b5b98bee2f9a7938077058",
+      "url": "https://www.semanticscholar.org/paper/d7d311954cf1a673b0b5b98bee2f9a7938077058",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Intuition and Creativity",
+      "authors": "Styhre, A., & Sundgren, M.",
+      "year": 2005,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1057/9780230505575_6",
+      "cited_by_count": 2,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Styhre, A., & Sundgren, M. (2005). Intuition and Creativity. *Unknown Source*. https://doi.org/10.1057/9780230505575_6",
+      "semantic_scholar_id": "3aefce1355b127aecf42842b796edf3e3d463d1e",
+      "url": "https://www.semanticscholar.org/paper/3aefce1355b127aecf42842b796edf3e3d463d1e",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rationality and Cognitive Bias: A Meta-Synthetic Framework for Behavioral Economics",
+      "authors": "Wang, X.",
+      "year": 2025,
+      "journal": "Information Systems and Economics",
+      "doi": "https://doi.org/10.23977/infse.2025.060218",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Wang, X. (2025). Bounded Rationality and Cognitive Bias: A Meta-Synthetic Framework for Behavioral Economics. *Information Systems and Economics*. https://doi.org/10.23977/infse.2025.060218",
+      "semantic_scholar_id": "1beb4e7ed135efa5f9d947faf086ce15e049a4a6",
+      "url": "https://www.semanticscholar.org/paper/1beb4e7ed135efa5f9d947faf086ce15e049a4a6",
+      "abstract": ": The classical economic model of homo economicus has shaped modern economics through its mathematical elegance but at the cost of psychological realism. Over seven decades, an alternative vision has emerged: the human decision-maker as a boundedly rational organism who adapts to uncertainty through heuristics, satisficing, and selective attention. This paper develops a comprehensive meta-synthesis linking bounded rationality and cognitive bias across theoretical, empirical, and institutional do...",
+      "fields": [
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bridging the Gap between the Normative and the Descriptive: Bounded Epistemic Rationality",
+      "authors": "Tomat, N.",
+      "year": 2024,
+      "journal": "Interdisciplinary Description of Complex Systems",
+      "doi": "https://doi.org/10.7906/indecs.22.1.6",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Tomat, N. (2024). Bridging the Gap between the Normative and the Descriptive: Bounded Epistemic Rationality. *Interdisciplinary Description of Complex Systems*. https://doi.org/10.7906/indecs.22.1.6",
+      "semantic_scholar_id": "a797479eacda332b14daf185f601de8394d4565d",
+      "url": "https://www.semanticscholar.org/paper/a797479eacda332b14daf185f601de8394d4565d",
+      "abstract": "The aim of the article is to propose bounded epistemic rationality as a concept that blurs the divide between normative and descriptive approaches to the study of rationality. I illustrate the contrast between philosophy as a normative discipline and psychology as the empirical study of cognition and show that unattainable standards and the arbitration problem pose a challenge for normative theories of rationality. I then outline three possible types of relations between normative and descriptiv...",
+      "fields": [
+        "Philosophy",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rationality and Organizational Influence: Herbert Simon and the Behavioral Revolution",
+      "authors": "Mingus, M.",
+      "year": 2006,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1201/9781420016918.CH4",
+      "cited_by_count": 6,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Mingus, M. (2006). Bounded Rationality and Organizational Influence: Herbert Simon and the Behavioral Revolution. *Unknown Source*. https://doi.org/10.1201/9781420016918.CH4",
+      "semantic_scholar_id": "4245f30a955fabebe1189f94e97184fca712c7c7",
+      "url": "https://www.semanticscholar.org/paper/4245f30a955fabebe1189f94e97184fca712c7c7",
+      "abstract": "",
+      "fields": [
+        "Sociology",
+        "Psychology",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rationality and Organizational Influence: Herbert Simon and the Behavioral Revolution",
+      "authors": "Morçöl, G.",
+      "year": 2006,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1201/9781420016918-10",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Morçöl, G. (2006). Bounded Rationality and Organizational Influence: Herbert Simon and the Behavioral Revolution. *Unknown Source*. https://doi.org/10.1201/9781420016918-10",
+      "semantic_scholar_id": "2cc3a77f812e8f7b2a067023898e69ddf280dbc4",
+      "url": "https://www.semanticscholar.org/paper/2cc3a77f812e8f7b2a067023898e69ddf280dbc4",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Psychology",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded rationality, enactive problem solving, and the neuroscience of social interaction",
+      "authors": "Viale, R., Gallagher, S., & Gallese, V.",
+      "year": 2023,
+      "journal": "Frontiers in Psychology",
+      "doi": "https://doi.org/10.3389/fpsyg.2023.1152866",
+      "cited_by_count": 14,
+      "influential_citations": 0,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2023.1152866/pdf",
+      "apa_citation": "Viale, R., Gallagher, S., & Gallese, V. (2023). Bounded rationality, enactive problem solving, and the neuroscience of social interaction. *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2023.1152866",
+      "semantic_scholar_id": "b78eea950956c542d87a2d1893face468bfe1fc7",
+      "url": "https://www.semanticscholar.org/paper/b78eea950956c542d87a2d1893face468bfe1fc7",
+      "abstract": "This article aims to show that there is an alternative way to explain human action with respect to the bottlenecks of the psychology of decision making. The empirical study of human behaviour from mid-20th century to date has mainly developed by looking at a normative model of decision making. In particular Subjective Expected Utility (SEU) decision making, which stems from the subjective expected utility theory of Savage (1954) that itself extended the analysis by Von Neumann and Morgenstern (1...",
+      "fields": [
+        "Medicine",
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Paths in contemporary economics and sciences of artificial that originate from Simon’s bounded rationality approach",
+      "authors": "Egidi, M.",
+      "year": 2017,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.13133/2037-3643_70.280_2",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Egidi, M. (2017). Paths in contemporary economics and sciences of artificial that originate from Simon’s bounded rationality approach. *Unknown Source*. https://doi.org/10.13133/2037-3643_70.280_2",
+      "semantic_scholar_id": "721232b16158c57f972e6da797f561299cd574f0",
+      "url": "https://www.semanticscholar.org/paper/721232b16158c57f972e6da797f561299cd574f0",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Models of Bounded Rationality, Volume 1: Economic Analysis and Public Policy",
+      "authors": "Simon, H.",
+      "year": 1982,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 71,
+      "influential_citations": 4,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Simon, H. (1982). Models of Bounded Rationality, Volume 1: Economic Analysis and Public Policy. *Unknown Source*.",
+      "semantic_scholar_id": "afad79c0171bbce74ae060dcf60c553d2d544d1f",
+      "url": "https://www.semanticscholar.org/paper/afad79c0171bbce74ae060dcf60c553d2d544d1f",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Sociology",
+        "Economics",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Simon on Social Identification: Two Connections with Bounded Rationality",
+      "authors": "Koumakhov, R.",
+      "year": 2016,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1057/9781137442505_12",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Koumakhov, R. (2016). Simon on Social Identification: Two Connections with Bounded Rationality. *Unknown Source*. https://doi.org/10.1057/9781137442505_12",
+      "semantic_scholar_id": "d3758b34f2013a0ae5021591c3771cf211a022c7",
+      "url": "https://www.semanticscholar.org/paper/d3758b34f2013a0ae5021591c3771cf211a022c7",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Philosophy",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Applying bounded rationality to information disposition: development of a risk/reward heuristic",
+      "authors": "Barragan, S. P.",
+      "year": 2022,
+      "journal": "Records Management Journal",
+      "doi": "https://doi.org/10.1108/rmj-09-2021-0035",
+      "cited_by_count": 2,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Barragan, S. P. (2022). Applying bounded rationality to information disposition: development of a risk/reward heuristic. *Records Management Journal*. https://doi.org/10.1108/rmj-09-2021-0035",
+      "semantic_scholar_id": "c20ba0ab14ed446b27aeba61c5f48b92e1f59dbb",
+      "url": "https://www.semanticscholar.org/paper/c20ba0ab14ed446b27aeba61c5f48b92e1f59dbb",
+      "abstract": "\nPurpose\nThis paper aims to examine the implications of applying Herbert Simon’s bounded rationality to records and information management (RIM) and the possibility that a risk/reward heuristic may be part of the disposition decision-making cognitive process. This in turn may improve the understanding of disposition and its suboptimal results and offer alternatives in understanding why certain behaviors exist around keeping information beyond its retention; and to possibly alter this behavior. T...",
+      "fields": [
+        "Business",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "On simulating Simon: His monomania, and its sources in bounded rationality 1 The Editors have learnt",
+      "authors": "Simon, H.",
+      "year": 2001,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1016/S0039-3681(01)00013-9",
+      "cited_by_count": 27,
+      "influential_citations": 2,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Simon, H. (2001). On simulating Simon: His monomania, and its sources in bounded rationality 1 The Editors have learnt. *Unknown Source*. https://doi.org/10.1016/S0039-3681(01)00013-9",
+      "semantic_scholar_id": "c8ca063ff34a4dddfae8d78f159cacfab58173f5",
+      "url": "https://www.semanticscholar.org/paper/c8ca063ff34a4dddfae8d78f159cacfab58173f5",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Psychology",
+        "Philosophy",
+        "History"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "A tale of paradigm clash: Simon, situated cognition and the interpretation of bounded rationality",
+      "authors": "Petracca, E.",
+      "year": 2015,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Petracca, E. (2015). A tale of paradigm clash: Simon, situated cognition and the interpretation of bounded rationality. *Unknown Source*.",
+      "semantic_scholar_id": "8409740682b4b218a605a625165a5b18b93a0f93",
+      "url": "https://www.semanticscholar.org/paper/8409740682b4b218a605a625165a5b18b93a0f93",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Philosophy",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "\"Routines, Bounded Rationality and Reflexivity: Where Simon Meets Critical Realists\"",
+      "authors": "Koumakhov, R., & Daoud, A.",
+      "year": 2015,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.5465/AMBPP.2015.13425ABSTRACT",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Koumakhov, R., & Daoud, A. (2015). \"Routines, Bounded Rationality and Reflexivity: Where Simon Meets Critical Realists\". *Unknown Source*. https://doi.org/10.5465/AMBPP.2015.13425ABSTRACT",
+      "semantic_scholar_id": "f9046e3d7982bef6eeca80d0c363ad1bc767270e",
+      "url": "https://www.semanticscholar.org/paper/f9046e3d7982bef6eeca80d0c363ad1bc767270e",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Utilization of Present Bias Based on Bounded Rationality",
+      "authors": "Sun, Y.",
+      "year": 2020,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.23977/ICEMGD2020.026",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Sun, Y. (2020). The Utilization of Present Bias Based on Bounded Rationality. *Unknown Source*. https://doi.org/10.23977/ICEMGD2020.026",
+      "semantic_scholar_id": "9f98005e380f72131a39ad6a9b12fefb079b3ac6",
+      "url": "https://www.semanticscholar.org/paper/9f98005e380f72131a39ad6a9b12fefb079b3ac6",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Psychology",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded rationality: The adaptive toolbox",
+      "authors": "Gigerenzer, G., & Selten, R.",
+      "year": 2000,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 2329,
+      "influential_citations": 54,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gigerenzer, G., & Selten, R. (2000). Bounded rationality: The adaptive toolbox. *Unknown Source*.",
+      "semantic_scholar_id": "44dee6ef543361b7c0030b603839637edab03048",
+      "url": "https://www.semanticscholar.org/paper/44dee6ef543361b7c0030b603839637edab03048",
+      "abstract": "",
+      "fields": [
+        "Sociology",
+        "Philosophy",
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded rationality and satisficing in young people's Web-based decision making",
+      "authors": "Agosto, D. E.",
+      "year": 2002,
+      "journal": "J. Assoc. Inf. Sci. Technol.",
+      "doi": "https://doi.org/10.1002/ASI.10024",
+      "cited_by_count": 211,
+      "influential_citations": 26,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Agosto, D. E. (2002). Bounded rationality and satisficing in young people's Web-based decision making. *J. Assoc. Inf. Sci. Technol.*. https://doi.org/10.1002/ASI.10024",
+      "semantic_scholar_id": "bae760e62f68c168da8b3ae401dbbfaa5ffaeced",
+      "url": "https://www.semanticscholar.org/paper/bae760e62f68c168da8b3ae401dbbfaa5ffaeced",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Search persistence and failure on the web: a \"bounded rationality\" and \"satisficing\" analysis",
+      "authors": "Mansourian, Y., & Ford, N.",
+      "year": 2007,
+      "journal": "J. Documentation",
+      "doi": "https://doi.org/10.1108/00220410710827754",
+      "cited_by_count": 66,
+      "influential_citations": 6,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Mansourian, Y., & Ford, N. (2007). Search persistence and failure on the web: a \"bounded rationality\" and \"satisficing\" analysis. *J. Documentation*. https://doi.org/10.1108/00220410710827754",
+      "semantic_scholar_id": "2998e3fd5c1b9b85f25050447ad005d8b708d46b",
+      "url": "https://www.semanticscholar.org/paper/2998e3fd5c1b9b85f25050447ad005d8b708d46b",
+      "abstract": "",
+      "fields": [
+        "Sociology",
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Boundedly Rational Decision-Making under Certainty and Uncertainty: Some Reflections on Herbert Simon",
+      "authors": "Pingle, M.",
+      "year": 2016,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1057/9781137442505_6",
+      "cited_by_count": 2,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Pingle, M. (2016). Boundedly Rational Decision-Making under Certainty and Uncertainty: Some Reflections on Herbert Simon. *Unknown Source*. https://doi.org/10.1057/9781137442505_6",
+      "semantic_scholar_id": "2166560aa247871a2233e74c9e93573dd65ffa5a",
+      "url": "https://www.semanticscholar.org/paper/2166560aa247871a2233e74c9e93573dd65ffa5a",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Philosophy",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "From Bounded Rationality to Expertise",
+      "authors": "Gobet, F.",
+      "year": 2016,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1057/9781137442505_9",
+      "cited_by_count": 4,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gobet, F. (2016). From Bounded Rationality to Expertise. *Unknown Source*. https://doi.org/10.1057/9781137442505_9",
+      "semantic_scholar_id": "2fc9a2fd4b012a24c76d1878a251ce1adf668d13",
+      "url": "https://www.semanticscholar.org/paper/2fc9a2fd4b012a24c76d1878a251ce1adf668d13",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Heurísticas no Estudo das Decisões Econômicas: Contribuições de Herbert Simon, Daniel Kahneman",
+      "authors": "Tversky, A., & Sbicca, A.",
+      "year": 2014,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1590/S0101-41612014000300006",
+      "cited_by_count": 11,
+      "influential_citations": 1,
+      "is_open_access": true,
+      "oa_url": "http://www.scielo.br/pdf/ee/v44n3/06.pdf",
+      "apa_citation": "Tversky, A., & Sbicca, A. (2014). Heurísticas no Estudo das Decisões Econômicas: Contribuições de Herbert Simon, Daniel Kahneman. *Unknown Source*. https://doi.org/10.1590/S0101-41612014000300006",
+      "semantic_scholar_id": "925201aa917eb6f0b975f254d869f1bce170b643",
+      "url": "https://www.semanticscholar.org/paper/925201aa917eb6f0b975f254d869f1bce170b643",
+      "abstract": "Herbert Simon disseminated his bounded rationality approach in his vast academic production. The recognition of the complex environment and the cognitive limits led him to study about the use of heuristics in the decision-making. Around this idea, a new path to the study of human decisions has been developed. More recently, Daniel Kahneman and Amos Tversky have analysed the relation between heuristics and biases of behaviour, and this approach has gained great space in the academic world. This",
+      "fields": [
+        "Psychology",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Modelling Bounded Rationality in Organizations: Progress and Prospects†",
+      "authors": "Puranam, P., Stieglitz, N., Osman, M., & Pillutla, M.",
+      "year": 2015,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1080/19416520.2015.1024498",
+      "cited_by_count": 137,
+      "influential_citations": 9,
+      "is_open_access": true,
+      "oa_url": "https://qmro.qmul.ac.uk/xmlui/bitstream/123456789/10847/2/Osman%20Modelling%20Bounded%20Rationality%20in%20Organizations%3a%20Progress%20and%20Prospects%202015%20Accepted.pdf",
+      "apa_citation": "Puranam, P., Stieglitz, N., Osman, M., & Pillutla, M. (2015). Modelling Bounded Rationality in Organizations: Progress and Prospects†. *Unknown Source*. https://doi.org/10.1080/19416520.2015.1024498",
+      "semantic_scholar_id": "5b64e4d4ec99d95687d057be3ac983501f5f9211",
+      "url": "https://www.semanticscholar.org/paper/5b64e4d4ec99d95687d057be3ac983501f5f9211",
+      "abstract": "",
+      "fields": [
+        "Sociology",
+        "Business",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Modeling Bounded Rationality",
+      "authors": "Rubinstein, A.",
+      "year": 1998,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.2307/1060679",
+      "cited_by_count": 1297,
+      "influential_citations": 45,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Rubinstein, A. (1998). Modeling Bounded Rationality. *Unknown Source*. https://doi.org/10.2307/1060679",
+      "semantic_scholar_id": "1121ba93a18c557e769a9a58114acbbb3576582a",
+      "url": "https://www.semanticscholar.org/paper/1121ba93a18c557e769a9a58114acbbb3576582a",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The role of aspirations and aspirations adaptation in explaining satisficing and bounded rationality",
+      "authors": "Schwartz, H. H.",
+      "year": 2008,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1016/J.SOCEC.2006.12.063",
+      "cited_by_count": 6,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Schwartz, H. H. (2008). The role of aspirations and aspirations adaptation in explaining satisficing and bounded rationality. *Unknown Source*. https://doi.org/10.1016/J.SOCEC.2006.12.063",
+      "semantic_scholar_id": "8ad9bf936cb7344a590fa95449f877dbf965ccf5",
+      "url": "https://www.semanticscholar.org/paper/8ad9bf936cb7344a590fa95449f877dbf965ccf5",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Herbert Simon's Decision-Making Approach: Investigation of Cognitive Processes in Experts",
+      "authors": "Campitelli, G., & Gobet, F.",
+      "year": 2010,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1037/a0021256",
+      "cited_by_count": 109,
+      "influential_citations": 7,
+      "is_open_access": true,
+      "oa_url": "http://bura.brunel.ac.uk/bitstream/2438/4995/1/Fulltext.pdf",
+      "apa_citation": "Campitelli, G., & Gobet, F. (2010). Herbert Simon's Decision-Making Approach: Investigation of Cognitive Processes in Experts. *Unknown Source*. https://doi.org/10.1037/a0021256",
+      "semantic_scholar_id": "f9d0aac7254414d201b10d2f023aacb9755a6b35",
+      "url": "https://www.semanticscholar.org/paper/f9d0aac7254414d201b10d2f023aacb9755a6b35",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Models of Artificial Life - Herbert Simon and Evolutionary Computation",
+      "authors": "Pennock, R. T.",
+      "year": 2010,
+      "journal": "IEEE Symposium on Artificial Life",
+      "doi": "",
+      "cited_by_count": 2,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Pennock, R. T. (2010). Models of Artificial Life - Herbert Simon and Evolutionary Computation. *IEEE Symposium on Artificial Life*.",
+      "semantic_scholar_id": "5bacb9c7826f0a4009e0a94994224cd26680dcc8",
+      "url": "https://www.semanticscholar.org/paper/5bacb9c7826f0a4009e0a94994224cd26680dcc8",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Computer Science",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "A explicacao do processo cognitivo como atividade de resolver problemas em Herbert Simon",
+      "authors": "Chiappin, J. R., & Leister, C.",
+      "year": 2009,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Chiappin, J. R., & Leister, C. (2009). A explicacao do processo cognitivo como atividade de resolver problemas em Herbert Simon. *Unknown Source*.",
+      "semantic_scholar_id": "dd3f8f688b1968ce7c12074d2e106d73637c74c5",
+      "url": "https://www.semanticscholar.org/paper/dd3f8f688b1968ce7c12074d2e106d73637c74c5",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Special issue on “Bounded Rationality updated”",
+      "authors": "Novarese, M., & Viale, R.",
+      "year": 2014,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1007/S11299-014-0145-9",
+      "cited_by_count": 2,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Novarese, M., & Viale, R. (2014). Special issue on “Bounded Rationality updated”. *Unknown Source*. https://doi.org/10.1007/S11299-014-0145-9",
+      "semantic_scholar_id": "0e770a3e1cbb661f64f665356e89f8a8d3a14e7e",
+      "url": "https://www.semanticscholar.org/paper/0e770a3e1cbb661f64f665356e89f8a8d3a14e7e",
+      "abstract": "",
+      "fields": [
+        "Sociology",
+        "Psychology",
+        "Philosophy",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Satisficing: Integrating Two Traditions",
+      "authors": "Artinger, F. M., Gigerenzer, G., & Jacobs, P.",
+      "year": 2022,
+      "journal": "Journal of Economic Literature",
+      "doi": "https://doi.org/10.1257/jel.20201396",
+      "cited_by_count": 46,
+      "influential_citations": 1,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_3262700_18/component/file_3457640/150%20Gigerenzer_Satisficing_2022_Postprint_JH_final.pdf",
+      "apa_citation": "Artinger, F. M., Gigerenzer, G., & Jacobs, P. (2022). Satisficing: Integrating Two Traditions. *Journal of Economic Literature*. https://doi.org/10.1257/jel.20201396",
+      "semantic_scholar_id": "4e330fa2a0a76a0dacf4b7231cb56581a18436c1",
+      "url": "https://www.semanticscholar.org/paper/4e330fa2a0a76a0dacf4b7231cb56581a18436c1",
+      "abstract": "In 1955, Herbert Simon introduced the notion of satisficing: an agent satisfices by searching for an alternative that meets an aspiration level but does not optimize. We survey more than 60 years of advances in understanding satisficing in economics, psychology, and management, identifying two research traditions that address two classes of situations: under risk, satisficing is typically inferior to optimization strategies and modeled according to the neoclassical framework; under uncertainty, ...",
+      "fields": [
+        "Economics",
+        "Psychology",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Herbert A. Simon e o conceito de racionalidade: Limites e procedimentos (Herbert A. Simon and the Concept of Rationality: Boundaries and Procedures)",
+      "authors": "Barros, G.",
+      "year": 2007,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1590/S0101-31572010000300006",
+      "cited_by_count": 118,
+      "influential_citations": 9,
+      "is_open_access": true,
+      "oa_url": "https://www.scielo.br/j/rep/a/CWfwPPVWKvLrndfxR9vYFHL/?lang=en&format=pdf",
+      "apa_citation": "Barros, G. (2007). Herbert A. Simon e o conceito de racionalidade: Limites e procedimentos (Herbert A. Simon and the Concept of Rationality: Boundaries and Procedures). *Unknown Source*. https://doi.org/10.1590/S0101-31572010000300006",
+      "semantic_scholar_id": "3db4138e38575caac9548d98286c74649d021cb2",
+      "url": "https://www.semanticscholar.org/paper/3db4138e38575caac9548d98286c74649d021cb2",
+      "abstract": "This paper discusses Herbert A. Simon’s conception of rationality in two of its principal general definitions: bounded rationality and procedural rationality. It argues that the latter is the one that better synthesizes the author’s view about rational behavior and that the former fills mainly a critical function. They are complementarily used by Simon in this sense. In spite of that, it is argued that it is the low degree of specificity of the concept of bounded rationality one of the reasons f...",
+      "fields": [
+        "Philosophy",
+        "Psychology",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rationality and Politics",
+      "authors": "Bendor, J.",
+      "year": 2010,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1525/9780520945517",
+      "cited_by_count": 76,
+      "influential_citations": 4,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Bendor, J. (2010). Bounded Rationality and Politics. *Unknown Source*. https://doi.org/10.1525/9780520945517",
+      "semantic_scholar_id": "2576669b8afac29a73c55232f32dc55349588982",
+      "url": "https://www.semanticscholar.org/paper/2576669b8afac29a73c55232f32dc55349588982",
+      "abstract": "In \"Bounded Rationality and Politics\", Jonathan Bendor considers two schools of behavioral economics - the first guided by Tversky and Kahneman's work on heuristics and biases, which focuses on the mistakes people make in judgment and choice; the second as described by Gerd Gigerenzer's program on fast and frugal heuristics, which emphasizes the effectiveness of simple rules of thumb. Finding each of these radically incomplete, Bendor's illuminating analysis proposes Herbert Simon's pathbreaking...",
+      "fields": [
+        "Psychology",
+        "Political Science",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rationality, Emotions and Older Adult Decision Making: Not So Fast and Yet So Frugal",
+      "authors": "Hanoch, Y., Wood, S., & Rice, T.",
+      "year": 2007,
+      "journal": "Human Development",
+      "doi": "https://doi.org/10.1159/000109835",
+      "cited_by_count": 64,
+      "influential_citations": 3,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Hanoch, Y., Wood, S., & Rice, T. (2007). Bounded Rationality, Emotions and Older Adult Decision Making: Not So Fast and Yet So Frugal. *Human Development*. https://doi.org/10.1159/000109835",
+      "semantic_scholar_id": "c969ce7fb3f020cbb550181b238de1772ff97441",
+      "url": "https://www.semanticscholar.org/paper/c969ce7fb3f020cbb550181b238de1772ff97441",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rationality : Models of Fast and Frugal Inference",
+      "authors": "Gigerenzer, G.",
+      "year": 1997,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gigerenzer, G. (1997). Bounded Rationality : Models of Fast and Frugal Inference. *Unknown Source*.",
+      "semantic_scholar_id": "fa2e372a56940637b27c98a7f3bb884be84d9b55",
+      "url": "https://www.semanticscholar.org/paper/fa2e372a56940637b27c98a7f3bb884be84d9b55",
+      "abstract": "",
+      "fields": [
+        "Philosophy",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Roles of Bounded Rationality and Ethical Self-Efficacy in Online Shopping Orientation",
+      "authors": "Massad, V. J., & Berardelli, K.",
+      "year": 2016,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 7,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Massad, V. J., & Berardelli, K. (2016). The Roles of Bounded Rationality and Ethical Self-Efficacy in Online Shopping Orientation. *Unknown Source*.",
+      "semantic_scholar_id": "ccdc8552bdb79d982cc64ff77df4fadbe4a761b6",
+      "url": "https://www.semanticscholar.org/paper/ccdc8552bdb79d982cc64ff77df4fadbe4a761b6",
+      "abstract": "",
+      "fields": [
+        "Business",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Rationality, perception, and the all-seeing eye",
+      "authors": "Felin, T., Koenderink, J., & Krueger, J.",
+      "year": 2016,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/s13423-016-1198-z",
+      "cited_by_count": 76,
+      "influential_citations": 2,
+      "is_open_access": true,
+      "oa_url": "https://dspace.library.uu.nl/bitstream/handle/1874/344134/rationality.pdf?sequence=1&isAllowed=y",
+      "apa_citation": "Felin, T., Koenderink, J., & Krueger, J. (2016). Rationality, perception, and the all-seeing eye. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/s13423-016-1198-z",
+      "semantic_scholar_id": "1af3149e635e74c13543dc64d6f96603030cb697",
+      "url": "https://www.semanticscholar.org/paper/1af3149e635e74c13543dc64d6f96603030cb697",
+      "abstract": "Seeing—perception and vision—is implicitly the fundamental building block of the literature on rationality and cognition. Herbert Simon and Daniel Kahneman’s arguments against the omniscience of economic agents—and the concept of bounded rationality—depend critically on a particular view of the nature of perception and vision. We propose that this framework of rationality merely replaces economic omniscience with perceptual omniscience. We show how the cognitive and social sciences feature a per...",
+      "fields": [
+        "Psychology",
+        "Medicine",
+        "Philosophy",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Iraq War and the procedural mechanics of policy failure: complex decision-making and the intersection between bounded rationality and path dependence",
+      "authors": "Barr, M.",
+      "year": 2016,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Barr, M. (2016). The Iraq War and the procedural mechanics of policy failure: complex decision-making and the intersection between bounded rationality and path dependence. *Unknown Source*.",
+      "semantic_scholar_id": "c27fc4a34f8700c15a21ae309236d6c0891d8fdb",
+      "url": "https://www.semanticscholar.org/paper/c27fc4a34f8700c15a21ae309236d6c0891d8fdb",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Political Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Simon, Herbert A.",
+      "authors": "Feigenbaum, E.",
+      "year": 2006,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1002/0470018860.S00729",
+      "cited_by_count": 933,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Feigenbaum, E. (2006). Simon, Herbert A.. *Unknown Source*. https://doi.org/10.1002/0470018860.S00729",
+      "semantic_scholar_id": "da247a834ad043df07e1935dd18dc0803827476b",
+      "url": "https://www.semanticscholar.org/paper/da247a834ad043df07e1935dd18dc0803827476b",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Computer Science",
+        "Economics",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Cognitive Biases at Play? Insights from a Bayesian Game Framework",
+      "authors": "Tariq, S.",
+      "year": 2025,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 1,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Tariq, S. (2025). Cognitive Biases at Play? Insights from a Bayesian Game Framework. *Unknown Source*.",
+      "semantic_scholar_id": "6cbda2db85176ac02e305e63947c916c1237cbe6",
+      "url": "https://www.semanticscholar.org/paper/6cbda2db85176ac02e305e63947c916c1237cbe6",
+      "abstract": "This paper examines the impact of cognitive biases on financial decision-making through a static Bayesian game framework. While traditional economic theory assumes fully rational investors, real-world choices are often shaped by loss aversion, overconfidence, and herd behavior. Integrating psychological insights with economic game theory, the model studies strategic interactions among investors who allocate wealth between risky and risk-free assets. Solving for the Bayesian Nash Equilibrium reve...",
+      "fields": [
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rationality: Models for Some Fast and Frugal Heuristics",
+      "authors": "Costa, H. A., & Pedersen, A. P.",
+      "year": 2011,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1007/978-94-007-0714-6_1",
+      "cited_by_count": 8,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Costa, H. A., & Pedersen, A. P. (2011). Bounded Rationality: Models for Some Fast and Frugal Heuristics. *Unknown Source*. https://doi.org/10.1007/978-94-007-0714-6_1",
+      "semantic_scholar_id": "100ea9c0a6059f3c9f8b7de9ae6fe8b1dec65394",
+      "url": "https://www.semanticscholar.org/paper/100ea9c0a6059f3c9f8b7de9ae6fe8b1dec65394",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Behavioral Economics and the Challenge to Traditional Economic Theory: Integrating Psychological Insights into Economic Decision-Making Models",
+      "authors": "Bao, J.",
+      "year": 2025,
+      "journal": "Advances in Economics, Management and Political Sciences",
+      "doi": "https://doi.org/10.54254/2754-1169/2025.cau28142",
+      "cited_by_count": 0,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Bao, J. (2025). Behavioral Economics and the Challenge to Traditional Economic Theory: Integrating Psychological Insights into Economic Decision-Making Models. *Advances in Economics, Management and Political Sciences*. https://doi.org/10.54254/2754-1169/2025.cau28142",
+      "semantic_scholar_id": "63911e5ac86d5a55d8179665fee3d28e819d1907",
+      "url": "https://www.semanticscholar.org/paper/63911e5ac86d5a55d8179665fee3d28e819d1907",
+      "abstract": "The 2008 financial crisis exposed fundamental limitations in traditional economic models that assume rational, utility-maximizing agents. This paper provides a comprehensive analysis of how behavioral economics challenges neoclassical economic theory by integrating insights from psychology and neuroscience. We examine three key dimensions: the level of abstraction in economic models, the complexity of human behavior, and practical policy applications. The behavioral revolution, pioneered by scho...",
+      "fields": [
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Seeking Rationality: $500 Bills and Perceptual Obviousness",
+      "authors": "Felin, T., & Felin, M.",
+      "year": 2019,
+      "journal": "Social Science Research Network",
+      "doi": "https://doi.org/10.2139/ssrn.3367769",
+      "cited_by_count": 4,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Felin, T., & Felin, M. (2019). Seeking Rationality: $500 Bills and Perceptual Obviousness. *Social Science Research Network*. https://doi.org/10.2139/ssrn.3367769",
+      "semantic_scholar_id": "a7edccd6d13bec0115c88f770d9296ddb18928fb",
+      "url": "https://www.semanticscholar.org/paper/a7edccd6d13bec0115c88f770d9296ddb18928fb",
+      "abstract": "The concept of bounded rationality—and the work of Herbert Simon, Daniel Kahneman, Richard Thaler, and many others in behavioral economics—has provided a much-needed counterweight to rational expectations theory in economics. In this chapter we revisit the contrast between rational expectations and bounded rationality, specifically as they relate to the psychology of perception and the nature and origins of value. We use the proverbial $500 bill as a way to informally discuss perception, obvious...",
+      "fields": [
+        "Economics",
+        "Philosophy",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Human Nature in Politics: The Dialogue of Psychology with Political Science",
+      "authors": "Simon, H.",
+      "year": 1985,
+      "journal": "American Political Science Review",
+      "doi": "https://doi.org/10.2307/1956650",
+      "cited_by_count": 1293,
+      "influential_citations": 27,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Simon, H. (1985). Human Nature in Politics: The Dialogue of Psychology with Political Science. *American Political Science Review*. https://doi.org/10.2307/1956650",
+      "semantic_scholar_id": "741be2886b90746b08cac5edb17e581a878bda56",
+      "url": "https://www.semanticscholar.org/paper/741be2886b90746b08cac5edb17e581a878bda56",
+      "abstract": "",
+      "fields": [
+        "Sociology",
+        "Political Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Satisficing in Political Decision Making",
+      "authors": "Stevens, D.",
+      "year": 2019,
+      "journal": "Oxford Research Encyclopedia of Politics",
+      "doi": "https://doi.org/10.1093/acrefore/9780190228637.013.1020",
+      "cited_by_count": 3,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Stevens, D. (2019). Satisficing in Political Decision Making. *Oxford Research Encyclopedia of Politics*. https://doi.org/10.1093/acrefore/9780190228637.013.1020",
+      "semantic_scholar_id": "b4d8de52fd2845604f210a60cdb2bb62bbcf7c13",
+      "url": "https://www.semanticscholar.org/paper/b4d8de52fd2845604f210a60cdb2bb62bbcf7c13",
+      "abstract": "The idea of satisficing as a decision rule began with Herbert Simon. Simon was dissatisfied with the increasingly dominant notion of individuals as rational decision-makers who choose alternatives that maximize expected utility on two grounds. First, he viewed the maximizing account of decision-making as unrealistic given that individuals have cognitive limitations and varying motivations that limit cognitive ability and effort. Second, he argued that individuals do not even choose alternatives ...",
+      "fields": [
+        "Psychology",
+        "Political Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "A brief history of heuristics: how did research on heuristics evolve?",
+      "authors": "Hjeij, M., & Vilks, A.",
+      "year": 2023,
+      "journal": "Humanities and Social Sciences Communications",
+      "doi": "https://doi.org/10.1057/s41599-023-01542-z",
+      "cited_by_count": 50,
+      "influential_citations": 1,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41599-023-01542-z.pdf",
+      "apa_citation": "Hjeij, M., & Vilks, A. (2023). A brief history of heuristics: how did research on heuristics evolve?. *Humanities and Social Sciences Communications*. https://doi.org/10.1057/s41599-023-01542-z",
+      "semantic_scholar_id": "b2e659353775decdb2e63854e6f8030317a07f94",
+      "url": "https://www.semanticscholar.org/paper/b2e659353775decdb2e63854e6f8030317a07f94",
+      "abstract": "Heuristics are often characterized as rules of thumb that can be used to speed up the process of decision-making. They have been examined across a wide range of fields, including economics, psychology, and computer science. However, scholars still struggle to find substantial common ground. This study provides a historical review of heuristics as a research topic before and after the emergence of the subjective expected utility (SEU) theory, emphasising the evolutionary perspective that consider...",
+      "fields": [
+        "Psychology",
+        "History"
+      ],
+      "source": "Semantic Scholar"
+    }
+  ]
+}

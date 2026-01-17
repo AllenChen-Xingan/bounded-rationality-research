@@ -1,0 +1,1435 @@
+{
+  "query": "fast and frugal heuristics",
+  "total_count": 70,
+  "offset": 0,
+  "limit": 100,
+  "search_date": "2026-01-17T13:19:41.727984",
+  "filters": {
+    "field": null,
+    "year": null,
+    "min_citations": 50,
+    "open_access": false
+  },
+  "results": [
+    {
+      "title": "Ecological Rationality: Fast-and-Frugal Heuristics for Managerial Decision Making under Uncertainty",
+      "authors": "Luan, S., Reb, J., & Gigerenzer, G.",
+      "year": 2019,
+      "journal": "Academy of Management Journal",
+      "doi": "https://doi.org/10.5465/AMJ.2018.0172",
+      "cited_by_count": 149,
+      "influential_citations": 6,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_3172441_7/component/file_3184539/ContentServer.asp.pdf",
+      "apa_citation": "Luan, S., Reb, J., & Gigerenzer, G. (2019). Ecological Rationality: Fast-and-Frugal Heuristics for Managerial Decision Making under Uncertainty. *Academy of Management Journal*. https://doi.org/10.5465/AMJ.2018.0172",
+      "semantic_scholar_id": "0dfc1e2b386e66615d586f39f3700ca6450927c0",
+      "url": "https://www.semanticscholar.org/paper/0dfc1e2b386e66615d586f39f3700ca6450927c0",
+      "abstract": "Heuristics are often viewed as inferior to “rational” strategies that exhaustively search and process information. Introducing the theoretical perspective of ecological rationality, we challenge th...",
+      "fields": [
+        "Computer Science",
+        "Environmental Science",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Fast and frugal heuristics: The adaptive toolbox.",
+      "authors": "Gigerenzer, G., & Todd, P.",
+      "year": 1999,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 649,
+      "influential_citations": 55,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gigerenzer, G., & Todd, P. (1999). Fast and frugal heuristics: The adaptive toolbox.. *Unknown Source*.",
+      "semantic_scholar_id": "9c90aad156e14f71e4bef5006c95a5c1079b7a68",
+      "url": "https://www.semanticscholar.org/paper/9c90aad156e14f71e4bef5006c95a5c1079b7a68",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "How Entrepreneurs make sense of Lean Startup Approaches: Business Models as cognitive lenses to generate fast and frugal Heuristics",
+      "authors": "Ghezzi, A.",
+      "year": 2020,
+      "journal": "Technological forecasting & social change",
+      "doi": "https://doi.org/10.1016/J.TECHFORE.2020.120324",
+      "cited_by_count": 62,
+      "influential_citations": 1,
+      "is_open_access": true,
+      "oa_url": "https://re.public.polimi.it/bitstream/11311/1156184/1/GHEZZI~1.PDF",
+      "apa_citation": "Ghezzi, A. (2020). How Entrepreneurs make sense of Lean Startup Approaches: Business Models as cognitive lenses to generate fast and frugal Heuristics. *Technological forecasting & social change*. https://doi.org/10.1016/J.TECHFORE.2020.120324",
+      "semantic_scholar_id": "4b3947310cc6185cd1fc7f1bb208215602fd460c",
+      "url": "https://www.semanticscholar.org/paper/4b3947310cc6185cd1fc7f1bb208215602fd460c",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The power of simplicity: a fast-and-frugal heuristics approach to performance science",
+      "authors": "Raab, M., & Gigerenzer, G.",
+      "year": 2015,
+      "journal": "Frontiers in Psychology",
+      "doi": "https://doi.org/10.3389/fpsyg.2015.01672",
+      "cited_by_count": 102,
+      "influential_citations": 5,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2015.01672/pdf",
+      "apa_citation": "Raab, M., & Gigerenzer, G. (2015). The power of simplicity: a fast-and-frugal heuristics approach to performance science. *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2015.01672",
+      "semantic_scholar_id": "d1cc6d12ca32e10ba21700a778cca68ca8225f05",
+      "url": "https://www.semanticscholar.org/paper/d1cc6d12ca32e10ba21700a778cca68ca8225f05",
+      "abstract": "Performance science is a fairly new multidisciplinary field that integrates performance domains such as sports, medicine, business, and the arts. To give its many branches a structure and its research a direction, it requires a theoretical framework. We demonstrate the applications of this framework with examples from sport and medicine. Because performance science deals mainly with situations of uncertainty rather than known risks, the needed framework can be provided by the fast-and-frugal heu...",
+      "fields": [
+        "Computer Science",
+        "Medicine",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Applied decision making with fast-and-frugal heuristics",
+      "authors": "Hafenbrädl, S., Waeger, D., Marewski, J. N., & Gigerenzer, G.",
+      "year": 2016,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1016/J.JARMAC.2016.04.011",
+      "cited_by_count": 108,
+      "influential_citations": 6,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S2211368116300560",
+      "apa_citation": "Hafenbrädl, S., Waeger, D., Marewski, J. N., & Gigerenzer, G. (2016). Applied decision making with fast-and-frugal heuristics. *Unknown Source*. https://doi.org/10.1016/J.JARMAC.2016.04.011",
+      "semantic_scholar_id": "993469b216dcef6a15981629ee1ec961452ffa7f",
+      "url": "https://www.semanticscholar.org/paper/993469b216dcef6a15981629ee1ec961452ffa7f",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Fast and frugal heuristics: The tools of bounded rationality",
+      "authors": "Gigerenzer, G.",
+      "year": 2004,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1002/9780470752937.CH4",
+      "cited_by_count": 488,
+      "influential_citations": 33,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_2101304_7/component/file_2101303/GG_Fast_2004.pdf",
+      "apa_citation": "Gigerenzer, G. (2004). Fast and frugal heuristics: The tools of bounded rationality. *Unknown Source*. https://doi.org/10.1002/9780470752937.CH4",
+      "semantic_scholar_id": "6a836b5541bbda328cf5bbc82ceb461284996efe",
+      "url": "https://www.semanticscholar.org/paper/6a836b5541bbda328cf5bbc82ceb461284996efe",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Psychology",
+        "Philosophy",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Fast and Frugal Heuristics Are Plausible Models of Cognition: Reply To",
+      "authors": "Dougherty, F., Thomas, Gigerenzer, G., Hoffrage, U., Goldstein, D., Dougherty, M. R., Franco-Watkins, A., Thomas, R., Gaissmaier, W., Hertwig, R., Marewski, J. N., Olsson, H., Persson, M., & Schooler, L.",
+      "year": null,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 92,
+      "influential_citations": 4,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Dougherty, F., Thomas, Gigerenzer, G., Hoffrage, U., Goldstein, D., Dougherty, M. R., Franco-Watkins, A., Thomas, R., Gaissmaier, W., Hertwig, R., Marewski, J. N., Olsson, H., Persson, M., & Schooler, L. (None). Fast and Frugal Heuristics Are Plausible Models of Cognition: Reply To. *Unknown Source*.",
+      "semantic_scholar_id": "afc7656b56431d27c5431f94c72482371b602802",
+      "url": "https://www.semanticscholar.org/paper/afc7656b56431d27c5431f94c72482371b602802",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Reconsidering “evidence” for fast-and-frugal heuristics",
+      "authors": "Hilbig, B.",
+      "year": 2010,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/PBR.17.6.923",
+      "cited_by_count": 77,
+      "influential_citations": 8,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/PBR.17.6.923.pdf",
+      "apa_citation": "Hilbig, B. (2010). Reconsidering “evidence” for fast-and-frugal heuristics. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/PBR.17.6.923",
+      "semantic_scholar_id": "43e15304b3fa9f9a92014dd1e8aa0d54f6cbd08e",
+      "url": "https://www.semanticscholar.org/paper/43e15304b3fa9f9a92014dd1e8aa0d54f6cbd08e",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Medicine"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Psychological plausibility of the theory of probabilistic mental models and the fast and frugal heuristics.",
+      "authors": "Dougherty, M., Franco-Watkins, A., & Thomas, R. P.",
+      "year": 2008,
+      "journal": "Psychology Review",
+      "doi": "https://doi.org/10.1037/0033-295X.115.1.199",
+      "cited_by_count": 143,
+      "influential_citations": 7,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Dougherty, M., Franco-Watkins, A., & Thomas, R. P. (2008). Psychological plausibility of the theory of probabilistic mental models and the fast and frugal heuristics.. *Psychology Review*. https://doi.org/10.1037/0033-295X.115.1.199",
+      "semantic_scholar_id": "e4b7a8da1780bd5101d548b9bc8d247ec95c648a",
+      "url": "https://www.semanticscholar.org/paper/e4b7a8da1780bd5101d548b9bc8d247ec95c648a",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Mathematics",
+        "Medicine"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Fast and frugal heuristics: Tools of social rationality.",
+      "authors": "Hertwig, R., & Herzog, S. M.",
+      "year": 2009,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1521/SOCO.2009.27.5.661",
+      "cited_by_count": 118,
+      "influential_citations": 4,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_2504708_7/component/file_2520391/RH_Fast_2009.pdf",
+      "apa_citation": "Hertwig, R., & Herzog, S. M. (2009). Fast and frugal heuristics: Tools of social rationality.. *Unknown Source*. https://doi.org/10.1521/SOCO.2009.27.5.661",
+      "semantic_scholar_id": "7550de3caa2bea5740f15f03691584bd5af9d83f",
+      "url": "https://www.semanticscholar.org/paper/7550de3caa2bea5740f15f03691584bd5af9d83f",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Fast and frugal heuristics",
+      "authors": "Reimer, T., & Rieskamp, J.",
+      "year": 2007,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.4135/9781412956253.n215",
+      "cited_by_count": 79,
+      "influential_citations": 2,
+      "is_open_access": true,
+      "oa_url": "https://philpapers.org/archive/BISFAF.pdf",
+      "apa_citation": "Reimer, T., & Rieskamp, J. (2007). Fast and frugal heuristics. *Unknown Source*. https://doi.org/10.4135/9781412956253.n215",
+      "semantic_scholar_id": "74130845bb14a8fb1ba3c184414b070d46f48663",
+      "url": "https://www.semanticscholar.org/paper/74130845bb14a8fb1ba3c184414b070d46f48663",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Fast and frugal heuristics are plausible models of cognition: reply to Dougherty, Franco-Watkins, and Thomas (2008).",
+      "authors": "Gigerenzer, G., Hoffrage, U., & Goldstein, D. G.",
+      "year": 2008,
+      "journal": "Psychology Review",
+      "doi": "https://doi.org/10.1037/0033-295X.115.1.230",
+      "cited_by_count": 58,
+      "influential_citations": 4,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_2100107_7/component/file_2100106/GG_Fast_2008.pdf",
+      "apa_citation": "Gigerenzer, G., Hoffrage, U., & Goldstein, D. G. (2008). Fast and frugal heuristics are plausible models of cognition: reply to Dougherty, Franco-Watkins, and Thomas (2008).. *Psychology Review*. https://doi.org/10.1037/0033-295X.115.1.230",
+      "semantic_scholar_id": "bcc42c2939ed4b07ccdc998b40b10be54341c68d",
+      "url": "https://www.semanticscholar.org/paper/bcc42c2939ed4b07ccdc998b40b10be54341c68d",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "When One Cue is not Enough: Combining Fast and Frugal Heuristics with Compound Cue Processing",
+      "authors": "García‐Retamero, R., Hoffrage, U., & Dieckmann, A.",
+      "year": 2007,
+      "journal": "Quarterly Journal of Experimental Psychology",
+      "doi": "https://doi.org/10.1080/17470210600937528",
+      "cited_by_count": 57,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "García‐Retamero, R., Hoffrage, U., & Dieckmann, A. (2007). When One Cue is not Enough: Combining Fast and Frugal Heuristics with Compound Cue Processing. *Quarterly Journal of Experimental Psychology*. https://doi.org/10.1080/17470210600937528",
+      "semantic_scholar_id": "fcea92d0ca9141b395aa274747fa8a8c90e7cf6e",
+      "url": "https://www.semanticscholar.org/paper/fcea92d0ca9141b395aa274747fa8a8c90e7cf6e",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Medicine"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "How good are fast and frugal heuristics",
+      "authors": "Gigerenzer, G., Czerlinski, J., & Martignon, L.",
+      "year": 1999,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1007/978-1-4615-5089-1_6",
+      "cited_by_count": 129,
+      "influential_citations": 7,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gigerenzer, G., Czerlinski, J., & Martignon, L. (1999). How good are fast and frugal heuristics. *Unknown Source*. https://doi.org/10.1007/978-1-4615-5089-1_6",
+      "semantic_scholar_id": "59ffcf9640931808f38d1ef2ced90e6e94832500",
+      "url": "https://www.semanticscholar.org/paper/59ffcf9640931808f38d1ef2ced90e6e94832500",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Moral intuition = fast and frugal heuristics?",
+      "authors": "Gigerenzer, G.",
+      "year": 2008,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.7551/mitpress/7573.003.0003",
+      "cited_by_count": 107,
+      "influential_citations": 6,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_2100092_6/component/file_2100091/GG_Moral_2008.pdf",
+      "apa_citation": "Gigerenzer, G. (2008). Moral intuition = fast and frugal heuristics?. *Unknown Source*. https://doi.org/10.7551/mitpress/7573.003.0003",
+      "semantic_scholar_id": "0696c9dd93c56b7cc15aecdf261f0e4e86bf1cab",
+      "url": "https://www.semanticscholar.org/paper/0696c9dd93c56b7cc15aecdf261f0e4e86bf1cab",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Fast and frugal heuristics for environmentally bounded minds",
+      "authors": "Todd, P.",
+      "year": 2001,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.7551/mitpress/1654.003.0006",
+      "cited_by_count": 131,
+      "influential_citations": 5,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Todd, P. (2001). Fast and frugal heuristics for environmentally bounded minds. *Unknown Source*. https://doi.org/10.7551/mitpress/1654.003.0006",
+      "semantic_scholar_id": "e0cdba9377ce60bd59eb3d1d88f99474091274aa",
+      "url": "https://www.semanticscholar.org/paper/e0cdba9377ce60bd59eb3d1d88f99474091274aa",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Environmental Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Fast and frugal heuristics in sports.",
+      "authors": "Bennis, W. M., & Pachur, T.",
+      "year": 2006,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1016/J.PSYCHSPORT.2006.06.002",
+      "cited_by_count": 73,
+      "influential_citations": 3,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_2100910_6/component/file_2643665/WB_Fast_2006.pdf",
+      "apa_citation": "Bennis, W. M., & Pachur, T. (2006). Fast and frugal heuristics in sports.. *Unknown Source*. https://doi.org/10.1016/J.PSYCHSPORT.2006.06.002",
+      "semantic_scholar_id": "927c7f3ccd3752a46fb6caa5f134698d69fe2fbc",
+      "url": "https://www.semanticscholar.org/paper/927c7f3ccd3752a46fb6caa5f134698d69fe2fbc",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Models of bounded rationality : The approach of fast and frugal heuristics",
+      "authors": "Hoffrage, U., & Reimer, T.",
+      "year": 2004,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.5771/0935-9915-2004-4-437",
+      "cited_by_count": 54,
+      "influential_citations": 1,
+      "is_open_access": true,
+      "oa_url": "http://www.nomos-elibrary.de/10.5771/0935-9915-2004-4-437.pdf",
+      "apa_citation": "Hoffrage, U., & Reimer, T. (2004). Models of bounded rationality : The approach of fast and frugal heuristics. *Unknown Source*. https://doi.org/10.5771/0935-9915-2004-4-437",
+      "semantic_scholar_id": "309cf7cca97a0dd453942ca76a3eef3771172242",
+      "url": "https://www.semanticscholar.org/paper/309cf7cca97a0dd453942ca76a3eef3771172242",
+      "abstract": "In a complex and uncertain world, humans draw inferences and make decisions under the constraints of limited knowledge, resources, and time. Herbert Simon, with his call for models of bounded rationality, can be seen as one of the fathers of the recently initiated research program on \"simple heuristics that make us smart\" (Gigerenzer/Todd/the ABC Research Group, 1999). These heuristics perform well because they are ecologically rational: they explore the structure of environmental information an...",
+      "fields": [
+        "Computer Science",
+        "Philosophy",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bayesian benchmarks for fast and frugal heuristics",
+      "authors": "Martignon, L., & Laskey, K. B.",
+      "year": 1999,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 55,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Martignon, L., & Laskey, K. B. (1999). Bayesian benchmarks for fast and frugal heuristics. *Unknown Source*.",
+      "semantic_scholar_id": "ea228daf031d74253e8891167c25b7fa6f107068",
+      "url": "https://www.semanticscholar.org/paper/ea228daf031d74253e8891167c25b7fa6f107068",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Mathematics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Fast and frugal food choices: Uncovering individual decision heuristics",
+      "authors": "Scheibehenne, B., Miesler, L., & Todd, P. M.",
+      "year": 2008,
+      "journal": "Appetite",
+      "doi": "https://doi.org/10.1016/j.appet.2007.09.054",
+      "cited_by_count": 98,
+      "influential_citations": 6,
+      "is_open_access": true,
+      "oa_url": "https://access.archive-ouverte.unige.ch/access/metadata/d77f7c2d-f8ef-4bc3-b5bd-579f1324a79b/download",
+      "apa_citation": "Scheibehenne, B., Miesler, L., & Todd, P. M. (2008). Fast and frugal food choices: Uncovering individual decision heuristics. *Appetite*. https://doi.org/10.1016/j.appet.2007.09.054",
+      "semantic_scholar_id": "2e87848684408c81c4065e9978aab0898deefae1",
+      "url": "https://www.semanticscholar.org/paper/2e87848684408c81c4065e9978aab0898deefae1",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Fast and frugal food choices: Uncovering individual decision heuristics",
+      "authors": "Scheibehenne, B., Miesler, L., & Todd, P.",
+      "year": 2007,
+      "journal": "Appetite",
+      "doi": "https://doi.org/10.1016/j.appet.2007.03.224",
+      "cited_by_count": 189,
+      "influential_citations": 2,
+      "is_open_access": true,
+      "oa_url": "https://access.archive-ouverte.unige.ch/access/metadata/d77f7c2d-f8ef-4bc3-b5bd-579f1324a79b/download",
+      "apa_citation": "Scheibehenne, B., Miesler, L., & Todd, P. (2007). Fast and frugal food choices: Uncovering individual decision heuristics. *Appetite*. https://doi.org/10.1016/j.appet.2007.03.224",
+      "semantic_scholar_id": "389ef5f7103b36c4ce91fda8b360426401bb91fb",
+      "url": "https://www.semanticscholar.org/paper/389ef5f7103b36c4ce91fda8b360426401bb91fb",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Naive and Yet Enlightened: From Natural Frequencies to Fast and Frugal Decision Trees",
+      "authors": "Martignon, L., Vitouch, O., Takezawa, M., & Forster, M.",
+      "year": 2003,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1002/047001332X.CH10",
+      "cited_by_count": 118,
+      "influential_citations": 12,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Martignon, L., Vitouch, O., Takezawa, M., & Forster, M. (2003). Naive and Yet Enlightened: From Natural Frequencies to Fast and Frugal Decision Trees. *Unknown Source*. https://doi.org/10.1002/047001332X.CH10",
+      "semantic_scholar_id": "d99a7c3320b91bd9b654c7ef4eea268e06e449aa",
+      "url": "https://www.semanticscholar.org/paper/d99a7c3320b91bd9b654c7ef4eea268e06e449aa",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Philosophy",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Stimulus format and working memory in fast and frugal strategy selection",
+      "authors": "Bröder, A., & Schiffer, S.",
+      "year": 2006,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1002/BDM.533",
+      "cited_by_count": 79,
+      "influential_citations": 6,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Bröder, A., & Schiffer, S. (2006). Stimulus format and working memory in fast and frugal strategy selection. *Unknown Source*. https://doi.org/10.1002/BDM.533",
+      "semantic_scholar_id": "c6cea80d8299f39114b82638f2cd43ff33bad64f",
+      "url": "https://www.semanticscholar.org/paper/c6cea80d8299f39114b82638f2cd43ff33bad64f",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Fast, frugal, and fit: Simple heuristics for paired comparison",
+      "authors": "Martignon, L., & Hoffrage, U.",
+      "year": 2002,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1023/A:1015516217425",
+      "cited_by_count": 313,
+      "influential_citations": 19,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Martignon, L., & Hoffrage, U. (2002). Fast, frugal, and fit: Simple heuristics for paired comparison. *Unknown Source*. https://doi.org/10.1023/A:1015516217425",
+      "semantic_scholar_id": "f5f1bb338e807fce2333e1750e6e4173eb3dce4d",
+      "url": "https://www.semanticscholar.org/paper/f5f1bb338e807fce2333e1750e6e4173eb3dce4d",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Psychology",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Simple Heuristics That Make Us Smart",
+      "authors": "Gigerenzer, G., & Todd, P.",
+      "year": 1999,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 4850,
+      "influential_citations": 172,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gigerenzer, G., & Todd, P. (1999). Simple Heuristics That Make Us Smart. *Unknown Source*.",
+      "semantic_scholar_id": "9148565cd7053cea2841bb49328afc4fef179815",
+      "url": "https://www.semanticscholar.org/paper/9148565cd7053cea2841bb49328afc4fef179815",
+      "abstract": "",
+      "fields": [
+        "Sociology",
+        "Philosophy",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Smart Heuristics for Individuals, Teams, and Organizations",
+      "authors": "Gigerenzer, G., Reb, J., & Luan, S.",
+      "year": 2022,
+      "journal": "Annual Review of Organizational Psychology and Organizational Behavior",
+      "doi": "https://doi.org/10.1146/annurev-orgpsych-012420-090506",
+      "cited_by_count": 68,
+      "influential_citations": 5,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-orgpsych-012420-090506",
+      "apa_citation": "Gigerenzer, G., Reb, J., & Luan, S. (2022). Smart Heuristics for Individuals, Teams, and Organizations. *Annual Review of Organizational Psychology and Organizational Behavior*. https://doi.org/10.1146/annurev-orgpsych-012420-090506",
+      "semantic_scholar_id": "7516fbb0af0af8eb8c1966925cb788414bddfef2",
+      "url": "https://www.semanticscholar.org/paper/7516fbb0af0af8eb8c1966925cb788414bddfef2",
+      "abstract": "Heuristics are fast, frugal, and accurate strategies that enable rather than limit decision making under uncertainty. Uncertainty, as opposed to calculable risk, is characteristic of most organizational contexts. We review existing research and offer a descriptive and prescriptive theoretical framework to integrate the current patchwork of heuristics scattered across various areas of organizational studies. Research on the adaptive toolbox is descriptive, identifying the repertoire of heuristics...",
+      "fields": [
+        "Business",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Rational Heuristics? Expectations and Behaviors in Evolving Economies with Heterogeneous Interacting Agents",
+      "authors": "Dosi, G., Napoletano, M., Roventini, A., Stiglitz, J., & Treibich, T.",
+      "year": 2017,
+      "journal": "Economic Inquiry",
+      "doi": "https://doi.org/10.2139/ssrn.3085455",
+      "cited_by_count": 119,
+      "influential_citations": 9,
+      "is_open_access": true,
+      "oa_url": "http://www.nber.org/papers/w26922.pdf",
+      "apa_citation": "Dosi, G., Napoletano, M., Roventini, A., Stiglitz, J., & Treibich, T. (2017). Rational Heuristics? Expectations and Behaviors in Evolving Economies with Heterogeneous Interacting Agents. *Economic Inquiry*. https://doi.org/10.2139/ssrn.3085455",
+      "semantic_scholar_id": "9064976590a39123bb35cfe64c04f8ebc959d1a0",
+      "url": "https://www.semanticscholar.org/paper/9064976590a39123bb35cfe64c04f8ebc959d1a0",
+      "abstract": "We analyze the individual and macroeconomic impacts of heterogeneous expectations and action rules within an agent-based model populated by heterogeneous, interacting firms. Agents have to cope with a complex evolving economy characterized by deep uncertainty resulting from technical change, imperfect information and coordination hurdles. In these circumstances, we find that neither individual nor macroeconomic dynamics improve when agents replace myopic expectations with less naive learning rul...",
+      "fields": [
+        "Economics",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Heuristics: The Foundations of Adaptive Behavior",
+      "authors": "Gigerenzer, G., Hertwig, R., & Pachur, T.",
+      "year": 2015,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 492,
+      "influential_citations": 20,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gigerenzer, G., Hertwig, R., & Pachur, T. (2015). Heuristics: The Foundations of Adaptive Behavior. *Unknown Source*.",
+      "semantic_scholar_id": "d3921b29ce33fcfb5c0d805d3a0a7d9832f69cba",
+      "url": "https://www.semanticscholar.org/paper/d3921b29ce33fcfb5c0d805d3a0a7d9832f69cba",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Heuristics are Tools for Uncertainty",
+      "authors": "Mousavi, S., & Gigerenzer, G.",
+      "year": 2017,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1007/S41412-017-0058-Z",
+      "cited_by_count": 60,
+      "influential_citations": 0,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s41412-017-0058-z.pdf",
+      "apa_citation": "Mousavi, S., & Gigerenzer, G. (2017). Heuristics are Tools for Uncertainty. *Unknown Source*. https://doi.org/10.1007/S41412-017-0058-Z",
+      "semantic_scholar_id": "b32ffe7f528327656140af4510cec45431c4093f",
+      "url": "https://www.semanticscholar.org/paper/b32ffe7f528327656140af4510cec45431c4093f",
+      "abstract": "Heuristics are commonly viewed in behavioral economics as inferior strategies resulting from agents’ cognitive limitations. Uncertainty is generally reduced to a form of risk, quantifiable in some probabilistic format. We challenge both conceptualizations and connect heuristics and uncertainty in a functional way: When uncertainty does not lend itself to risk calculations, heuristics can fare better than complex, optimization-based strategies if they satisfy the criteria for being ecological rat...",
+      "fields": [
+        "Computer Science",
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Geographic Profiling: The Fast, Frugal, and Accurate Way",
+      "authors": "Snook, B., Taylor, P., & Bennell, C.",
+      "year": 2004,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1002/ACP.956",
+      "cited_by_count": 87,
+      "influential_citations": 5,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Snook, B., Taylor, P., & Bennell, C. (2004). Geographic Profiling: The Fast, Frugal, and Accurate Way. *Unknown Source*. https://doi.org/10.1002/ACP.956",
+      "semantic_scholar_id": "6e319406967887a3d3870c3b16177f9940e5903d",
+      "url": "https://www.semanticscholar.org/paper/6e319406967887a3d3870c3b16177f9940e5903d",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Geography"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Heuristics as adaptive decision strategies in management",
+      "authors": "Artinger, F. M., Petersen, M., Gigerenzer, G., & Weibler, J.",
+      "year": 2015,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1002/JOB.1950",
+      "cited_by_count": 225,
+      "influential_citations": 8,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_2096654_9/component/file_2096653/FA_Heuristics_2015.pdf",
+      "apa_citation": "Artinger, F. M., Petersen, M., Gigerenzer, G., & Weibler, J. (2015). Heuristics as adaptive decision strategies in management. *Unknown Source*. https://doi.org/10.1002/JOB.1950",
+      "semantic_scholar_id": "06b4c251a2a27abf732ce2730068161f00300c44",
+      "url": "https://www.semanticscholar.org/paper/06b4c251a2a27abf732ce2730068161f00300c44",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Précis of Simple heuristics that make us smart",
+      "authors": "Todd, P. M., & Gigerenzer, G.",
+      "year": 2000,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/S0140525X00003447",
+      "cited_by_count": 639,
+      "influential_citations": 21,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Todd, P. M., & Gigerenzer, G. (2000). Précis of Simple heuristics that make us smart. *Behavioral and Brain Sciences*. https://doi.org/10.1017/S0140525X00003447",
+      "semantic_scholar_id": "0984f7a5153945cfaebabca620d3beffbef40660",
+      "url": "https://www.semanticscholar.org/paper/0984f7a5153945cfaebabca620d3beffbef40660",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Response to Vuori and Vuori's commentary on “Heuristics in the strategy context”",
+      "authors": "Bingham, C. B., & Eisenhardt, K.",
+      "year": 2014,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1002/SMJ.2257",
+      "cited_by_count": 70,
+      "influential_citations": 2,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Bingham, C. B., & Eisenhardt, K. (2014). Response to Vuori and Vuori's commentary on “Heuristics in the strategy context”. *Unknown Source*. https://doi.org/10.1002/SMJ.2257",
+      "semantic_scholar_id": "62645ddf9ee2cf7c72faa7600df609e609e98af5",
+      "url": "https://www.semanticscholar.org/paper/62645ddf9ee2cf7c72faa7600df609e609e98af5",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Business",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The priority heuristic: making choices without trade-offs.",
+      "authors": "Brandstätter, E., Gigerenzer, G., & Hertwig, R.",
+      "year": 2006,
+      "journal": "Psychology Review",
+      "doi": "https://doi.org/10.1037/0033-295X.113.2.409",
+      "cited_by_count": 711,
+      "influential_citations": 66,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_2100873_12/component/file_2100872/EB_Priority_2006.pdf",
+      "apa_citation": "Brandstätter, E., Gigerenzer, G., & Hertwig, R. (2006). The priority heuristic: making choices without trade-offs.. *Psychology Review*. https://doi.org/10.1037/0033-295X.113.2.409",
+      "semantic_scholar_id": "220d1c0ac739f93ea4f5a37775a62700355a6a20",
+      "url": "https://www.semanticscholar.org/paper/220d1c0ac739f93ea4f5a37775a62700355a6a20",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Effort reduction after self-control depletion: The role of cognitive resources in use of simple heuristics",
+      "authors": "Pohl, R., Erdfelder, E., Hilbig, B., Liebke, L., & Stahlberg, D.",
+      "year": 2013,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1080/20445911.2012.758101",
+      "cited_by_count": 54,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Pohl, R., Erdfelder, E., Hilbig, B., Liebke, L., & Stahlberg, D. (2013). Effort reduction after self-control depletion: The role of cognitive resources in use of simple heuristics. *Unknown Source*. https://doi.org/10.1080/20445911.2012.758101",
+      "semantic_scholar_id": "68d7e31d5de04a1be4c21b03d720b8aeb8777d72",
+      "url": "https://www.semanticscholar.org/paper/68d7e31d5de04a1be4c21b03d720b8aeb8777d72",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The 'Good Enough' Approach to Language Comprehension",
+      "authors": "Ferreira, F., & Patson, N. D.",
+      "year": 2007,
+      "journal": "Language and Linguistics Compass",
+      "doi": "https://doi.org/10.1111/j.1749-818X.2007.00007.x",
+      "cited_by_count": 604,
+      "influential_citations": 22,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Ferreira, F., & Patson, N. D. (2007). The 'Good Enough' Approach to Language Comprehension. *Language and Linguistics Compass*. https://doi.org/10.1111/j.1749-818X.2007.00007.x",
+      "semantic_scholar_id": "d8d23fadf7be4916bf3b24b3354260c469c5de87",
+      "url": "https://www.semanticscholar.org/paper/d8d23fadf7be4916bf3b24b3354260c469c5de87",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Linguistics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Heuristics Debate",
+      "authors": "Kelman, M.",
+      "year": 2011,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1093/acprof:oso/9780199755608.001.0001",
+      "cited_by_count": 64,
+      "influential_citations": 2,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kelman, M. (2011). The Heuristics Debate. *Unknown Source*. https://doi.org/10.1093/acprof:oso/9780199755608.001.0001",
+      "semantic_scholar_id": "9527b282f7334a69951f4806585bfc0ceaa47e29",
+      "url": "https://www.semanticscholar.org/paper/9527b282f7334a69951f4806585bfc0ceaa47e29",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Law",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Credit Card Behavior, Financial Styles, and Heuristics",
+      "authors": "Shefrin, H., & Nicols, C.",
+      "year": 2011,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.2139/ssrn.1749573",
+      "cited_by_count": 50,
+      "influential_citations": 2,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Shefrin, H., & Nicols, C. (2011). Credit Card Behavior, Financial Styles, and Heuristics. *Unknown Source*. https://doi.org/10.2139/ssrn.1749573",
+      "semantic_scholar_id": "6d7832f8c1375d6f8c8cfb77e89290e1c684308e",
+      "url": "https://www.semanticscholar.org/paper/6d7832f8c1375d6f8c8cfb77e89290e1c684308e",
+      "abstract": "",
+      "fields": [
+        "Economics",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "We favor formal models of heuristics rather than lists of loose dichotomies: a reply to Evans and Over",
+      "authors": "Marewski, J. N., Gaissmaier, W., & Gigerenzer, G.",
+      "year": 2009,
+      "journal": "Cognitive Processing",
+      "doi": "https://doi.org/10.1007/s10339-009-0337-0",
+      "cited_by_count": 166,
+      "influential_citations": 4,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10339-009-0337-0.pdf",
+      "apa_citation": "Marewski, J. N., Gaissmaier, W., & Gigerenzer, G. (2009). We favor formal models of heuristics rather than lists of loose dichotomies: a reply to Evans and Over. *Cognitive Processing*. https://doi.org/10.1007/s10339-009-0337-0",
+      "semantic_scholar_id": "2aa25ba51a7e9b93e27865beab14af3f209d79d7",
+      "url": "https://www.semanticscholar.org/paper/2aa25ba51a7e9b93e27865beab14af3f209d79d7",
+      "abstract": "In their comment on Marewski et al. (good judgments do not require complex cognition, 2009) Evans and Over (heuristic thinking and human intelligence: a commentary on Marewski, Gaissmaier and Gigerenzer, 2009) conjectured that heuristics can often lead to biases and are not error free. This is a most surprising critique. The computational models of heuristics we have tested allow for quantitative predictions of how many errors a given heuristic will make, and we and others have measured the amou...",
+      "fields": [
+        "Medicine",
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Rationality for Mortals: How People Cope with Uncertainty",
+      "authors": "Gigerenzer, G.",
+      "year": 2008,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.5860/choice.46-4133",
+      "cited_by_count": 456,
+      "influential_citations": 45,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gigerenzer, G. (2008). Rationality for Mortals: How People Cope with Uncertainty. *Unknown Source*. https://doi.org/10.5860/choice.46-4133",
+      "semantic_scholar_id": "84ec357e508083de01c259b8075fed70ee89b8de",
+      "url": "https://www.semanticscholar.org/paper/84ec357e508083de01c259b8075fed70ee89b8de",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Use of simple heuristics to target macrolide prescription in children with community-acquired pneumonia.",
+      "authors": "Fischer, J., Steiner, F., Zucol, F., Berger, C., Martignon, L., Bossart, W., Altwegg, M., & Nadal, D.",
+      "year": 2002,
+      "journal": "Archives of Pediatrics & Adolescent Medicine",
+      "doi": "https://doi.org/10.1001/ARCHPEDI.156.10.1005",
+      "cited_by_count": 105,
+      "influential_citations": 3,
+      "is_open_access": true,
+      "oa_url": "https://jamanetwork.com/journals/jamapediatrics/articlepdf/203971/POA20037.pdf",
+      "apa_citation": "Fischer, J., Steiner, F., Zucol, F., Berger, C., Martignon, L., Bossart, W., Altwegg, M., & Nadal, D. (2002). Use of simple heuristics to target macrolide prescription in children with community-acquired pneumonia.. *Archives of Pediatrics & Adolescent Medicine*. https://doi.org/10.1001/ARCHPEDI.156.10.1005",
+      "semantic_scholar_id": "b525bd8da701379540d1658128b71e5312c55e5f",
+      "url": "https://www.semanticscholar.org/paper/b525bd8da701379540d1658128b71e5312c55e5f",
+      "abstract": "",
+      "fields": [
+        "Medicine"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Heuristics and the Law",
+      "authors": "Gigerenzer, G., & Engel, C.",
+      "year": 2006,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 66,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gigerenzer, G., & Engel, C. (2006). Heuristics and the Law. *Unknown Source*.",
+      "semantic_scholar_id": "9c79f35a85161ead7bf6c561b1c5e400354d7cd0",
+      "url": "https://www.semanticscholar.org/paper/9c79f35a85161ead7bf6c561b1c5e400354d7cd0",
+      "abstract": "",
+      "fields": [
+        "Political Science",
+        "Law"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "How forgetting aids heuristic inference.",
+      "authors": "Schooler, L., & Hertwig, R.",
+      "year": 2005,
+      "journal": "Psychology Review",
+      "doi": "https://doi.org/10.1037/0033-295X.112.3.610",
+      "cited_by_count": 368,
+      "influential_citations": 24,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_2101101_7/component/file_2101100/LS_How_2005.pdf",
+      "apa_citation": "Schooler, L., & Hertwig, R. (2005). How forgetting aids heuristic inference.. *Psychology Review*. https://doi.org/10.1037/0033-295X.112.3.610",
+      "semantic_scholar_id": "8bb958e53c16de81539076884230fb615c5f9e48",
+      "url": "https://www.semanticscholar.org/paper/8bb958e53c16de81539076884230fb615c5f9e48",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Taking Uncertainty Seriously: Simplicity versus Complexity in Financial Regulation",
+      "authors": "Aikman, D., Galesic, M., Gigerenzer, G., Kapadia, S., Katsikopoulos, K., Kothiyal, A., Murphy, E., & Neumann, T.",
+      "year": 2014,
+      "journal": "Industrial and Corporate Change",
+      "doi": "https://doi.org/10.2139/ssrn.2432137",
+      "cited_by_count": 116,
+      "influential_citations": 8,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_3282972_9/component/file_3338679/dtaa024.pdf",
+      "apa_citation": "Aikman, D., Galesic, M., Gigerenzer, G., Kapadia, S., Katsikopoulos, K., Kothiyal, A., Murphy, E., & Neumann, T. (2014). Taking Uncertainty Seriously: Simplicity versus Complexity in Financial Regulation. *Industrial and Corporate Change*. https://doi.org/10.2139/ssrn.2432137",
+      "semantic_scholar_id": "beb599d58f6beb4a30c092414c39cd99bac66984",
+      "url": "https://www.semanticscholar.org/paper/beb599d58f6beb4a30c092414c39cd99bac66984",
+      "abstract": "\n Distinguishing between risk and uncertainty, this article draws on the psychological literature on heuristics to consider whether and when simpler approaches may outperform more complex methods for modeling and regulating the financial system. We find that: simple methods can sometimes dominate more complex modeling approaches for calculating banks’ capital requirements, especially when data are limited or underlying risks are fat-tailed; simple indicators often outperformed more complex metri...",
+      "fields": [
+        "Economics",
+        "Psychology",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Fluency heuristic: a model of how the mind exploits a by-product of information retrieval.",
+      "authors": "Hertwig, R., Herzog, S. M., Schooler, L., & Reimer, T.",
+      "year": 2008,
+      "journal": "Journal of Experimental Psychology. Learning, Memory and Cognition",
+      "doi": "https://doi.org/10.1037/a0013025",
+      "cited_by_count": 248,
+      "influential_citations": 13,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_2100224_13/component/file_2100223/RH_Fluency_2008.pdf",
+      "apa_citation": "Hertwig, R., Herzog, S. M., Schooler, L., & Reimer, T. (2008). Fluency heuristic: a model of how the mind exploits a by-product of information retrieval.. *Journal of Experimental Psychology. Learning, Memory and Cognition*. https://doi.org/10.1037/a0013025",
+      "semantic_scholar_id": "0af8a1a8ca3cb0dfaed22672c869f3ec89de8b20",
+      "url": "https://www.semanticscholar.org/paper/0af8a1a8ca3cb0dfaed22672c869f3ec89de8b20",
+      "abstract": "",
+      "fields": [
+        "Medicine",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Decision-making in the aisles: informing, overwhelming or nudging supermarket shoppers?",
+      "authors": "Kalnikaité, V., Bird, J., & Rogers, Y.",
+      "year": 2013,
+      "journal": "Personal and Ubiquitous Computing",
+      "doi": "https://doi.org/10.1007/s00779-012-0589-z",
+      "cited_by_count": 97,
+      "influential_citations": 2,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kalnikaité, V., Bird, J., & Rogers, Y. (2013). Decision-making in the aisles: informing, overwhelming or nudging supermarket shoppers?. *Personal and Ubiquitous Computing*. https://doi.org/10.1007/s00779-012-0589-z",
+      "semantic_scholar_id": "6ccab96214935fe489baf649890127ee1e1cc106",
+      "url": "https://www.semanticscholar.org/paper/6ccab96214935fe489baf649890127ee1e1cc106",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Business"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Reasons, robots and the extended mind",
+      "authors": "Clark, A.",
+      "year": 2001,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1111/1468-0017.00162",
+      "cited_by_count": 221,
+      "influential_citations": 26,
+      "is_open_access": true,
+      "oa_url": "https://era.ed.ac.uk/bitstream/1842/1313/1/mlrre.pdf",
+      "apa_citation": "Clark, A. (2001). Reasons, robots and the extended mind. *Unknown Source*. https://doi.org/10.1111/1468-0017.00162",
+      "semantic_scholar_id": "55d04ff7114295f07a316102dea019f8f29637e5",
+      "url": "https://www.semanticscholar.org/paper/55d04ff7114295f07a316102dea019f8f29637e5",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Why Fallacies Appear to Be Better Arguments than They Are",
+      "authors": "Walton, D.",
+      "year": 2010,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.22329/IL.V30I2.2868",
+      "cited_by_count": 103,
+      "influential_citations": 9,
+      "is_open_access": true,
+      "oa_url": "https://informallogic.ca/index.php/informal_logic/article/download/2868/2407",
+      "apa_citation": "Walton, D. (2010). Why Fallacies Appear to Be Better Arguments than They Are. *Unknown Source*. https://doi.org/10.22329/IL.V30I2.2868",
+      "semantic_scholar_id": "96c6888087a5a4a0cb35b5192c0314ea135f4ce1",
+      "url": "https://www.semanticscholar.org/paper/96c6888087a5a4a0cb35b5192c0314ea135f4ce1",
+      "abstract": "This paper explains how a fallacious argument can be deceptive by appearing to be a better argument of its kind than it really is. The explanation combines heuristics and argumentation schemes. Heuristics are fast and frugal shortcuts to a solution to a problem. They are reasonable to use, but sometimes jump to a conclusion that is not justified. In fallacious instances, according to the theory proposed, such a jump overlooks prerequisites of the defeasible argumentation scheme for the type of a...",
+      "fields": [
+        "Sociology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "How (far) can rationality be naturalized?",
+      "authors": "Gigerenzer, G., & Sturm, T.",
+      "year": 2012,
+      "journal": "Synthese",
+      "doi": "https://doi.org/10.1007/s11229-011-0030-6",
+      "cited_by_count": 83,
+      "influential_citations": 7,
+      "is_open_access": true,
+      "oa_url": "https://pure.mpg.de/pubman/item/item_2098748_3/component/file_2563045/id10004243.pdf",
+      "apa_citation": "Gigerenzer, G., & Sturm, T. (2012). How (far) can rationality be naturalized?. *Synthese*. https://doi.org/10.1007/s11229-011-0030-6",
+      "semantic_scholar_id": "12db8513ae2a5f5c758091a73444df6404659271",
+      "url": "https://www.semanticscholar.org/paper/12db8513ae2a5f5c758091a73444df6404659271",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The cognitive science of morality : intuition and diversity",
+      "authors": "Sinnott-Armstrong, W.",
+      "year": 2008,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 161,
+      "influential_citations": 5,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Sinnott-Armstrong, W. (2008). The cognitive science of morality : intuition and diversity. *Unknown Source*.",
+      "semantic_scholar_id": "08fbeb058acde28312f2e1895c31fc2bcd178924",
+      "url": "https://www.semanticscholar.org/paper/08fbeb058acde28312f2e1895c31fc2bcd178924",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Practicality Studies: How to Move From What Works in Principle to What Works in Practice",
+      "authors": "Janssen, F., Westbroek, H., & Doyle, W.",
+      "year": 2015,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1080/10508406.2014.954751",
+      "cited_by_count": 51,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Janssen, F., Westbroek, H., & Doyle, W. (2015). Practicality Studies: How to Move From What Works in Principle to What Works in Practice. *Unknown Source*. https://doi.org/10.1080/10508406.2014.954751",
+      "semantic_scholar_id": "6270064f49ec3254a64ff5e8da74270a338885fd",
+      "url": "https://www.semanticscholar.org/paper/6270064f49ec3254a64ff5e8da74270a338885fd",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Education"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Coherence Shifts in Probabilistic Inference Tasks",
+      "authors": "Glöckner, A., Betsch, T., & Schindler, N.",
+      "year": 2009,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.2139/ssrn.1160146",
+      "cited_by_count": 103,
+      "influential_citations": 7,
+      "is_open_access": true,
+      "oa_url": "http://www.coll.mpg.de/pdf_dat/2008_14online.pdf",
+      "apa_citation": "Glöckner, A., Betsch, T., & Schindler, N. (2009). Coherence Shifts in Probabilistic Inference Tasks. *Unknown Source*. https://doi.org/10.2139/ssrn.1160146",
+      "semantic_scholar_id": "9ab6c5f12569974d40858d47b6ade3005ad475a9",
+      "url": "https://www.semanticscholar.org/paper/9ab6c5f12569974d40858d47b6ade3005ad475a9",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "On dual processing and heuristic approaches to moral cognition",
+      "authors": "Lapsley, D., & Hill, P.",
+      "year": 2008,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1080/03057240802227486",
+      "cited_by_count": 121,
+      "influential_citations": 5,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Lapsley, D., & Hill, P. (2008). On dual processing and heuristic approaches to moral cognition. *Unknown Source*. https://doi.org/10.1080/03057240802227486",
+      "semantic_scholar_id": "5d4cca31e047ca0ee54e6b8e44c3106883031cc4",
+      "url": "https://www.semanticscholar.org/paper/5d4cca31e047ca0ee54e6b8e44c3106883031cc4",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded Rationality and Politics",
+      "authors": "Bendor, J.",
+      "year": 2010,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1525/9780520945517",
+      "cited_by_count": 76,
+      "influential_citations": 4,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Bendor, J. (2010). Bounded Rationality and Politics. *Unknown Source*. https://doi.org/10.1525/9780520945517",
+      "semantic_scholar_id": "2576669b8afac29a73c55232f32dc55349588982",
+      "url": "https://www.semanticscholar.org/paper/2576669b8afac29a73c55232f32dc55349588982",
+      "abstract": "In \"Bounded Rationality and Politics\", Jonathan Bendor considers two schools of behavioral economics - the first guided by Tversky and Kahneman's work on heuristics and biases, which focuses on the mistakes people make in judgment and choice; the second as described by Gerd Gigerenzer's program on fast and frugal heuristics, which emphasizes the effectiveness of simple rules of thumb. Finding each of these radically incomplete, Bendor's illuminating analysis proposes Herbert Simon's pathbreaking...",
+      "fields": [
+        "Psychology",
+        "Political Science",
+        "Economics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Using Computational Cognitive Modeling to Diagnose Possible Sources of Aviation Error",
+      "authors": "Byrne, M., & Kirlik, A.",
+      "year": 2005,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1207/s15327108ijap1502_2",
+      "cited_by_count": 105,
+      "influential_citations": 3,
+      "is_open_access": true,
+      "oa_url": "http://hsi.arc.nasa.gov/groups/HCSL/publications/Byrne_Kirlik_IJAP05.pdf",
+      "apa_citation": "Byrne, M., & Kirlik, A. (2005). Using Computational Cognitive Modeling to Diagnose Possible Sources of Aviation Error. *Unknown Source*. https://doi.org/10.1207/s15327108ijap1502_2",
+      "semantic_scholar_id": "90e18db4b36e5c1335132b58a73f9041ccf89184",
+      "url": "https://www.semanticscholar.org/paper/90e18db4b36e5c1335132b58a73f9041ccf89184",
+      "abstract": "",
+      "fields": [
+        "Engineering",
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "On the Complexity of Learning Lexicographic Strategies",
+      "authors": "Schmitt, M., & Martignon, L.",
+      "year": 2006,
+      "journal": "Journal of machine learning research",
+      "doi": "",
+      "cited_by_count": 90,
+      "influential_citations": 8,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Schmitt, M., & Martignon, L. (2006). On the Complexity of Learning Lexicographic Strategies. *Journal of machine learning research*.",
+      "semantic_scholar_id": "76c75b6f211d25839f2352e9463d8596b3dc5ddc",
+      "url": "https://www.semanticscholar.org/paper/76c75b6f211d25839f2352e9463d8596b3dc5ddc",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Computer Science",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Ignorance or integration: the cognitive processes underlying choice behavior",
+      "authors": "Ayal, S., & Hochman, G.",
+      "year": 2009,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1002/BDM.642",
+      "cited_by_count": 70,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Ayal, S., & Hochman, G. (2009). Ignorance or integration: the cognitive processes underlying choice behavior. *Unknown Source*. https://doi.org/10.1002/BDM.642",
+      "semantic_scholar_id": "66bad239c5feb0bc72bb4a622d644d55150e7ce9",
+      "url": "https://www.semanticscholar.org/paper/66bad239c5feb0bc72bb4a622d644d55150e7ce9",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Robust Inference with Simple Cognitive Models",
+      "authors": "Brighton, H.",
+      "year": 2006,
+      "journal": "AAAI Spring Symposium: Between a Rock and a Hard Place: Cognitive Science Principles Meet AI-Hard Problems",
+      "doi": "",
+      "cited_by_count": 70,
+      "influential_citations": 11,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Brighton, H. (2006). Robust Inference with Simple Cognitive Models. *AAAI Spring Symposium: Between a Rock and a Hard Place: Cognitive Science Principles Meet AI-Hard Problems*.",
+      "semantic_scholar_id": "a82f3b9e19b85dbc7756bafe5af7afab14a23e7b",
+      "url": "https://www.semanticscholar.org/paper/a82f3b9e19b85dbc7756bafe5af7afab14a23e7b",
+      "abstract": "",
+      "fields": [
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Similarity Heuristic",
+      "authors": "Read, D., & Grushka-Cockayne, Y.",
+      "year": 2007,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.2139/ssrn.1030517",
+      "cited_by_count": 74,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Read, D., & Grushka-Cockayne, Y. (2007). The Similarity Heuristic. *Unknown Source*. https://doi.org/10.2139/ssrn.1030517",
+      "semantic_scholar_id": "0c23c0608de05303a1d1779e96423034d0d4b19e",
+      "url": "https://www.semanticscholar.org/paper/0c23c0608de05303a1d1779e96423034d0d4b19e",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Decision science and technology. Reflections on the contributions of Ward Edwards",
+      "authors": "Shanteau, J., Mellers, B., & Schum, D.",
+      "year": 1999,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 60,
+      "influential_citations": 2,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Shanteau, J., Mellers, B., & Schum, D. (1999). Decision science and technology. Reflections on the contributions of Ward Edwards. *Unknown Source*.",
+      "semantic_scholar_id": "8e07c3708f54fd29a68d2b87440e43a1aff4e9a3",
+      "url": "https://www.semanticscholar.org/paper/8e07c3708f54fd29a68d2b87440e43a1aff4e9a3",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Economics",
+        "Computer Science",
+        "Mathematics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "The Nature of Reasoning",
+      "authors": "Leighton, J. P., & Sternberg, R.",
+      "year": 2003,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1017/cbo9780511818714",
+      "cited_by_count": 56,
+      "influential_citations": 0,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Leighton, J. P., & Sternberg, R. (2003). The Nature of Reasoning. *Unknown Source*. https://doi.org/10.1017/cbo9780511818714",
+      "semantic_scholar_id": "50df4b20b5009cd88c25943a0762c644667e9b23",
+      "url": "https://www.semanticscholar.org/paper/50df4b20b5009cd88c25943a0762c644667e9b23",
+      "abstract": "",
+      "fields": [
+        "Mathematics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "A brief history of heuristics: how did research on heuristics evolve?",
+      "authors": "Hjeij, M., & Vilks, A.",
+      "year": 2023,
+      "journal": "Humanities and Social Sciences Communications",
+      "doi": "https://doi.org/10.1057/s41599-023-01542-z",
+      "cited_by_count": 50,
+      "influential_citations": 1,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41599-023-01542-z.pdf",
+      "apa_citation": "Hjeij, M., & Vilks, A. (2023). A brief history of heuristics: how did research on heuristics evolve?. *Humanities and Social Sciences Communications*. https://doi.org/10.1057/s41599-023-01542-z",
+      "semantic_scholar_id": "b2e659353775decdb2e63854e6f8030317a07f94",
+      "url": "https://www.semanticscholar.org/paper/b2e659353775decdb2e63854e6f8030317a07f94",
+      "abstract": "Heuristics are often characterized as rules of thumb that can be used to speed up the process of decision-making. They have been examined across a wide range of fields, including economics, psychology, and computer science. However, scholars still struggle to find substantial common ground. This study provides a historical review of heuristics as a research topic before and after the emergence of the subjective expected utility (SEU) theory, emphasising the evolutionary perspective that consider...",
+      "fields": [
+        "Psychology",
+        "History"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Fast active learning for pure exploration in reinforcement learning",
+      "authors": "M'enard, P., Domingues, O. D., Jonsson, A., Kaufmann, E., Leurent, E., & Valko, M.",
+      "year": 2020,
+      "journal": "International Conference on Machine Learning",
+      "doi": "",
+      "cited_by_count": 102,
+      "influential_citations": 25,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "M'enard, P., Domingues, O. D., Jonsson, A., Kaufmann, E., Leurent, E., & Valko, M. (2020). Fast active learning for pure exploration in reinforcement learning. *International Conference on Machine Learning*.",
+      "semantic_scholar_id": "576c7b003427d6906e3b58a0139b4d83301909fd",
+      "url": "https://www.semanticscholar.org/paper/576c7b003427d6906e3b58a0139b4d83301909fd",
+      "abstract": "Realistic environments often provide agents with very limited feedback. When the environment is initially unknown, the feedback, in the beginning, can be completely absent, and the agents may first choose to devote all their effort on exploring efficiently. The exploration remains a challenge while it has been addressed with many hand-tuned heuristics with different levels of generality on one side, and a few theoretically backed exploration strategies on the other. Many of them are incarnated b...",
+      "fields": [
+        "Computer Science",
+        "Mathematics"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Bounded rationality: The adaptive toolbox",
+      "authors": "Gigerenzer, G., & Selten, R.",
+      "year": 2000,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 2329,
+      "influential_citations": 54,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gigerenzer, G., & Selten, R. (2000). Bounded rationality: The adaptive toolbox. *Unknown Source*.",
+      "semantic_scholar_id": "44dee6ef543361b7c0030b603839637edab03048",
+      "url": "https://www.semanticscholar.org/paper/44dee6ef543361b7c0030b603839637edab03048",
+      "abstract": "",
+      "fields": [
+        "Sociology",
+        "Philosophy",
+        "Economics",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Simple heuristics in a social world",
+      "authors": "Hertwig, R., & Hoffrage, U.",
+      "year": 2012,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1093/ACPROF:OSO/9780195388435.001.0001",
+      "cited_by_count": 139,
+      "influential_citations": 3,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Hertwig, R., & Hoffrage, U. (2012). Simple heuristics in a social world. *Unknown Source*. https://doi.org/10.1093/ACPROF:OSO/9780195388435.001.0001",
+      "semantic_scholar_id": "dd83be3df539d77ebc09db408fecf1df810dde42",
+      "url": "https://www.semanticscholar.org/paper/dd83be3df539d77ebc09db408fecf1df810dde42",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Computer Science",
+        "Philosophy"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "RIsearch2: suffix array-based large-scale prediction of RNA–RNA interactions and siRNA off-targets",
+      "authors": "Alkan, F., Wenzel, A., Palasca, O., Kerpedjiev, P., Rudebeck, A. F., Stadler, P., Hofacker, I., & Gorodkin, J.",
+      "year": 2017,
+      "journal": "Nucleic Acids Research",
+      "doi": "https://doi.org/10.1093/nar/gkw1325",
+      "cited_by_count": 86,
+      "influential_citations": 3,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/nar/article-pdf/45/8/e60/25366300/gkw1325.pdf",
+      "apa_citation": "Alkan, F., Wenzel, A., Palasca, O., Kerpedjiev, P., Rudebeck, A. F., Stadler, P., Hofacker, I., & Gorodkin, J. (2017). RIsearch2: suffix array-based large-scale prediction of RNA–RNA interactions and siRNA off-targets. *Nucleic Acids Research*. https://doi.org/10.1093/nar/gkw1325",
+      "semantic_scholar_id": "3ad3edee65b7182428d311cf7a5f6e5368061a0c",
+      "url": "https://www.semanticscholar.org/paper/3ad3edee65b7182428d311cf7a5f6e5368061a0c",
+      "abstract": "Abstract Intermolecular interactions of ncRNAs are at the core of gene regulation events, and identifying the full map of these interactions bears crucial importance for ncRNA functional studies. It is known that RNA–RNA interactions are built up by complementary base pairings between interacting RNAs and high level of complementarity between two RNA sequences is a powerful predictor of such interactions. Here, we present RIsearch2, a large-scale RNA–RNA interaction prediction tool that enables ...",
+      "fields": [
+        "Biology",
+        "Physics",
+        "Medicine",
+        "Computer Science"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Evolutionary Psychology , Moral Heuristics , and the Law",
+      "authors": "Cosmides, L., & Tooby, J.",
+      "year": 2006,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.7551/mitpress/3488.003.0012",
+      "cited_by_count": 58,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Cosmides, L., & Tooby, J. (2006). Evolutionary Psychology , Moral Heuristics , and the Law. *Unknown Source*. https://doi.org/10.7551/mitpress/3488.003.0012",
+      "semantic_scholar_id": "bfb923232fd859bcc784c5ce0fcf8a2404a2d015",
+      "url": "https://www.semanticscholar.org/paper/bfb923232fd859bcc784c5ce0fcf8a2404a2d015",
+      "abstract": "",
+      "fields": [
+        "Political Science",
+        "Law",
+        "Philosophy",
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Automated analysis of the electrical activity of the human brain (EEG): A progress report",
+      "authors": "Gevins, A., Yeager, C. L., Diamond, S. L., Spire, J., ZEITLIN, A. G. M., & Gevins, A. H.",
+      "year": 1975,
+      "journal": "Proceedings of the IEEE",
+      "doi": "https://doi.org/10.1109/PROC.1975.9966",
+      "cited_by_count": 107,
+      "influential_citations": 1,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gevins, A., Yeager, C. L., Diamond, S. L., Spire, J., ZEITLIN, A. G. M., & Gevins, A. H. (1975). Automated analysis of the electrical activity of the human brain (EEG): A progress report. *Proceedings of the IEEE*. https://doi.org/10.1109/PROC.1975.9966",
+      "semantic_scholar_id": "364bb389bd42d6f5fed63fcb235a1021fd6ff94c",
+      "url": "https://www.semanticscholar.org/paper/364bb389bd42d6f5fed63fcb235a1021fd6ff94c",
+      "abstract": "",
+      "fields": [
+        "Computer Science",
+        "Medicine"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "Intuition in judgment and decision making",
+      "authors": "Plessner, H., Betsch, C., & Betsch, T.",
+      "year": 2008,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.4324/9780203838099",
+      "cited_by_count": 178,
+      "influential_citations": 5,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Plessner, H., Betsch, C., & Betsch, T. (2008). Intuition in judgment and decision making. *Unknown Source*. https://doi.org/10.4324/9780203838099",
+      "semantic_scholar_id": "62cee385766de74f4307422ae1e8e0f9fc60b655",
+      "url": "https://www.semanticscholar.org/paper/62cee385766de74f4307422ae1e8e0f9fc60b655",
+      "abstract": "",
+      "fields": [
+        "Psychology"
+      ],
+      "source": "Semantic Scholar"
+    },
+    {
+      "title": "An Empirical Study of the Multifactor Tests for Trademark Infringement",
+      "authors": "Beebe, B.",
+      "year": 2006,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.15779/Z38571T",
+      "cited_by_count": 71,
+      "influential_citations": 3,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Beebe, B. (2006). An Empirical Study of the Multifactor Tests for Trademark Infringement. *Unknown Source*. https://doi.org/10.15779/Z38571T",
+      "semantic_scholar_id": "21a93e354b115a04e41ad0237211b3e229666128",
+      "url": "https://www.semanticscholar.org/paper/21a93e354b115a04e41ad0237211b3e229666128",
+      "abstract": "",
+      "fields": [
+        "Psychology",
+        "Law"
+      ],
+      "source": "Semantic Scholar"
+    }
+  ]
+}

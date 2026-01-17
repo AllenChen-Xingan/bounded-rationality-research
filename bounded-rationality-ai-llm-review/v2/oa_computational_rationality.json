@@ -1,0 +1,3517 @@
+{
+  "query": "computational rationality cognitive",
+  "total_count": 6175,
+  "page": 1,
+  "per_page": 100,
+  "total_pages": 62,
+  "search_date": "2026-01-17T13:23:42.060116",
+  "filters": {
+    "concept": null,
+    "concepts": null,
+    "from_year": 2010,
+    "to_year": null,
+    "cited_by_count": ">30",
+    "open_access": false,
+    "peer_reviewed": false,
+    "type": null
+  },
+  "results": [
+    {
+      "title": "Whatever next? Predictive brains, situated agents, and the future of cognitive science",
+      "authors": "Clark, A.",
+      "year": 2013,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/s0140525x12000477",
+      "cited_by_count": 5550,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/33542C736E17E3D1D44E8D03BE5F4CD9/S0140525X12000477a.pdf/div-class-title-whatever-next-predictive-brains-situated-agents-and-the-future-of-cognitive-science-div.pdf",
+      "apa_citation": "Clark, A. (2013). Whatever next? Predictive brains, situated agents, and the future of cognitive science. *Behavioral and Brain Sciences*. https://doi.org/10.1017/s0140525x12000477",
+      "openalex_id": "https://openalex.org/W2153791616",
+      "abstract": "Abstract Brains, it has recently been argued, are essentially prediction machines. They are bundles of cells that support perception and action by constantly attempting to match incoming sensory inputs with top-down expectations or predictions. This is achieved using a hierarchical generative model that aims to minimize prediction error within a bidirectional cascade of cortical processing. Such accounts offer a unifying model of perception and action, illuminate the functional role of attention...",
+      "concepts": [
+        {
+          "name": "Situated",
+          "score": 0.8502755165100098
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.5035807490348816
+        },
+        {
+          "name": "Cognition",
+          "score": 0.4762461483478546
+        },
+        {
+          "name": "Psychology",
+          "score": 0.45377662777900696
+        },
+        {
+          "name": "Computer science",
+          "score": 0.36660236120224
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Flavonoids: an overview",
+      "authors": "Panche, A., Diwan, A. D., & Chandra, S.",
+      "year": 2016,
+      "journal": "Journal of Nutritional Science",
+      "doi": "https://doi.org/10.1017/jns.2016.41",
+      "cited_by_count": 4733,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C0E91D3851345CEF4746B10406908F52/S2048679016000410a.pdf/div-class-title-flavonoids-an-overview-div.pdf",
+      "apa_citation": "Panche, A., Diwan, A. D., & Chandra, S. (2016). Flavonoids: an overview. *Journal of Nutritional Science*. https://doi.org/10.1017/jns.2016.41",
+      "openalex_id": "https://openalex.org/W2565383127",
+      "abstract": "Abstract Flavonoids, a group of natural substances with variable phenolic structures, are found in fruits, vegetables, grains, bark, roots, stems, flowers, tea and wine. These natural products are well known for their beneficial effects on health and efforts are being made to isolate the ingredients so called flavonoids. Flavonoids are now considered as an indispensable component in a variety of nutraceutical, pharmaceutical, medicinal and cosmetic applications. This is attributed to their anti-...",
+      "concepts": [
+        {
+          "name": "Nutraceutical",
+          "score": 0.7320171594619751
+        },
+        {
+          "name": "Flavonoid",
+          "score": 0.5637349486351013
+        },
+        {
+          "name": "Broad spectrum",
+          "score": 0.5031613707542419
+        },
+        {
+          "name": "Health benefits",
+          "score": 0.46303853392601013
+        },
+        {
+          "name": "Traditional medicine",
+          "score": 0.4471012353897095
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Systematic review of research on artificial intelligence applications in higher education – where are the educators?",
+      "authors": "Zawacki‐Richter, O., Marín, V. I., Bond, M., & Gouverneur, F.",
+      "year": 2019,
+      "journal": "International Journal of Educational Technology in Higher Education",
+      "doi": "https://doi.org/10.1186/s41239-019-0171-0",
+      "cited_by_count": 4006,
+      "is_open_access": true,
+      "oa_url": "https://educationaltechnologyjournal.springeropen.com/track/pdf/10.1186/s41239-019-0171-0",
+      "apa_citation": "Zawacki‐Richter, O., Marín, V. I., Bond, M., & Gouverneur, F. (2019). Systematic review of research on artificial intelligence applications in higher education – where are the educators?. *International Journal of Educational Technology in Higher Education*. https://doi.org/10.1186/s41239-019-0171-0",
+      "openalex_id": "https://openalex.org/W2981863007",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Personalization",
+          "score": 0.6892635226249695
+        },
+        {
+          "name": "Profiling (computer programming)",
+          "score": 0.6379835605621338
+        },
+        {
+          "name": "Higher education",
+          "score": 0.5153176784515381
+        },
+        {
+          "name": "Scale (ratio)",
+          "score": 0.4708171486854553
+        },
+        {
+          "name": "Inclusion (mineral)",
+          "score": 0.4631836414337158
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",
+      "authors": "Dwivedi, Y. K., Hughes, L., Ismagilova, E., Aarts, G., Coombs, C., Crick, T., Duan, Y., Dwivedi, R., Edwards, J. S., Eirug, A., Galanos, V., Ilavarasan, P. V., Janssen, M., Jones, P., Kar, A. K., Kizgin, H., Kronemann, B., Lal, B., Lucini, B., ... Medaglia, R.",
+      "year": 2019,
+      "journal": "International Journal of Information Management",
+      "doi": "https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
+      "cited_by_count": 3558,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S026840121930917X",
+      "apa_citation": "Dwivedi, Y. K., Hughes, L., Ismagilova, E., Aarts, G., Coombs, C., Crick, T., Duan, Y., Dwivedi, R., Edwards, J. S., Eirug, A., Galanos, V., Ilavarasan, P. V., Janssen, M., Jones, P., Kar, A. K., Kizgin, H., Kronemann, B., Lal, B., Lucini, B., ... Medaglia, R. (2019). Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy. *International Journal of Information Management*. https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
+      "openalex_id": "https://openalex.org/W2969625533",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Pace",
+          "score": 0.8688945770263672
+        },
+        {
+          "name": "Transformative learning",
+          "score": 0.711154580116272
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.5423853993415833
+        },
+        {
+          "name": "Multidisciplinary approach",
+          "score": 0.5423179268836975
+        },
+        {
+          "name": "Supply chain",
+          "score": 0.44495099782943726
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "PROTAC targeted protein degraders: the past is prologue",
+      "authors": "Békés, M., Langley, D. R., & Crews, C. M.",
+      "year": 2022,
+      "journal": "Nature Reviews Drug Discovery",
+      "doi": "https://doi.org/10.1038/s41573-021-00371-6",
+      "cited_by_count": 2625,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41573-021-00371-6.pdf",
+      "apa_citation": "Békés, M., Langley, D. R., & Crews, C. M. (2022). PROTAC targeted protein degraders: the past is prologue. *Nature Reviews Drug Discovery*. https://doi.org/10.1038/s41573-021-00371-6",
+      "openalex_id": "https://openalex.org/W4205379795",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Ubiquitin",
+          "score": 0.5407192707061768
+        },
+        {
+          "name": "Proteasome",
+          "score": 0.49786949157714844
+        },
+        {
+          "name": "Protein degradation",
+          "score": 0.492546409368515
+        },
+        {
+          "name": "Computational biology",
+          "score": 0.49146878719329834
+        },
+        {
+          "name": "Drug discovery",
+          "score": 0.4688265025615692
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Traumatic brain injury: integrated approaches to improve prevention, clinical care, and research",
+      "authors": "Maas, A. I., Menon, D., Adelson, P. D., Anđelić, N., Bell, M. J., Belli, A., Bragge, P., Bražinová, A., Büki, A., Chesnut, R. M., Citerio, G., Coburn, M., Cooper, D. J., Crowder, A. T., Czeiter, E., Czosnyka, M., Diaz‐Arrastia, R., Dreier, J. P., Duhaime, A., ... Ercole, A.",
+      "year": 2017,
+      "journal": "The Lancet Neurology",
+      "doi": "https://doi.org/10.1016/s1474-4422(17)30371-x",
+      "cited_by_count": 2379,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S147444221730371X/pdf",
+      "apa_citation": "Maas, A. I., Menon, D., Adelson, P. D., Anđelić, N., Bell, M. J., Belli, A., Bragge, P., Bražinová, A., Büki, A., Chesnut, R. M., Citerio, G., Coburn, M., Cooper, D. J., Crowder, A. T., Czeiter, E., Czosnyka, M., Diaz‐Arrastia, R., Dreier, J. P., Duhaime, A., ... Ercole, A. (2017). Traumatic brain injury: integrated approaches to improve prevention, clinical care, and research. *The Lancet Neurology*. https://doi.org/10.1016/s1474-4422(17)30371-x",
+      "openalex_id": "https://openalex.org/W2767813783",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Traumatic brain injury",
+          "score": 0.739834189414978
+        },
+        {
+          "name": "Public health",
+          "score": 0.6835752129554749
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6203786134719849
+        },
+        {
+          "name": "Population",
+          "score": 0.4901939034461975
+        },
+        {
+          "name": "Health care",
+          "score": 0.48381155729293823
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Where Is Current Research on Blockchain Technology?—A Systematic Review",
+      "authors": "Yli-Huumo, J., Ko, D., Choi, S., Park, S., & Smolander, K.",
+      "year": 2016,
+      "journal": "PLoS ONE",
+      "doi": "https://doi.org/10.1371/journal.pone.0163477",
+      "cited_by_count": 2234,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0163477&type=printable",
+      "apa_citation": "Yli-Huumo, J., Ko, D., Choi, S., Park, S., & Smolander, K. (2016). Where Is Current Research on Blockchain Technology?—A Systematic Review. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0163477",
+      "openalex_id": "https://openalex.org/W2527800909",
+      "abstract": "Blockchain is a decentralized transaction and data management technology developed first for Bitcoin cryptocurrency. The interest in Blockchain technology has been increasing since the idea was coined in 2008. The reason for the interest in Blockchain is its central attributes that provide security, anonymity and data integrity without any third party organization in control of the transactions, and therefore it creates interesting research areas, especially from the perspective of technical cha...",
+      "concepts": [
+        {
+          "name": "Blockchain",
+          "score": 0.9633657932281494
+        },
+        {
+          "name": "Cryptocurrency",
+          "score": 0.7920644879341125
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6429416537284851
+        },
+        {
+          "name": "Scalability",
+          "score": 0.5762888789176941
+        },
+        {
+          "name": "Data science",
+          "score": 0.556891679763794
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Smart cities of the future",
+      "authors": "Batty, M., Axhausen, K. W., Giannotti, F., Pozdnoukhov, A., Bazzani, A., Wachowicz, M., Ouzounis, G. K., & Portugali, Y.",
+      "year": 2012,
+      "journal": "The European Physical Journal Special Topics",
+      "doi": "https://doi.org/10.1140/epjst/e2012-01703-3",
+      "cited_by_count": 2038,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1140/epjst/e2012-01703-3.pdf",
+      "apa_citation": "Batty, M., Axhausen, K. W., Giannotti, F., Pozdnoukhov, A., Bazzani, A., Wachowicz, M., Ouzounis, G. K., & Portugali, Y. (2012). Smart cities of the future. *The European Physical Journal Special Topics*. https://doi.org/10.1140/epjst/e2012-01703-3",
+      "openalex_id": "https://openalex.org/W1969085745",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Smart city",
+          "score": 0.7544219493865967
+        },
+        {
+          "name": "Information and Communications Technology",
+          "score": 0.6211323142051697
+        },
+        {
+          "name": "Sketch",
+          "score": 0.6138597130775452
+        },
+        {
+          "name": "Corporate governance",
+          "score": 0.49558985233306885
+        },
+        {
+          "name": "Urban planning",
+          "score": 0.4852199852466583
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Using Bayes to get the most out of non-significant results",
+      "authors": "Dienes, Z.",
+      "year": 2014,
+      "journal": "Frontiers in Psychology",
+      "doi": "https://doi.org/10.3389/fpsyg.2014.00781",
+      "cited_by_count": 2035,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2014.00781/pdf",
+      "apa_citation": "Dienes, Z. (2014). Using Bayes to get the most out of non-significant results. *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2014.00781",
+      "openalex_id": "https://openalex.org/W2167796542",
+      "abstract": "No scientific conclusion follows automatically from a statistically non-significant result, yet people routinely use non-significant results to guide conclusions about the status of theories (or the effectiveness of practices). To know whether a non-significant result counts against a theory, or if it just indicates data insensitivity, researchers must use one of: power, intervals (such as confidence or credibility intervals), or else an indicator of the relative evidence for one theory over ano...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.7296460270881653
+        },
+        {
+          "name": "Naive Bayes classifier",
+          "score": 0.4305216670036316
+        },
+        {
+          "name": "Bayes' theorem",
+          "score": 0.4285159707069397
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.3228759765625
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.2805526852607727
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Impact of COVID-19 Epidemic Declaration on Psychological Consequences: A Study on Active Weibo Users",
+      "authors": "Li, S., Wang, Y., Xue, J., Zhao, N., & Zhu, T.",
+      "year": 2020,
+      "journal": "International Journal of Environmental Research and Public Health",
+      "doi": "https://doi.org/10.3390/ijerph17062032",
+      "cited_by_count": 1875,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1660-4601/17/6/2032/pdf?version=1584624068",
+      "apa_citation": "Li, S., Wang, Y., Xue, J., Zhao, N., & Zhu, T. (2020). The Impact of COVID-19 Epidemic Declaration on Psychological Consequences: A Study on Active Weibo Users. *International Journal of Environmental Research and Public Health*. https://doi.org/10.3390/ijerph17062032",
+      "openalex_id": "https://openalex.org/W3011642264",
+      "abstract": "COVID-19 (Corona Virus Disease 2019) has significantly resulted in a large number of psychological consequences. The aim of this study is to explore the impacts of COVID-19 on people’s mental health, to assist policy makers to develop actionable policies, and help clinical practitioners (e.g., social workers, psychiatrists, and psychologists) provide timely services to affected populations. We sample and analyze the Weibo posts from 17,865 active Weibo users using the approach of Online Ecologic...",
+      "concepts": [
+        {
+          "name": "Declaration",
+          "score": 0.7224833965301514
+        },
+        {
+          "name": "Indignation",
+          "score": 0.6814533472061157
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5967181921005249
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.5878414511680603
+        },
+        {
+          "name": "Happiness",
+          "score": 0.5851601958274841
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Information structure in discourse: Towards an integrated formal theory of pragmatics",
+      "authors": "Roberts, C.",
+      "year": 2012,
+      "journal": "Semantics and Pragmatics",
+      "doi": "https://doi.org/10.3765/sp.5.6",
+      "cited_by_count": 1855,
+      "is_open_access": true,
+      "oa_url": "https://semprag.org/index.php/sp/article/download/sp.5.6/pdf",
+      "apa_citation": "Roberts, C. (2012). Information structure in discourse: Towards an integrated formal theory of pragmatics. *Semantics and Pragmatics*. https://doi.org/10.3765/sp.5.6",
+      "openalex_id": "https://openalex.org/W1560265695",
+      "abstract": "Abstract A framework for pragmatic analysis is proposed which treats discourse as a game, with context as a scoreboard organized around the questions under discussion by the interlocutors. The framework is intended to be coordinated with a dynamic compositional semantics. Accordingly, the context of utterance is modeled as a tuple of different types of information, and the questions therein — modeled, as is usual in formal semantics, as alternative sets of propositions — constrain the felicitous...",
+      "concepts": [
+        {
+          "name": "Utterance",
+          "score": 0.9028866291046143
+        },
+        {
+          "name": "Assertion",
+          "score": 0.8399434685707092
+        },
+        {
+          "name": "Pragmatics",
+          "score": 0.8009671568870544
+        },
+        {
+          "name": "Linguistics",
+          "score": 0.7099103927612305
+        },
+        {
+          "name": "Focus (optics)",
+          "score": 0.6777725219726562
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Beyond misinformation: Understanding and coping with the “post-truth” era.",
+      "authors": "Lewandowsky, S., Ecker, U. K. H., & Cook, J.",
+      "year": 2017,
+      "journal": "Journal of Applied Research in Memory and Cognition",
+      "doi": "https://doi.org/10.1016/j.jarmac.2017.07.008",
+      "cited_by_count": 1766,
+      "is_open_access": true,
+      "oa_url": "https://research-repository.uwa.edu.au/en/publications/d1dffe1f-9d10-4f59-a0e9-fa6679f7b18b",
+      "apa_citation": "Lewandowsky, S., Ecker, U. K. H., & Cook, J. (2017). Beyond misinformation: Understanding and coping with the “post-truth” era.. *Journal of Applied Research in Memory and Cognition*. https://doi.org/10.1016/j.jarmac.2017.07.008",
+      "openalex_id": "https://openalex.org/W2760944227",
+      "abstract": "The terms \"post-truth\" and \"fake news\" have become increasingly prevalent in public discourse over the last year. This article explores the growing abundance of misinformation, how it influences people, and how to counter it. We examine the ways in which misinformation can have an adverse impact on society. We summarize how people respond to corrections of misinformation, and what kinds of corrections are most effective. We argue that to be effective, scientific research into misinformation must...",
+      "concepts": [
+        {
+          "name": "Misinformation",
+          "score": 0.9687964916229248
+        },
+        {
+          "name": "Post truth",
+          "score": 0.7400872111320496
+        },
+        {
+          "name": "Social media",
+          "score": 0.5437189340591431
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5278361439704895
+        },
+        {
+          "name": "Politics",
+          "score": 0.5179687738418579
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Causal Inference in Conjoint Analysis: Understanding Multidimensional Choices via Stated Preference Experiments",
+      "authors": "Hainmueller, J., Hopkins, D. J., & Yamamoto, T.",
+      "year": 2013,
+      "journal": "Political Analysis",
+      "doi": "https://doi.org/10.1093/pan/mpt024",
+      "cited_by_count": 1757,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Hainmueller, J., Hopkins, D. J., & Yamamoto, T. (2013). Causal Inference in Conjoint Analysis: Understanding Multidimensional Choices via Stated Preference Experiments. *Political Analysis*. https://doi.org/10.1093/pan/mpt024",
+      "openalex_id": "https://openalex.org/W2745098867",
+      "abstract": "Survey experiments are a core tool for causal inference. Yet, the design of classical survey experiments prevents them from identifying which components of a multidimensional treatment are influential. Here, we show how conjoint analysis , an experimental design yet to be widely applied in political science, enables researchers to estimate the causal effects of multiple treatment components and assess several causal hypotheses simultaneously. In conjoint analysis, respondents score a set of alte...",
+      "concepts": [
+        {
+          "name": "Conjoint analysis",
+          "score": 0.8496880531311035
+        },
+        {
+          "name": "Causal inference",
+          "score": 0.7526426911354065
+        },
+        {
+          "name": "Inference",
+          "score": 0.7083524465560913
+        },
+        {
+          "name": "Identification (biology)",
+          "score": 0.6158121228218079
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5639394521713257
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Neurobehavioural effects of developmental toxicity",
+      "authors": "Grandjean, P., & Landrigan, P. J.",
+      "year": 2014,
+      "journal": "The Lancet Neurology",
+      "doi": "https://doi.org/10.1016/s1474-4422(13)70278-3",
+      "cited_by_count": 1727,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S1474442213702783/pdf",
+      "apa_citation": "Grandjean, P., & Landrigan, P. J. (2014). Neurobehavioural effects of developmental toxicity. *The Lancet Neurology*. https://doi.org/10.1016/s1474-4422(13)70278-3",
+      "openalex_id": "https://openalex.org/W2152739465",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Toxicity",
+          "score": 0.5829451084136963
+        },
+        {
+          "name": "Developmental toxicity",
+          "score": 0.4211884140968323
+        },
+        {
+          "name": "Biology",
+          "score": 0.2832333445549011
+        },
+        {
+          "name": "Medicine",
+          "score": 0.21979671716690063
+        },
+        {
+          "name": "Internal medicine",
+          "score": 0.1021055281162262
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Bayesian inference for psychology. Part II: Example applications with JASP",
+      "authors": "Wagenmakers, E., Love, J., Marsman, M., Jamil, T., Ly, A., Verhagen, J., Selker, R., Gronau, Q. F., Dropmann, D., Boutin, B., Meerhoff, F., Knight, P., Raj, A., Kesteren, E. v., Doorn, J. v., Šmíra, M., Epskamp, S., Etz, A., Matzke, D., ... Jong, T. d.",
+      "year": 2017,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/s13423-017-1323-7",
+      "cited_by_count": 1717,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/s13423-017-1323-7.pdf",
+      "apa_citation": "Wagenmakers, E., Love, J., Marsman, M., Jamil, T., Ly, A., Verhagen, J., Selker, R., Gronau, Q. F., Dropmann, D., Boutin, B., Meerhoff, F., Knight, P., Raj, A., Kesteren, E. v., Doorn, J. v., Šmíra, M., Epskamp, S., Etz, A., Matzke, D., ... Jong, T. d. (2017). Bayesian inference for psychology. Part II: Example applications with JASP. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/s13423-017-1323-7",
+      "openalex_id": "https://openalex.org/W2728684585",
+      "abstract": "Bayesian hypothesis testing presents an attractive alternative to p value hypothesis testing. Part I of this series outlined several advantages of Bayesian hypothesis testing, including the ability to quantify evidence and the ability to monitor and update this evidence as data come in, without the need to know the intention with which the data were collected. Despite these and other practical advantages, Bayesian hypothesis tests are still reported relatively rarely. An important impediment to ...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.9102573394775391
+        },
+        {
+          "name": "Inference",
+          "score": 0.7052377462387085
+        },
+        {
+          "name": "Bayesian inference",
+          "score": 0.4277758002281189
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.42502808570861816
+        },
+        {
+          "name": "Bayesian probability",
+          "score": 0.3528628945350647
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Event-Based Vision: A Survey",
+      "authors": "Gallego, G., Delbruck, T., Orchard, G., Bartolozzi, C., Taba, B., Censi, A., Leutenegger, S., Davison, A. J., Conradt, J., Daniilidis, K., & Scaramuzza, D.",
+      "year": 2020,
+      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "doi": "https://doi.org/10.1109/tpami.2020.3008413",
+      "cited_by_count": 1716,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/34/9639876/09138762.pdf",
+      "apa_citation": "Gallego, G., Delbruck, T., Orchard, G., Bartolozzi, C., Taba, B., Censi, A., Leutenegger, S., Davison, A. J., Conradt, J., Daniilidis, K., & Scaramuzza, D. (2020). Event-Based Vision: A Survey. *IEEE Transactions on Pattern Analysis and Machine Intelligence*. https://doi.org/10.1109/tpami.2020.3008413",
+      "openalex_id": "https://openalex.org/W3040838455",
+      "abstract": "Event cameras are bio-inspired sensors that differ from conventional frame cameras: Instead of capturing images at a fixed rate, they asynchronously measure per-pixel brightness changes, and output a stream of events that encode the time, location and sign of the brightness changes. Event cameras offer attractive properties compared to traditional cameras: high temporal resolution (in the order of μs), very high dynamic range (140 dB versus 60 dB), low power consumption, and high pixel bandwidth...",
+      "concepts": [],
+      "type": "article"
+    },
+    {
+      "title": "Non-steroidal anti-inflammatory drugs (NSAIDs) and organ damage: A current perspective",
+      "authors": "Bindu, S., Mazumder, S., & Bandyopadhyay, U.",
+      "year": 2020,
+      "journal": "Biochemical Pharmacology",
+      "doi": "https://doi.org/10.1016/j.bcp.2020.114147",
+      "cited_by_count": 1694,
+      "is_open_access": true,
+      "oa_url": "https://ars.els-cdn.com/content/image/1-s2.0-S000629522030383X-ga1_lrg.jpg",
+      "apa_citation": "Bindu, S., Mazumder, S., & Bandyopadhyay, U. (2020). Non-steroidal anti-inflammatory drugs (NSAIDs) and organ damage: A current perspective. *Biochemical Pharmacology*. https://doi.org/10.1016/j.bcp.2020.114147",
+      "openalex_id": "https://openalex.org/W3041720930",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.8663739562034607
+        },
+        {
+          "name": "Intensive care medicine",
+          "score": 0.6689205765724182
+        },
+        {
+          "name": "Repurposing",
+          "score": 0.563694179058075
+        },
+        {
+          "name": "Adverse effect",
+          "score": 0.5454500317573547
+        },
+        {
+          "name": "Drug",
+          "score": 0.5092648267745972
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Machine learning in materials informatics: recent applications and prospects",
+      "authors": "Ramprasad, R., Batra, R., Pilania, G., Mannodi‐Kanakkithodi, A., & Kim, C.",
+      "year": 2017,
+      "journal": "npj Computational Materials",
+      "doi": "https://doi.org/10.1038/s41524-017-0056-5",
+      "cited_by_count": 1627,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41524-017-0056-5.pdf",
+      "apa_citation": "Ramprasad, R., Batra, R., Pilania, G., Mannodi‐Kanakkithodi, A., & Kim, C. (2017). Machine learning in materials informatics: recent applications and prospects. *npj Computational Materials*. https://doi.org/10.1038/s41524-017-0056-5",
+      "openalex_id": "https://openalex.org/W2963784900",
+      "abstract": "Abstract Propelled partly by the Materials Genome Initiative, and partly by the algorithmic developments and the resounding successes of data-driven efforts in other domains, informatics strategies are beginning to take shape within materials science. These approaches lead to surrogate machine learning models that enable rapid predictions based purely on past data rather than by direct experimentation or by computations/simulations in which fundamental equations are explicitly solved. Data-centr...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6980394721031189
+        },
+        {
+          "name": "Informatics",
+          "score": 0.6778385639190674
+        },
+        {
+          "name": "Data science",
+          "score": 0.6716209650039673
+        },
+        {
+          "name": "Domain (mathematical analysis)",
+          "score": 0.5613667368888855
+        },
+        {
+          "name": "Fingerprint (computing)",
+          "score": 0.5255624055862427
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Applications of genome editing technology in the targeted therapy of human diseases: mechanisms, advances and prospects",
+      "authors": "Li, H., Yang, Y., Hong, W., Huang, M., Wu, M., & Zhao, X.",
+      "year": 2020,
+      "journal": "Signal Transduction and Targeted Therapy",
+      "doi": "https://doi.org/10.1038/s41392-019-0089-y",
+      "cited_by_count": 1623,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41392-019-0089-y.pdf",
+      "apa_citation": "Li, H., Yang, Y., Hong, W., Huang, M., Wu, M., & Zhao, X. (2020). Applications of genome editing technology in the targeted therapy of human diseases: mechanisms, advances and prospects. *Signal Transduction and Targeted Therapy*. https://doi.org/10.1038/s41392-019-0089-y",
+      "openalex_id": "https://openalex.org/W2998881619",
+      "abstract": "Abstract Based on engineered or bacterial nucleases, the development of genome editing technologies has opened up the possibility of directly targeting and modifying genomic sequences in almost all eukaryotic cells. Genome editing has extended our ability to elucidate the contribution of genetics to disease by promoting the creation of more accurate cellular and animal models of pathological processes and has begun to show extraordinary potential in a variety of fields, ranging from basic resear...",
+      "concepts": [
+        {
+          "name": "Transcription activator-like effector nuclease",
+          "score": 0.9628159403800964
+        },
+        {
+          "name": "Genome editing",
+          "score": 0.9240655899047852
+        },
+        {
+          "name": "Zinc finger nuclease",
+          "score": 0.880829930305481
+        },
+        {
+          "name": "CRISPR",
+          "score": 0.816840648651123
+        },
+        {
+          "name": "Computational biology",
+          "score": 0.5835686326026917
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "A conceptual framework for integrated STEM education",
+      "authors": "Kelley, T. R., & Knowles, J. G.",
+      "year": 2016,
+      "journal": "International Journal of STEM Education",
+      "doi": "https://doi.org/10.1186/s40594-016-0046-z",
+      "cited_by_count": 1605,
+      "is_open_access": true,
+      "oa_url": "https://stemeducationjournal.springeropen.com/track/pdf/10.1186/s40594-016-0046-z",
+      "apa_citation": "Kelley, T. R., & Knowles, J. G. (2016). A conceptual framework for integrated STEM education. *International Journal of STEM Education*. https://doi.org/10.1186/s40594-016-0046-z",
+      "openalex_id": "https://openalex.org/W2475426101",
+      "abstract": "The global urgency to improve STEM education may be driven by environmental and social impacts of the twenty-first century which in turn jeopardizes global security and economic stability. The complexity of these global factors reach beyond just helping students achieve high scores in math and science assessments. Friedman (The world is flat: A brief history of the twenty-first century, 2005) helped illustrate the complexity of a global society, and educators must help students prepare for this ...",
+      "concepts": [
+        {
+          "name": "Operationalization",
+          "score": 0.8407905101776123
+        },
+        {
+          "name": "Science education",
+          "score": 0.6625263690948486
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.4429861605167389
+        },
+        {
+          "name": "Engineering ethics",
+          "score": 0.4369831085205078
+        },
+        {
+          "name": "Educational technology",
+          "score": 0.4159681499004364
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Natural language processing: state of the art, current trends and challenges",
+      "authors": "Khurana, D., Koli, A., Khatter, K., & Singh, S.",
+      "year": 2022,
+      "journal": "Multimedia Tools and Applications",
+      "doi": "https://doi.org/10.1007/s11042-022-13428-4",
+      "cited_by_count": 1564,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11042-022-13428-4.pdf",
+      "apa_citation": "Khurana, D., Koli, A., Khatter, K., & Singh, S. (2022). Natural language processing: state of the art, current trends and challenges. *Multimedia Tools and Applications*. https://doi.org/10.1007/s11042-022-13428-4",
+      "openalex_id": "https://openalex.org/W2747680751",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Automatic summarization",
+          "score": 0.9348819255828857
+        },
+        {
+          "name": "Computer science",
+          "score": 0.9244873523712158
+        },
+        {
+          "name": "Natural language processing",
+          "score": 0.7600528001785278
+        },
+        {
+          "name": "Machine translation",
+          "score": 0.7408267259597778
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.7295196056365967
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Roles of Matrix Metalloproteinases and Their Inhibitors in Human Diseases",
+      "authors": "Cabral-Pacheco, G. A., Garza‐Veloz, I., Rosa, C. C. l., Ramirez-Acuña, J. M., Perez-Romero, B. A., Guerrero-Rodriguez, J. F., Martínez-Avila, N., & Martínez‐Fierro, M. L.",
+      "year": 2020,
+      "journal": "International Journal of Molecular Sciences",
+      "doi": "https://doi.org/10.3390/ijms21249739",
+      "cited_by_count": 1539,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1422-0067/21/24/9739/pdf?version=1608701802",
+      "apa_citation": "Cabral-Pacheco, G. A., Garza‐Veloz, I., Rosa, C. C. l., Ramirez-Acuña, J. M., Perez-Romero, B. A., Guerrero-Rodriguez, J. F., Martínez-Avila, N., & Martínez‐Fierro, M. L. (2020). The Roles of Matrix Metalloproteinases and Their Inhibitors in Human Diseases. *International Journal of Molecular Sciences*. https://doi.org/10.3390/ijms21249739",
+      "openalex_id": "https://openalex.org/W3117437033",
+      "abstract": "Matrix metalloproteinases (MMPs) are a family of zinc-dependent extracellular matrix (ECM) remodeling endopeptidases that have the capacity to degrade almost every component of the ECM. The degradation of the ECM is of great importance, since it is related to embryonic development and angiogenesis. It is also involved in cell repair and the remodeling of tissues. When the expression of MMPs is altered, it can generate the abnormal degradation of the ECM. This is the initial cause of the developm...",
+      "concepts": [
+        {
+          "name": "Matrix metalloproteinase",
+          "score": 0.919746994972229
+        },
+        {
+          "name": "Angiogenesis",
+          "score": 0.8324772715568542
+        },
+        {
+          "name": "Extracellular matrix",
+          "score": 0.7515605688095093
+        },
+        {
+          "name": "Cell biology",
+          "score": 0.6062120795249939
+        },
+        {
+          "name": "Cancer research",
+          "score": 0.459542453289032
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Causability and explainability of artificial intelligence in medicine",
+      "authors": "Holzinger, A., Langs, G., Denk, H., Zatloukal, K., & Müller, H.",
+      "year": 2019,
+      "journal": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
+      "doi": "https://doi.org/10.1002/widm.1312",
+      "cited_by_count": 1499,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/widm.1312",
+      "apa_citation": "Holzinger, A., Langs, G., Denk, H., Zatloukal, K., & Müller, H. (2019). Causability and explainability of artificial intelligence in medicine. *Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery*. https://doi.org/10.1002/widm.1312",
+      "openalex_id": "https://openalex.org/W2927351257",
+      "abstract": "Explainable artificial intelligence (AI) is attracting much interest in medicine. Technically, the problem of explainability is as old as AI itself and classic AI represented comprehensible retraceable approaches. However, their weakness was in dealing with uncertainties of the real world. Through the introduction of probabilistic learning, applications became increasingly successful, but increasingly opaque. Explainable AI deals with the implementation of transparency and traceability of statis...",
+      "concepts": [
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.7351721525192261
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6697574853897095
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5802075862884521
+        },
+        {
+          "name": "Usability",
+          "score": 0.5391530990600586
+        },
+        {
+          "name": "Probabilistic logic",
+          "score": 0.5285621881484985
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Ethics of AI Ethics: An Evaluation of Guidelines",
+      "authors": "Hagendorff, T.",
+      "year": 2020,
+      "journal": "Minds and Machines",
+      "doi": "https://doi.org/10.1007/s11023-020-09517-8",
+      "cited_by_count": 1452,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11023-020-09517-8.pdf",
+      "apa_citation": "Hagendorff, T. (2020). The Ethics of AI Ethics: An Evaluation of Guidelines. *Minds and Machines*. https://doi.org/10.1007/s11023-020-09517-8",
+      "openalex_id": "https://openalex.org/W3003385079",
+      "abstract": "",
+      "concepts": [],
+      "type": "article"
+    },
+    {
+      "title": "ARTIFICIAL INTELLIGENCE FOR THE REAL WORLD",
+      "authors": "Unknown Author",
+      "year": 2023,
+      "journal": "International Research Journal of Modernization in Engineering Technology and Science",
+      "doi": "https://doi.org/10.56726/irjmets42512",
+      "cited_by_count": 1447,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.56726/irjmets42512",
+      "apa_citation": "Unknown Author (2023). ARTIFICIAL INTELLIGENCE FOR THE REAL WORLD. *International Research Journal of Modernization in Engineering Technology and Science*. https://doi.org/10.56726/irjmets42512",
+      "openalex_id": "https://openalex.org/W4382987554",
+      "abstract": "Artificial intelligence (A.I.) is a multidisciplinary field aimed at automating tasks that currently need human intelligence.Despite its lack of general familiarity, artificial intelligence (AI) is a technology that is revolutionizing every aspect of life.This article aims to educate laypeople about AI and encourage them to utilize it as a tool in many disciplines to rethink how we combine data, analyze it, and make choices.We quickly covered what artificial intelligence (AI) is, how it works, a...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.36997196078300476
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.3418131470680237
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The theory of constructed emotion: an active inference account of interoception and categorization",
+      "authors": "Barrett, L. F.",
+      "year": 2016,
+      "journal": "Social Cognitive and Affective Neuroscience",
+      "doi": "https://doi.org/10.1093/scan/nsw154",
+      "cited_by_count": 1370,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/scan/article-pdf/12/1/1/27103603/nsw154.pdf",
+      "apa_citation": "Barrett, L. F. (2016). The theory of constructed emotion: an active inference account of interoception and categorization. *Social Cognitive and Affective Neuroscience*. https://doi.org/10.1093/scan/nsw154",
+      "openalex_id": "https://openalex.org/W2538626945",
+      "abstract": "The science of emotion has been using folk psychology categories derived from philosophy to search for the brain basis of emotion. The last two decades of neuroscience research have brought us to the brink of a paradigm shift in understanding the workings of the brain, however, setting the stage to revolutionize our understanding of what emotions are and how they work. In this article, we begin with the structure and function of the brain, and from there deduce what the biological basis of emoti...",
+      "concepts": [
+        {
+          "name": "Interoception",
+          "score": 0.9164658188819885
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7602515816688538
+        },
+        {
+          "name": "Categorization",
+          "score": 0.7589114904403687
+        },
+        {
+          "name": "Folk psychology",
+          "score": 0.6445763111114502
+        },
+        {
+          "name": "Inference",
+          "score": 0.5782909393310547
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Understanding Conspiracy Theories",
+      "authors": "Douglas, K. M., Uscinski, J. E., Sutton, R. M., Cichocka, A., Nefes, T. S., Ang, C. S., & Deravi, F.",
+      "year": 2019,
+      "journal": "Political Psychology",
+      "doi": "https://doi.org/10.1111/pops.12568",
+      "cited_by_count": 1361,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/pops.12568",
+      "apa_citation": "Douglas, K. M., Uscinski, J. E., Sutton, R. M., Cichocka, A., Nefes, T. S., Ang, C. S., & Deravi, F. (2019). Understanding Conspiracy Theories. *Political Psychology*. https://doi.org/10.1111/pops.12568",
+      "openalex_id": "https://openalex.org/W2905498624",
+      "abstract": "Scholarly efforts to understand conspiracy theories have grown significantly in recent years, and there is now a broad and interdisciplinary literature. In reviewing this body of work, we ask three specific questions. First, what factors are associated with conspiracy beliefs? Our review of the literature shows that conspiracy beliefs result from a range of psychological, political, and social factors. Next, how are conspiracy theories communicated? Here, we explain how conspiracy theories are s...",
+      "concepts": [
+        {
+          "name": "Harm",
+          "score": 0.8017504215240479
+        },
+        {
+          "name": "Politics",
+          "score": 0.6177745461463928
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.5112903118133545
+        },
+        {
+          "name": "Epistemology",
+          "score": 0.5029162764549255
+        },
+        {
+          "name": "Sociology",
+          "score": 0.46324339509010315
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Artificial Intelligence and Management: The Automation–Augmentation Paradox",
+      "authors": "Raisch, S., & Krakowski, S.",
+      "year": 2021,
+      "journal": "Academy of Management Review",
+      "doi": "https://doi.org/10.5465/amr.2018.0072",
+      "cited_by_count": 1314,
+      "is_open_access": true,
+      "oa_url": "https://journals.aom.org/doi/full/10.5465/amr.2018.0072",
+      "apa_citation": "Raisch, S., & Krakowski, S. (2021). Artificial Intelligence and Management: The Automation–Augmentation Paradox. *Academy of Management Review*. https://doi.org/10.5465/amr.2018.0072",
+      "openalex_id": "https://openalex.org/W4247155454",
+      "abstract": "Taking three recent business books on artificial intelligence (AI) as a starting point, we explore the automation and augmentation concepts in the management domain. Whereas automation implies that machines take over a human task, augmentation means that humans collaborate closely with machines to perform a task. Taking a normative stance, the three books advise organizations to prioritize augmentation, which they relate to superior performance. Using a more comprehensive paradox theory perspect...",
+      "concepts": [
+        {
+          "name": "Automation",
+          "score": 0.7265713214874268
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.5663167238235474
+        },
+        {
+          "name": "Interdependence",
+          "score": 0.5635492205619812
+        },
+        {
+          "name": "Normative",
+          "score": 0.5604448318481445
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.5080108642578125
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Epigenetic protein families: a new frontier for drug discovery",
+      "authors": "Arrowsmith, C., Bountra, C., Fish, P. V., Lee, K., & Schapira, M.",
+      "year": 2012,
+      "journal": "Nature Reviews Drug Discovery",
+      "doi": "https://doi.org/10.1038/nrd3674",
+      "cited_by_count": 1288,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/nrd3674.pdf",
+      "apa_citation": "Arrowsmith, C., Bountra, C., Fish, P. V., Lee, K., & Schapira, M. (2012). Epigenetic protein families: a new frontier for drug discovery. *Nature Reviews Drug Discovery*. https://doi.org/10.1038/nrd3674",
+      "openalex_id": "https://openalex.org/W2076333986",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Epigenetics",
+          "score": 0.815613865852356
+        },
+        {
+          "name": "Druggability",
+          "score": 0.8098063468933105
+        },
+        {
+          "name": "Bromodomain",
+          "score": 0.7395578026771545
+        },
+        {
+          "name": "Drug discovery",
+          "score": 0.6052078604698181
+        },
+        {
+          "name": "Biology",
+          "score": 0.6029276847839355
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "A strategic framework for artificial intelligence in marketing",
+      "authors": "Huang, M., & Rust, R. T.",
+      "year": 2020,
+      "journal": "Journal of the Academy of Marketing Science",
+      "doi": "https://doi.org/10.1007/s11747-020-00749-9",
+      "cited_by_count": 1257,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11747-020-00749-9.pdf",
+      "apa_citation": "Huang, M., & Rust, R. T. (2020). A strategic framework for artificial intelligence in marketing. *Journal of the Academy of Marketing Science*. https://doi.org/10.1007/s11747-020-00749-9",
+      "openalex_id": "https://openalex.org/W3094793347",
+      "abstract": "Abstract The authors develop a three-stage framework for strategic marketing planning, incorporating multiple artificial intelligence (AI) benefits: mechanical AI for automating repetitive marketing functions and activities, thinking AI for processing data to arrive at decisions, and feeling AI for analyzing interactions and human emotions. This framework lays out the ways that AI can be used for marketing research, strategy (segmentation, targeting, and positioning, STP), and actions. At the ma...",
+      "concepts": [
+        {
+          "name": "Personalization",
+          "score": 0.6646221876144409
+        },
+        {
+          "name": "Feeling",
+          "score": 0.6126742959022522
+        },
+        {
+          "name": "Market segmentation",
+          "score": 0.5812984704971313
+        },
+        {
+          "name": "Marketing research",
+          "score": 0.579798698425293
+        },
+        {
+          "name": "Marketing and artificial intelligence",
+          "score": 0.5765012502670288
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Bayesian New Statistics: Hypothesis testing, estimation, meta-analysis, and power analysis from a Bayesian perspective",
+      "authors": "Kruschke, J. K., & Liddell, T. M.",
+      "year": 2017,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/s13423-016-1221-4",
+      "cited_by_count": 1251,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/s13423-016-1221-4.pdf",
+      "apa_citation": "Kruschke, J. K., & Liddell, T. M. (2017). The Bayesian New Statistics: Hypothesis testing, estimation, meta-analysis, and power analysis from a Bayesian perspective. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/s13423-016-1221-4",
+      "openalex_id": "https://openalex.org/W3124625789",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Frequentist inference",
+          "score": 0.9422287940979004
+        },
+        {
+          "name": "Bayesian statistics",
+          "score": 0.7500119209289551
+        },
+        {
+          "name": "Bayesian probability",
+          "score": 0.6793883442878723
+        },
+        {
+          "name": "Statistical hypothesis testing",
+          "score": 0.5653558969497681
+        },
+        {
+          "name": "Bayes factor",
+          "score": 0.559476912021637
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Low intensity transcranial electric stimulation: Safety, ethical, legal regulatory and application guidelines",
+      "authors": "Antal, A., Alekseichuk, I., Bikson, M., Brockmöller, J., Brunoni, A. R., Chen, R., Cohen, L. G., Dowthwaite, G., Ellrich, J., Flöel, A., Fregni, F., George, M. S., Hamilton, R. H., Haueisen, J., Herrmann, C. S., Hummel, F. C., Lefaucheur, J., Liebetanz, D., Loo, C., ... McCaig, C.",
+      "year": 2017,
+      "journal": "Clinical Neurophysiology",
+      "doi": "https://doi.org/10.1016/j.clinph.2017.06.001",
+      "cited_by_count": 1224,
+      "is_open_access": true,
+      "oa_url": "http://www.who.int/medical_devices/publications/en/MD_Regulations.pdf",
+      "apa_citation": "Antal, A., Alekseichuk, I., Bikson, M., Brockmöller, J., Brunoni, A. R., Chen, R., Cohen, L. G., Dowthwaite, G., Ellrich, J., Flöel, A., Fregni, F., George, M. S., Hamilton, R. H., Haueisen, J., Herrmann, C. S., Hummel, F. C., Lefaucheur, J., Liebetanz, D., Loo, C., ... McCaig, C. (2017). Low intensity transcranial electric stimulation: Safety, ethical, legal regulatory and application guidelines. *Clinical Neurophysiology*. https://doi.org/10.1016/j.clinph.2017.06.001",
+      "openalex_id": "https://openalex.org/W2686038515",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Transcranial magnetic stimulation",
+          "score": 0.486522376537323
+        },
+        {
+          "name": "Intensity (physics)",
+          "score": 0.47980526089668274
+        },
+        {
+          "name": "Medicine",
+          "score": 0.410269558429718
+        },
+        {
+          "name": "Stimulation",
+          "score": 0.40456971526145935
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.39881545305252075
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The blood–brain barrier: Structure, regulation and drug delivery",
+      "authors": "Wu, D., Chen, Q., Chen, X., Han, F., Chen, Z., & Wang, Y.",
+      "year": 2023,
+      "journal": "Signal Transduction and Targeted Therapy",
+      "doi": "https://doi.org/10.1038/s41392-023-01481-w",
+      "cited_by_count": 1204,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41392-023-01481-w.pdf",
+      "apa_citation": "Wu, D., Chen, Q., Chen, X., Han, F., Chen, Z., & Wang, Y. (2023). The blood–brain barrier: Structure, regulation and drug delivery. *Signal Transduction and Targeted Therapy*. https://doi.org/10.1038/s41392-023-01481-w",
+      "openalex_id": "https://openalex.org/W4378217890",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Blood–brain barrier",
+          "score": 0.6661332845687866
+        },
+        {
+          "name": "Drug",
+          "score": 0.5611370801925659
+        },
+        {
+          "name": "Drug delivery",
+          "score": 0.4459180533885956
+        },
+        {
+          "name": "Medicine",
+          "score": 0.4397226870059967
+        },
+        {
+          "name": "Pharmacology",
+          "score": 0.36972659826278687
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Ideology, motivated reasoning, and cognitive reflection",
+      "authors": "Kahan, D. M.",
+      "year": 2013,
+      "journal": "Judgment and Decision Making",
+      "doi": "https://doi.org/10.1017/s1930297500005271",
+      "cited_by_count": 1196,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F8A6A74C9022363D672B0FD14DD8B89F/S1930297500005271a.pdf/div-class-title-ideology-motivated-reasoning-and-cognitive-reflection-div.pdf",
+      "apa_citation": "Kahan, D. M. (2013). Ideology, motivated reasoning, and cognitive reflection. *Judgment and Decision Making*. https://doi.org/10.1017/s1930297500005271",
+      "openalex_id": "https://openalex.org/W175458479",
+      "abstract": "Abstract Decision scientists have identified various plausible sources of ideological polarization over climate change, gun violence, national security, and like issues that turn on empirical evidence. This paper describes a study of three of them: the predominance of heuristic-driven information processing by members of the public; ideologically motivated reasoning; and the cognitive-style correlates of political conservativism. The study generated both observational and experimental data incon...",
+      "concepts": [
+        {
+          "name": "Ideology",
+          "score": 0.7939375042915344
+        },
+        {
+          "name": "Cognition",
+          "score": 0.665173351764679
+        },
+        {
+          "name": "Conservatism",
+          "score": 0.6565513610839844
+        },
+        {
+          "name": "Motivated reasoning",
+          "score": 0.6535312533378601
+        },
+        {
+          "name": "Information processing",
+          "score": 0.6029180884361267
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Emotion shapes the diffusion of moralized content in social networks",
+      "authors": "Brady, W. J., Wills, J., Jost, J. T., Tucker, J. A., & Bavel, J. J. V.",
+      "year": 2017,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "doi": "https://doi.org/10.1073/pnas.1618923114",
+      "cited_by_count": 1144,
+      "is_open_access": true,
+      "oa_url": "https://www.pnas.org/content/pnas/114/28/7313.full.pdf",
+      "apa_citation": "Brady, W. J., Wills, J., Jost, J. T., Tucker, J. A., & Bavel, J. J. V. (2017). Emotion shapes the diffusion of moralized content in social networks. *Proceedings of the National Academy of Sciences*. https://doi.org/10.1073/pnas.1618923114",
+      "openalex_id": "https://openalex.org/W2656044294",
+      "abstract": "Significance Twitter and other social media platforms are believed to have altered the course of numerous historical events, from the Arab Spring to the US presidential election. Online social networks have become a ubiquitous medium for discussing moral and political ideas. Nevertheless, the field of moral psychology has yet to investigate why some moral and political ideas spread more widely than others. Using a large sample of social media communications concerning polarizing issues in public...",
+      "concepts": [
+        {
+          "name": "Politics",
+          "score": 0.7076981067657471
+        },
+        {
+          "name": "Ideology",
+          "score": 0.6858658194541931
+        },
+        {
+          "name": "Presidential election",
+          "score": 0.5644464492797852
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5307536125183105
+        },
+        {
+          "name": "Social media",
+          "score": 0.5061325430870056
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Active Inference: A Process Theory",
+      "authors": "Friston, K., FitzGerald, T. H. B., Rigoli, F., Schwartenbeck, P., & Pezzulo, G.",
+      "year": 2016,
+      "journal": "Neural Computation",
+      "doi": "https://doi.org/10.1162/neco_a_00912",
+      "cited_by_count": 1104,
+      "is_open_access": true,
+      "oa_url": "https://ueaeprints.uea.ac.uk/id/eprint/61907/1/NECO_a_00912.pdf",
+      "apa_citation": "Friston, K., FitzGerald, T. H. B., Rigoli, F., Schwartenbeck, P., & Pezzulo, G. (2016). Active Inference: A Process Theory. *Neural Computation*. https://doi.org/10.1162/neco_a_00912",
+      "openalex_id": "https://openalex.org/W2552810632",
+      "abstract": "This article describes a process theory based on active inference and belief propagation. Starting from the premise that all neuronal processing (and action selection) can be explained by maximizing Bayesian model evidence—or minimizing variational free energy—we ask whether neuronal responses can be described as a gradient descent on variational free energy. Using a standard (Markov decision process) generative model, we derive the neuronal dynamics implicit in this description and reproduce a ...",
+      "concepts": [
+        {
+          "name": "Free energy principle",
+          "score": 0.5637907981872559
+        },
+        {
+          "name": "Inference",
+          "score": 0.5247262120246887
+        },
+        {
+          "name": "Gradient descent",
+          "score": 0.5087946057319641
+        },
+        {
+          "name": "Bayesian inference",
+          "score": 0.48584362864494324
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.4735875725746155
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Deep Neural Networks: A New Framework for Modeling Biological Vision and Brain Information Processing",
+      "authors": "Kriegeskorte, N.",
+      "year": 2015,
+      "journal": "Annual Review of Vision Science",
+      "doi": "https://doi.org/10.1146/annurev-vision-082114-035447",
+      "cited_by_count": 1100,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-vision-082114-035447",
+      "apa_citation": "Kriegeskorte, N. (2015). Deep Neural Networks: A New Framework for Modeling Biological Vision and Brain Information Processing. *Annual Review of Vision Science*. https://doi.org/10.1146/annurev-vision-082114-035447",
+      "openalex_id": "https://openalex.org/W2176287621",
+      "abstract": "Recent advances in neural network modeling have enabled major strides in computer vision and other artificial intelligence applications. Human-level visual recognition abilities are coming within reach of artificial systems. Artificial neural networks are inspired by the brain, and their computations could be implemented in biological neurons. Convolutional feedforward networks, which now dominate computer vision, take further inspiration from the architecture of the primate visual hierarchy. Ho...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7002029418945312
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.679969072341919
+        },
+        {
+          "name": "Feed forward",
+          "score": 0.5908771753311157
+        },
+        {
+          "name": "Artificial neural network",
+          "score": 0.5490154027938843
+        },
+        {
+          "name": "Computational model",
+          "score": 0.503703773021698
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Fairness and Abstraction in Sociotechnical Systems",
+      "authors": "Selbst, A. D., boyd, d., Friedler, S. A., Venkatasubramanian, S., & Vertesi, J.",
+      "year": 2019,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3287560.3287598",
+      "cited_by_count": 1097,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3287560.3287598",
+      "apa_citation": "Selbst, A. D., boyd, d., Friedler, S. A., Venkatasubramanian, S., & Vertesi, J. (2019). Fairness and Abstraction in Sociotechnical Systems. *Unknown Source*. https://doi.org/10.1145/3287560.3287598",
+      "openalex_id": "https://openalex.org/W2897154134",
+      "abstract": "A key goal of the fair-ML community is to develop machine-learning based systems that, once introduced into a social context, can achieve social and legal outcomes such as fairness, justice, and due process. Bedrock concepts in computer science---such as abstraction and modular design---are used to define notions of fairness and discrimination, to produce fairness-aware learning algorithms, and to intervene at different stages of a decision-making pipeline to produce \"fair\" outcomes. In this pap...",
+      "concepts": [
+        {
+          "name": "Sociotechnical system",
+          "score": 0.9302752017974854
+        },
+        {
+          "name": "Abstraction",
+          "score": 0.7571583986282349
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7353072762489319
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6316409111022949
+        },
+        {
+          "name": "Pipeline (software)",
+          "score": 0.5345667004585266
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "DARPA's Explainable Artificial Intelligence Program",
+      "authors": "Gunning, D., & Aha, D. W.",
+      "year": 2019,
+      "journal": "AI Magazine",
+      "doi": "https://doi.org/10.1609/aimag.v40i2.2850",
+      "cited_by_count": 1091,
+      "is_open_access": true,
+      "oa_url": "https://ojs.aaai.org/index.php/aimagazine/article/download/2850/3419",
+      "apa_citation": "Gunning, D., & Aha, D. W. (2019). DARPA's Explainable Artificial Intelligence Program. *AI Magazine*. https://doi.org/10.1609/aimag.v40i2.2850",
+      "openalex_id": "https://openalex.org/W2954503794",
+      "abstract": "Dramatic success in machine learning has led to a new wave of AI applications (for example, transportation, security, medicine, finance, defense) that offer tremendous benefits but cannot explain their decisions and actions to human users. DARPA's explainable artificial intelligence (XAI) program endeavors to create AI systems whose learned models and decisions can be understood and appropriately trusted by end users. Realizing this goal requires methods for learning more explainable models, des...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7091721892356873
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.6145921349525452
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.4278530478477478
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.39413583278656006
+        },
+        {
+          "name": "Management science",
+          "score": 0.3371308445930481
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Economic Perspectives on Corporate Social Responsibility",
+      "authors": "Kitzmueller, M., & Shimshack, J. P.",
+      "year": 2012,
+      "journal": "Journal of Economic Literature",
+      "doi": "https://doi.org/10.1257/jel.50.1.51",
+      "cited_by_count": 1081,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jel.50.1.51",
+      "apa_citation": "Kitzmueller, M., & Shimshack, J. P. (2012). Economic Perspectives on Corporate Social Responsibility. *Journal of Economic Literature*. https://doi.org/10.1257/jel.50.1.51",
+      "openalex_id": "https://openalex.org/W2155976177",
+      "abstract": "This paper synthesizes the expanding corporate social responsibility (CSR) literature. We define CSR from an economic perspective and develop a CSR taxonomy that connects disparate approaches to the subject. We explore whether CSR should exist and investigate conditions when CSR may produce higher welfare than other public good provision channels. We also explore why CSR does exist. Here, we integrate theoretical predictions with empirical findings from economic and noneconomic sources. We find ...",
+      "concepts": [
+        {
+          "name": "Corporate social responsibility",
+          "score": 0.9306614398956299
+        },
+        {
+          "name": "Politics",
+          "score": 0.6226984262466431
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.5605072975158691
+        },
+        {
+          "name": "Public economics",
+          "score": 0.5595721006393433
+        },
+        {
+          "name": "Shareholder",
+          "score": 0.5544857978820801
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Promoting novelty, rigor, and style in energy social science: Towards codes of practice for appropriate methods and research design",
+      "authors": "Sovacool, B. K., Axsen, J., & Sorrell, S.",
+      "year": 2018,
+      "journal": "Energy Research & Social Science",
+      "doi": "https://doi.org/10.1016/j.erss.2018.07.007",
+      "cited_by_count": 1074,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2214629618307230?via%3Dihub",
+      "apa_citation": "Sovacool, B. K., Axsen, J., & Sorrell, S. (2018). Promoting novelty, rigor, and style in energy social science: Towards codes of practice for appropriate methods and research design. *Energy Research & Social Science*. https://doi.org/10.1016/j.erss.2018.07.007",
+      "openalex_id": "https://openalex.org/W2895330846",
+      "abstract": "A series of weaknesses in creativity, research design, and quality of writing continue to handicap energy social science. Many studies ask uninteresting research questions, make only marginal contributions, and lack innovative methods or application to theory. Many studies also have no explicit research design, lack rigor, or suffer from mangled structure and poor quality of writing. To help remedy these shortcomings, this Review offers suggestions for how to construct research questions; though...",
+      "concepts": [
+        {
+          "name": "Novelty",
+          "score": 0.6277958750724792
+        },
+        {
+          "name": "Management science",
+          "score": 0.5826473236083984
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5724788904190063
+        },
+        {
+          "name": "Rigour",
+          "score": 0.5437837839126587
+        },
+        {
+          "name": "Construct (python library)",
+          "score": 0.5324723720550537
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Toward a Rational and Mechanistic Account of Mental Effort",
+      "authors": "Shenhav, A., Musslick, S., Lieder, F., Kool, W., Griffiths, T. L., Cohen, J. D., & Botvinick, M.",
+      "year": 2017,
+      "journal": "Annual Review of Neuroscience",
+      "doi": "https://doi.org/10.1146/annurev-neuro-072116-031526",
+      "cited_by_count": 1069,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-neuro-072116-031526",
+      "apa_citation": "Shenhav, A., Musslick, S., Lieder, F., Kool, W., Griffiths, T. L., Cohen, J. D., & Botvinick, M. (2017). Toward a Rational and Mechanistic Account of Mental Effort. *Annual Review of Neuroscience*. https://doi.org/10.1146/annurev-neuro-072116-031526",
+      "openalex_id": "https://openalex.org/W2600886565",
+      "abstract": "In spite of its familiar phenomenology, the mechanistic basis for mental effort remains poorly understood. Although most researchers agree that mental effort is aversive and stems from limitations in our capacity to exercise cognitive control, it is unclear what gives rise to those limitations and why they result in an experience of control as costly. The presence of these control costs also raises further questions regarding how best to allocate mental effort to minimize those costs and maximiz...",
+      "concepts": [
+        {
+          "name": "Cognition",
+          "score": 0.628386914730072
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6107609272003174
+        },
+        {
+          "name": "Mental effort",
+          "score": 0.5743327140808105
+        },
+        {
+          "name": "Mechanism (biology)",
+          "score": 0.5352082848548889
+        },
+        {
+          "name": "Control (management)",
+          "score": 0.5043078660964966
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "WHY EMPLOYEES DO BAD THINGS: MORAL DISENGAGEMENT AND UNETHICAL ORGANIZATIONAL BEHAVIOR",
+      "authors": "Moore, C., Detert, J. R., Treviño, L. K., Baker, V. L., & Mayer, D. M.",
+      "year": 2012,
+      "journal": "Personnel Psychology",
+      "doi": "https://doi.org/10.1111/j.1744-6570.2011.01237.x",
+      "cited_by_count": 1033,
+      "is_open_access": true,
+      "oa_url": "https://hdl.handle.net/2027.42/90243",
+      "apa_citation": "Moore, C., Detert, J. R., Treviño, L. K., Baker, V. L., & Mayer, D. M. (2012). WHY EMPLOYEES DO BAD THINGS: MORAL DISENGAGEMENT AND UNETHICAL ORGANIZATIONAL BEHAVIOR. *Personnel Psychology*. https://doi.org/10.1111/j.1744-6570.2011.01237.x",
+      "openalex_id": "https://openalex.org/W2119482439",
+      "abstract": "We examine the influence of individuals’ propensity to morally disengage on a broad range of unethical organizational behaviors. First, we develop a parsimonious, adult‐oriented, valid, and reliable measure of an individual's propensity to morally disengage, and demonstrate the relationship between it and a number of theoretically relevant constructs in its nomological network. Then, in 4 additional studies spanning laboratory and field settings, we demonstrate the power of the propensity to mor...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.8460278511047363
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.7027828693389893
+        },
+        {
+          "name": "Nomological network",
+          "score": 0.6623034477233887
+        },
+        {
+          "name": "Commit",
+          "score": 0.5869240760803223
+        },
+        {
+          "name": "Organizational behavior",
+          "score": 0.5730980038642883
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Control strategies for active lower extremity prosthetics and orthotics: a review",
+      "authors": "Tucker, M. R., Olivier, J., Pagel, A., Bleuler, H., Bouri, M., Lambercy, O., Millán, J. d. R., Riener, R., Vallery, H., & Gassert, R.",
+      "year": 2015,
+      "journal": "Journal of NeuroEngineering and Rehabilitation",
+      "doi": "https://doi.org/10.1186/1743-0003-12-1",
+      "cited_by_count": 1031,
+      "is_open_access": true,
+      "oa_url": "https://jneuroengrehab.biomedcentral.com/counter/pdf/10.1186/1743-0003-12-1",
+      "apa_citation": "Tucker, M. R., Olivier, J., Pagel, A., Bleuler, H., Bouri, M., Lambercy, O., Millán, J. d. R., Riener, R., Vallery, H., & Gassert, R. (2015). Control strategies for active lower extremity prosthetics and orthotics: a review. *Journal of NeuroEngineering and Rehabilitation*. https://doi.org/10.1186/1743-0003-12-1",
+      "openalex_id": "https://openalex.org/W2142114107",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Orthotics",
+          "score": 0.7077051997184753
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.612371027469635
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5821006298065186
+        },
+        {
+          "name": "Wearable computer",
+          "score": 0.574114978313446
+        },
+        {
+          "name": "Control (management)",
+          "score": 0.5676108002662659
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Cognitive Reflection Test as a predictor of performance on heuristics-and-biases tasks",
+      "authors": "Toplak, M. E., West, R. F., & Stanovich, K. E.",
+      "year": 2011,
+      "journal": "Memory & Cognition",
+      "doi": "https://doi.org/10.3758/s13421-011-0104-1",
+      "cited_by_count": 1024,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/s13421-011-0104-1.pdf",
+      "apa_citation": "Toplak, M. E., West, R. F., & Stanovich, K. E. (2011). The Cognitive Reflection Test as a predictor of performance on heuristics-and-biases tasks. *Memory & Cognition*. https://doi.org/10.3758/s13421-011-0104-1",
+      "openalex_id": "https://openalex.org/W2081056419",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.8665956258773804
+        },
+        {
+          "name": "Heuristics",
+          "score": 0.8069068193435669
+        },
+        {
+          "name": "Cognition",
+          "score": 0.6406589150428772
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.6377173662185669
+        },
+        {
+          "name": "Variance (accounting)",
+          "score": 0.5885090231895447
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Arcade Learning Environment: An Evaluation Platform for General Agents",
+      "authors": "Bellemare, M. G., Naddaf, Y., Veness, J., & Bowling, M.",
+      "year": 2013,
+      "journal": "Journal of Artificial Intelligence Research",
+      "doi": "https://doi.org/10.1613/jair.3912",
+      "cited_by_count": 1014,
+      "is_open_access": true,
+      "oa_url": "https://jair.org/index.php/jair/article/download/10819/25823",
+      "apa_citation": "Bellemare, M. G., Naddaf, Y., Veness, J., & Bowling, M. (2013). The Arcade Learning Environment: An Evaluation Platform for General Agents. *Journal of Artificial Intelligence Research*. https://doi.org/10.1613/jair.3912",
+      "openalex_id": "https://openalex.org/W2150468603",
+      "abstract": "In this article we introduce the Arcade Learning Environment (ALE): both a challenge problem and a platform and methodology for evaluating the development of general, domain-independent AI technology. ALE provides an interface to hundreds of Atari 2600 game environments, each one different, interesting, and designed to be a challenge for human players. ALE presents significant research challenges for reinforcement learning, model learning, model-based planning, imitation learning, transfer learn...",
+      "concepts": [],
+      "type": "article"
+    },
+    {
+      "title": "Kinase drug discovery 20 years after imatinib: progress and future directions",
+      "authors": "Cohen, P., Cross, D. A., & Jänne, P. A.",
+      "year": 2021,
+      "journal": "Nature Reviews Drug Discovery",
+      "doi": "https://doi.org/10.1038/s41573-021-00195-4",
+      "cited_by_count": 973,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41573-021-00195-4.pdf",
+      "apa_citation": "Cohen, P., Cross, D. A., & Jänne, P. A. (2021). Kinase drug discovery 20 years after imatinib: progress and future directions. *Nature Reviews Drug Discovery*. https://doi.org/10.1038/s41573-021-00195-4",
+      "openalex_id": "https://openalex.org/W3161074857",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Imatinib",
+          "score": 0.8745952844619751
+        },
+        {
+          "name": "Drug discovery",
+          "score": 0.7642233371734619
+        },
+        {
+          "name": "Drug",
+          "score": 0.5650737285614014
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5111580491065979
+        },
+        {
+          "name": "Imatinib mesylate",
+          "score": 0.5096309185028076
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "A Survey on Consensus Mechanisms and Mining Strategy Management in Blockchain Networks",
+      "authors": "Wang, W., Hoang, D. T., Hu, P., Xiong, Z., Niyato, D., Wang, P., Wen, Y., & Kim, D. I.",
+      "year": 2019,
+      "journal": "IEEE Access",
+      "doi": "https://doi.org/10.1109/access.2019.2896108",
+      "cited_by_count": 958,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08629877.pdf",
+      "apa_citation": "Wang, W., Hoang, D. T., Hu, P., Xiong, Z., Niyato, D., Wang, P., Wen, Y., & Kim, D. I. (2019). A Survey on Consensus Mechanisms and Mining Strategy Management in Blockchain Networks. *IEEE Access*. https://doi.org/10.1109/access.2019.2896108",
+      "openalex_id": "https://openalex.org/W2905867785",
+      "abstract": "The past decade has witnessed the rapid evolution in blockchain technologies, which has attracted tremendous interests from both the research communities and industries. The blockchain network was originated from the Internet financial sector as a decentralized, immutable ledger system for transactional data ordering. Nowadays, it is envisioned as a powerful backbone/framework for decentralized data processing and data-driven self-organization in flat, open-access networks. In particular, the pl...",
+      "concepts": [
+        {
+          "name": "Blockchain",
+          "score": 0.9598312377929688
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6270769834518433
+        },
+        {
+          "name": "Consensus algorithm",
+          "score": 0.41714349389076233
+        },
+        {
+          "name": "Data mining",
+          "score": 0.33104413747787476
+        },
+        {
+          "name": "Data science",
+          "score": 0.3227473497390747
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Machine learning &amp; artificial intelligence in the quantum domain: a review of recent progress",
+      "authors": "Dunjko, V., & Briegel, H. J.",
+      "year": 2018,
+      "journal": "Reports on Progress in Physics",
+      "doi": "https://doi.org/10.1088/1361-6633/aab406",
+      "cited_by_count": 952,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/abs/1709.02779",
+      "apa_citation": "Dunjko, V., & Briegel, H. J. (2018). Machine learning &amp; artificial intelligence in the quantum domain: a review of recent progress. *Reports on Progress in Physics*. https://doi.org/10.1088/1361-6633/aab406",
+      "openalex_id": "https://openalex.org/W2792315573",
+      "abstract": "Quantum information technologies, on the one hand, and intelligent learning systems, on the other, are both emergent technologies that are likely to have a transformative impact on our society in the future. The respective underlying fields of basic research-quantum information versus machine learning (ML) and artificial intelligence (AI)-have their own specific questions and challenges, which have hitherto been investigated largely independently. However, in a growing body of recent work, resea...",
+      "concepts": [
+        {
+          "name": "Transformative learning",
+          "score": 0.6427200436592102
+        },
+        {
+          "name": "Quantum",
+          "score": 0.6310610771179199
+        },
+        {
+          "name": "Quantum machine learning",
+          "score": 0.5590864419937134
+        },
+        {
+          "name": "Quantum computer",
+          "score": 0.5493407845497131
+        },
+        {
+          "name": "Physics",
+          "score": 0.5335636138916016
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "AI-based chatbots in customer service and their effects on user compliance",
+      "authors": "Adam, M., Wessel, M., & Benlian, A.",
+      "year": 2020,
+      "journal": "Electronic Markets",
+      "doi": "https://doi.org/10.1007/s12525-020-00414-7",
+      "cited_by_count": 941,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s12525-020-00414-7.pdf",
+      "apa_citation": "Adam, M., Wessel, M., & Benlian, A. (2020). AI-based chatbots in customer service and their effects on user compliance. *Electronic Markets*. https://doi.org/10.1007/s12525-020-00414-7",
+      "openalex_id": "https://openalex.org/W3012220842",
+      "abstract": "Abstract Communicating with customers through live chat interfaces has become an increasingly popular means to provide real-time customer service in many e-commerce settings. Today, human chat service agents are frequently replaced by conversational software agents or chatbots, which are systems designed to communicate with human users by means of natural language often based on artificial intelligence (AI). Though cost- and time-saving opportunities triggered a widespread implementation of AI-b...",
+      "concepts": [
+        {
+          "name": "Chatbot",
+          "score": 0.9736993312835693
+        },
+        {
+          "name": "Consistency (knowledge bases)",
+          "score": 0.6981250643730164
+        },
+        {
+          "name": "Computer science",
+          "score": 0.661849856376648
+        },
+        {
+          "name": "Compliance (psychology)",
+          "score": 0.6526750326156616
+        },
+        {
+          "name": "Customer service",
+          "score": 0.6177344918251038
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "An Interoceptive Predictive Coding Model of Conscious Presence",
+      "authors": "Seth, A. K., Suzuki, K., & Critchley, H.",
+      "year": 2012,
+      "journal": "Frontiers in Psychology",
+      "doi": "https://doi.org/10.3389/fpsyg.2011.00395",
+      "cited_by_count": 940,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00395/pdf",
+      "apa_citation": "Seth, A. K., Suzuki, K., & Critchley, H. (2012). An Interoceptive Predictive Coding Model of Conscious Presence. *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2011.00395",
+      "openalex_id": "https://openalex.org/W2160195521",
+      "abstract": "We describe a theoretical model of the neurocognitive mechanisms underlying conscious presence and its disturbances. The model is based on interoceptive prediction error and is informed by predictive models of agency, general models of hierarchical predictive coding and dopaminergic signaling in cortex, the role of the anterior insular cortex (AIC) in interoception and emotion, and cognitive neuroscience evidence from studies of virtual reality and of psychiatric disorders of presence, specifica...",
+      "concepts": [
+        {
+          "name": "Predictive coding",
+          "score": 0.8279438018798828
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7245805263519287
+        },
+        {
+          "name": "Interoception",
+          "score": 0.6136960983276367
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.4594498574733734
+        },
+        {
+          "name": "Coding (social sciences)",
+          "score": 0.44484832882881165
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Bias in data‐driven artificial intelligence systems—An introductory survey",
+      "authors": "Ntoutsi, E., Fafalios, P., Gadiraju, U., Iosifidis, V., Nejdl, W., Vidal, M., Ruggieri, S., Turini, F., Papadopoulos, S., Krasanakis, E., Kompatsiaris, I., Kinder‐Kurlanda, K., Wagner, C., Karimi, F., Fernández, M., Alani, H., Berendt, B., Kruegel, T., Heinze, C., ... Broelemann, K.",
+      "year": 2020,
+      "journal": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
+      "doi": "https://doi.org/10.1002/widm.1356",
+      "cited_by_count": 919,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/widm.1356",
+      "apa_citation": "Ntoutsi, E., Fafalios, P., Gadiraju, U., Iosifidis, V., Nejdl, W., Vidal, M., Ruggieri, S., Turini, F., Papadopoulos, S., Krasanakis, E., Kompatsiaris, I., Kinder‐Kurlanda, K., Wagner, C., Karimi, F., Fernández, M., Alani, H., Berendt, B., Kruegel, T., Heinze, C., ... Broelemann, K. (2020). Bias in data‐driven artificial intelligence systems—An introductory survey. *Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery*. https://doi.org/10.1002/widm.1356",
+      "openalex_id": "https://openalex.org/W3004493409",
+      "abstract": "Abstract Artificial Intelligence (AI)‐based systems are widely employed nowadays to make decisions that have far‐reaching impact on individuals and society. Their decisions might affect everyone, everywhere, and anytime, entailing concerns about potential human rights issues. Therefore, it is necessary to move beyond traditional AI algorithms optimized for predictive performance and embed ethical and legal principles in their design, training, and deployment to ensure social good while still ben...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6980424523353577
+        },
+        {
+          "name": "Big data",
+          "score": 0.6293061971664429
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.6219213008880615
+        },
+        {
+          "name": "Software deployment",
+          "score": 0.6191319823265076
+        },
+        {
+          "name": "Ethical issues",
+          "score": 0.5369249582290649
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Survey of Quantization Methods for Efficient Neural Network Inference",
+      "authors": "Gholami, A., Kim, S., Dong, Z., Yao, Z., Mahoney, M. W., & Keutzer, K.",
+      "year": 2022,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1201/9781003162810-13",
+      "cited_by_count": 912,
+      "is_open_access": true,
+      "oa_url": "https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.1201/9781003162810-13&type=chapterpdf",
+      "apa_citation": "Gholami, A., Kim, S., Dong, Z., Yao, Z., Mahoney, M. W., & Keutzer, K. (2022). A Survey of Quantization Methods for Efficient Neural Network Inference. *Unknown Source*. https://doi.org/10.1201/9781003162810-13",
+      "openalex_id": "https://openalex.org/W3137147200",
+      "abstract": "As soon as abstract mathematical computations were adapted to computation on digital computers, the problem of efficient representation, manipulation, and communication of the numerical values in those computations arose.Strongly related to the problem of numerical representation is the problem of quantization: in what manner should a set of continuous real-valued numbers be distributed over a fixed discrete set of numbers to minimize the number of bits required and also to maximize the accuracy...",
+      "concepts": [
+        {
+          "name": "Artificial neural network",
+          "score": 0.6412742733955383
+        },
+        {
+          "name": "Inference",
+          "score": 0.6386726498603821
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5472825765609741
+        },
+        {
+          "name": "Quantization (signal processing)",
+          "score": 0.5394400358200073
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.42277202010154724
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "Motivation and Cognitive Control: From Behavior to Neural Mechanism",
+      "authors": "Botvinick, M., & Braver, T. S.",
+      "year": 2014,
+      "journal": "Annual Review of Psychology",
+      "doi": "https://doi.org/10.1146/annurev-psych-010814-015044",
+      "cited_by_count": 899,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-psych-010814-015044",
+      "apa_citation": "Botvinick, M., & Braver, T. S. (2014). Motivation and Cognitive Control: From Behavior to Neural Mechanism. *Annual Review of Psychology*. https://doi.org/10.1146/annurev-psych-010814-015044",
+      "openalex_id": "https://openalex.org/W2166756161",
+      "abstract": "Research on cognitive control and executive function has long recognized the relevance of motivational factors. Recently, however, the topic has come increasingly to center stage, with a surge of new studies examining the interface of motivation and cognitive control. In the present article we survey research situated at this interface, considering work from cognitive and social psychology and behavioral economics, but with a particular focus on neuroscience research. We organize existing findin...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.7514098882675171
+        },
+        {
+          "name": "Cognition",
+          "score": 0.6849768757820129
+        },
+        {
+          "name": "Control (management)",
+          "score": 0.5426298975944519
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.5323489308357239
+        },
+        {
+          "name": "Relevance (law)",
+          "score": 0.5148698091506958
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Optimization approaches for civil applications of unmanned aerial vehicles (UAVs) or aerial drones: A survey",
+      "authors": "Otto, A., Agatz, N., Campbell, J. F., Golden, B., & Pesch, E.",
+      "year": 2018,
+      "journal": "Networks",
+      "doi": "https://doi.org/10.1002/net.21818",
+      "cited_by_count": 857,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/net.21818",
+      "apa_citation": "Otto, A., Agatz, N., Campbell, J. F., Golden, B., & Pesch, E. (2018). Optimization approaches for civil applications of unmanned aerial vehicles (UAVs) or aerial drones: A survey. *Networks*. https://doi.org/10.1002/net.21818",
+      "openalex_id": "https://openalex.org/W2792557859",
+      "abstract": "Unmanned aerial vehicles (UAVs), or aerial drones, are an emerging technology with significant market potential. UAVs may lead to substantial cost savings in, for instance, monitoring of difficult‐to‐access infrastructure, spraying fields and performing surveillance in precision agriculture, as well as in deliveries of packages. In some applications, like disaster management, transport of medical supplies, or environmental monitoring, aerial drones may even help save lives. In this article, we p...",
+      "concepts": [
+        {
+          "name": "Drone",
+          "score": 0.9852378368377686
+        },
+        {
+          "name": "Aerial survey",
+          "score": 0.6430473923683167
+        },
+        {
+          "name": "Computer science",
+          "score": 0.593421995639801
+        },
+        {
+          "name": "Aerial imagery",
+          "score": 0.5096604824066162
+        },
+        {
+          "name": "Aeronautics",
+          "score": 0.3665326237678528
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Resource-rational analysis: Understanding human cognition as the optimal use of limited computational resources",
+      "authors": "Lieder, F., & Griffiths, T. L.",
+      "year": 2019,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/s0140525x1900061x",
+      "cited_by_count": 840,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Lieder, F., & Griffiths, T. L. (2019). Resource-rational analysis: Understanding human cognition as the optimal use of limited computational resources. *Behavioral and Brain Sciences*. https://doi.org/10.1017/s0140525x1900061x",
+      "openalex_id": "https://openalex.org/W2911589237",
+      "abstract": "Abstract Modeling human cognition is challenging because there are infinitely many mechanisms that can generate any given observation. Some researchers address this by constraining the hypothesis space through assumptions about what the human mind can and cannot do, while others constrain it through principles of rationality and adaptation. Recent work in economics, psychology, neuroscience, and linguistics has begun to integrate both approaches by augmenting rational models with cognitive const...",
+      "concepts": [
+        {
+          "name": "Rational analysis",
+          "score": 0.7841670513153076
+        },
+        {
+          "name": "Rationality",
+          "score": 0.6598398089408875
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.6532180309295654
+        },
+        {
+          "name": "Cognition",
+          "score": 0.5937371850013733
+        },
+        {
+          "name": "Ecological rationality",
+          "score": 0.49546849727630615
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Review of Emotion Recognition Using Physiological Signals",
+      "authors": "Shu, L., Xie, J., Yang, M., Li, Z., Li, Z., Liao, D., Xu, X., & Yang, X.",
+      "year": 2018,
+      "journal": "Sensors",
+      "doi": "https://doi.org/10.3390/s18072074",
+      "cited_by_count": 838,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1424-8220/18/7/2074/pdf?version=1530280392",
+      "apa_citation": "Shu, L., Xie, J., Yang, M., Li, Z., Li, Z., Liao, D., Xu, X., & Yang, X. (2018). A Review of Emotion Recognition Using Physiological Signals. *Sensors*. https://doi.org/10.3390/s18072074",
+      "openalex_id": "https://openalex.org/W2810418809",
+      "abstract": "Emotion recognition based on physiological signals has been a hot topic and applied in many areas such as safe driving, health care and social security. In this paper, we present a comprehensive review on physiological signal-based emotion recognition, including emotion models, emotion elicitation methods, the published emotional physiological datasets, features, classifiers, and the whole framework for emotion recognition based on the physiological signals. A summary and comparation among the r...",
+      "concepts": [
+        {
+          "name": "Emotion recognition",
+          "score": 0.7668676972389221
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4637596607208252
+        },
+        {
+          "name": "SIGNAL (programming language)",
+          "score": 0.42430785298347473
+        },
+        {
+          "name": "Speech recognition",
+          "score": 0.3591839075088501
+        },
+        {
+          "name": "Psychology",
+          "score": 0.3506072163581848
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Pupil dilation as an index of effort in cognitive control tasks: A review",
+      "authors": "Wel, P. v. d., & Steenbergen, H. v.",
+      "year": 2018,
+      "journal": "Psychonomic Bulletin & Review",
+      "doi": "https://doi.org/10.3758/s13423-018-1432-y",
+      "cited_by_count": 831,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.3758/s13423-018-1432-y.pdf",
+      "apa_citation": "Wel, P. v. d., & Steenbergen, H. v. (2018). Pupil dilation as an index of effort in cognitive control tasks: A review. *Psychonomic Bulletin & Review*. https://doi.org/10.3758/s13423-018-1432-y",
+      "openalex_id": "https://openalex.org/W2791944851",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Pupillary response",
+          "score": 0.934707522392273
+        },
+        {
+          "name": "Pupillometry",
+          "score": 0.9311648607254028
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7702224850654602
+        },
+        {
+          "name": "Pupil",
+          "score": 0.7433449029922485
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.6348050832748413
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "An Overview of Severe Acute Respiratory Syndrome–Coronavirus (SARS-CoV) 3CL Protease Inhibitors: Peptidomimetics and Small Molecule Chemotherapy",
+      "authors": "Pillaiyar, T., Manickam, M., Namasivayam, V., Hayashi, Y., & Jung, S.",
+      "year": 2016,
+      "journal": "Journal of Medicinal Chemistry",
+      "doi": "https://doi.org/10.1021/acs.jmedchem.5b01461",
+      "cited_by_count": 829,
+      "is_open_access": true,
+      "oa_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.jmedchem.5b01461?ref=article_openPDF",
+      "apa_citation": "Pillaiyar, T., Manickam, M., Namasivayam, V., Hayashi, Y., & Jung, S. (2016). An Overview of Severe Acute Respiratory Syndrome–Coronavirus (SARS-CoV) 3CL Protease Inhibitors: Peptidomimetics and Small Molecule Chemotherapy. *Journal of Medicinal Chemistry*. https://doi.org/10.1021/acs.jmedchem.5b01461",
+      "openalex_id": "https://openalex.org/W2284201926",
+      "abstract": "Severe acute respiratory syndrome (SARS) is caused by a newly emerged coronavirus that infected more than 8000 individuals and resulted in more than 800 (10-15%) fatalities in 2003. The causative agent of SARS has been identified as a novel human coronavirus (SARS-CoV), and its viral protease, SARS-CoV 3CL(pro), has been shown to be essential for replication and has hence been recognized as a potent drug target for SARS infection. Currently, there is no effective treatment for this epidemic desp...",
+      "concepts": [
+        {
+          "name": "Peptidomimetic",
+          "score": 0.8320291042327881
+        },
+        {
+          "name": "Coronavirus",
+          "score": 0.7261649370193481
+        },
+        {
+          "name": "Protease",
+          "score": 0.6873648166656494
+        },
+        {
+          "name": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)",
+          "score": 0.6627271771430969
+        },
+        {
+          "name": "Severe acute respiratory syndrome coronavirus",
+          "score": 0.5427120327949524
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Learning to Optimize: Training Deep Neural Networks for Interference Management",
+      "authors": "Sun, H., Chen, X., Shi, Q., Hong, M., Fu, X., & Sidiropoulos, N. D.",
+      "year": 2018,
+      "journal": "IEEE Transactions on Signal Processing",
+      "doi": "https://doi.org/10.1109/tsp.2018.2866382",
+      "cited_by_count": 826,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/1705.09412",
+      "apa_citation": "Sun, H., Chen, X., Shi, Q., Hong, M., Fu, X., & Sidiropoulos, N. D. (2018). Learning to Optimize: Training Deep Neural Networks for Interference Management. *IEEE Transactions on Signal Processing*. https://doi.org/10.1109/tsp.2018.2866382",
+      "openalex_id": "https://openalex.org/W2616867685",
+      "abstract": "For the past couple of decades, numerical optimization has played a central role in addressing wireless resource management problems such as power control and beamformer design. However, optimization algorithms often entail considerable complexity, which creates a serious gap between theoretical design/analysis and real-time processing. To address this challenge, we propose a new learning-based approach. The key idea is to treat the input and output of a resource allocation algorithm as an unkno...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7819746732711792
+        },
+        {
+          "name": "Resource allocation",
+          "score": 0.6382263898849487
+        },
+        {
+          "name": "Artificial neural network",
+          "score": 0.5510285496711731
+        },
+        {
+          "name": "Speedup",
+          "score": 0.5398821234703064
+        },
+        {
+          "name": "Wireless network",
+          "score": 0.5158254504203796
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Computational Anatomy of Psychosis",
+      "authors": "Adams, R. A., Stephan, K. Ε., Brown, H. R., Frith, C., & Friston, K.",
+      "year": 2013,
+      "journal": "Frontiers in Psychiatry",
+      "doi": "https://doi.org/10.3389/fpsyt.2013.00047",
+      "cited_by_count": 825,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyt.2013.00047/pdf",
+      "apa_citation": "Adams, R. A., Stephan, K. Ε., Brown, H. R., Frith, C., & Friston, K. (2013). The Computational Anatomy of Psychosis. *Frontiers in Psychiatry*. https://doi.org/10.3389/fpsyt.2013.00047",
+      "openalex_id": "https://openalex.org/W2140487181",
+      "abstract": "This paper considers psychotic symptoms in terms of false inferences or beliefs. It is based on the notion that the brain is an inference machine that actively constructs hypotheses to explain or predict its sensations. This perspective provides a normative (Bayes-optimal) account of action and perception that emphasizes probabilistic representations; in particular, the confidence or precision of beliefs about the world. We will consider hallucinosis, abnormal eye movements, sensory attenuation ...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.6622347831726074
+        },
+        {
+          "name": "Inference",
+          "score": 0.6582685708999634
+        },
+        {
+          "name": "Bayes' theorem",
+          "score": 0.5251930952072144
+        },
+        {
+          "name": "Perception",
+          "score": 0.4699922800064087
+        },
+        {
+          "name": "Cognition",
+          "score": 0.46834060549736023
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Computational psychiatry",
+      "authors": "Montague, P. R., Dolan, R. J., Friston, K., & Dayan, P.",
+      "year": 2011,
+      "journal": "Trends in Cognitive Sciences",
+      "doi": "https://doi.org/10.1016/j.tics.2011.11.018",
+      "cited_by_count": 816,
+      "is_open_access": true,
+      "oa_url": "http://www.cell.com/article/S1364661311002518/pdf",
+      "apa_citation": "Montague, P. R., Dolan, R. J., Friston, K., & Dayan, P. (2011). Computational psychiatry. *Trends in Cognitive Sciences*. https://doi.org/10.1016/j.tics.2011.11.018",
+      "openalex_id": "https://openalex.org/W4245880239",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.7998886108398438
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.48879095911979675
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.37585657835006714
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Economic Importance of Financial Literacy: Theory and Evidence",
+      "authors": "Lusardi, A., & Mitchell, O. S.",
+      "year": 2013,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w18952",
+      "cited_by_count": 810,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w18952",
+      "apa_citation": "Lusardi, A., & Mitchell, O. S. (2013). The Economic Importance of Financial Literacy: Theory and Evidence. *Unknown Source*. https://doi.org/10.3386/w18952",
+      "openalex_id": "https://openalex.org/W4298042184",
+      "abstract": "In this paper, we undertake an assessment of the rapidly growing body of research on financial literacy.We start with an overview of theoretical research which casts financial knowledge as a form of investment in human capital.Endogenizing financial knowledge has important implications for welfare as well as policies intended to enhance levels of financial knowledge in the larger population.Next, we draw on recent surveys to establish how much (or how little) people know and identify the least f...",
+      "concepts": [
+        {
+          "name": "Financial literacy",
+          "score": 0.8534917831420898
+        },
+        {
+          "name": "Economics",
+          "score": 0.4626527428627014
+        },
+        {
+          "name": "Literacy",
+          "score": 0.42498332262039185
+        },
+        {
+          "name": "Finance",
+          "score": 0.34037962555885315
+        },
+        {
+          "name": "Economic growth",
+          "score": 0.1376684606075287
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "The Unreasonable Effectiveness of Deep Features as a Perceptual Metric",
+      "authors": "Zhang, R., Isola, P., Efros, A. A., Shechtman, E., & Wang, O.",
+      "year": 2018,
+      "journal": "arXiv (Cornell University)",
+      "doi": "https://doi.org/10.48550/arxiv.1801.03924",
+      "cited_by_count": 804,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/1801.03924",
+      "apa_citation": "Zhang, R., Isola, P., Efros, A. A., Shechtman, E., & Wang, O. (2018). The Unreasonable Effectiveness of Deep Features as a Perceptual Metric. *arXiv (Cornell University)*. https://doi.org/10.48550/arxiv.1801.03924",
+      "openalex_id": "https://openalex.org/W2783879794",
+      "abstract": "While it is nearly effortless for humans to quickly assess the perceptual similarity between two images, the underlying processes are thought to be quite complex. Despite this, the most widely used perceptual metrics today, such as PSNR and SSIM, are simple, shallow functions, and fail to account for many nuances of human perception. Recently, the deep learning community has found that features of the VGG network trained on ImageNet classification has been remarkably useful as a training loss fo...",
+      "concepts": [
+        {
+          "name": "Perception",
+          "score": 0.7980009317398071
+        },
+        {
+          "name": "Similarity (geometry)",
+          "score": 0.7384757399559021
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.7311868071556091
+        },
+        {
+          "name": "Metric (unit)",
+          "score": 0.7229709625244141
+        },
+        {
+          "name": "Deep learning",
+          "score": 0.6575673818588257
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "ChatGPT for Education and Research: Opportunities, Threats, and Strategies",
+      "authors": "Rahman, M. M., & Watanobe, Y.",
+      "year": 2023,
+      "journal": "Applied Sciences",
+      "doi": "https://doi.org/10.3390/app13095783",
+      "cited_by_count": 802,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2076-3417/13/9/5783/pdf?version=1683532719",
+      "apa_citation": "Rahman, M. M., & Watanobe, Y. (2023). ChatGPT for Education and Research: Opportunities, Threats, and Strategies. *Applied Sciences*. https://doi.org/10.3390/app13095783",
+      "openalex_id": "https://openalex.org/W4381982883",
+      "abstract": "In recent years, the rise of advanced artificial intelligence technologies has had a profound impact on many fields, including education and research. One such technology is ChatGPT, a powerful large language model developed by OpenAI. This technology offers exciting opportunities for students and educators, including personalized feedback, increased accessibility, interactive conversations, lesson preparation, evaluation, and new ways to teach complex concepts. However, ChatGPT poses different ...",
+      "concepts": [
+        {
+          "name": "Cheating",
+          "score": 0.7803161144256592
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6399136185646057
+        },
+        {
+          "name": "Coding (social sciences)",
+          "score": 0.4732438027858734
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.4728527367115021
+        },
+        {
+          "name": "Mathematics education",
+          "score": 0.4312478005886078
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Is there new hope for therapeutic matrix metalloproteinase inhibition?",
+      "authors": "Vandenbroucke, R. E., & Libert, C.",
+      "year": 2014,
+      "journal": "Nature Reviews Drug Discovery",
+      "doi": "https://doi.org/10.1038/nrd4390",
+      "cited_by_count": 794,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/nrd4390.pdf",
+      "apa_citation": "Vandenbroucke, R. E., & Libert, C. (2014). Is there new hope for therapeutic matrix metalloproteinase inhibition?. *Nature Reviews Drug Discovery*. https://doi.org/10.1038/nrd4390",
+      "openalex_id": "https://openalex.org/W2015375238",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Druggability",
+          "score": 0.8454310894012451
+        },
+        {
+          "name": "Matrix metalloproteinase",
+          "score": 0.8216351270675659
+        },
+        {
+          "name": "Matrix metalloproteinase inhibitor",
+          "score": 0.762374997138977
+        },
+        {
+          "name": "Drug discovery",
+          "score": 0.6122815608978271
+        },
+        {
+          "name": "Medicine",
+          "score": 0.4720512330532074
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Several lines of antioxidant defense against oxidative stress: antioxidant enzymes, nanomaterials with multiple enzyme-mimicking activities, and low-molecular-weight antioxidants",
+      "authors": "Jomová, K., Alomar, S. Y., Alwasel, S., Nepovimová, E., Kuča, K., & Valko, M.",
+      "year": 2024,
+      "journal": "Archives of Toxicology",
+      "doi": "https://doi.org/10.1007/s00204-024-03696-4",
+      "cited_by_count": 793,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00204-024-03696-4.pdf",
+      "apa_citation": "Jomová, K., Alomar, S. Y., Alwasel, S., Nepovimová, E., Kuča, K., & Valko, M. (2024). Several lines of antioxidant defense against oxidative stress: antioxidant enzymes, nanomaterials with multiple enzyme-mimicking activities, and low-molecular-weight antioxidants. *Archives of Toxicology*. https://doi.org/10.1007/s00204-024-03696-4",
+      "openalex_id": "https://openalex.org/W4392817459",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Antioxidant",
+          "score": 0.9103695154190063
+        },
+        {
+          "name": "Oxidative stress",
+          "score": 0.8190596699714661
+        },
+        {
+          "name": "Enzyme",
+          "score": 0.6746896505355835
+        },
+        {
+          "name": "Chemistry",
+          "score": 0.48607757687568665
+        },
+        {
+          "name": "Biochemistry",
+          "score": 0.42323383688926697
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Artificial intelligence in supply chain management: A systematic literature review",
+      "authors": "Toorajipour, R., Sohrabpour, V., Nazarpour, A., Oghazi, P., & Fischl, M.",
+      "year": 2020,
+      "journal": "Journal of Business Research",
+      "doi": "https://doi.org/10.1016/j.jbusres.2020.09.009",
+      "cited_by_count": 791,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S014829632030583X?via%3Dihub",
+      "apa_citation": "Toorajipour, R., Sohrabpour, V., Nazarpour, A., Oghazi, P., & Fischl, M. (2020). Artificial intelligence in supply chain management: A systematic literature review. *Journal of Business Research*. https://doi.org/10.1016/j.jbusres.2020.09.009",
+      "openalex_id": "https://openalex.org/W3089252064",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Supply chain",
+          "score": 0.7166920900344849
+        },
+        {
+          "name": "Systematic review",
+          "score": 0.7089036107063293
+        },
+        {
+          "name": "Supply chain management",
+          "score": 0.6803182363510132
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4991025924682617
+        },
+        {
+          "name": "Scientific literature",
+          "score": 0.4902849495410919
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Artificial intelligence and smart vision for building and construction 4.0: Machine and deep learning methods and applications",
+      "authors": "Baduge, S. K., Thilakarathna, S., Perera, J. S., Arashpour, M., Sharafi, P., Teodosio, B., Shringi, A., & Mendis, P.",
+      "year": 2022,
+      "journal": "Automation in Construction",
+      "doi": "https://doi.org/10.1016/j.autcon.2022.104440",
+      "cited_by_count": 788,
+      "is_open_access": true,
+      "oa_url": "https://ars.els-cdn.com/content/image/1-s2.0-S0926580522003132-ga1_lrg.jpg",
+      "apa_citation": "Baduge, S. K., Thilakarathna, S., Perera, J. S., Arashpour, M., Sharafi, P., Teodosio, B., Shringi, A., & Mendis, P. (2022). Artificial intelligence and smart vision for building and construction 4.0: Machine and deep learning methods and applications. *Automation in Construction*. https://doi.org/10.1016/j.autcon.2022.104440",
+      "openalex_id": "https://openalex.org/W4283392904",
+      "abstract": "This article presents a state-of-the-art review of the applications of Artificial Intelligence (AI), Machine Learning (ML), and Deep Learning (DL) in building and construction industry 4.0 in the facets of architectural design and visualization; material design and optimization; structural design and analysis; offsite manufacturing and automation; construction management, progress monitoring, and safety; smart operation, building management and health monitoring; and durability, life cycle analy...",
+      "concepts": [
+        {
+          "name": "Automation",
+          "score": 0.6294463276863098
+        },
+        {
+          "name": "Building automation",
+          "score": 0.5925641655921936
+        },
+        {
+          "name": "Systems engineering",
+          "score": 0.5504860877990723
+        },
+        {
+          "name": "Engineering",
+          "score": 0.5349271297454834
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.47291097044944763
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Liquid–liquid phase separation of the microtubule-binding repeats of the Alzheimer-related protein Tau",
+      "authors": "Ambadipudi, S., Biernat, J., Riedel, D., Mandelkow�, E., & Zweckstetter, M.",
+      "year": 2017,
+      "journal": "Nature Communications",
+      "doi": "https://doi.org/10.1038/s41467-017-00480-0",
+      "cited_by_count": 781,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41467-017-00480-0.pdf",
+      "apa_citation": "Ambadipudi, S., Biernat, J., Riedel, D., Mandelkow�, E., & Zweckstetter, M. (2017). Liquid–liquid phase separation of the microtubule-binding repeats of the Alzheimer-related protein Tau. *Nature Communications*. https://doi.org/10.1038/s41467-017-00480-0",
+      "openalex_id": "https://openalex.org/W2743471889",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Tau protein",
+          "score": 0.6997351050376892
+        },
+        {
+          "name": "Microtubule",
+          "score": 0.6211812496185303
+        },
+        {
+          "name": "Coacervate",
+          "score": 0.5870394110679626
+        },
+        {
+          "name": "Biophysics",
+          "score": 0.5456767678260803
+        },
+        {
+          "name": "Chemistry",
+          "score": 0.5354791879653931
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Working Memory Underpins Cognitive Development, Learning, and Education",
+      "authors": "Cowan, N.",
+      "year": 2013,
+      "journal": "Educational Psychology Review",
+      "doi": "https://doi.org/10.1007/s10648-013-9246-y",
+      "cited_by_count": 776,
+      "is_open_access": true,
+      "oa_url": "https://www.pure.ed.ac.uk/ws/files/19827804/Working_Memory_Underpins_Cognitive_Development_Learning_and_Education.pdf",
+      "apa_citation": "Cowan, N. (2013). Working Memory Underpins Cognitive Development, Learning, and Education. *Educational Psychology Review*. https://doi.org/10.1007/s10648-013-9246-y",
+      "openalex_id": "https://openalex.org/W2043822938",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Working memory",
+          "score": 0.8860118389129639
+        },
+        {
+          "name": "Educational psychology",
+          "score": 0.6712527871131897
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6045085787773132
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.5795895457267761
+        },
+        {
+          "name": "Cognition",
+          "score": 0.5570514798164368
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Consciousness: here, there and everywhere?",
+      "authors": "Tononi, G., & Koch, C.",
+      "year": 2015,
+      "journal": "Philosophical Transactions of the Royal Society B Biological Sciences",
+      "doi": "https://doi.org/10.1098/rstb.2014.0167",
+      "cited_by_count": 755,
+      "is_open_access": true,
+      "oa_url": "https://royalsocietypublishing.org/doi/pdf/10.1098/rstb.2014.0167",
+      "apa_citation": "Tononi, G., & Koch, C. (2015). Consciousness: here, there and everywhere?. *Philosophical Transactions of the Royal Society B Biological Sciences*. https://doi.org/10.1098/rstb.2014.0167",
+      "openalex_id": "https://openalex.org/W2170232314",
+      "abstract": "The science of consciousness has made great strides by focusing on the behavioural and neuronal correlates of experience. However, while such correlates are important for progress to occur, they are not enough if we are to understand even basic facts, for example, why the cerebral cortex gives rise to consciousness but the cerebellum does not, though it has even more neurons and appears to be just as complicated. Moreover, correlates are of little help in many instances where we would like to kn...",
+      "concepts": [
+        {
+          "name": "Consciousness",
+          "score": 0.6484054327011108
+        },
+        {
+          "name": "Psychology",
+          "score": 0.32866621017456055
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.1085532009601593
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "MULTIPLE CRITERIA DECISION MAKING (MCDM) METHODS IN ECONOMICS: AN OVERVIEW / DAUGIATIKSLIAI SPRENDIMŲ PRIĖMIMO METODAI EKONOMIKOJE: APŽVALGA",
+      "authors": "Zavadskas, E. K., & Turskis, Z.",
+      "year": 2011,
+      "journal": "Technological and Economic Development of Economy",
+      "doi": "https://doi.org/10.3846/20294913.2011.593291",
+      "cited_by_count": 748,
+      "is_open_access": true,
+      "oa_url": "https://journals.vilniustech.lt/index.php/TEDE/article/download/5334/4613",
+      "apa_citation": "Zavadskas, E. K., & Turskis, Z. (2011). MULTIPLE CRITERIA DECISION MAKING (MCDM) METHODS IN ECONOMICS: AN OVERVIEW / DAUGIATIKSLIAI SPRENDIMŲ PRIĖMIMO METODAI EKONOMIKOJE: APŽVALGA. *Technological and Economic Development of Economy*. https://doi.org/10.3846/20294913.2011.593291",
+      "openalex_id": "https://openalex.org/W2106135161",
+      "abstract": "The main research activities in economics during the last five years have significantly increased. The main research fields are operation research and sustainable development. The philosophy of decision making in economics is to assess and select the most preferable solution, implement it and to gain the biggest profit. Preferences are used in a lot of problem situations both in individual and organizational decision making processes. A number of effective decision making methods that support de...",
+      "concepts": [
+        {
+          "name": "Operations research",
+          "score": 0.49887704849243164
+        },
+        {
+          "name": "Multiple-criteria decision analysis",
+          "score": 0.47872209548950195
+        },
+        {
+          "name": "Management science",
+          "score": 0.45172375440597534
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4484993815422058
+        },
+        {
+          "name": "Environmental economics",
+          "score": 0.3311408758163452
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Bayesian hypothesis testing for psychologists: A tutorial on the Savage–Dickey method",
+      "authors": "Wagenmakers, E., Lodewyckx, T., Kuriyal, H., & Grasman, R. P. P. P.",
+      "year": 2010,
+      "journal": "Cognitive Psychology",
+      "doi": "https://doi.org/10.1016/j.cogpsych.2009.12.001",
+      "cited_by_count": 743,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0010028509000826",
+      "apa_citation": "Wagenmakers, E., Lodewyckx, T., Kuriyal, H., & Grasman, R. P. P. P. (2010). Bayesian hypothesis testing for psychologists: A tutorial on the Savage–Dickey method. *Cognitive Psychology*. https://doi.org/10.1016/j.cogpsych.2009.12.001",
+      "openalex_id": "https://openalex.org/W2058189433",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Generality",
+          "score": 0.8128702044487
+        },
+        {
+          "name": "Bayesian probability",
+          "score": 0.6646819114685059
+        },
+        {
+          "name": "Statistical hypothesis testing",
+          "score": 0.6383100748062134
+        },
+        {
+          "name": "Prior probability",
+          "score": 0.6136820316314697
+        },
+        {
+          "name": "Bayes factor",
+          "score": 0.6041492223739624
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Bayesian account of 'hysteria'",
+      "authors": "Edwards, M. J., Adams, R. A., Brown, H. R., Pareés, I., & Friston, K.",
+      "year": 2012,
+      "journal": "Brain",
+      "doi": "https://doi.org/10.1093/brain/aws129",
+      "cited_by_count": 742,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/brain/article-pdf/135/11/3495/754693/aws129.pdf",
+      "apa_citation": "Edwards, M. J., Adams, R. A., Brown, H. R., Pareés, I., & Friston, K. (2012). A Bayesian account of 'hysteria'. *Brain*. https://doi.org/10.1093/brain/aws129",
+      "openalex_id": "https://openalex.org/W2151582777",
+      "abstract": "This article provides a neurobiological account of symptoms that have been called 'hysterical', 'psychogenic' or 'medically unexplained', which we will call functional motor and sensory symptoms. We use a neurobiologically informed model of hierarchical Bayesian inference in the brain to explain functional motor and sensory symptoms in terms of perception and action arising from inference based on prior beliefs and sensory information. This explanation exploits the key balance between prior beli...",
+      "concepts": [
+        {
+          "name": "Percept",
+          "score": 0.7929590940475464
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7009062170982361
+        },
+        {
+          "name": "Inference",
+          "score": 0.66145920753479
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.5894057154655457
+        },
+        {
+          "name": "Sensory system",
+          "score": 0.5770881175994873
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Information Avoidance",
+      "authors": "Golman, R., Hagmann, D., & Loewenstein, G.",
+      "year": 2017,
+      "journal": "Journal of Economic Literature",
+      "doi": "https://doi.org/10.1257/jel.20151245",
+      "cited_by_count": 740,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jel.20151245",
+      "apa_citation": "Golman, R., Hagmann, D., & Loewenstein, G. (2017). Information Avoidance. *Journal of Economic Literature*. https://doi.org/10.1257/jel.20151245",
+      "openalex_id": "https://openalex.org/W4238212557",
+      "abstract": "We commonly think of information as a means to an end. However, a growing theoretical and experimental literature suggests that information may directly enter the agent's utility function. This can create an incentive to avoid information, even when it is useful, free, and independent of strategic considerations. We review research documenting the occurrence of information avoidance, as well as theoretical and empirical research on reasons why people avoid information, drawing from economics, ps...",
+      "concepts": [
+        {
+          "name": "Incentive",
+          "score": 0.6545376777648926
+        },
+        {
+          "name": "Function (biology)",
+          "score": 0.5272516012191772
+        },
+        {
+          "name": "Economics",
+          "score": 0.4091281294822693
+        },
+        {
+          "name": "Psychology",
+          "score": 0.3464985489845276
+        },
+        {
+          "name": "Microeconomics",
+          "score": 0.257596880197525
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Intuitive and deliberate judgments are based on common principles.",
+      "authors": "Kruglanski, A. W., & Gigerenzer, G.",
+      "year": 2011,
+      "journal": "Psychological Review",
+      "doi": "https://doi.org/10.1037/a0020762",
+      "cited_by_count": 735,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Kruglanski, A. W., & Gigerenzer, G. (2011). Intuitive and deliberate judgments are based on common principles.. *Psychological Review*. https://doi.org/10.1037/a0020762",
+      "openalex_id": "https://openalex.org/W1988631338",
+      "abstract": "A popular distinction in cognitive and social psychology has been between intuitive and deliberate judgments. This juxtaposition has aligned in dual-process theories of reasoning associative, unconscious, effortless, heuristic, and suboptimal processes (assumed to foster intuitive judgments) versus rule-based, conscious, effortful, analytic, and rational processes (assumed to characterize deliberate judgments). In contrast, we provide convergent arguments and evidence for a unified theoretical a...",
+      "concepts": [
+        {
+          "name": "Heuristics",
+          "score": 0.7572362422943115
+        },
+        {
+          "name": "Rationality",
+          "score": 0.5955842137336731
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.58973228931427
+        },
+        {
+          "name": "Heuristic",
+          "score": 0.5670257806777954
+        },
+        {
+          "name": "Task (project management)",
+          "score": 0.5525069236755371
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Computer Science Curricula 2013: Curriculum Guidelines for Undergraduate Degree Programs in Computer Science",
+      "authors": "Curricula, J. T. F. o. C., Steve, R., Ernesto, C., Andrea, D., Ronald, D., Kathleen, F., Sally, F., Robert, F., Dan, G., Beth, H., Randy, K., Amruth, K., Rich, L., Dave, R., H., R. B., Remzi, S., & Alfred, T.",
+      "year": 2013,
+      "journal": "ACM, Inc eBooks",
+      "doi": "https://doi.org/10.1145/2534860",
+      "cited_by_count": 721,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/2534860",
+      "apa_citation": "Curricula, J. T. F. o. C., Steve, R., Ernesto, C., Andrea, D., Ronald, D., Kathleen, F., Sally, F., Robert, F., Dan, G., Beth, H., Randy, K., Amruth, K., Rich, L., Dave, R., H., R. B., Remzi, S., & Alfred, T. (2013). Computer Science Curricula 2013: Curriculum Guidelines for Undergraduate Degree Programs in Computer Science. *ACM, Inc eBooks*. https://doi.org/10.1145/2534860",
+      "openalex_id": "https://openalex.org/W2128886782",
+      "abstract": "White S and Vafopoulos M Web Science: Expanding the Notion of Computer Science, SSRN Electronic Journal, 10.2139/ssrn.1919393",
+      "concepts": [
+        {
+          "name": "Curriculum",
+          "score": 0.7879899740219116
+        },
+        {
+          "name": "Degree (music)",
+          "score": 0.5938330888748169
+        },
+        {
+          "name": "Mathematics education",
+          "score": 0.5248042345046997
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4959309995174408
+        },
+        {
+          "name": "Medical education",
+          "score": 0.3439885973930359
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "A survey on large language model based autonomous agents",
+      "authors": "Wang, L., Ma, C., Feng, X., Zhang, Z., Yang, H., Zhang, J., Chen, Z., Tang, J., Chen, X., Lin, Y., Zhao, W. X., Wei, Z., & Wen, J.",
+      "year": 2024,
+      "journal": "Frontiers of Computer Science",
+      "doi": "https://doi.org/10.1007/s11704-024-40231-1",
+      "cited_by_count": 721,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11704-024-40231-1.pdf",
+      "apa_citation": "Wang, L., Ma, C., Feng, X., Zhang, Z., Yang, H., Zhang, J., Chen, Z., Tang, J., Chen, X., Lin, Y., Zhao, W. X., Wei, Z., & Wen, J. (2024). A survey on large language model based autonomous agents. *Frontiers of Computer Science*. https://doi.org/10.1007/s11704-024-40231-1",
+      "openalex_id": "https://openalex.org/W4393065402",
+      "abstract": "Abstract Autonomous agents have long been a research focus in academic and industry communities. Previous research often focuses on training agents with limited knowledge within isolated environments, which diverges significantly from human learning processes, and makes the agents hard to achieve human-like decisions. Recently, through the acquisition of vast amounts of Web knowledge, large language models (LLMs) have shown potential in human-level intelligence, leading to a surge in research on...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.9063363075256348
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.33282819390296936
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Partisan Brain: An Identity-Based Model of Political Belief",
+      "authors": "Bavel, J. J. V., & Pereira, A.",
+      "year": 2018,
+      "journal": "Trends in Cognitive Sciences",
+      "doi": "https://doi.org/10.1016/j.tics.2018.01.004",
+      "cited_by_count": 718,
+      "is_open_access": true,
+      "oa_url": "https://hdl.handle.net/1887/73426",
+      "apa_citation": "Bavel, J. J. V., & Pereira, A. (2018). The Partisan Brain: An Identity-Based Model of Political Belief. *Trends in Cognitive Sciences*. https://doi.org/10.1016/j.tics.2018.01.004",
+      "openalex_id": "https://openalex.org/W2788912419",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.8374377489089966
+        },
+        {
+          "name": "Identity (music)",
+          "score": 0.6332992911338806
+        },
+        {
+          "name": "Politics",
+          "score": 0.6145010590553284
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.4404090940952301
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.41838058829307556
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Modes and Models of Forebrain Cholinergic Neuromodulation of Cognition",
+      "authors": "Hasselmo, M. E., & Sarter, M.",
+      "year": 2010,
+      "journal": "Neuropsychopharmacology",
+      "doi": "https://doi.org/10.1038/npp.2010.104",
+      "cited_by_count": 717,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/npp2010104.pdf",
+      "apa_citation": "Hasselmo, M. E., & Sarter, M. (2010). Modes and Models of Forebrain Cholinergic Neuromodulation of Cognition. *Neuropsychopharmacology*. https://doi.org/10.1038/npp.2010.104",
+      "openalex_id": "https://openalex.org/W2036322060",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Cholinergic",
+          "score": 0.8673131465911865
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.8132961988449097
+        },
+        {
+          "name": "Cholinergic neuron",
+          "score": 0.6127795577049255
+        },
+        {
+          "name": "Neuromodulation",
+          "score": 0.569200336933136
+        },
+        {
+          "name": "Acetylcholine",
+          "score": 0.561369776725769
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Digital Twin Technology Challenges and Applications: A Comprehensive Review",
+      "authors": "Botín-Sanabria, D. M., Mihăiţă, A., Peimbert-García, R. E., Ramírez-Moreno, M. A., Ramírez-Mendoza, R. A., & Lozoya-Santos, J. d. J.",
+      "year": 2022,
+      "journal": "Remote Sensing",
+      "doi": "https://doi.org/10.3390/rs14061335",
+      "cited_by_count": 716,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2072-4292/14/6/1335/pdf?version=1646876144",
+      "apa_citation": "Botín-Sanabria, D. M., Mihăiţă, A., Peimbert-García, R. E., Ramírez-Moreno, M. A., Ramírez-Mendoza, R. A., & Lozoya-Santos, J. d. J. (2022). Digital Twin Technology Challenges and Applications: A Comprehensive Review. *Remote Sensing*. https://doi.org/10.3390/rs14061335",
+      "openalex_id": "https://openalex.org/W4220831070",
+      "abstract": "A digital twin is a virtual representation of a physical object or process capable of collecting information from the real environment to represent, validate and simulate the physical twin’s present and future behavior. It is a key enabler of data-driven decision making, complex systems monitoring, product validation and simulation and object lifecycle management. As an emergent technology, its widespread implementation is increasing in several domains such as industrial, automotive, medicine, s...",
+      "concepts": [
+        {
+          "name": "Enabling",
+          "score": 0.7621012330055237
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6380848288536072
+        },
+        {
+          "name": "Systems engineering",
+          "score": 0.5645805597305298
+        },
+        {
+          "name": "Key (lock)",
+          "score": 0.5130871534347534
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.4896150231361389
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Psychological foundations of dynamic capabilities: reflexion and reflection in strategic management",
+      "authors": "Hodgkinson, G. P., & Healey, M. P.",
+      "year": 2011,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/smj.964",
+      "cited_by_count": 709,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.964",
+      "apa_citation": "Hodgkinson, G. P., & Healey, M. P. (2011). Psychological foundations of dynamic capabilities: reflexion and reflection in strategic management. *Strategic Management Journal*. https://doi.org/10.1002/smj.964",
+      "openalex_id": "https://openalex.org/W1980259745",
+      "abstract": "Abstract In recent years, there has been a move to identify the behavioral foundations underpinning the evolutionary and economic fitness of the enterprise. Indeed, the dynamic capabilities project now occupies center stage in the field of strategic management. Yet the accounts developed thus far—like much of the field's theory and research more generally—are predicated upon a cold cognition logic that downplays the significance of emotional/affective and nonconscious cognitive processes for str...",
+      "concepts": [
+        {
+          "name": "Neuroeconomics",
+          "score": 0.6877129077911377
+        },
+        {
+          "name": "Underpinning",
+          "score": 0.6723942756652832
+        },
+        {
+          "name": "Cognition",
+          "score": 0.6440497636795044
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5762490630149841
+        },
+        {
+          "name": "Adaptation (eye)",
+          "score": 0.5206283926963806
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Role of Conspiracist Ideation and Worldviews in Predicting Rejection of Science",
+      "authors": "Lewandowsky, S., Gignac, G. E., & Oberauer, K.",
+      "year": 2013,
+      "journal": "PLoS ONE",
+      "doi": "https://doi.org/10.1371/journal.pone.0075637",
+      "cited_by_count": 698,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0075637&type=printable",
+      "apa_citation": "Lewandowsky, S., Gignac, G. E., & Oberauer, K. (2013). The Role of Conspiracist Ideation and Worldviews in Predicting Rejection of Science. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0075637",
+      "openalex_id": "https://openalex.org/W2094291381",
+      "abstract": "Free-market worldviews are an important predictor of the rejection of scientific findings that have potential regulatory implications, such as climate science, but not necessarily of other scientific issues. Conspiracist ideation, by contrast, is associated with the rejection of all scientific propositions tested. We highlight the manifold cognitive reasons why conspiracist ideation would stand in opposition to the scientific method. The involvement of conspiracist ideation in the rejection of s...",
+      "concepts": [
+        {
+          "name": "Opposition (politics)",
+          "score": 0.8371586799621582
+        },
+        {
+          "name": "Population",
+          "score": 0.5191116333007812
+        },
+        {
+          "name": "Conservatism",
+          "score": 0.507583498954773
+        },
+        {
+          "name": "Scientific evidence",
+          "score": 0.4931933283805847
+        },
+        {
+          "name": "Science policy",
+          "score": 0.43709081411361694
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "From prediction error to incentive salience: mesolimbic computation of reward motivation",
+      "authors": "Berridge, K.",
+      "year": 2012,
+      "journal": "European Journal of Neuroscience",
+      "doi": "https://doi.org/10.1111/j.1460-9568.2012.07990.x",
+      "cited_by_count": 693,
+      "is_open_access": true,
+      "oa_url": "https://hdl.handle.net/2027.42/90564",
+      "apa_citation": "Berridge, K. (2012). From prediction error to incentive salience: mesolimbic computation of reward motivation. *European Journal of Neuroscience*. https://doi.org/10.1111/j.1460-9568.2012.07990.x",
+      "openalex_id": "https://openalex.org/W2171592792",
+      "abstract": "Abstract Reward contains separable psychological components of learning, incentive motivation and pleasure. Most computational models have focused only on the learning component of reward, but the motivational component is equally important in reward circuitry, and even more directly controls behavior. Modeling the motivational component requires recognition of additional control factors besides learning. Here I discuss how mesocorticolimbic mechanisms generate the motivation component of incent...",
+      "concepts": [
+        {
+          "name": "Incentive salience",
+          "score": 0.9328116178512573
+        },
+        {
+          "name": "Psychology",
+          "score": 0.7669527530670166
+        },
+        {
+          "name": "Incentive",
+          "score": 0.6914043426513672
+        },
+        {
+          "name": "Pleasure",
+          "score": 0.6756450533866882
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.6090217232704163
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Ubiquitous Log Odds: A Common Representation of Probability and Frequency Distortion in Perception, Action, and Cognition",
+      "authors": "Zhang, H., & Maloney, L. T.",
+      "year": 2012,
+      "journal": "Frontiers in Neuroscience",
+      "doi": "https://doi.org/10.3389/fnins.2012.00001",
+      "cited_by_count": 691,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fnins.2012.00001/pdf",
+      "apa_citation": "Zhang, H., & Maloney, L. T. (2012). Ubiquitous Log Odds: A Common Representation of Probability and Frequency Distortion in Perception, Action, and Cognition. *Frontiers in Neuroscience*. https://doi.org/10.3389/fnins.2012.00001",
+      "openalex_id": "https://openalex.org/W1995181543",
+      "abstract": "In decision from experience, the source of probability information affects how probability is distorted in the decision task. Understanding how and why probability is distorted is a key issue in understanding the peculiar character of experience-based decision. We consider how probability information is used not just in decision-making but also in a wide variety of cognitive, perceptual, and motor tasks. Very similar patterns of distortion of probability/frequency information have been found in ...",
+      "concepts": [
+        {
+          "name": "Perception",
+          "score": 0.6979146003723145
+        },
+        {
+          "name": "Odds",
+          "score": 0.6785271167755127
+        },
+        {
+          "name": "Representation (politics)",
+          "score": 0.6548373699188232
+        },
+        {
+          "name": "Cognition",
+          "score": 0.6089020371437073
+        },
+        {
+          "name": "Action (physics)",
+          "score": 0.5890437960624695
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Anterior insular cortex and emotional awareness",
+      "authors": "Gu, X., Hof, P. R., Friston, K., & Fan, J.",
+      "year": 2013,
+      "journal": "The Journal of Comparative Neurology",
+      "doi": "https://doi.org/10.1002/cne.23368",
+      "cited_by_count": 689,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cne.23368",
+      "apa_citation": "Gu, X., Hof, P. R., Friston, K., & Fan, J. (2013). Anterior insular cortex and emotional awareness. *The Journal of Comparative Neurology*. https://doi.org/10.1002/cne.23368",
+      "openalex_id": "https://openalex.org/W1533496174",
+      "abstract": "ABSTRACT This paper reviews the foundation for a role of the human anterior insular cortex (AIC) in emotional awareness, defined as the conscious experience of emotions. We first introduce the neuroanatomical features of AIC and existing findings on emotional awareness. Using empathy, the awareness and understanding of other people's emotional states, as a test case, we then present evidence to demonstrate: 1) AIC and anterior cingulate cortex (ACC) are commonly coactivated as revealed by a meta...",
+      "concepts": [
+        {
+          "name": "Biology",
+          "score": 0.8621269464492798
+        },
+        {
+          "name": "Insular cortex",
+          "score": 0.6062198281288147
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.5102195739746094
+        },
+        {
+          "name": "Cortex (anatomy)",
+          "score": 0.47957390546798706
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.4039934277534485
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Computational rationality: A converging paradigm for intelligence in brains, minds, and machines",
+      "authors": "Gershman, S. J., Horvitz, E., & Tenenbaum, J. B.",
+      "year": 2015,
+      "journal": "Science",
+      "doi": "https://doi.org/10.1126/science.aac6076",
+      "cited_by_count": 685,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Gershman, S. J., Horvitz, E., & Tenenbaum, J. B. (2015). Computational rationality: A converging paradigm for intelligence in brains, minds, and machines. *Science*. https://doi.org/10.1126/science.aac6076",
+      "openalex_id": "https://openalex.org/W1892018222",
+      "abstract": "After growing up together, and mostly growing apart in the second half of the 20th century, the fields of artificial intelligence (AI), cognitive science, and neuroscience are reconverging on a shared view of the computational foundations of intelligence that promotes valuable cross-disciplinary exchanges on questions, methods, and results. We chart advances over the past several decades that address challenges of perception and action under uncertainty through the lens of computation. Advances ...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6809397339820862
+        },
+        {
+          "name": "Rationality",
+          "score": 0.6492425203323364
+        },
+        {
+          "name": "Inference",
+          "score": 0.5987047553062439
+        },
+        {
+          "name": "Data science",
+          "score": 0.5443319082260132
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.537961483001709
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Social Data: Biases, Methodological Pitfalls, and Ethical Boundaries",
+      "authors": "Olteanu, A., Castillo, C., Díaz, F., & Kıcıman, E.",
+      "year": 2019,
+      "journal": "Frontiers in Big Data",
+      "doi": "https://doi.org/10.3389/fdata.2019.00013",
+      "cited_by_count": 680,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fdata.2019.00013/pdf",
+      "apa_citation": "Olteanu, A., Castillo, C., Díaz, F., & Kıcıman, E. (2019). Social Data: Biases, Methodological Pitfalls, and Ethical Boundaries. *Frontiers in Big Data*. https://doi.org/10.3389/fdata.2019.00013",
+      "openalex_id": "https://openalex.org/W2563852449",
+      "abstract": "Social data in digital form-including user-generated content, expressed or implicit relations between people, and behavioral traces-are at the core of popular applications and platforms, driving the research agenda of many researchers. The promises of social data are many, including understanding \"what the world thinks\" about a social issue, brand, celebrity, or other entity, as well as enabling better decision-making in a variety of fields including public policy, healthcare, and economics. Man...",
+      "concepts": [
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.841790497303009
+        },
+        {
+          "name": "Data science",
+          "score": 0.5978768467903137
+        },
+        {
+          "name": "Social media",
+          "score": 0.5685311555862427
+        },
+        {
+          "name": "Sanity",
+          "score": 0.5617717504501343
+        },
+        {
+          "name": "Core (optical fiber)",
+          "score": 0.44065964221954346
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Knowledge‐Learning‐Instruction Framework: Bridging the Science‐Practice Chasm to Enhance Robust Student Learning",
+      "authors": "Koedinger, K. R., Corbett, A. T., & Perfetti, C. A.",
+      "year": 2012,
+      "journal": "Cognitive Science",
+      "doi": "https://doi.org/10.1111/j.1551-6709.2012.01245.x",
+      "cited_by_count": 679,
+      "is_open_access": true,
+      "oa_url": "https://figshare.com/articles/The_knowledge-learning-instruction_framework_bridging_the_science-practice_chasm_to_enhance_robust_student_learning_/6470522",
+      "apa_citation": "Koedinger, K. R., Corbett, A. T., & Perfetti, C. A. (2012). The Knowledge‐Learning‐Instruction Framework: Bridging the Science‐Practice Chasm to Enhance Robust Student Learning. *Cognitive Science*. https://doi.org/10.1111/j.1551-6709.2012.01245.x",
+      "openalex_id": "https://openalex.org/W2106779500",
+      "abstract": "Abstract Despite the accumulation of substantial cognitive science research relevant to education, there remains confusion and controversy in the application of research to educational practice. In support of a more systematic approach, we describe the Knowledge‐Learning‐Instruction (KLI) framework. KLI promotes the emergence of instructional principles of high potential for generality, while explicitly identifying constraints of and opportunities for detailed analysis of the knowledge students ...",
+      "concepts": [
+        {
+          "name": "Generality",
+          "score": 0.7378595471382141
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6040428876876831
+        },
+        {
+          "name": "Fluency",
+          "score": 0.5506014823913574
+        },
+        {
+          "name": "Bridging (networking)",
+          "score": 0.5233689546585083
+        },
+        {
+          "name": "Learning sciences",
+          "score": 0.45649898052215576
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Unraveling the Personalization Paradox: The Effect of Information Collection and Trust-Building Strategies on Online Advertisement Effectiveness",
+      "authors": "Aguirre, E., Mahr, D., Grewal, D., Ruyter, K. d., & Wetzels, M.",
+      "year": 2014,
+      "journal": "Journal of Retailing",
+      "doi": "https://doi.org/10.1016/j.jretai.2014.09.005",
+      "cited_by_count": 674,
+      "is_open_access": true,
+      "oa_url": "https://ars.els-cdn.com/content/image/1-s2.0-S0022435914000669-fx1.jpg",
+      "apa_citation": "Aguirre, E., Mahr, D., Grewal, D., Ruyter, K. d., & Wetzels, M. (2014). Unraveling the Personalization Paradox: The Effect of Information Collection and Trust-Building Strategies on Online Advertisement Effectiveness. *Journal of Retailing*. https://doi.org/10.1016/j.jretai.2014.09.005",
+      "openalex_id": "https://openalex.org/W2097118035",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Personalization",
+          "score": 0.8416374921798706
+        },
+        {
+          "name": "Advertising",
+          "score": 0.4869879186153412
+        },
+        {
+          "name": "Service (business)",
+          "score": 0.47288861870765686
+        },
+        {
+          "name": "Vulnerability (computing)",
+          "score": 0.4620380401611328
+        },
+        {
+          "name": "Business",
+          "score": 0.4598795473575592
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A perspective on multi‐target drug discovery and design for complex diseases",
+      "authors": "Ramsay, R. R., Popović-Nikolić, M. R., Nikolić, K., Uliassi, E., & Bolognesi, M. L.",
+      "year": 2018,
+      "journal": "Clinical and Translational Medicine",
+      "doi": "https://doi.org/10.1186/s40169-017-0181-2",
+      "cited_by_count": 672,
+      "is_open_access": true,
+      "oa_url": "https://clintransmed.springeropen.com/track/pdf/10.1186/s40169-017-0181-2",
+      "apa_citation": "Ramsay, R. R., Popović-Nikolić, M. R., Nikolić, K., Uliassi, E., & Bolognesi, M. L. (2018). A perspective on multi‐target drug discovery and design for complex diseases. *Clinical and Translational Medicine*. https://doi.org/10.1186/s40169-017-0181-2",
+      "openalex_id": "https://openalex.org/W2783897572",
+      "abstract": "Abstract Diseases of infection, of neurodegeneration (such as Alzheimer's and Parkinson's diseases), and of malignancy (cancers) have complex and varied causative factors. Modern drug discovery has the power to identify potential modulators for multiple targets from millions of compounds. Computational approaches allow the determination of the association of each compound with its target before chemical synthesis and biological testing is done. These approaches depend on the prior identification...",
+      "concepts": [
+        {
+          "name": "Drug discovery",
+          "score": 0.7201482653617859
+        },
+        {
+          "name": "Identification (biology)",
+          "score": 0.6795202493667603
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.6055682897567749
+        },
+        {
+          "name": "Neurodegeneration",
+          "score": 0.5890694260597229
+        },
+        {
+          "name": "Computational biology",
+          "score": 0.4636482000350952
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "New Perspectives on How to Discover Drugs from Herbal Medicines: CAM's Outstanding Contribution to Modern Therapeutics",
+      "authors": "Pan, S., Zhou, S., Gao, S., Yu, Z., Zhang, S., Tang, M., Sun, J. C., Ma, D., Han, Y., Fong, W., & Ko, K.",
+      "year": 2013,
+      "journal": "Evidence-based Complementary and Alternative Medicine",
+      "doi": "https://doi.org/10.1155/2013/627375",
+      "cited_by_count": 664,
+      "is_open_access": true,
+      "oa_url": "https://downloads.hindawi.com/journals/ecam/2013/627375.pdf",
+      "apa_citation": "Pan, S., Zhou, S., Gao, S., Yu, Z., Zhang, S., Tang, M., Sun, J. C., Ma, D., Han, Y., Fong, W., & Ko, K. (2013). New Perspectives on How to Discover Drugs from Herbal Medicines: CAM's Outstanding Contribution to Modern Therapeutics. *Evidence-based Complementary and Alternative Medicine*. https://doi.org/10.1155/2013/627375",
+      "openalex_id": "https://openalex.org/W2065380210",
+      "abstract": "With tens of thousands of plant species on earth, we are endowed with an enormous wealth of medicinal remedies from Mother Nature. Natural products and their derivatives represent more than 50% of all the drugs in modern therapeutics. Because of the low success rate and huge capital investment need, the research and development of conventional drugs are very costly and difficult. Over the past few decades, researchers have focused on drug discovery from herbal medicines or botanical sources, an ...",
+      "concepts": [
+        {
+          "name": "Drug discovery",
+          "score": 0.7102109789848328
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6177128553390503
+        },
+        {
+          "name": "Traditional medicine",
+          "score": 0.5417694449424744
+        },
+        {
+          "name": "Drug",
+          "score": 0.504388689994812
+        },
+        {
+          "name": "Alternative medicine",
+          "score": 0.49216026067733765
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "An abstract framework for argumentation with structured arguments",
+      "authors": "Prakken, H.",
+      "year": 2010,
+      "journal": "Argument & Computation",
+      "doi": "https://doi.org/10.1080/19462160903564592",
+      "cited_by_count": 661,
+      "is_open_access": true,
+      "oa_url": "https://content.iospress.com:443/download/argument-and-computation/456935?id=argument-and-computation%2F456935",
+      "apa_citation": "Prakken, H. (2010). An abstract framework for argumentation with structured arguments. *Argument & Computation*. https://doi.org/10.1080/19462160903564592",
+      "openalex_id": "https://openalex.org/W2006559750",
+      "abstract": "An abstract framework for structured arguments is presented, which instantiates Dung's (‘On the Acceptability of Arguments and its Fundamental Role in Nonmonotonic Reasoning, Logic Programming, and n-Person Games’, Artificial Intelligence, 77, 321–357) abstract argumentation frameworks. Arguments are defined as inference trees formed by applying two kinds of inference rules: strict and defeasible rules. This naturally leads to three ways of attacking an argument: attacking a premise, attacking a...",
+      "concepts": [
+        {
+          "name": "Argumentation theory",
+          "score": 0.8958454132080078
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5898314714431763
+        },
+        {
+          "name": "Epistemology",
+          "score": 0.35300904512405396
+        },
+        {
+          "name": "Management science",
+          "score": 0.3474891185760498
+        },
+        {
+          "name": "Process management",
+          "score": 0.3221835196018219
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Reinforcement Learning",
+      "authors": "Wiering, M., & Otterlo, M. v.",
+      "year": 2012,
+      "journal": "Adaptation, learning, and optimization",
+      "doi": "https://doi.org/10.1007/978-3-642-27645-3",
+      "cited_by_count": 651,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Wiering, M., & Otterlo, M. v. (2012). Reinforcement Learning. *Adaptation, learning, and optimization*. https://doi.org/10.1007/978-3-642-27645-3",
+      "openalex_id": "https://openalex.org/W2101786389",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Reinforcement learning",
+          "score": 0.8143860101699829
+        },
+        {
+          "name": "Reinforcement",
+          "score": 0.7706713676452637
+        },
+        {
+          "name": "Adaptive behavior",
+          "score": 0.42213425040245056
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.36928266286849976
+        },
+        {
+          "name": "Computer science",
+          "score": 0.3466168940067291
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Microbiota–gut–brain axis and its therapeutic applications in neurodegenerative diseases",
+      "authors": "Loh, J. S., Mak, W. Q., Tan, L., Ng, C. X., Chan, H. H., Yeow, S. H., Foo, J. B., Ong, Y. S., How, C. W., & Khaw, K. Y.",
+      "year": 2024,
+      "journal": "Signal Transduction and Targeted Therapy",
+      "doi": "https://doi.org/10.1038/s41392-024-01743-1",
+      "cited_by_count": 646,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41392-024-01743-1.pdf",
+      "apa_citation": "Loh, J. S., Mak, W. Q., Tan, L., Ng, C. X., Chan, H. H., Yeow, S. H., Foo, J. B., Ong, Y. S., How, C. W., & Khaw, K. Y. (2024). Microbiota–gut–brain axis and its therapeutic applications in neurodegenerative diseases. *Signal Transduction and Targeted Therapy*. https://doi.org/10.1038/s41392-024-01743-1",
+      "openalex_id": "https://openalex.org/W4392783067",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Gut–brain axis",
+          "score": 0.738161027431488
+        },
+        {
+          "name": "Microbiome",
+          "score": 0.726898193359375
+        },
+        {
+          "name": "Gut flora",
+          "score": 0.682826578617096
+        },
+        {
+          "name": "Neurodegeneration",
+          "score": 0.6581240296363831
+        },
+        {
+          "name": "Biology",
+          "score": 0.6485579013824463
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Malaria",
+      "authors": "Phillips, M. A., Burrows, J. N., Manyando, C., Huijsduijnen, R. H. v., Voorhis, W. C. V., & Wells, T. N. C.",
+      "year": 2017,
+      "journal": "Nature Reviews Disease Primers",
+      "doi": "https://doi.org/10.1038/nrdp.2017.50",
+      "cited_by_count": 646,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/nrdp201750.pdf",
+      "apa_citation": "Phillips, M. A., Burrows, J. N., Manyando, C., Huijsduijnen, R. H. v., Voorhis, W. C. V., & Wells, T. N. C. (2017). Malaria. *Nature Reviews Disease Primers*. https://doi.org/10.1038/nrdp.2017.50",
+      "openalex_id": "https://openalex.org/W4211051628",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Malaria",
+          "score": 0.9138340950012207
+        },
+        {
+          "name": "Artemisinin",
+          "score": 0.7072427868843079
+        },
+        {
+          "name": "Anopheles",
+          "score": 0.6262415647506714
+        },
+        {
+          "name": "Vector (molecular biology)",
+          "score": 0.5849212408065796
+        },
+        {
+          "name": "Plasmodium falciparum",
+          "score": 0.5755327939987183
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Cultural group selection plays an essential role in explaining human cooperation: A sketch of the evidence",
+      "authors": "Richerson, P. J., Baldini, R., Bell, A. V., Demps, K., Frost, K., Hillis, V., Mathew, S., Newton, E. K., Naar, N., Newson, L., Ross, C. T., Smaldino, P. E., Waring, T. M., & Zefferman, M.",
+      "year": 2014,
+      "journal": "Behavioral and Brain Sciences",
+      "doi": "https://doi.org/10.1017/s0140525x1400106x",
+      "cited_by_count": 645,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/638ED0187A9727D9D327661A91DE0759/S0140525X1400106Xa.pdf/div-class-title-cultural-group-selection-plays-an-essential-role-in-explaining-human-cooperation-a-sketch-of-the-evidence-div.pdf",
+      "apa_citation": "Richerson, P. J., Baldini, R., Bell, A. V., Demps, K., Frost, K., Hillis, V., Mathew, S., Newton, E. K., Naar, N., Newson, L., Ross, C. T., Smaldino, P. E., Waring, T. M., & Zefferman, M. (2014). Cultural group selection plays an essential role in explaining human cooperation: A sketch of the evidence. *Behavioral and Brain Sciences*. https://doi.org/10.1017/s0140525x1400106x",
+      "openalex_id": "https://openalex.org/W2155058526",
+      "abstract": "Abstract Human cooperation is highly unusual. We live in large groups composed mostly of non-relatives. Evolutionists have proposed a number of explanations for this pattern, including cultural group selection and extensions of more general processes such as reciprocity, kin selection, and multi-level selection acting on genes. Evolutionary processes are consilient; they affect several different empirical domains, such as patterns of behavior and the proximal drivers of that behavior. In this ta...",
+      "concepts": [
+        {
+          "name": "Sketch",
+          "score": 0.9289225339889526
+        },
+        {
+          "name": "Selection (genetic algorithm)",
+          "score": 0.702664315700531
+        },
+        {
+          "name": "Group (periodic table)",
+          "score": 0.5757436156272888
+        },
+        {
+          "name": "Psychology",
+          "score": 0.4882183372974396
+        },
+        {
+          "name": "Group selection",
+          "score": 0.41364115476608276
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Economics of Ecosystems and Biodiversity: Recent Instances for Debate",
+      "authors": "Rodríguez‐Labajos, B., & Alier, J. M.",
+      "year": 2013,
+      "journal": "Conservation and Society",
+      "doi": "https://doi.org/10.4103/0972-4923.125744",
+      "cited_by_count": 640,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.4103/0972-4923.125744",
+      "apa_citation": "Rodríguez‐Labajos, B., & Alier, J. M. (2013). The Economics of Ecosystems and Biodiversity: Recent Instances for Debate. *Conservation and Society*. https://doi.org/10.4103/0972-4923.125744",
+      "openalex_id": "https://openalex.org/W2051049084",
+      "abstract": "After 1992 many conservation biologists thought that the use of economic instruments would be more effective to halt biodiversity loss than policies based on setting apart some natural spaces outside the market. At the same time there was a new elaboration of the concept of ecosystem services and, since 1997, there have been attempts at costing in money terms the loss of ecosystem services and biodiversity, including the high profile TEEB (The Economics of Ecosystems and Biodiversity) project (2...",
+      "concepts": [
+        {
+          "name": "Biodiversity",
+          "score": 0.7331797480583191
+        },
+        {
+          "name": "Ecosystem",
+          "score": 0.5965125560760498
+        },
+        {
+          "name": "Ecosystem services",
+          "score": 0.42571526765823364
+        },
+        {
+          "name": "Economics",
+          "score": 0.4205710291862488
+        },
+        {
+          "name": "Natural resource economics",
+          "score": 0.40851524472236633
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Parsing the neural correlates of moral cognition: ALE meta-analysis on morality, theory of mind, and empathy",
+      "authors": "Bzdok, D., Schilbach, L., Vogeley, K., Schneider, K., Laird, A. R., Langner, R., & Eickhoff, S. B.",
+      "year": 2012,
+      "journal": "Brain Structure and Function",
+      "doi": "https://doi.org/10.1007/s00429-012-0380-y",
+      "cited_by_count": 639,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00429-012-0380-y.pdf",
+      "apa_citation": "Bzdok, D., Schilbach, L., Vogeley, K., Schneider, K., Laird, A. R., Langner, R., & Eickhoff, S. B. (2012). Parsing the neural correlates of moral cognition: ALE meta-analysis on morality, theory of mind, and empathy. *Brain Structure and Function*. https://doi.org/10.1007/s00429-012-0380-y",
+      "openalex_id": "https://openalex.org/W2055132787",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Empathy",
+          "score": 0.9110886454582214
+        },
+        {
+          "name": "Psychology",
+          "score": 0.8026819825172424
+        },
+        {
+          "name": "Theory of mind",
+          "score": 0.7747260332107544
+        },
+        {
+          "name": "Morality",
+          "score": 0.6698669195175171
+        },
+        {
+          "name": "Simulation theory of empathy",
+          "score": 0.6024017333984375
+        }
+      ],
+      "type": "review"
+    }
+  ]
+}

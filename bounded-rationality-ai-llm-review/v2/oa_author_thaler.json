@@ -1,0 +1,3567 @@
+{
+  "query": "Richard Thaler behavioral economics nudge",
+  "total_count": 2139,
+  "page": 1,
+  "per_page": 100,
+  "total_pages": 22,
+  "search_date": "2026-01-17T13:23:16.055148",
+  "filters": {
+    "concept": null,
+    "concepts": null,
+    "from_year": 1980,
+    "to_year": null,
+    "cited_by_count": null,
+    "open_access": false,
+    "peer_reviewed": false,
+    "type": null
+  },
+  "results": [
+    {
+      "title": "Social Norms and Economic Theory",
+      "authors": "Elster, J.",
+      "year": 1989,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.3.4.99",
+      "cited_by_count": 2010,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.3.4.99",
+      "apa_citation": "Elster, J. (1989). Social Norms and Economic Theory. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.3.4.99",
+      "openalex_id": "https://openalex.org/W2081314276",
+      "abstract": "One of the most persistent cleavages in the social sciences is the opposition between two lines of thought conveniently associated with Adam Smith and Emile Durkheim, between homo economicus and homo sociologicus. Of these, the former is supposed to be guided by instrumental rationality, while the behavior of the latter is dictated by social norms. In this paper I characterize this contrast more fully, and discuss attempts by economists to reduce normoriented action to some type of optimizing be...",
+      "concepts": [
+        {
+          "name": "Homo economicus",
+          "score": 0.8492187857627869
+        },
+        {
+          "name": "Rationality",
+          "score": 0.7463430166244507
+        },
+        {
+          "name": "Opposition (politics)",
+          "score": 0.7021504640579224
+        },
+        {
+          "name": "Self-interest",
+          "score": 0.6457674503326416
+        },
+        {
+          "name": "Action (physics)",
+          "score": 0.5269121527671814
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Scarcity: Why Having Too Little Means So Much",
+      "authors": "Mullainathan, S., & Shafir, E.",
+      "year": 2013,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 1749,
+      "is_open_access": true,
+      "oa_url": "http://ci.nii.ac.jp/ncid/BB16918324",
+      "apa_citation": "Mullainathan, S., & Shafir, E. (2013). Scarcity: Why Having Too Little Means So Much. *Unknown Source*.",
+      "openalex_id": "https://openalex.org/W1658393192",
+      "abstract": "Why can we never seem to keep on top of our workload, social diary or chores? Why does poverty persist around the world? Why do successful people do things at the last minute in a sudden rush of energy? Here, economist Sendhil Mullainathan and psychologist Eldar Shafir reveal that the hidden side of all these problems is that they're all about scarcity. We've all struggled with packing a suitcase with too many items and not enough time to do it. In Scarcity, two intellectual adventurers show us ...",
+      "concepts": [
+        {
+          "name": "Scarcity",
+          "score": 0.7832061052322388
+        },
+        {
+          "name": "Genius",
+          "score": 0.6122150421142578
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.4248150885105133
+        },
+        {
+          "name": "Sociology",
+          "score": 0.3928537368774414
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.3693664073944092
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "When and Why Incentives (Don't) Work to Modify Behavior",
+      "authors": "Gneezy, U., Meier, S., & Rey‐Biel, P.",
+      "year": 2011,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.25.4.191",
+      "cited_by_count": 1682,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.25.4.191",
+      "apa_citation": "Gneezy, U., Meier, S., & Rey‐Biel, P. (2011). When and Why Incentives (Don't) Work to Modify Behavior. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.25.4.191",
+      "openalex_id": "https://openalex.org/W2146868725",
+      "abstract": "First we discuss how extrinsic incentives may come into conflict with other motivations. For example, monetary incentives from principals may change how tasks are perceived by agents, with negative effects on behavior. In other cases, incentives might have the desired effects in the short term, but they still weaken intrinsic motivations. To put it in concrete terms, an incentive for a child to learn to read might achieve that goal in the short term, but then be counterproductive as an incentive...",
+      "concepts": [
+        {
+          "name": "Incentive",
+          "score": 0.9565603733062744
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6183110475540161
+        },
+        {
+          "name": "Work (physics)",
+          "score": 0.6116780638694763
+        },
+        {
+          "name": "Economics",
+          "score": 0.5168052911758423
+        },
+        {
+          "name": "Public economics",
+          "score": 0.5083314776420593
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Paying Not to Go to the Gym",
+      "authors": "Vigna, S. D., & Malmendier, U.",
+      "year": 2006,
+      "journal": "American Economic Review",
+      "doi": "https://doi.org/10.1257/aer.96.3.694",
+      "cited_by_count": 1117,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/aer.96.3.694",
+      "apa_citation": "Vigna, S. D., & Malmendier, U. (2006). Paying Not to Go to the Gym. *American Economic Review*. https://doi.org/10.1257/aer.96.3.694",
+      "openalex_id": "https://openalex.org/W2026559010",
+      "abstract": "How do consumers choose from a menu of contracts? We analyze a novel dataset from three U.S. health clubs with information on both the contractual choice and the day-to-day attendance decisions of 7,752 members over three years. The observed consumer behavior is difficult to reconcile with standard preferences and beliefs. First, members who choose a contract with a flat monthly fee of over $70 attend on average 4.3 times per month. They pay a price per expected visit of more than $17, even thou...",
+      "concepts": [
+        {
+          "name": "Overconfidence effect",
+          "score": 0.9330517649650574
+        },
+        {
+          "name": "Attendance",
+          "score": 0.7775875329971313
+        },
+        {
+          "name": "Actuarial science",
+          "score": 0.5664253830909729
+        },
+        {
+          "name": "Economics",
+          "score": 0.5529195070266724
+        },
+        {
+          "name": "Estimation",
+          "score": 0.46563735604286194
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Has Financial Development Made the World Riskier?",
+      "authors": "Rajan, R. G.",
+      "year": 2005,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w11728",
+      "cited_by_count": 1036,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w11728",
+      "apa_citation": "Rajan, R. G. (2005). Has Financial Development Made the World Riskier?. *Unknown Source*. https://doi.org/10.3386/w11728",
+      "openalex_id": "https://openalex.org/W2136513790",
+      "abstract": "Developments in the financial sector have led to an expansion in its ability to spread risks.The increase in the risk bearing capacity of economies, as well as in actual risk taking, has led to a range of financial transactions that hitherto were not possible, and has created much greater access to finance for firms and households.On net, this has made the world much better off.Concurrently, however, we have also seen the emergence of a whole range of intermediaries, whose size and appetite for ...",
+      "concepts": [
+        {
+          "name": "Financial intermediary",
+          "score": 0.7950586080551147
+        },
+        {
+          "name": "Risk appetite",
+          "score": 0.7736092805862427
+        },
+        {
+          "name": "Intermediary",
+          "score": 0.7376012206077576
+        },
+        {
+          "name": "Incentive",
+          "score": 0.6288304328918457
+        },
+        {
+          "name": "Business",
+          "score": 0.5979387760162354
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Anomalies: Risk Aversion",
+      "authors": "Rabin, M., & Thaler, R. H.",
+      "year": 2001,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.15.1.219",
+      "cited_by_count": 953,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.15.1.219",
+      "apa_citation": "Rabin, M., & Thaler, R. H. (2001). Anomalies: Risk Aversion. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.15.1.219",
+      "openalex_id": "https://openalex.org/W1989005086",
+      "abstract": "Economists ubiquitously employ a simple and elegant explanation for risk aversion: It derives from the concavity of the utility-of-wealth function within the expected-utility framework. We show that this explanation is not plausible in most applications, since anything more than economically negligible risk aversion over moderate stakes requires a utility-of-wealth function that is so concave that it predicts absurdly severe risk aversion over very large stakes. We present examples of how the ex...",
+      "concepts": [
+        {
+          "name": "Risk aversion (psychology)",
+          "score": 0.8328973650932312
+        },
+        {
+          "name": "Economics",
+          "score": 0.7563401460647583
+        },
+        {
+          "name": "Loss aversion",
+          "score": 0.6467162370681763
+        },
+        {
+          "name": "Isoelastic utility",
+          "score": 0.630621612071991
+        },
+        {
+          "name": "Expected utility hypothesis",
+          "score": 0.6203215718269348
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "From Homo Economicus to Homo Sapiens",
+      "authors": "Thaler, R. H.",
+      "year": 2000,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.14.1.133",
+      "cited_by_count": 900,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.14.1.133",
+      "apa_citation": "Thaler, R. H. (2000). From Homo Economicus to Homo Sapiens. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.14.1.133",
+      "openalex_id": "https://openalex.org/W2117398432",
+      "abstract": "In responding to a request for predictions about the future of economics, I predict that Homo Economicus will evolve into Homo Sapiens, or, more simply put, economics will become more related to human behavior. My specific predictions are that Homo Economicus will start to lose IQ, will become a slower learner, will start interacting with other species, and that economists will start to study human cognition, human emotion, and will distinguish more clearly between normative and descriptive theo...",
+      "concepts": [
+        {
+          "name": "Homo economicus",
+          "score": 0.9961303472518921
+        },
+        {
+          "name": "Homo sapiens",
+          "score": 0.8989616632461548
+        },
+        {
+          "name": "Normative",
+          "score": 0.7467808127403259
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.5756716728210449
+        },
+        {
+          "name": "Economics",
+          "score": 0.462236225605011
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Anomalies: Intertemporal Choice",
+      "authors": "Loewenstein, G., & Thaler, R. H.",
+      "year": 1989,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.3.4.181",
+      "cited_by_count": 862,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.3.4.181",
+      "apa_citation": "Loewenstein, G., & Thaler, R. H. (1989). Anomalies: Intertemporal Choice. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.3.4.181",
+      "openalex_id": "https://openalex.org/W2090540065",
+      "abstract": "We examine a number of situations in which people do not appear to discount money flows at the market rate of interest or any other single discount rate. Discount rates observed in both laboratory and field decision-making environments are shown to depend on the magnitude and sign of what is being discounted, on the time delay, on whether the choice is cast in terms of speed-up or delay, on the way in which a choice is framed, and on whether future benefits or costs induce savoring or dread.",
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.737350583076477
+        },
+        {
+          "name": "Intertemporal choice",
+          "score": 0.6511393189430237
+        },
+        {
+          "name": "Sign (mathematics)",
+          "score": 0.6442511081695557
+        },
+        {
+          "name": "Interest rate",
+          "score": 0.49487799406051636
+        },
+        {
+          "name": "Microeconomics",
+          "score": 0.46053576469421387
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Economic Importance of Financial Literacy: Theory and Evidence",
+      "authors": "Lusardi, A., & Mitchell, O. S.",
+      "year": 2013,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w18952",
+      "cited_by_count": 810,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w18952",
+      "apa_citation": "Lusardi, A., & Mitchell, O. S. (2013). The Economic Importance of Financial Literacy: Theory and Evidence. *Unknown Source*. https://doi.org/10.3386/w18952",
+      "openalex_id": "https://openalex.org/W4298042184",
+      "abstract": "In this paper, we undertake an assessment of the rapidly growing body of research on financial literacy.We start with an overview of theoretical research which casts financial knowledge as a form of investment in human capital.Endogenizing financial knowledge has important implications for welfare as well as policies intended to enhance levels of financial knowledge in the larger population.Next, we draw on recent surveys to establish how much (or how little) people know and identify the least f...",
+      "concepts": [
+        {
+          "name": "Financial literacy",
+          "score": 0.8534917831420898
+        },
+        {
+          "name": "Economics",
+          "score": 0.4626527428627014
+        },
+        {
+          "name": "Literacy",
+          "score": 0.42498332262039185
+        },
+        {
+          "name": "Finance",
+          "score": 0.34037962555885315
+        },
+        {
+          "name": "Economic growth",
+          "score": 0.1376684606075287
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Nudge and the Manipulation of Choice",
+      "authors": "Hansen, P. G., & Jespersen, A. M.",
+      "year": 2013,
+      "journal": "European Journal of Risk Regulation",
+      "doi": "https://doi.org/10.1017/s1867299x00002762",
+      "cited_by_count": 728,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D1ED64479FF868BD79FFE90E76A4AB54/S1867299X00002762a.pdf/div-class-title-nudge-and-the-manipulation-of-choice-div.pdf",
+      "apa_citation": "Hansen, P. G., & Jespersen, A. M. (2013). Nudge and the Manipulation of Choice. *European Journal of Risk Regulation*. https://doi.org/10.1017/s1867299x00002762",
+      "openalex_id": "https://openalex.org/W3123463080",
+      "abstract": "In Nudge (2008) Richard Thaler and Cass Sunstein suggested that public policy–makers arrange decision–making contexts in ways to promote behaviour change in the interest of individual citizens as well as that of society. However, in the public sphere and Academia alike widespread discussions have appeared concerning the public acceptability of nudgebased behavioural policy. Thaler and Sunstein's own position is that the anti–nudge position is a literal non–starter, because citizens are always in...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.8984081745147705
+        },
+        {
+          "name": "Publicity",
+          "score": 0.7207590341567993
+        },
+        {
+          "name": "Normative",
+          "score": 0.634093165397644
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5313176512718201
+        },
+        {
+          "name": "Behavioural economics",
+          "score": 0.529437780380249
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Superiority of Economists",
+      "authors": "Fourcade, M., Ollion, É., & Algan, Y.",
+      "year": 2015,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.29.1.89",
+      "cited_by_count": 660,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.29.1.89",
+      "apa_citation": "Fourcade, M., Ollion, É., & Algan, Y. (2015). The Superiority of Economists. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.29.1.89",
+      "openalex_id": "https://openalex.org/W2159141474",
+      "abstract": "In this essay, we analyze the dominant position of economics within the network of the social sciences in the United States. We begin by documenting the relative insularity of economics, using bibliometric data. Next we analyze the tight management of the field from the top down, which gives economics its characteristic hierarchical structure. Economists also distinguish themselves from other social scientists through their much better material situation (many teach in business schools, have ext...",
+      "concepts": [
+        {
+          "name": "Entitlement (fair division)",
+          "score": 0.7845091819763184
+        },
+        {
+          "name": "Individualism",
+          "score": 0.6393203139305115
+        },
+        {
+          "name": "Position (finance)",
+          "score": 0.5963637828826904
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5758559107780457
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.5709185004234314
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Housing IS the Business Cycle",
+      "authors": "Leamer, E. E.",
+      "year": 2007,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w13428",
+      "cited_by_count": 597,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w13428",
+      "apa_citation": "Leamer, E. E. (2007). Housing IS the Business Cycle. *Unknown Source*. https://doi.org/10.3386/w13428",
+      "openalex_id": "https://openalex.org/W2135613228",
+      "abstract": "Of the components of GDP, residential investment offers by far the best early warning sign of an oncoming recession.Since World War II we have had eight recessions preceded by substantial problems in housing and consumer durables.Housing did not give an early warning of the Department of Defense Downturn after the Korean Armistice in 1953 or the Internet Comeuppance in 2001, nor should it have.By virtue of its prominence in our recessions, it makes sense for housing to play a prominent role in t...",
+      "concepts": [
+        {
+          "name": "Recession",
+          "score": 0.8693552017211914
+        },
+        {
+          "name": "Business cycle",
+          "score": 0.7830644845962524
+        },
+        {
+          "name": "Inflation (cosmology)",
+          "score": 0.6912751197814941
+        },
+        {
+          "name": "Economics",
+          "score": 0.6628689169883728
+        },
+        {
+          "name": "Taylor rule",
+          "score": 0.5589167475700378
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Nudges for Privacy and Security",
+      "authors": "Acquisti, A., Adjerid, I., Balebako, R., Brandimarte, L., Cranor, L. F., Komanduri, S., Leon, P. G., Sadeh, N., Schaub, F., Sleeper, M., Wang, Y., & Wilson, S.",
+      "year": 2017,
+      "journal": "ACM Computing Surveys",
+      "doi": "https://doi.org/10.1145/3054926",
+      "cited_by_count": 469,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3054926",
+      "apa_citation": "Acquisti, A., Adjerid, I., Balebako, R., Brandimarte, L., Cranor, L. F., Komanduri, S., Leon, P. G., Sadeh, N., Schaub, F., Sleeper, M., Wang, Y., & Wilson, S. (2017). Nudges for Privacy and Security. *ACM Computing Surveys*. https://doi.org/10.1145/3054926",
+      "openalex_id": "https://openalex.org/W2545457694",
+      "abstract": "Advancements in information technology often task users with complex and consequential privacy and security decisions. A growing body of research has investigated individuals’ choices in the presence of privacy and information security tradeoffs, the decision-making hurdles affecting those choices, and ways to mitigate such hurdles. This article provides a multi-disciplinary assessment of the literature pertaining to privacy and security decision making. It focuses on research on assisting indiv...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.8722149133682251
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6742270588874817
+        },
+        {
+          "name": "Internet privacy",
+          "score": 0.5523317456245422
+        },
+        {
+          "name": "Computer security",
+          "score": 0.539556622505188
+        },
+        {
+          "name": "Paternalism",
+          "score": 0.5221531391143799
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Anomalies: Preference Reversals",
+      "authors": "Tversky, A., & Thaler, R. H.",
+      "year": 1990,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.4.2.201",
+      "cited_by_count": 420,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.4.2.201",
+      "apa_citation": "Tversky, A., & Thaler, R. H. (1990). Anomalies: Preference Reversals. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.4.2.201",
+      "openalex_id": "https://openalex.org/W1991008122",
+      "abstract": "The preference reversal phenomenon has been established in numerous studies during the last two decades, but its causes have only recently been uncovered. This phenomenon, or cluster of phenomena, challenges the traditional assumption that the decisionmaker has a fixed preference order that is captured accurately by any reliable elicitation procedure. If option A is priced higher than option B, we cannot always assume that A is preferred to B in a direct comparison. The evidence shows that diffe...",
+      "concepts": [
+        {
+          "name": "Preference",
+          "score": 0.7978513240814209
+        },
+        {
+          "name": "Phenomenon",
+          "score": 0.7181674242019653
+        },
+        {
+          "name": "Weighting",
+          "score": 0.7021663784980774
+        },
+        {
+          "name": "Preference elicitation",
+          "score": 0.6740816831588745
+        },
+        {
+          "name": "Order (exchange)",
+          "score": 0.5651834011077881
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "23 Ways to Nudge",
+      "authors": "Caraban, A., Karapanos, E., Gonçalves, D., & Campos, P.",
+      "year": 2019,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3290605.3300733",
+      "cited_by_count": 405,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3290605.3300733",
+      "apa_citation": "Caraban, A., Karapanos, E., Gonçalves, D., & Campos, P. (2019). 23 Ways to Nudge. *Unknown Source*. https://doi.org/10.1145/3290605.3300733",
+      "openalex_id": "https://openalex.org/W2941211423",
+      "abstract": "Ten years ago, Thaler and Sunstein introduced the notion of nudging to talk about how subtle changes in the ‘choice archi tecture’ can alter people's behaviors in predictable ways. This idea was eagerly adopted in HCI and applied in multiple con texts, including health, sustainability and privacy. Despite this, we still lack an understanding of how to design effective technology-mediated nudges. In this paper we present a sys tematic review of the use of nudging in HCI research with the goal of ...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.9975652694702148
+        },
+        {
+          "name": "Choice architecture",
+          "score": 0.9430875778198242
+        },
+        {
+          "name": "Cognition",
+          "score": 0.505929172039032
+        },
+        {
+          "name": "Cognitive bias",
+          "score": 0.47507256269454956
+        },
+        {
+          "name": "Sustainability",
+          "score": 0.45128023624420166
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Definition of Nudge and Libertarian Paternalism: Does the Hand Fit the Glove?",
+      "authors": "Hansen, P. G.",
+      "year": 2016,
+      "journal": "European Journal of Risk Regulation",
+      "doi": "https://doi.org/10.1017/s1867299x00005468",
+      "cited_by_count": 395,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/16D7A1CBCE9928E3E9ED713BF48C315C/S1867299X00005468a.pdf/div-class-title-the-definition-of-nudge-and-libertarian-paternalism-does-the-hand-fit-the-glove-div.pdf",
+      "apa_citation": "Hansen, P. G. (2016). The Definition of Nudge and Libertarian Paternalism: Does the Hand Fit the Glove?. *European Journal of Risk Regulation*. https://doi.org/10.1017/s1867299x00005468",
+      "openalex_id": "https://openalex.org/W2187929566",
+      "abstract": "In recent years the concepts of ‘nudge’ and ‘libertarian paternalism’ have become popular theoretical as well as practical concepts inside as well as outside academia. But in spite of the widespread interest, confusion reigns as to what exactly is to be regarded as a nudge and how the underlying approach to behaviour change relates to libertarian paternalism. This article sets out to improve the clarity and value of the definition of nudge by reconciling it with its theoretical foundations in be...",
+      "concepts": [
+        {
+          "name": "Paternalism",
+          "score": 0.628754734992981
+        },
+        {
+          "name": "Psychology",
+          "score": 0.42467761039733887
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.36002790927886963
+        },
+        {
+          "name": "Economics",
+          "score": 0.34225910902023315
+        },
+        {
+          "name": "Market economy",
+          "score": 0.0527474582195282
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Human Capital and Administrative Burden: The Role of Cognitive Resources in Citizen‐State Interactions",
+      "authors": "Christensen, J., Aarøe, L., Bækgaard, M., Herd, P., & Moynihan, D. P.",
+      "year": 2019,
+      "journal": "Public Administration Review",
+      "doi": "https://doi.org/10.1111/puar.13134",
+      "cited_by_count": 391,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/puar.13134",
+      "apa_citation": "Christensen, J., Aarøe, L., Bækgaard, M., Herd, P., & Moynihan, D. P. (2019). Human Capital and Administrative Burden: The Role of Cognitive Resources in Citizen‐State Interactions. *Public Administration Review*. https://doi.org/10.1111/puar.13134",
+      "openalex_id": "https://openalex.org/W2996345146",
+      "abstract": "Abstract One means by which the state reinforces inequality is by imposing administrative burdens that loom larger for citizens with lower levels of human capital. Integrating insights from various disciplines, this article focuses on one aspect of human capital: cognitive resources. The authors outline a model that explains how burdens and cognitive resources, especially executive functioning, interrelate. The article then presents illustrative examples, highlighting three common life factors—s...",
+      "concepts": [
+        {
+          "name": "State (computer science)",
+          "score": 0.6356779336929321
+        },
+        {
+          "name": "Cognition",
+          "score": 0.5498096346855164
+        },
+        {
+          "name": "Human capital",
+          "score": 0.49441051483154297
+        },
+        {
+          "name": "Socially distributed cognition",
+          "score": 0.4854224622249603
+        },
+        {
+          "name": "Business",
+          "score": 0.45246079564094543
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Technology, autonomy, and manipulation",
+      "authors": "Susser, D., Roessler, B., & Nissenbaum, H.",
+      "year": 2019,
+      "journal": "Internet Policy Review",
+      "doi": "https://doi.org/10.14763/2019.2.1410",
+      "cited_by_count": 380,
+      "is_open_access": true,
+      "oa_url": "https://policyreview.info/pdf/policyreview-2019-2-1410.pdf",
+      "apa_citation": "Susser, D., Roessler, B., & Nissenbaum, H. (2019). Technology, autonomy, and manipulation. *Internet Policy Review*. https://doi.org/10.14763/2019.2.1410",
+      "openalex_id": "https://openalex.org/W2957505890",
+      "abstract": "Since 2016, when the Facebook/Cambridge Analytica scandal began to emerge, public concern has grown around the threat of “online manipulation”. While these worries are familiar to privacy researchers, this paper aims to make them more salient to policymakers—first, by defining “online manipulation”, thus enabling identification of manipulative practices; and second, by drawing attention to the specific harms online manipulation threatens. We argue that online manipulation is the use of informati...",
+      "concepts": [
+        {
+          "name": "Autonomy",
+          "score": 0.7803314924240112
+        },
+        {
+          "name": "Computer science",
+          "score": 0.41152840852737427
+        },
+        {
+          "name": "Internet privacy",
+          "score": 0.395651251077652
+        },
+        {
+          "name": "Political science",
+          "score": 0.3889797329902649
+        },
+        {
+          "name": "Management science",
+          "score": 0.3589613437652588
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Assessing the Energy-Efficiency Gap",
+      "authors": "Gerarden, T., Newell, R. G., & Stavins, R. N.",
+      "year": 2017,
+      "journal": "Journal of Economic Literature",
+      "doi": "https://doi.org/10.1257/jel.20161360",
+      "cited_by_count": 365,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jel.20161360",
+      "apa_citation": "Gerarden, T., Newell, R. G., & Stavins, R. N. (2017). Assessing the Energy-Efficiency Gap. *Journal of Economic Literature*. https://doi.org/10.1257/jel.20161360",
+      "openalex_id": "https://openalex.org/W3121579204",
+      "abstract": "Energy-efficient technologies offer considerable promise for reducing the financial costs and environmental damages associated with energy use, but it has long been observed that these technologies may not be adopted by individuals and firms to the degree that might be justified, even on a purely financial basis. We survey the relevant literature on this “energy-efficiency gap” by presenting two complementary frameworks. First, we divide potential explanations for the energy-efficiency gap into ...",
+      "concepts": [
+        {
+          "name": "Efficient energy use",
+          "score": 0.6573171615600586
+        },
+        {
+          "name": "Damages",
+          "score": 0.5942967534065247
+        },
+        {
+          "name": "Product (mathematics)",
+          "score": 0.5831544399261475
+        },
+        {
+          "name": "Energy (signal processing)",
+          "score": 0.5475288033485413
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.5388028621673584
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Illusory Effects of Saving Incentives on Saving",
+      "authors": "Engen, E. M., Gale, W. G., & Scholz, J. K.",
+      "year": 1996,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.10.4.113",
+      "cited_by_count": 351,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.10.4.113",
+      "apa_citation": "Engen, E. M., Gale, W. G., & Scholz, J. K. (1996). The Illusory Effects of Saving Incentives on Saving. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.10.4.113",
+      "openalex_id": "https://openalex.org/W3121171036",
+      "abstract": "The authors evaluate research on how tax-based saving incentives (IRAs and 401(k)s) affect saving. Previous research overstates the impact of the incentives on saving by failing to account for several issues: households with saving incentives have stronger tastes for saving than others; saving incentives have interacted with debt, nonfinancial assets, financial markets, and pensions; and saving incentives represent pretax balances, whereas taxable accounts represent posttax balances. Accounting ...",
+      "concepts": [
+        {
+          "name": "Incentive",
+          "score": 0.9094778299331665
+        },
+        {
+          "name": "Taxable income",
+          "score": 0.7736904621124268
+        },
+        {
+          "name": "Economics",
+          "score": 0.6783292293548584
+        },
+        {
+          "name": "Debt",
+          "score": 0.6068925857543945
+        },
+        {
+          "name": "Tax incentive",
+          "score": 0.4667779505252838
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Annuitization Puzzles",
+      "authors": "Benartzi, S., Previtero, A., & Thaler, R. H.",
+      "year": 2011,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.25.4.143",
+      "cited_by_count": 340,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.25.4.143",
+      "apa_citation": "Benartzi, S., Previtero, A., & Thaler, R. H. (2011). Annuitization Puzzles. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.25.4.143",
+      "openalex_id": "https://openalex.org/W4229691237",
+      "abstract": "In his Nobel Prize acceptance speech given in 1985, Franco Modigliani drew attention to the “annuitization puzzle”: that annuity contracts, other than pensions through group insurance, are extremely rare. Rational choice theory predicts that households will find annuities attractive at the onset of retirement because they address the risk of outliving one's income, but in fact, relatively few of those facing retirement choose to annuitize a substantial portion of their wealth. There is now a sub...",
+      "concepts": [
+        {
+          "name": "Annuity",
+          "score": 0.888694167137146
+        },
+        {
+          "name": "Sophistication",
+          "score": 0.8873099088668823
+        },
+        {
+          "name": "Economics",
+          "score": 0.6582722663879395
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.44066011905670166
+        },
+        {
+          "name": "Pension",
+          "score": 0.42930859327316284
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "(Un)informed Consent",
+      "authors": "Utz, C., Degeling, M., Fahl, S., Schaub, F., & Holz, T.",
+      "year": 2019,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3319535.3354212",
+      "cited_by_count": 323,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3319535.3354212",
+      "apa_citation": "Utz, C., Degeling, M., Fahl, S., Schaub, F., & Holz, T. (2019). (Un)informed Consent. *Unknown Source*. https://doi.org/10.1145/3319535.3354212",
+      "openalex_id": "https://openalex.org/W4288086187",
+      "abstract": "Since the adoption of the General Data Protection Regulation (GDPR) in May 2018 more than 60 % of popular websites in Europe display cookie consent notices to their visitors. This has quickly led to users becoming fatigued with privacy notifications and contributed to the rise of both browser extensions that block these banners and demands for a solution that bundles consent across multiple websites or in the browser. In this work, we identify common properties of the graphical user interface of...",
+      "concepts": [
+        {
+          "name": "Notice",
+          "score": 0.8729696273803711
+        },
+        {
+          "name": "Internet privacy",
+          "score": 0.6726778149604797
+        },
+        {
+          "name": "Framing (construction)",
+          "score": 0.5948148965835571
+        },
+        {
+          "name": "Informed consent",
+          "score": 0.5431616902351379
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5223175883293152
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Shape of Temptation: Implications for the Economic Lives of the Poor",
+      "authors": "Banerjee, A., & Mullainathan, S.",
+      "year": 2010,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w15973",
+      "cited_by_count": 316,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w15973",
+      "apa_citation": "Banerjee, A., & Mullainathan, S. (2010). The Shape of Temptation: Implications for the Economic Lives of the Poor. *Unknown Source*. https://doi.org/10.3386/w15973",
+      "openalex_id": "https://openalex.org/W2167866902",
+      "abstract": "This paper argues that the relation between temptations and the level of consumption plays a key role in explaining the observed behaviors of the poor.Temptation goods are defined to be the set of goods that generate positive utility for the self that consumes them, but not for any previous self that anticipates that they will be consumed in the future.We show that the assumption of declining temptations, which says that the fraction of the marginal dollar that is spent on temptation goods decre...",
+      "concepts": [
+        {
+          "name": "Temptation",
+          "score": 0.9531909227371216
+        },
+        {
+          "name": "Economics",
+          "score": 0.4552551209926605
+        },
+        {
+          "name": "Psychology",
+          "score": 0.3483123779296875
+        },
+        {
+          "name": "Development economics",
+          "score": 0.3324121832847595
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.25654029846191406
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "On Money and Motivation: A Quasi-Experimental Analysis of Financial Incentives for College Achievement",
+      "authors": "Scott-Clayton, J.",
+      "year": 2011,
+      "journal": "The Journal of Human Resources",
+      "doi": "https://doi.org/10.1353/jhr.2011.0013",
+      "cited_by_count": 315,
+      "is_open_access": true,
+      "oa_url": "https://muse.jhu.edu/pub/19/article/466993",
+      "apa_citation": "Scott-Clayton, J. (2011). On Money and Motivation: A Quasi-Experimental Analysis of Financial Incentives for College Achievement. *The Journal of Human Resources*. https://doi.org/10.1353/jhr.2011.0013",
+      "openalex_id": "https://openalex.org/W2088882419",
+      "abstract": "Programs linking college aid to academic achievement could work either by lowering the cost of college or by inducing additional student effort. This article examines the PROMISE program in West Virginia, which offers free tuition to students who maintain a minimum GPA and course load. Using administrative data, Scott-Clayton exploits discontinuities in the eligibility formula and the timing of implementation to estimate causal effects, finding robust and significant impacts on key academic outc...",
+      "concepts": [
+        {
+          "name": "Incentive",
+          "score": 0.8245226740837097
+        },
+        {
+          "name": "Exploit",
+          "score": 0.7152713537216187
+        },
+        {
+          "name": "Scholarship",
+          "score": 0.6745824813842773
+        },
+        {
+          "name": "Academic achievement",
+          "score": 0.638588547706604
+        },
+        {
+          "name": "Work (physics)",
+          "score": 0.5834731459617615
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Financial Illiteracy, Education, and Retirement Saving",
+      "authors": "Bernheim, B. D.",
+      "year": 1996,
+      "journal": "ScholarlyCommons (University of Pennsylvania)",
+      "doi": "",
+      "cited_by_count": 308,
+      "is_open_access": true,
+      "oa_url": "https://repository.upenn.edu/prc_papers/604",
+      "apa_citation": "Bernheim, B. D. (1996). Financial Illiteracy, Education, and Retirement Saving. *ScholarlyCommons (University of Pennsylvania)*.",
+      "openalex_id": "https://openalex.org/W2888618008",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Functional illiteracy",
+          "score": 0.8202170133590698
+        },
+        {
+          "name": "Business",
+          "score": 0.5291830897331238
+        },
+        {
+          "name": "Financial literacy",
+          "score": 0.4988691806793213
+        },
+        {
+          "name": "Finance",
+          "score": 0.46160808205604553
+        },
+        {
+          "name": "Labour economics",
+          "score": 0.3827836215496063
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Changing health behaviors using financial incentives: a review from behavioral economics",
+      "authors": "Vlaev, I., King, D., Darzi, A., & Dolan, P.",
+      "year": 2019,
+      "journal": "BMC Public Health",
+      "doi": "https://doi.org/10.1186/s12889-019-7407-8",
+      "cited_by_count": 308,
+      "is_open_access": true,
+      "oa_url": "https://bmcpublichealth.biomedcentral.com/track/pdf/10.1186/s12889-019-7407-8",
+      "apa_citation": "Vlaev, I., King, D., Darzi, A., & Dolan, P. (2019). Changing health behaviors using financial incentives: a review from behavioral economics. *BMC Public Health*. https://doi.org/10.1186/s12889-019-7407-8",
+      "openalex_id": "https://openalex.org/W2966463951",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Incentive",
+          "score": 0.8733965158462524
+        },
+        {
+          "name": "Public economics",
+          "score": 0.6967486143112183
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.6901236176490784
+        },
+        {
+          "name": "Public health",
+          "score": 0.5539308786392212
+        },
+        {
+          "name": "Health economics",
+          "score": 0.5112314224243164
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Shining a Light on Dark Patterns",
+      "authors": "Luguri, J. B., & Strahilevitz, L.",
+      "year": 2020,
+      "journal": "The Journal of Legal Analysis",
+      "doi": "https://doi.org/10.1093/jla/laaa006",
+      "cited_by_count": 307,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/jla/article-pdf/13/1/43/36669915/laaa006.pdf",
+      "apa_citation": "Luguri, J. B., & Strahilevitz, L. (2020). Shining a Light on Dark Patterns. *The Journal of Legal Analysis*. https://doi.org/10.1093/jla/laaa006",
+      "openalex_id": "https://openalex.org/W3137759237",
+      "abstract": "Abstract Dark patterns are user interfaces whose designers knowingly confuse users, make it difficult for users to express their actual preferences, or manipulate users into taking certain actions. They typically exploit cognitive biases and prompt online consumers to purchase goods and services that they do not want or to reveal personal information they would prefer not to disclose. This article provides the first public evidence of the power of dark patterns. It discusses the results of the a...",
+      "concepts": [
+        {
+          "name": "Regret",
+          "score": 0.6547865271568298
+        },
+        {
+          "name": "Bandwagon effect",
+          "score": 0.5810064077377319
+        },
+        {
+          "name": "Service (business)",
+          "score": 0.5168190598487854
+        },
+        {
+          "name": "Great Rift",
+          "score": 0.46685272455215454
+        },
+        {
+          "name": "Internet privacy",
+          "score": 0.4647862911224365
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Turning a Shove into a Nudge? A “Labeled Cash Transfer” for Education",
+      "authors": "Benhassine, N., Devoto, F., Duflo, E., Dupas, P., & Pouliquen, V.",
+      "year": 2015,
+      "journal": "American Economic Journal Economic Policy",
+      "doi": "https://doi.org/10.1257/pol.20130225",
+      "cited_by_count": 300,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/pol.20130225",
+      "apa_citation": "Benhassine, N., Devoto, F., Duflo, E., Dupas, P., & Pouliquen, V. (2015). Turning a Shove into a Nudge? A “Labeled Cash Transfer” for Education. *American Economic Journal Economic Policy*. https://doi.org/10.1257/pol.20130225",
+      "openalex_id": "https://openalex.org/W2118199904",
+      "abstract": "Conditional Cash Transfers (CCTs) have been shown to increase human capital investments, but their standard features make them expensive. We use a large randomized experiment in Morocco to estimate an alternative government-run program, a “labeled cash transfer” (LCT): a small cash transfer made to fathers of school-aged children in poor rural communities, not conditional on school attendance but explicitly labeled as an education support program. We document large gains in school participation....",
+      "concepts": [
+        {
+          "name": "Conditionality",
+          "score": 0.9499070644378662
+        },
+        {
+          "name": "Investment (military)",
+          "score": 0.6563440561294556
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6554436683654785
+        },
+        {
+          "name": "Cash transfers",
+          "score": 0.6108881235122681
+        },
+        {
+          "name": "Cash",
+          "score": 0.5875479578971863
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "From Cashews to Nudges: The Evolution of Behavioral Economics",
+      "authors": "Thaler, R. H.",
+      "year": 2018,
+      "journal": "American Economic Review",
+      "doi": "https://doi.org/10.1257/aer.108.6.1265",
+      "cited_by_count": 293,
+      "is_open_access": true,
+      "oa_url": "https://pubs.aeaweb.org/doi/pdfplus/10.1257/aer.108.6.1265",
+      "apa_citation": "Thaler, R. H. (2018). From Cashews to Nudges: The Evolution of Behavioral Economics. *American Economic Review*. https://doi.org/10.1257/aer.108.6.1265",
+      "openalex_id": "https://openalex.org/W2786022849",
+      "abstract": "Richard H. Thaler delivered his Prize Lecture on 8 December 20167 at the Aula Magna, Stockholm University.",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.8915129899978638
+        },
+        {
+          "name": "Economics",
+          "score": 0.736915111541748
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.5053072571754456
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.36412373185157776
+        },
+        {
+          "name": "Microeconomics",
+          "score": 0.20686447620391846
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Neuroeconomic Foundations of Economic Choice—Recent Advances",
+      "authors": "Fehr, E., & Rangel, A.",
+      "year": 2011,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.25.4.3",
+      "cited_by_count": 279,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.25.4.3",
+      "apa_citation": "Fehr, E., & Rangel, A. (2011). Neuroeconomic Foundations of Economic Choice—Recent Advances. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.25.4.3",
+      "openalex_id": "https://openalex.org/W1979297327",
+      "abstract": "Neuroeconomics combines methods and theories from neuroscience psychology, economics, and computer science in an effort to produce detailed computational and neurobiological accounts of the decision-making process that can serve as a common foundation for understanding human behavior across the natural and social sciences. Because neuroeconomics is a young discipline, a sufficiently sound structural model of how the brain makes choices is not yet available. However, the contours of such a comput...",
+      "concepts": [
+        {
+          "name": "Neuroeconomics",
+          "score": 0.965813398361206
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.45803478360176086
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.447528213262558
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.44239041209220886
+        },
+        {
+          "name": "Economic model",
+          "score": 0.441450297832489
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Moral Satisficing: Rethinking Moral Behavior as Bounded Rationality",
+      "authors": "Gigerenzer, G.",
+      "year": 2010,
+      "journal": "Topics in Cognitive Science",
+      "doi": "https://doi.org/10.1111/j.1756-8765.2010.01094.x",
+      "cited_by_count": 268,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1756-8765.2010.01094.x",
+      "apa_citation": "Gigerenzer, G. (2010). Moral Satisficing: Rethinking Moral Behavior as Bounded Rationality. *Topics in Cognitive Science*. https://doi.org/10.1111/j.1756-8765.2010.01094.x",
+      "openalex_id": "https://openalex.org/W2118411866",
+      "abstract": "What is the nature of moral behavior? According to the study of bounded rationality, it results not from character traits or rational deliberation alone, but from the interplay between mind and environment. In this view, moral behavior is based on pragmatic social heuristics rather than moral rules or maximization principles. These social heuristics are not good or bad per se, but solely in relation to the environments in which they are used. This has methodological implications for the study of...",
+      "concepts": [
+        {
+          "name": "Social heuristics",
+          "score": 0.8104039430618286
+        },
+        {
+          "name": "Social cognitive theory of morality",
+          "score": 0.7022726535797119
+        },
+        {
+          "name": "Moral disengagement",
+          "score": 0.6947607398033142
+        },
+        {
+          "name": "Heuristics",
+          "score": 0.6901564598083496
+        },
+        {
+          "name": "Satisficing",
+          "score": 0.6473478674888611
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "On the Supposed Evidence for Libertarian Paternalism",
+      "authors": "Gigerenzer, G.",
+      "year": 2015,
+      "journal": "Review of Philosophy and Psychology",
+      "doi": "https://doi.org/10.1007/s13164-015-0248-1",
+      "cited_by_count": 262,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s13164-015-0248-1.pdf",
+      "apa_citation": "Gigerenzer, G. (2015). On the Supposed Evidence for Libertarian Paternalism. *Review of Philosophy and Psychology*. https://doi.org/10.1007/s13164-015-0248-1",
+      "openalex_id": "https://openalex.org/W280603579",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.7808693647384644
+        },
+        {
+          "name": "Irrationality",
+          "score": 0.7352462410926819
+        },
+        {
+          "name": "Blame",
+          "score": 0.6833748817443848
+        },
+        {
+          "name": "Psychology",
+          "score": 0.570867121219635
+        },
+        {
+          "name": "Philosophy of mind",
+          "score": 0.5635536313056946
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Salvaging the concept of nudge",
+      "authors": "Saghai, Y.",
+      "year": 2013,
+      "journal": "Journal of Medical Ethics",
+      "doi": "https://doi.org/10.1136/medethics-2012-100727",
+      "cited_by_count": 249,
+      "is_open_access": true,
+      "oa_url": "https://jme.bmj.com/content/medethics/39/8/487.full.pdf",
+      "apa_citation": "Saghai, Y. (2013). Salvaging the concept of nudge. *Journal of Medical Ethics*. https://doi.org/10.1136/medethics-2012-100727",
+      "openalex_id": "https://openalex.org/W2101960330",
+      "abstract": "In recent years, ‘nudge’ theory has gained increasing attention for the design of population-wide health interventions. The concept of nudge puts a label on efficacious influences that preserve freedom of choice without engaging the influencees’ deliberative capacities. Given disagreements over what it takes genuinely to preserve freedom of choice, the question is whether health influences relying on automatic cognitive processes may preserve freedom of choice in a sufficiently robust sense to b...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.936515212059021
+        },
+        {
+          "name": "Freedom of choice",
+          "score": 0.8250312209129333
+        },
+        {
+          "name": "Argument (complex analysis)",
+          "score": 0.7306428551673889
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5757613182067871
+        },
+        {
+          "name": "Choice architecture",
+          "score": 0.52191162109375
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Applying Insights from Behavioral Economics to Policy Design",
+      "authors": "Madrian, B. C.",
+      "year": 2014,
+      "journal": "Annual Review of Economics",
+      "doi": "https://doi.org/10.1146/annurev-economics-080213-041033",
+      "cited_by_count": 243,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-economics-080213-041033",
+      "apa_citation": "Madrian, B. C. (2014). Applying Insights from Behavioral Economics to Policy Design. *Annual Review of Economics*. https://doi.org/10.1146/annurev-economics-080213-041033",
+      "openalex_id": "https://openalex.org/W2130546085",
+      "abstract": "The premise of this article is that an understanding of psychology and other social science disciplines can inform the effectiveness of the economic tools traditionally deployed in carrying out the functions of government, which include remedying market failures, redistributing income, and collecting tax revenue. An understanding of psychology can also lead to the development of different policy tools that better motivate desired behavior change or that are more cost-effective than traditional p...",
+      "concepts": [
+        {
+          "name": "Behavioral economics",
+          "score": 0.6572381258010864
+        },
+        {
+          "name": "Incentive",
+          "score": 0.5831896662712097
+        },
+        {
+          "name": "Premise",
+          "score": 0.5704612731933594
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.5435693860054016
+        },
+        {
+          "name": "Economics",
+          "score": 0.489702969789505
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "How Are SNAP Benefits Spent? Evidence from a Retail Panel",
+      "authors": "Hastings, J., & Shapiro, J. M.",
+      "year": 2018,
+      "journal": "American Economic Review",
+      "doi": "https://doi.org/10.1257/aer.20170866",
+      "cited_by_count": 237,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/aer.20170866",
+      "apa_citation": "Hastings, J., & Shapiro, J. M. (2018). How Are SNAP Benefits Spent? Evidence from a Retail Panel. *American Economic Review*. https://doi.org/10.1257/aer.20170866",
+      "openalex_id": "https://openalex.org/W2585698078",
+      "abstract": "We use a novel retail panel with detailed transaction records to study the effect of the Supplemental Nutrition Assistance Program (SNAP) on household spending. We use administrative data to motivate three approaches to causal inference. The marginal propensity to consume SNAP-eligible food (MPCF) out of SNAP benefits is 0.5 to 0.6. The MPCF out of cash is much smaller. These patterns obtain even for households for whom SNAP benefits are economically equivalent to cash because their benefits are...",
+      "concepts": [
+        {
+          "name": "Fungibility",
+          "score": 0.8073078989982605
+        },
+        {
+          "name": "Marginal propensity to consume",
+          "score": 0.7770861387252808
+        },
+        {
+          "name": "Snap",
+          "score": 0.7450221180915833
+        },
+        {
+          "name": "Cash",
+          "score": 0.7146488428115845
+        },
+        {
+          "name": "Economics",
+          "score": 0.5987764596939087
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Behavioral change for the circular economy: A review with focus on electronic waste management in the EU",
+      "authors": "Parajuly, K., Fitzpatrick, C., Muldoon, O. T., & Kuehr, R.",
+      "year": 2020,
+      "journal": "Resources Conservation & Recycling X",
+      "doi": "https://doi.org/10.1016/j.rcrx.2020.100035",
+      "cited_by_count": 233,
+      "is_open_access": true,
+      "oa_url": "https://ars.els-cdn.com/content/image/1-s2.0-S2590289X20300062-ga1.jpg",
+      "apa_citation": "Parajuly, K., Fitzpatrick, C., Muldoon, O. T., & Kuehr, R. (2020). Behavioral change for the circular economy: A review with focus on electronic waste management in the EU. *Resources Conservation & Recycling X*. https://doi.org/10.1016/j.rcrx.2020.100035",
+      "openalex_id": "https://openalex.org/W3007859070",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Circular economy",
+          "score": 0.8462483882904053
+        },
+        {
+          "name": "Focus (optics)",
+          "score": 0.6955446600914001
+        },
+        {
+          "name": "Electronic waste",
+          "score": 0.4251987040042877
+        },
+        {
+          "name": "Business",
+          "score": 0.39209267497062683
+        },
+        {
+          "name": "Economy",
+          "score": 0.3208770155906677
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "As-If Behavioral Economics: Neoclassical Economics in Disguise?",
+      "authors": "Berg, N., & Gigerenzer, G.",
+      "year": 2010,
+      "journal": "SSRN Electronic Journal",
+      "doi": "https://doi.org/10.2139/ssrn.1677168",
+      "cited_by_count": 232,
+      "is_open_access": true,
+      "oa_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=1677168",
+      "apa_citation": "Berg, N., & Gigerenzer, G. (2010). As-If Behavioral Economics: Neoclassical Economics in Disguise?. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.1677168",
+      "openalex_id": "https://openalex.org/W2129686315",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.6544999480247498
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.6000089049339294
+        },
+        {
+          "name": "Neoclassical economics",
+          "score": 0.563611626625061
+        },
+        {
+          "name": "Applied economics",
+          "score": 0.5162293910980225
+        },
+        {
+          "name": "Heterodox economics",
+          "score": 0.48438912630081177
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Unresolved questions in nudging research: Putting the psychology back in nudging",
+      "authors": "Marchiori, D., Adriaanse, M. A., & Ridder, D. T. D. d.",
+      "year": 2017,
+      "journal": "Social and Personality Psychology Compass",
+      "doi": "https://doi.org/10.1111/spc3.12297",
+      "cited_by_count": 228,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/spc3.12297",
+      "apa_citation": "Marchiori, D., Adriaanse, M. A., & Ridder, D. T. D. d. (2017). Unresolved questions in nudging research: Putting the psychology back in nudging. *Social and Personality Psychology Compass*. https://doi.org/10.1111/spc3.12297",
+      "openalex_id": "https://openalex.org/W2576088228",
+      "abstract": "Abstract Nudging interventions are broadly defined as a rearrangement of a choice context that gently suggests a specific choice. Their increasing popularity has attracted attention and discussion from researchers, policy makers, and practitioners alike. After some applications to domains such as health, environmental issues, and retirement savings, the next step in nudging is to understand the psychological boundary conditions when applied to varied domains of daily life. It is yet unclear for ...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.9823611974716187
+        },
+        {
+          "name": "Popularity",
+          "score": 0.7497763633728027
+        },
+        {
+          "name": "CLARITY",
+          "score": 0.6715601682662964
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.655316174030304
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6368688941001892
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Theory and Practice of “Nudging”: Changing Health Behaviors",
+      "authors": "Vlaev, I., King, D., Dolan, P., & Darzi, A.",
+      "year": 2016,
+      "journal": "Public Administration Review",
+      "doi": "https://doi.org/10.1111/puar.12564",
+      "cited_by_count": 212,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/puar.12564",
+      "apa_citation": "Vlaev, I., King, D., Dolan, P., & Darzi, A. (2016). The Theory and Practice of “Nudging”: Changing Health Behaviors. *Public Administration Review*. https://doi.org/10.1111/puar.12564",
+      "openalex_id": "https://openalex.org/W2376333580",
+      "abstract": "Abstract Many of the most significant challenges in health care—such as smoking, overeating, and poor adherence to evidence‐based guidelines—will only be resolved if we can influence behavior. The traditional policy tools used when thinking about influencing behavior include legislation, regulation, and information provision. Recently, policy analysts have shown interest in policies that “nudge” people in particular directions, drawing on advances in understanding that behavior is strongly influ...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.9042012095451355
+        },
+        {
+          "name": "Legislation",
+          "score": 0.5702324509620667
+        },
+        {
+          "name": "Behavior change",
+          "score": 0.5481376051902771
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.541163980960846
+        },
+        {
+          "name": "Overeating",
+          "score": 0.525954008102417
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "From Nudging to Budging: Using Behavioural Economics to Inform Public Sector Policy",
+      "authors": "Oliver, A.",
+      "year": 2013,
+      "journal": "Journal of Social Policy",
+      "doi": "https://doi.org/10.1017/s0047279413000299",
+      "cited_by_count": 201,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D98361CED793BE761AA22BF49299BF43/S0047279413000299a.pdf/div-class-title-from-nudging-to-budging-using-behavioural-economics-to-inform-public-sector-policy-div.pdf",
+      "apa_citation": "Oliver, A. (2013). From Nudging to Budging: Using Behavioural Economics to Inform Public Sector Policy. *Journal of Social Policy*. https://doi.org/10.1017/s0047279413000299",
+      "openalex_id": "https://openalex.org/W2113212726",
+      "abstract": "Abstract The use of behavioural economics to inform policy has over recent years been captured by those who advocate nudge interventions. Nudge is a non-regulatory approach that attempts to motivate individual behaviour change through subtle alterations in the choice environments that people face. It is argued in this article that government interventions ought to be more overt than that traditionally advocated by nudge adherents, and that governments should principally attempt to influence beha...",
+      "concepts": [
+        {
+          "name": "Behavioural economics",
+          "score": 0.8151363134384155
+        },
+        {
+          "name": "Harm",
+          "score": 0.6883777379989624
+        },
+        {
+          "name": "Public economics",
+          "score": 0.684869647026062
+        },
+        {
+          "name": "Nudge theory",
+          "score": 0.6802831888198853
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.5918773412704468
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Alcohol and Self-Control: A Field Experiment in India",
+      "authors": "Schilbach, F.",
+      "year": 2019,
+      "journal": "American Economic Review",
+      "doi": "https://doi.org/10.1257/aer.20170458",
+      "cited_by_count": 199,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/aer.20170458",
+      "apa_citation": "Schilbach, F. (2019). Alcohol and Self-Control: A Field Experiment in India. *American Economic Review*. https://doi.org/10.1257/aer.20170458",
+      "openalex_id": "https://openalex.org/W2925764976",
+      "abstract": "This paper studies alcohol consumption among low-income workers in India. In a 3-week field experiment, the majority of 229 cycle-rickshaw drivers were willing to forgo substantial monetary payments in order to set incentives for themselves to remain sober, thus exhibiting demand for commitment to sobriety. Randomly receiving sobriety incentives significantly reduced daytime drinking while leaving overall drinking unchanged. I find no evidence of higher daytime sobriety significantly changing la...",
+      "concepts": [
+        {
+          "name": "Sobriety",
+          "score": 0.9817348122596741
+        },
+        {
+          "name": "Economics",
+          "score": 0.7292835116386414
+        },
+        {
+          "name": "Incentive",
+          "score": 0.6949326395988464
+        },
+        {
+          "name": "Earnings",
+          "score": 0.5948744416236877
+        },
+        {
+          "name": "Consumption (sociology)",
+          "score": 0.5444089770317078
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Savings Constraints and Microenterprise Development: Evidence from a Field Experiment in Kenya",
+      "authors": "Dupas, P., & Robinson, J.",
+      "year": 2009,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w14693",
+      "cited_by_count": 198,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w14693",
+      "apa_citation": "Dupas, P., & Robinson, J. (2009). Savings Constraints and Microenterprise Development: Evidence from a Field Experiment in Kenya. *Unknown Source*. https://doi.org/10.3386/w14693",
+      "openalex_id": "https://openalex.org/W2288915191",
+      "abstract": "Does limited access to formal savings services impede business growth in poor countries?To shed light on this question, we randomized access to non-interest-bearing bank accounts among two types of self-employed individuals in rural Kenya: market vendors (who are mostly women) and men working as bicycle-taxi drivers.Despite large withdrawal fees, a substantial share of market women used the accounts, were able to save more, and increased their productive investment and private expenditures.We se...",
+      "concepts": [
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5607093572616577
+        },
+        {
+          "name": "Business",
+          "score": 0.344441294670105
+        },
+        {
+          "name": "Economics",
+          "score": 0.34029293060302734
+        },
+        {
+          "name": "Mathematics",
+          "score": 0.13268926739692688
+        },
+        {
+          "name": "Pure mathematics",
+          "score": 0.0
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "The Good, the Bad, and the Ugly: A Unified Approach to Behavioral Welfare Economics",
+      "authors": "Bernheim, B. D.",
+      "year": 2016,
+      "journal": "Journal of Benefit-Cost Analysis",
+      "doi": "https://doi.org/10.1017/bca.2016.5",
+      "cited_by_count": 197,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2FA67967E4A2019C4BBAD67ECEDF8B20/S2194588816000051a.pdf/div-class-title-the-good-the-bad-and-the-ugly-a-unified-approach-to-behavioral-welfare-economics-a-href-tfn1-ref-type-fn-span-class-sup-1-span-a-div.pdf",
+      "apa_citation": "Bernheim, B. D. (2016). The Good, the Bad, and the Ugly: A Unified Approach to Behavioral Welfare Economics. *Journal of Benefit-Cost Analysis*. https://doi.org/10.1017/bca.2016.5",
+      "openalex_id": "https://openalex.org/W2346792670",
+      "abstract": "This paper discusses the ways in which behavioral economics challenges the premises of conventional welfare economics. It proposes revised premises that survive those challenges and sets forth a welfare framework derived from that foundation. It argues that the proposed framework is practical, in the sense that it lends itself to applications, as well as unifying, in the sense that it subsumes other approaches and illuminates the relationships between them.",
+      "concepts": [
+        {
+          "name": "Foundation (evidence)",
+          "score": 0.7388124465942383
+        },
+        {
+          "name": "Welfare",
+          "score": 0.647065281867981
+        },
+        {
+          "name": "Economics",
+          "score": 0.5295534729957581
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.5194339752197266
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.47884106636047363
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The impact of the built environment on health behaviours and disease transmission in social systems",
+      "authors": "Pinter‐Wollman, N., Jelić, A., & Wells, N. M.",
+      "year": 2018,
+      "journal": "Philosophical Transactions of the Royal Society B Biological Sciences",
+      "doi": "https://doi.org/10.1098/rstb.2017.0245",
+      "cited_by_count": 192,
+      "is_open_access": true,
+      "oa_url": "https://royalsocietypublishing.org/doi/pdf/10.1098/rstb.2017.0245",
+      "apa_citation": "Pinter‐Wollman, N., Jelić, A., & Wells, N. M. (2018). The impact of the built environment on health behaviours and disease transmission in social systems. *Philosophical Transactions of the Royal Society B Biological Sciences*. https://doi.org/10.1098/rstb.2017.0245",
+      "openalex_id": "https://openalex.org/W2810591140",
+      "abstract": "The environment plays an important role in disease dynamics and in determining the health of individuals. Specifically, the built environment has a large impact on the prevention and containment of both chronic and infectious disease in humans and in non-human animals. The effects of the built environment on health can be direct, for example, by influencing environmental quality, or indirect by influencing behaviours that impact disease transmission and health. Furthermore, these impacts can hap...",
+      "concepts": [
+        {
+          "name": "Parallels",
+          "score": 0.8380321264266968
+        },
+        {
+          "name": "Built environment",
+          "score": 0.6500996351242065
+        },
+        {
+          "name": "Disease",
+          "score": 0.6267727017402649
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.4962640404701233
+        },
+        {
+          "name": "Human health",
+          "score": 0.4878425598144531
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "RCTs to Scale: Comprehensive Evidence from Two Nudge Units",
+      "authors": "DellaVigna, S., & Linos, E.",
+      "year": 2020,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w27594",
+      "cited_by_count": 192,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w27594",
+      "apa_citation": "DellaVigna, S., & Linos, E. (2020). RCTs to Scale: Comprehensive Evidence from Two Nudge Units. *Unknown Source*. https://doi.org/10.3386/w27594",
+      "openalex_id": "https://openalex.org/W3045217171",
+      "abstract": "Nudge interventions have quickly expanded from academic studies to larger implementation in so-called Nudge Units in governments.This provides an opportunity to compare interventions in research studies, versus at scale.We assemble a unique data set of 126 RCTs covering over 23 million individuals, including all trials run by two of the largest Nudge Units in the United States.We compare these trials to a sample of nudge trials published in academic journals from two recent meta-analyses.In pape...",
+      "concepts": [
+        {
+          "name": "Scale (ratio)",
+          "score": 0.5766010880470276
+        },
+        {
+          "name": "Nudge theory",
+          "score": 0.5102977752685547
+        },
+        {
+          "name": "Psychology",
+          "score": 0.34106510877609253
+        },
+        {
+          "name": "Computer science",
+          "score": 0.3385993242263794
+        },
+        {
+          "name": "Geography",
+          "score": 0.19165503978729248
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "The i-Frame and the s-Frame: How Focusing on the Individual-Level Solutions Has Led Behavioral Public Policy Astray",
+      "authors": "Chater, N., & Loewenstein, G.",
+      "year": 2022,
+      "journal": "SSRN Electronic Journal",
+      "doi": "https://doi.org/10.2139/ssrn.4046264",
+      "cited_by_count": 185,
+      "is_open_access": true,
+      "oa_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4046264",
+      "apa_citation": "Chater, N., & Loewenstein, G. (2022). The i-Frame and the s-Frame: How Focusing on the Individual-Level Solutions Has Led Behavioral Public Policy Astray. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.4046264",
+      "openalex_id": "https://openalex.org/W4226385226",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Frame (networking)",
+          "score": 0.7853802442550659
+        },
+        {
+          "name": "Frame analysis",
+          "score": 0.46994808316230774
+        },
+        {
+          "name": "Public policy",
+          "score": 0.42263656854629517
+        },
+        {
+          "name": "Psychology",
+          "score": 0.4095710515975952
+        },
+        {
+          "name": "Computer science",
+          "score": 0.3604736924171448
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Co-Writing with Opinionated Language Models Affects Users’ Views",
+      "authors": "Jakesch, M., Bhat, A., Buschek, D., Zalmanson, L., & Naaman, M.",
+      "year": 2023,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3544548.3581196",
+      "cited_by_count": 184,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3544548.3581196",
+      "apa_citation": "Jakesch, M., Bhat, A., Buschek, D., Zalmanson, L., & Naaman, M. (2023). Co-Writing with Opinionated Language Models Affects Users’ Views. *Unknown Source*. https://doi.org/10.1145/3544548.3581196",
+      "openalex_id": "https://openalex.org/W4319167005",
+      "abstract": "If large language models like GPT-3 preferably produce a particular point of\\nview, they may influence people's opinions on an unknown scale. This study\\ninvestigates whether a language-model-powered writing assistant that generates\\nsome opinions more often than others impacts what users write - and what they\\nthink. In an online experiment, we asked participants (N=1,506) to write a post\\ndiscussing whether social media is good for society. Treatment group\\nparticipants used a language-model-p...",
+      "concepts": [
+        {
+          "name": "Social media",
+          "score": 0.7521242499351501
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6573169827461243
+        },
+        {
+          "name": "Point (geometry)",
+          "score": 0.6253147721290588
+        },
+        {
+          "name": "Language model",
+          "score": 0.512836754322052
+        },
+        {
+          "name": "Scale (ratio)",
+          "score": 0.48496103286743164
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Does Money Matter in the Long Run? Effects of School Spending on Educational Attainment",
+      "authors": "Hyman, J.",
+      "year": 2017,
+      "journal": "American Economic Journal Economic Policy",
+      "doi": "https://doi.org/10.1257/pol.20150249",
+      "cited_by_count": 183,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/pol.20150249",
+      "apa_citation": "Hyman, J. (2017). Does Money Matter in the Long Run? Effects of School Spending on Educational Attainment. *American Economic Journal Economic Policy*. https://doi.org/10.1257/pol.20150249",
+      "openalex_id": "https://openalex.org/W2186342072",
+      "abstract": "This paper measures the effect of increased primary school spending on students' college enrollment and completion. Using student-level panel administrative data, I exploit variation in the school funding formula imposed by Michigan's 1994 school finance reform, Proposal A. Students exposed to $1,000 (10 percent) more spending were 3 percentage points (7 percent) more likely to enroll in college and 2.3 percentage points (11 percent) more likely to earn a postsecondary degree. The effects were c...",
+      "concepts": [
+        {
+          "name": "Liberian dollar",
+          "score": 0.664262592792511
+        },
+        {
+          "name": "Demographic economics",
+          "score": 0.6200313568115234
+        },
+        {
+          "name": "Percentage point",
+          "score": 0.6070085763931274
+        },
+        {
+          "name": "Poverty",
+          "score": 0.5631417036056519
+        },
+        {
+          "name": "Economics",
+          "score": 0.5116815567016602
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "WeBuildAI",
+      "authors": "Lee, M. K., Kusbit, D., Kahng, A., Kim, J. T., Yuan, X., Chan, A., See, D., Noothigattu, R., Lee, S., Psomas, A., & Procaccia, A. D.",
+      "year": 2019,
+      "journal": "Proceedings of the ACM on Human-Computer Interaction",
+      "doi": "https://doi.org/10.1145/3359283",
+      "cited_by_count": 174,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3359283",
+      "apa_citation": "Lee, M. K., Kusbit, D., Kahng, A., Kim, J. T., Yuan, X., Chan, A., See, D., Noothigattu, R., Lee, S., Psomas, A., & Procaccia, A. D. (2019). WeBuildAI. *Proceedings of the ACM on Human-Computer Interaction*. https://doi.org/10.1145/3359283",
+      "openalex_id": "https://openalex.org/W2982915530",
+      "abstract": "Algorithms increasingly govern societal functions, impacting multiple stakeholders and social groups. How can we design these algorithms to balance varying interests in a moral, legitimate way? As one answer to this question, we present WeBuildAI, a collective participatory framework that enables people to build algorithmic policy for their communities. The key idea of the framework is to enable stakeholders to construct a computational model that represents their views and to have those models ...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.6228079795837402
+        },
+        {
+          "name": "Equity (law)",
+          "score": 0.6009165644645691
+        },
+        {
+          "name": "Construct (python library)",
+          "score": 0.4764983057975769
+        },
+        {
+          "name": "Participatory design",
+          "score": 0.4617043137550354
+        },
+        {
+          "name": "Citizen journalism",
+          "score": 0.4294249415397644
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Nudging Farmers to Use Fertilizer: Theory and Experimental Evidence from Kenya",
+      "authors": "Duflo, E., Kremer, M., & Robinson, J.",
+      "year": 2009,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w15131",
+      "cited_by_count": 173,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w15131",
+      "apa_citation": "Duflo, E., Kremer, M., & Robinson, J. (2009). Nudging Farmers to Use Fertilizer: Theory and Experimental Evidence from Kenya. *Unknown Source*. https://doi.org/10.3386/w15131",
+      "openalex_id": "https://openalex.org/W4249897268",
+      "abstract": "While many developing-country policymakers see heavy fertilizer subsidies as critical to raising agricultural productivity, most economists see them as distortionary, regressive, environmentally unsound, and argue that they result in politicized, inefficient distribution of fertilizer supply.We model farmers as facing small fixed costs of purchasing fertilizer, and assume some are stochastically present-biased and not fully sophisticated about this bias.Even when relatively patient, such farmers...",
+      "concepts": [
+        {
+          "name": "Fertilizer",
+          "score": 0.7019549608230591
+        },
+        {
+          "name": "Environmental science",
+          "score": 0.3534977436065674
+        },
+        {
+          "name": "Agricultural economics",
+          "score": 0.3525415062904358
+        },
+        {
+          "name": "Economics",
+          "score": 0.3445207476615906
+        },
+        {
+          "name": "Agricultural engineering",
+          "score": 0.3217148780822754
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Housing Is the Business Cycle",
+      "authors": "Leamer, E. E.",
+      "year": 2012,
+      "journal": "Elsevier eBooks",
+      "doi": "https://doi.org/10.1016/b978-0-12-397874-5.00047-6",
+      "cited_by_count": 173,
+      "is_open_access": true,
+      "oa_url": "http://www.nber.org/papers/w13428.pdf",
+      "apa_citation": "Leamer, E. E. (2012). Housing Is the Business Cycle. *Elsevier eBooks*. https://doi.org/10.1016/b978-0-12-397874-5.00047-6",
+      "openalex_id": "https://openalex.org/W3122610688",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Recession",
+          "score": 0.8627616167068481
+        },
+        {
+          "name": "Business cycle",
+          "score": 0.7510350346565247
+        },
+        {
+          "name": "Inflation (cosmology)",
+          "score": 0.7150875926017761
+        },
+        {
+          "name": "Economics",
+          "score": 0.6807049512863159
+        },
+        {
+          "name": "Monetary policy",
+          "score": 0.5507071614265442
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The meaning of default options for potential organ donors",
+      "authors": "Davidai, S., Gilovich, T., & Ross, L.",
+      "year": 2012,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "doi": "https://doi.org/10.1073/pnas.1211695109",
+      "cited_by_count": 166,
+      "is_open_access": true,
+      "oa_url": "https://www.pnas.org/content/pnas/109/38/15201.full.pdf",
+      "apa_citation": "Davidai, S., Gilovich, T., & Ross, L. (2012). The meaning of default options for potential organ donors. *Proceedings of the National Academy of Sciences*. https://doi.org/10.1073/pnas.1211695109",
+      "openalex_id": "https://openalex.org/W2071959008",
+      "abstract": "Rates of participation in organ donation programs are known to be powerfully influenced by the relevant default policy in effect (“opt-in” vs. “opt-out”). Three studies provide evidence that this difference in participation may occur in part because the requirement to opt-in or opt-out results in large differences in the meaning that individuals attach to participation. American participants in Study 1 rated participation as a significantly more substantial action when agreement was purportedly ...",
+      "concepts": [
+        {
+          "name": "Meaning (existential)",
+          "score": 0.7457384467124939
+        },
+        {
+          "name": "Opt-out",
+          "score": 0.7006350159645081
+        },
+        {
+          "name": "Organ donation",
+          "score": 0.6284586191177368
+        },
+        {
+          "name": "Donation",
+          "score": 0.6015439629554749
+        },
+        {
+          "name": "Opt-in email",
+          "score": 0.46773678064346313
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Turning a Shove into a Nudge? A \"Labeled Cash Transfer\" for Education",
+      "authors": "Dupas, P., Devoto, F., Pouliquen, V., Duflo, E., Welch, K., & Kuzmova, V.",
+      "year": 2016,
+      "journal": "AEA Randomized Controlled Trials",
+      "doi": "https://doi.org/10.1257/rct.1291-1.0",
+      "cited_by_count": 160,
+      "is_open_access": true,
+      "oa_url": "https://www.povertyactionlab.org/sites/default/files/publications/183_18%20Labeled%20Cash%20Transfers%20Morocco%20AEJ.pdf",
+      "apa_citation": "Dupas, P., Devoto, F., Pouliquen, V., Duflo, E., Welch, K., & Kuzmova, V. (2016). Turning a Shove into a Nudge? A \"Labeled Cash Transfer\" for Education. *AEA Randomized Controlled Trials*. https://doi.org/10.1257/rct.1291-1.0",
+      "openalex_id": "https://openalex.org/W3123213498",
+      "abstract": "Conditional Cash Transfers (CCTs) have been shown to increase human capital investments, but their standard features make them expensive.We use a large randomized experiment in Morocco to estimate an alternative government-run program, a \"labeled cash transfer\" (LCT): a small cash transfer made to fathers of school-aged children in poor rural communities, not conditional on school attendance but explicitly labeled as an education support program.We document large gains in school participation.Ad...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.5926002860069275
+        },
+        {
+          "name": "Cash",
+          "score": 0.5834003686904907
+        },
+        {
+          "name": "Transfer (computing)",
+          "score": 0.4324011206626892
+        },
+        {
+          "name": "Economics",
+          "score": 0.339480459690094
+        },
+        {
+          "name": "Psychology",
+          "score": 0.2904677987098694
+        }
+      ],
+      "type": "dataset"
+    },
+    {
+      "title": "How Do Individuals Repay Their Debt? The Balance-Matching Heuristic",
+      "authors": "Gathergood, J., Mahoney, N., Stewart, N., & Weber, J.",
+      "year": 2019,
+      "journal": "American Economic Review",
+      "doi": "https://doi.org/10.1257/aer.20180288",
+      "cited_by_count": 159,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/aer.20180288",
+      "apa_citation": "Gathergood, J., Mahoney, N., Stewart, N., & Weber, J. (2019). How Do Individuals Repay Their Debt? The Balance-Matching Heuristic. *American Economic Review*. https://doi.org/10.1257/aer.20180288",
+      "openalex_id": "https://openalex.org/W2736629042",
+      "abstract": "We study how individuals repay their debt using linked data on multiple credit cards. Repayments are not allocated to the higher interest rate card, which would minimize the cost of borrowing. Moreover, the degree of misallocation is invariant to the economic stakes, which is inconsistent with optimization frictions. Instead, we show that repayments are consistent with a balance-matching heuristic under which the share of repayments on each card is matched to the share of balances on each card. ...",
+      "concepts": [
+        {
+          "name": "Credit card",
+          "score": 0.7676911950111389
+        },
+        {
+          "name": "Economics",
+          "score": 0.6611161231994629
+        },
+        {
+          "name": "Matching (statistics)",
+          "score": 0.6053974628448486
+        },
+        {
+          "name": "Debt",
+          "score": 0.6043309569358826
+        },
+        {
+          "name": "Monetary economics",
+          "score": 0.5355873703956604
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Upgrading Education with Technology: Insights from Experimental Research",
+      "authors": "Escueta, M., Nickow, A., Oreopoulos, P., & Quan, V.",
+      "year": 2020,
+      "journal": "Journal of Economic Literature",
+      "doi": "https://doi.org/10.1257/jel.20191507",
+      "cited_by_count": 159,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jel.20191507",
+      "apa_citation": "Escueta, M., Nickow, A., Oreopoulos, P., & Quan, V. (2020). Upgrading Education with Technology: Insights from Experimental Research. *Journal of Economic Literature*. https://doi.org/10.1257/jel.20191507",
+      "openalex_id": "https://openalex.org/W3111758481",
+      "abstract": "In recent years, there has been widespread interest around the potential for technology to transform learning. As investment in education technology continues to grow, students, parents, and teachers face a seemingly endless array of education technologies from which to choose—from digital personalized learning platforms to online courses to text message reminders to submit financial aid forms. Amid the excitement, it is important to step back and understand how technology can help—or in some ca...",
+      "concepts": [
+        {
+          "name": "Investment (military)",
+          "score": 0.5853180289268494
+        },
+        {
+          "name": "Regression discontinuity design",
+          "score": 0.5460524559020996
+        },
+        {
+          "name": "Technology education",
+          "score": 0.44641056656837463
+        },
+        {
+          "name": "Key (lock)",
+          "score": 0.445023775100708
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.42777252197265625
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "From mechanism to virtue: Evaluating Nudge theory",
+      "authors": "Kosters, M., & Heijden, J. v. d.",
+      "year": 2015,
+      "journal": "Evaluation",
+      "doi": "https://doi.org/10.1177/1356389015590218",
+      "cited_by_count": 158,
+      "is_open_access": true,
+      "oa_url": "https://openresearch-repository.anu.edu.au/bitstreams/976e75f2-6bd2-400d-8a9e-5d3b995fb708/download",
+      "apa_citation": "Kosters, M., & Heijden, J. v. d. (2015). From mechanism to virtue: Evaluating Nudge theory. *Evaluation*. https://doi.org/10.1177/1356389015590218",
+      "openalex_id": "https://openalex.org/W2144555506",
+      "abstract": "Ever since Thaler and Sunstein published their influential book Nudge, the book and the theory it presents have received great praise and opposition. Nudge theory, and more particularly, nudging may be considered an additional strategy providing some novel instruments to the already rich governance toolbox. But what is its value? The current debates on Nudge theory are often highly normative or ideologically driven and pay limited attention to more practical aspects of the theory. Is nudging eva...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.8980156779289246
+        },
+        {
+          "name": "Normative",
+          "score": 0.6788581609725952
+        },
+        {
+          "name": "Praise",
+          "score": 0.6262525320053101
+        },
+        {
+          "name": "Toolbox",
+          "score": 0.5359455347061157
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.4619911015033722
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Applying Behavioral Economics to Public Health Policy",
+      "authors": "Matjasko, J. L., Cawley, J., Baker-Goering, M. M., & Yokum, D.",
+      "year": 2016,
+      "journal": "American Journal of Preventive Medicine",
+      "doi": "https://doi.org/10.1016/j.amepre.2016.02.007",
+      "cited_by_count": 158,
+      "is_open_access": true,
+      "oa_url": "http://www.ajpmonline.org/article/S0749379716000635/pdf",
+      "apa_citation": "Matjasko, J. L., Cawley, J., Baker-Goering, M. M., & Yokum, D. (2016). Applying Behavioral Economics to Public Health Policy. *American Journal of Preventive Medicine*. https://doi.org/10.1016/j.amepre.2016.02.007",
+      "openalex_id": "https://openalex.org/W2335928312",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Public health",
+          "score": 0.5464743971824646
+        },
+        {
+          "name": "Health economics",
+          "score": 0.5374074578285217
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.5200954675674438
+        },
+        {
+          "name": "Public economics",
+          "score": 0.4478588104248047
+        },
+        {
+          "name": "Health policy",
+          "score": 0.44433048367500305
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "An Analysis of the Interaction Between Intelligent Software Agents and Human Users",
+      "authors": "Burr, C., Cristianini, N., & Ladyman, J.",
+      "year": 2018,
+      "journal": "Minds and Machines",
+      "doi": "https://doi.org/10.1007/s11023-018-9479-0",
+      "cited_by_count": 157,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007%2Fs11023-018-9479-0.pdf",
+      "apa_citation": "Burr, C., Cristianini, N., & Ladyman, J. (2018). An Analysis of the Interaction Between Intelligent Software Agents and Human Users. *Minds and Machines*. https://doi.org/10.1007/s11023-018-9479-0",
+      "openalex_id": "https://openalex.org/W2889638154",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Philosophy of science",
+          "score": 0.6191439032554626
+        },
+        {
+          "name": "Computer science",
+          "score": 0.610041081905365
+        },
+        {
+          "name": "Theory of computation",
+          "score": 0.5996456146240234
+        },
+        {
+          "name": "Philosophy of mind",
+          "score": 0.5797744989395142
+        },
+        {
+          "name": "Software",
+          "score": 0.4797409772872925
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "When is capital enough to get female microenterprises growing? Evidence from a randomized experiment in Ghana",
+      "authors": "Fafchamps, M., McKenzie, D., Quinn, S., & Woodruff, C.",
+      "year": 2011,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w17207",
+      "cited_by_count": 152,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w17207",
+      "apa_citation": "Fafchamps, M., McKenzie, D., Quinn, S., & Woodruff, C. (2011). When is capital enough to get female microenterprises growing? Evidence from a randomized experiment in Ghana. *Unknown Source*. https://doi.org/10.3386/w17207",
+      "openalex_id": "https://openalex.org/W3125835784",
+      "abstract": "Standard models of investment predict that credit-constrained firms should grow rapidly when given additional capital, and that how this capital is provided should not affect decisions to invest in the business or consume the capital.We randomly gave cash and in-kind grants to male-and female-owned microenterprises in urban Ghana.Our findings cast doubt on the ability of capital alone to stimulate the growth of female microenterprises.First, while the average treatment effects of the in-kind gra...",
+      "concepts": [
+        {
+          "name": "Subsistence agriculture",
+          "score": 0.6816365718841553
+        },
+        {
+          "name": "Cash",
+          "score": 0.6427884101867676
+        },
+        {
+          "name": "Investment (military)",
+          "score": 0.6315569877624512
+        },
+        {
+          "name": "Capital (architecture)",
+          "score": 0.5665563344955444
+        },
+        {
+          "name": "Economics",
+          "score": 0.5204577445983887
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "A Transdisciplinary Approach to Public Health Law: The Emerging Practice of Legal Epidemiology",
+      "authors": "Burris, S., Ashe, M., Levin, D., Penn, M., & Larkin, M.",
+      "year": 2015,
+      "journal": "Annual Review of Public Health",
+      "doi": "https://doi.org/10.1146/annurev-publhealth-032315-021841",
+      "cited_by_count": 146,
+      "is_open_access": true,
+      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-publhealth-032315-021841",
+      "apa_citation": "Burris, S., Ashe, M., Levin, D., Penn, M., & Larkin, M. (2015). A Transdisciplinary Approach to Public Health Law: The Emerging Practice of Legal Epidemiology. *Annual Review of Public Health*. https://doi.org/10.1146/annurev-publhealth-032315-021841",
+      "openalex_id": "https://openalex.org/W1921221872",
+      "abstract": "Public health law has roots in both law and science. For more than a century, lawyers have helped develop and implement health laws; over the past 50 years, scientific evaluation of the health effects of laws and legal practices has achieved high levels of rigor and influence. We describe an emerging model of public health law that unites these two traditions. This transdisciplinary model adds scientific practices to the lawyerly functions of normative and doctrinal research, counseling, and rep...",
+      "concepts": [
+        {
+          "name": "Public health law",
+          "score": 0.7026412487030029
+        },
+        {
+          "name": "Health law",
+          "score": 0.7000443935394287
+        },
+        {
+          "name": "Public health",
+          "score": 0.6678611636161804
+        },
+        {
+          "name": "Law",
+          "score": 0.5428443551063538
+        },
+        {
+          "name": "Normative",
+          "score": 0.51474928855896
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Advancing the literature on designing audit and feedback interventions: identifying theory-informed hypotheses",
+      "authors": "Colquhoun, H., Carroll, K., Eva, K. W., Grimshaw, J., Ivers, N., Michie, S., Sales, A., & Brehaut, J.",
+      "year": 2017,
+      "journal": "Implementation Science",
+      "doi": "https://doi.org/10.1186/s13012-017-0646-0",
+      "cited_by_count": 144,
+      "is_open_access": true,
+      "oa_url": "https://implementationscience.biomedcentral.com/track/pdf/10.1186/s13012-017-0646-0",
+      "apa_citation": "Colquhoun, H., Carroll, K., Eva, K. W., Grimshaw, J., Ivers, N., Michie, S., Sales, A., & Brehaut, J. (2017). Advancing the literature on designing audit and feedback interventions: identifying theory-informed hypotheses. *Implementation Science*. https://doi.org/10.1186/s13012-017-0646-0",
+      "openalex_id": "https://openalex.org/W2759512360",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.7988548278808594
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6102622747421265
+        },
+        {
+          "name": "Health services research",
+          "score": 0.6040322184562683
+        },
+        {
+          "name": "Audit",
+          "score": 0.5972548723220825
+        },
+        {
+          "name": "Health administration",
+          "score": 0.5814929604530334
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A review of nudges: Definitions, justifications, effectiveness",
+      "authors": "Congiu, L., & Moscati, I.",
+      "year": 2021,
+      "journal": "Journal of Economic Surveys",
+      "doi": "https://doi.org/10.1111/joes.12453",
+      "cited_by_count": 137,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/joes.12453",
+      "apa_citation": "Congiu, L., & Moscati, I. (2021). A review of nudges: Definitions, justifications, effectiveness. *Journal of Economic Surveys*. https://doi.org/10.1111/joes.12453",
+      "openalex_id": "https://openalex.org/W3182583425",
+      "abstract": "Abstract In 2008, the behavioral economist Richard Thaler and the legal scholar Cass Sunstein published a book in which they advocated a novel approach to public policy based on the notion of a “nudge.” Roughly speaking, a nudge is an intervention in the decisional context that steers people's decisions by acting on their cognitive biases. The notion of a nudge generated an intense debate across different disciplines and proved popular with many policy makers around the world. The present articl...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.992606520652771
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.5707040429115295
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5588793158531189
+        },
+        {
+          "name": "Economics",
+          "score": 0.5493355989456177
+        },
+        {
+          "name": "Paternalism",
+          "score": 0.5293144583702087
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Economics of Risky Health Behaviors",
+      "authors": "Cawley, J., & Ruhm, C. J.",
+      "year": 2011,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w17081",
+      "cited_by_count": 135,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w17081",
+      "apa_citation": "Cawley, J., & Ruhm, C. J. (2011). The Economics of Risky Health Behaviors. *Unknown Source*. https://doi.org/10.3386/w17081",
+      "openalex_id": "https://openalex.org/W3124966916",
+      "abstract": "Risky health behaviors such as smoking, drinking alcohol, drug use, unprotected sex, and poor diets and sedentary lifestyles (leading to obesity) are a major source of preventable deaths.This chapter overviews the theoretical frameworks for, and empirical evidence on, the economics of risky health behaviors.It describes traditional economic approaches emphasizing utility maximization that, under certain assumptions, result in Pareto-optimal outcomes and a limited role for policy interventions.It...",
+      "concepts": [
+        {
+          "name": "Public economics",
+          "score": 0.6065148115158081
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.5499873757362366
+        },
+        {
+          "name": "Incentive",
+          "score": 0.5431792140007019
+        },
+        {
+          "name": "Economics",
+          "score": 0.5426751375198364
+        },
+        {
+          "name": "Binge drinking",
+          "score": 0.5006768703460693
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Behavioural science and policy: where are we now and where are we going?",
+      "authors": "Sanders, M., Snijders, V., & Hallsworth, M.",
+      "year": 2018,
+      "journal": "Behavioural Public Policy",
+      "doi": "https://doi.org/10.1017/bpp.2018.17",
+      "cited_by_count": 132,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/576A49314514539A3A382DB9D49821E0/S2398063X18000179a.pdf/div-class-title-behavioural-science-and-policy-where-are-we-now-and-where-are-we-going-div.pdf",
+      "apa_citation": "Sanders, M., Snijders, V., & Hallsworth, M. (2018). Behavioural science and policy: where are we now and where are we going?. *Behavioural Public Policy*. https://doi.org/10.1017/bpp.2018.17",
+      "openalex_id": "https://openalex.org/W2887621241",
+      "abstract": "Abstract The use of behavioural sciences in government has expanded and matured in the last decade. Since the Behavioural Insights Team (BIT) has been part of this movement, we sketch out the history of the team and the current state of behavioural public policy, recognising that other works have already told this story in detail. We then set out two clusters of issues that have emerged from our work at BIT. The first cluster concerns current challenges facing behavioural public policy: the long...",
+      "concepts": [
+        {
+          "name": "Unintended consequences",
+          "score": 0.6598123908042908
+        },
+        {
+          "name": "Public policy",
+          "score": 0.6420924067497253
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.636328399181366
+        },
+        {
+          "name": "Sketch",
+          "score": 0.5783951282501221
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.5413221716880798
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Nudging citizens through technology in smart cities",
+      "authors": "Ranchordás, S.",
+      "year": 2019,
+      "journal": "International Review of Law Computers & Technology",
+      "doi": "https://doi.org/10.1080/13600869.2019.1590928",
+      "cited_by_count": 131,
+      "is_open_access": true,
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/13600869.2019.1590928?needAccess=true",
+      "apa_citation": "Ranchordás, S. (2019). Nudging citizens through technology in smart cities. *International Review of Law Computers & Technology*. https://doi.org/10.1080/13600869.2019.1590928",
+      "openalex_id": "https://openalex.org/W2914838325",
+      "abstract": "In the last decade, several smart cities throughout the world have started employing Internet of Things, big data, and algorithms to nudge citizens to save more water and energy, live healthily, use public transportation, and participate more actively in local affairs. Thus far, the potential and implications of data-driven nudges and behavioral insights in smart cities have remained an overlooked subject in the legal literature. Nevertheless, combining technology with behavioral insights may al...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.8239888548851013
+        },
+        {
+          "name": "Sustainability",
+          "score": 0.583920419216156
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.5475658774375916
+        },
+        {
+          "name": "Big data",
+          "score": 0.5218640565872192
+        },
+        {
+          "name": "Civic engagement",
+          "score": 0.512078583240509
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Public Policy and Behavior Change",
+      "authors": "Tummers, L.",
+      "year": 2019,
+      "journal": "Public Administration Review",
+      "doi": "https://doi.org/10.1111/puar.13109",
+      "cited_by_count": 128,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/puar.13109",
+      "apa_citation": "Tummers, L. (2019). Public Policy and Behavior Change. *Public Administration Review*. https://doi.org/10.1111/puar.13109",
+      "openalex_id": "https://openalex.org/W2979004607",
+      "abstract": "Abstract Changing behavior is often necessary to tackle societal problems, such as obesity, alcohol abuse, and debt problems. This article has two goals. First, it aims to highlight how governments can try to change the behavior of citizens. Government can use policy instruments to do so, including incentives, bans and mandates, information campaigns, and nudges. However, the government should not be a manipulator that applies policy instruments without societal support. Therefore, the second go...",
+      "concepts": [
+        {
+          "name": "Incentive",
+          "score": 0.6973700523376465
+        },
+        {
+          "name": "Public policy",
+          "score": 0.6116216778755188
+        },
+        {
+          "name": "Conceptual framework",
+          "score": 0.6015727519989014
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.5574256181716919
+        },
+        {
+          "name": "Behavior change",
+          "score": 0.546144425868988
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Automating Surveillance",
+      "authors": "Andrejevic, M.",
+      "year": 2019,
+      "journal": "Surveillance & Society",
+      "doi": "https://doi.org/10.24908/ss.v17i1/2.12930",
+      "cited_by_count": 128,
+      "is_open_access": true,
+      "oa_url": "https://ojs.library.queensu.ca/index.php/surveillance-and-society/article/download/12930/8469",
+      "apa_citation": "Andrejevic, M. (2019). Automating Surveillance. *Surveillance & Society*. https://doi.org/10.24908/ss.v17i1/2.12930",
+      "openalex_id": "https://openalex.org/W4247396719",
+      "abstract": "This article considers the changing logics of surveillance in the era of automated data collection and processing. It argues that automation results in the emergence of post-disciplinary forms of monitoring that no longer rely on the subject’s internalization of the monitoring gaze. Such forms of monitoring do not displace other forms of surveillance but represent a new development made possible by the promise that comprehensive data collection will allow prediction and pre-emption to replace de...",
+      "concepts": [
+        {
+          "name": "Panopticon",
+          "score": 0.7332088351249695
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6234813928604126
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6203330159187317
+        },
+        {
+          "name": "Data science",
+          "score": 0.5615653991699219
+        },
+        {
+          "name": "Automation",
+          "score": 0.5315240025520325
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Student Loan Nudges: Experimental Evidence on Borrowing and Educational Attainment",
+      "authors": "Marx, B., & Turner, L. J.",
+      "year": 2019,
+      "journal": "American Economic Journal Economic Policy",
+      "doi": "https://doi.org/10.1257/pol.20180279",
+      "cited_by_count": 127,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/pol.20180279",
+      "apa_citation": "Marx, B., & Turner, L. J. (2019). Student Loan Nudges: Experimental Evidence on Borrowing and Educational Attainment. *American Economic Journal Economic Policy*. https://doi.org/10.1257/pol.20180279",
+      "openalex_id": "https://openalex.org/W2757083765",
+      "abstract": "We provide the first experimental evidence on the effect of student loans on educational attainment. Loan amounts listed in financial aid award letters (“offers”) do not alter students’ choice sets but significantly affect borrowing. Students randomly receiving a nonzero offer were 40 percent more likely to borrow than those who received a $0 offer. Per additional borrower, loans increased by $4,000, GPA and completed credits increased by 30 percent, and transfers to four-year public colleges in...",
+      "concepts": [
+        {
+          "name": "Loan",
+          "score": 0.7328148484230042
+        },
+        {
+          "name": "Nudge theory",
+          "score": 0.7056210041046143
+        },
+        {
+          "name": "Affect (linguistics)",
+          "score": 0.5459002256393433
+        },
+        {
+          "name": "Welfare",
+          "score": 0.5257371664047241
+        },
+        {
+          "name": "Educational attainment",
+          "score": 0.49468132853507996
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Dark Patterns: Past, Present, and Future",
+      "authors": "Narayanan, A., Mathur, A., Chetty, M., & Kshirsagar, M.",
+      "year": 2020,
+      "journal": "Queue",
+      "doi": "https://doi.org/10.1145/3400899.3400901",
+      "cited_by_count": 127,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3400899.3400901",
+      "apa_citation": "Narayanan, A., Mathur, A., Chetty, M., & Kshirsagar, M. (2020). Dark Patterns: Past, Present, and Future. *Queue*. https://doi.org/10.1145/3400899.3400901",
+      "openalex_id": "https://openalex.org/W3129136847",
+      "abstract": "Dark patterns are an abuse of the tremendous power that designers hold in their hands. As public awareness of dark patterns grows, so does the potential fallout. Journalists and academics have been scrutinizing dark patterns, and the backlash from these exposures can destroy brand reputations and bring companies under the lenses of regulators. Design is power. In the past decade, software engineers have had to confront the fact that the power they hold comes with responsibilities to users and to...",
+      "concepts": [
+        {
+          "name": "Backlash",
+          "score": 0.7871871590614319
+        },
+        {
+          "name": "Power (physics)",
+          "score": 0.6658051609992981
+        },
+        {
+          "name": "Great Rift",
+          "score": 0.6333674788475037
+        },
+        {
+          "name": "Software",
+          "score": 0.45395416021347046
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4058920443058014
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Active vs. Passive Decisions and Crowdout in Retirement Savings Accounts: Evidence from Denmark",
+      "authors": "Chetty, R., Friedman, J. N., Leth‐Petersen, S., Nielsen, T. H., & Olsen, T. V.",
+      "year": 2012,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w18565",
+      "cited_by_count": 123,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w18565",
+      "apa_citation": "Chetty, R., Friedman, J. N., Leth‐Petersen, S., Nielsen, T. H., & Olsen, T. V. (2012). Active vs. Passive Decisions and Crowdout in Retirement Savings Accounts: Evidence from Denmark. *Unknown Source*. https://doi.org/10.3386/w18565",
+      "openalex_id": "https://openalex.org/W2891165493",
+      "abstract": "Using 41 million observations on savings for the population of Denmark, we show that the impacts of retirement savings policies on wealth accumulation depend on whether they change savings rates by active or passive choice.Subsidies for retirement accounts, which rely upon individuals to take an action to raise savings, primarily induce individuals to shift assets from taxable accounts to retirement accounts.We estimate that each $1 of government expenditure on subsidies increases total saving b...",
+      "concepts": [
+        {
+          "name": "Subsidy",
+          "score": 0.898708701133728
+        },
+        {
+          "name": "Taxable income",
+          "score": 0.821071445941925
+        },
+        {
+          "name": "Savings account",
+          "score": 0.6326279640197754
+        },
+        {
+          "name": "Economics",
+          "score": 0.6231061220169067
+        },
+        {
+          "name": "Labour economics",
+          "score": 0.5226157307624817
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "Dual Process Theories in Behavioral Economics and Neuroeconomics: a Critical Review",
+      "authors": "Grayot, J.",
+      "year": 2019,
+      "journal": "Review of Philosophy and Psychology",
+      "doi": "https://doi.org/10.1007/s13164-019-00446-9",
+      "cited_by_count": 119,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s13164-019-00446-9.pdf",
+      "apa_citation": "Grayot, J. (2019). Dual Process Theories in Behavioral Economics and Neuroeconomics: a Critical Review. *Review of Philosophy and Psychology*. https://doi.org/10.1007/s13164-019-00446-9",
+      "openalex_id": "https://openalex.org/W2974310437",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Neuroeconomics",
+          "score": 0.7961329221725464
+        },
+        {
+          "name": "Dual process theory (moral psychology)",
+          "score": 0.7592431902885437
+        },
+        {
+          "name": "Dual (grammatical number)",
+          "score": 0.709900975227356
+        },
+        {
+          "name": "Popularity",
+          "score": 0.708460807800293
+        },
+        {
+          "name": "Scrutiny",
+          "score": 0.7007524371147156
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Shape of Temptation: Implications for the Economic Lives of the Poor",
+      "authors": "Banerjee, A., & Mullainathan, S.",
+      "year": 2010,
+      "journal": "SSRN Electronic Journal",
+      "doi": "https://doi.org/10.2139/ssrn.1598547",
+      "cited_by_count": 118,
+      "is_open_access": true,
+      "oa_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=1598547",
+      "apa_citation": "Banerjee, A., & Mullainathan, S. (2010). The Shape of Temptation: Implications for the Economic Lives of the Poor. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.1598547",
+      "openalex_id": "https://openalex.org/W3122546867",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Temptation",
+          "score": 0.9439342021942139
+        },
+        {
+          "name": "Economics",
+          "score": 0.44556725025177
+        },
+        {
+          "name": "Natural resource economics",
+          "score": 0.4088086187839508
+        },
+        {
+          "name": "Development economics",
+          "score": 0.3315795361995697
+        },
+        {
+          "name": "Psychology",
+          "score": 0.2959553003311157
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Behavioral Economics of Education: Progress and Possibilities",
+      "authors": "Lavecchia, A., Liu, H., & Oreopoulos, P.",
+      "year": 2015,
+      "journal": "SSRN Electronic Journal",
+      "doi": "https://doi.org/10.2139/ssrn.2568069",
+      "cited_by_count": 118,
+      "is_open_access": true,
+      "oa_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=2568069",
+      "apa_citation": "Lavecchia, A., Liu, H., & Oreopoulos, P. (2015). Behavioral Economics of Education: Progress and Possibilities. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.2568069",
+      "openalex_id": "https://openalex.org/W1546717153",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Economics education",
+          "score": 0.5651841163635254
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.4847280979156494
+        },
+        {
+          "name": "Economics",
+          "score": 0.43228548765182495
+        },
+        {
+          "name": "Neoclassical economics",
+          "score": 0.3987351953983307
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.39022257924079895
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Artificial intelligence in the water domain: Opportunities for responsible use",
+      "authors": "Doorn, N.",
+      "year": 2020,
+      "journal": "The Science of The Total Environment",
+      "doi": "https://doi.org/10.1016/j.scitotenv.2020.142561",
+      "cited_by_count": 117,
+      "is_open_access": true,
+      "oa_url": "https://ars.els-cdn.com/content/image/1-s2.0-S0048969720360903-ga1_lrg.jpg",
+      "apa_citation": "Doorn, N. (2020). Artificial intelligence in the water domain: Opportunities for responsible use. *The Science of The Total Environment*. https://doi.org/10.1016/j.scitotenv.2020.142561",
+      "openalex_id": "https://openalex.org/W3090868346",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Water sector",
+          "score": 0.6587097644805908
+        },
+        {
+          "name": "Domain (mathematical analysis)",
+          "score": 0.531261146068573
+        },
+        {
+          "name": "Data science",
+          "score": 0.49443602561950684
+        },
+        {
+          "name": "Citizen journalism",
+          "score": 0.4803158640861511
+        },
+        {
+          "name": "Management science",
+          "score": 0.4321794807910919
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Modelling opinion dynamics in the age of algorithmic personalisation",
+      "authors": "Perra, N., & Rocha, L. E. C.",
+      "year": 2019,
+      "journal": "Scientific Reports",
+      "doi": "https://doi.org/10.1038/s41598-019-43830-2",
+      "cited_by_count": 116,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41598-019-43830-2.pdf",
+      "apa_citation": "Perra, N., & Rocha, L. E. C. (2019). Modelling opinion dynamics in the age of algorithmic personalisation. *Scientific Reports*. https://doi.org/10.1038/s41598-019-43830-2",
+      "openalex_id": "https://openalex.org/W2900227103",
+      "abstract": "Abstract Modern technology has drastically changed the way we interact and consume information. For example, online social platforms allow for seamless communication exchanges at an unprecedented scale. However, we are still bounded by cognitive and temporal constraints. Our attention is limited and extremely valuable. Algorithmic personalisation has become a standard approach to tackle the information overload problem. As result, the exposure to our friends’ opinions and our perception about im...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7479543089866638
+        },
+        {
+          "name": "Status quo",
+          "score": 0.5756173729896545
+        },
+        {
+          "name": "Personalization",
+          "score": 0.5573357343673706
+        },
+        {
+          "name": "Information overload",
+          "score": 0.4927528202533722
+        },
+        {
+          "name": "Function (biology)",
+          "score": 0.4785376489162445
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Food Processing at a Crossroad",
+      "authors": "Knorr, D., & Watzke, H. J.",
+      "year": 2019,
+      "journal": "Frontiers in Nutrition",
+      "doi": "https://doi.org/10.3389/fnut.2019.00085",
+      "cited_by_count": 115,
+      "is_open_access": true,
+      "oa_url": "https://fjfsdata01prod.blob.core.windows.net/articles/files/444665/pubmed-zip/.versions/1/.package-entries/fnut-06-00085/fnut-06-00085.pdf?sv=2018-03-28&sr=b&sig=zHP3N0YxLIlR%2FW8eFo9WC%2Bfg%2BTq8BN8iswYI34S%2FQ9Y%3D&se=2021-02-22T19%3A02%3A21Z&sp=r&rscd=attachment%3B%20filename%2A%3DUTF-8%27%27fnut-06-00085.pdf",
+      "apa_citation": "Knorr, D., & Watzke, H. J. (2019). Food Processing at a Crossroad. *Frontiers in Nutrition*. https://doi.org/10.3389/fnut.2019.00085",
+      "openalex_id": "https://openalex.org/W2954027170",
+      "abstract": "Recently, processed foods received negative images among consumers and experts regarding food-health imbalance. This stresses the importance of the food processing-nutrition interface and its relevance within the diet-health debates. In this review, we approach the related questions in a 3-fold way. Pointing out the distinguished role food processing has played in the development of the human condition and during its 1.7 million year old history, we show the function of food processing for the g...",
+      "concepts": [
+        {
+          "name": "Food processing",
+          "score": 0.6825340390205383
+        },
+        {
+          "name": "Relevance (law)",
+          "score": 0.5788441300392151
+        },
+        {
+          "name": "Adaptation (eye)",
+          "score": 0.5238112211227417
+        },
+        {
+          "name": "Emerging technologies",
+          "score": 0.5119982361793518
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4772993326187134
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Why Do Defaults Affect Behavior? Experimental Evidence from Afghanistan",
+      "authors": "Blumenstock, J., Callen, M., & Ghani, T.",
+      "year": 2018,
+      "journal": "American Economic Review",
+      "doi": "https://doi.org/10.1257/aer.20171676",
+      "cited_by_count": 115,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/aer.20171676",
+      "apa_citation": "Blumenstock, J., Callen, M., & Ghani, T. (2018). Why Do Defaults Affect Behavior? Experimental Evidence from Afghanistan. *American Economic Review*. https://doi.org/10.1257/aer.20171676",
+      "openalex_id": "https://openalex.org/W2734700351",
+      "abstract": "We report on an experiment examining why default options impact behavior. By randomly assigning employees to different varieties of a salary-linked savings account, we find that default enrollment increases participation by 40 percentage points—an effect equivalent to providing a 50 percent matching incentive. We then use a series of experimental interventions to differentiate between explanations for the default effect, which we conclude is driven largely by present-biased preferences and the c...",
+      "concepts": [
+        {
+          "name": "Default",
+          "score": 0.9153053760528564
+        },
+        {
+          "name": "Affect (linguistics)",
+          "score": 0.7585193514823914
+        },
+        {
+          "name": "Incentive",
+          "score": 0.7171397805213928
+        },
+        {
+          "name": "Economics",
+          "score": 0.6976577639579773
+        },
+        {
+          "name": "Salary",
+          "score": 0.6497101783752441
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Good vibrations",
+      "authors": "Okeke, F., Sobolev, M., Dell, N., & Estrin, D.",
+      "year": 2018,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/3229434.3229463",
+      "cited_by_count": 113,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3229434.3229463",
+      "apa_citation": "Okeke, F., Sobolev, M., Dell, N., & Estrin, D. (2018). Good vibrations. *Unknown Source*. https://doi.org/10.1145/3229434.3229463",
+      "openalex_id": "https://openalex.org/W2888181683",
+      "abstract": "Digital overuse on mobile devices is a growing problem in everyday life. This paper describes a generalizable mobile intervention that combines nudge theory and negative reinforcement to create a subtle, repeating phone vibration that nudges a user to reduce their digital consumption. For example, if a user has a daily Facebook limit of 30 minutes but opens Facebook past this limit, the user's phone will issue gentle vibrations every five seconds, but the vibration stops once the user navigates ...",
+      "concepts": [
+        {
+          "name": "Intervention (counseling)",
+          "score": 0.7315834164619446
+        },
+        {
+          "name": "Everyday life",
+          "score": 0.5957897901535034
+        },
+        {
+          "name": "Mobile phone",
+          "score": 0.5936460494995117
+        },
+        {
+          "name": "Nudge theory",
+          "score": 0.557267963886261
+        },
+        {
+          "name": "Computer science",
+          "score": 0.49917006492614746
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Cyber risk at the edge: current and future trends on cyber risk analytics and artificial intelligence in the industrial internet of things and industry 4.0 supply chains",
+      "authors": "Radanliev, P., Roure, D. D., Page, K., Nurse, J. R. C., Montalvo, R. M., Santos, O., Maddox, L., & Burnap, P.",
+      "year": 2020,
+      "journal": "Cybersecurity",
+      "doi": "https://doi.org/10.1186/s42400-020-00052-8",
+      "cited_by_count": 112,
+      "is_open_access": true,
+      "oa_url": "https://cybersecurity.springeropen.com/counter/pdf/10.1186/s42400-020-00052-8",
+      "apa_citation": "Radanliev, P., Roure, D. D., Page, K., Nurse, J. R. C., Montalvo, R. M., Santos, O., Maddox, L., & Burnap, P. (2020). Cyber risk at the edge: current and future trends on cyber risk analytics and artificial intelligence in the industrial internet of things and industry 4.0 supply chains. *Cybersecurity*. https://doi.org/10.1186/s42400-020-00052-8",
+      "openalex_id": "https://openalex.org/W3024069558",
+      "abstract": "Abstract Digital technologies have changed the way supply chain operations are structured. In this article, we conduct systematic syntheses of literature on the impact of new technologies on supply chains and the related cyber risks. A taxonomic/cladistic approach is used for the evaluations of progress in the area of supply chain integration in the Industrial Internet of Things and Industry 4.0, with a specific focus on the mitigation of cyber risks. An analytical framework is presented, based ...",
+      "concepts": [],
+      "type": "article"
+    },
+    {
+      "title": "Introduction to the Handbook of Behavioural Change and Public Policy",
+      "authors": "Straßheim, H., & Beck, S.",
+      "year": 2019,
+      "journal": "Edward Elgar Publishing eBooks",
+      "doi": "https://doi.org/10.4337/9781785367854.00005",
+      "cited_by_count": 111,
+      "is_open_access": true,
+      "oa_url": "https://www.elgaronline.com/downloadpdf/edcoll/9781785367847/9781785367847.00005.pdf",
+      "apa_citation": "Straßheim, H., & Beck, S. (2019). Introduction to the Handbook of Behavioural Change and Public Policy. *Edward Elgar Publishing eBooks*. https://doi.org/10.4337/9781785367854.00005",
+      "openalex_id": "https://openalex.org/W2945097469",
+      "abstract": "Over the past decade behavioural public policy has spread inter- and transnationally. Despite an ever-growing amount of literature, however, there are only few systematic studies on the historical roots and developments of the behavioural change agenda, the varieties of behavioural public policy, the causes for its inter- and transnational spread as well as its normative implications and political consequences. The handbook contributes to addressing this gap by mapping the terrain and bringing t...",
+      "concepts": [
+        {
+          "name": "Normative",
+          "score": 0.7443481087684631
+        },
+        {
+          "name": "Scholarship",
+          "score": 0.6681694984436035
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.6645124554634094
+        },
+        {
+          "name": "Public policy",
+          "score": 0.6268916130065918
+        },
+        {
+          "name": "Political science",
+          "score": 0.5488248467445374
+        }
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": "Do people really want to be nudged towards healthy lifestyles?",
+      "authors": "Sugden, R.",
+      "year": 2016,
+      "journal": "International Review of Economics",
+      "doi": "https://doi.org/10.1007/s12232-016-0264-1",
+      "cited_by_count": 110,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007%2Fs12232-016-0264-1.pdf",
+      "apa_citation": "Sugden, R. (2016). Do people really want to be nudged towards healthy lifestyles?. *International Review of Economics*. https://doi.org/10.1007/s12232-016-0264-1",
+      "openalex_id": "https://openalex.org/W2521940547",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Interpretation (philosophy)",
+          "score": 0.7904985547065735
+        },
+        {
+          "name": "Quality of Life Research",
+          "score": 0.7495665550231934
+        },
+        {
+          "name": "Nudge theory",
+          "score": 0.7109292149543762
+        },
+        {
+          "name": "Social policy",
+          "score": 0.6972090005874634
+        },
+        {
+          "name": "Paternalism",
+          "score": 0.6496806144714355
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Dear Diary",
+      "authors": "Wiśniewski, P., Xu, H., Rosson, M. B., Perkins, D. F., & Carroll, J. M.",
+      "year": 2016,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/2858036.2858317",
+      "cited_by_count": 110,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/2858036.2858317?download=true",
+      "apa_citation": "Wiśniewski, P., Xu, H., Rosson, M. B., Perkins, D. F., & Carroll, J. M. (2016). Dear Diary. *Unknown Source*. https://doi.org/10.1145/2858036.2858317",
+      "openalex_id": "https://openalex.org/W2398063731",
+      "abstract": "In our study, 68 teens spend two months reflecting on their weekly online experiences and report 207 separate risk events involving information breaches, online harassment, sexual solicitations, and exposure to explicit content. We conduct a structured, qualitative analysis to characterize the salient dimensions of their risk experiences, such as severity, level of agency, coping strategies, and whether the teens felt like the situation had been resolved. Overall, we found that teens can potenti...",
+      "concepts": [
+        {
+          "name": "Interpersonal communication",
+          "score": 0.6487187147140503
+        },
+        {
+          "name": "Empathy",
+          "score": 0.5840964913368225
+        },
+        {
+          "name": "Harassment",
+          "score": 0.5731542110443115
+        },
+        {
+          "name": "Salient",
+          "score": 0.5515546202659607
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5340999364852905
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Thirty Years of Prospect Theory in Economics: A Review and Assessment",
+      "authors": "Barberis, N.",
+      "year": 2012,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w18621",
+      "cited_by_count": 109,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w18621",
+      "apa_citation": "Barberis, N. (2012). Thirty Years of Prospect Theory in Economics: A Review and Assessment. *Unknown Source*. https://doi.org/10.3386/w18621",
+      "openalex_id": "https://openalex.org/W3125679167",
+      "abstract": "Prospect theory, first described in a 1979 paper by Daniel Kahneman and Amos Tversky, is widely viewed as the best available description of how people evaluate risk in experimental settings.While the theory contains many remarkable insights, economists have found it challenging to apply these insights, and it is only recently that there has been real progress in doing so.In this paper, after first reviewing prospect theory and the difficulties inherent in applying it, I discuss some of this rece...",
+      "concepts": [
+        {
+          "name": "Prospect theory",
+          "score": 0.4294436275959015
+        },
+        {
+          "name": "Economics",
+          "score": 0.4022958278656006
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.33364546298980713
+        },
+        {
+          "name": "Microeconomics",
+          "score": 0.10080060362815857
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Prospect Theory and Political Decision Making",
+      "authors": "Vis, B.",
+      "year": 2011,
+      "journal": "Political Studies Review",
+      "doi": "https://doi.org/10.1111/j.1478-9302.2011.00238.x",
+      "cited_by_count": 109,
+      "is_open_access": true,
+      "oa_url": "https://research.vu.nl/en/publications/1c57d1a4-d286-4b1a-adfd-25fc0b5616af",
+      "apa_citation": "Vis, B. (2011). Prospect Theory and Political Decision Making. *Political Studies Review*. https://doi.org/10.1111/j.1478-9302.2011.00238.x",
+      "openalex_id": "https://openalex.org/W1931194314",
+      "abstract": "Risk is a central feature of political decision making. Prospect theory, an empirically correct theory of choice under risk that deals precisely with this condition, therefore seems to have much to offer political science. Prospect theory's central finding is that individuals’ attitude toward risk depends on whether they face losses or gains. Confronting gains, individuals are risk averse in their decision making; confronting losses, they are risk accepting. Where do these preferences come from?...",
+      "concepts": [
+        {
+          "name": "Prospect theory",
+          "score": 0.8656188249588013
+        },
+        {
+          "name": "Politics",
+          "score": 0.6351683139801025
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.6163138151168823
+        },
+        {
+          "name": "Economics",
+          "score": 0.5175613760948181
+        },
+        {
+          "name": "Face (sociological concept)",
+          "score": 0.5169210433959961
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Nudging Energy Efficiency Behavior: The Role of Information Labels",
+      "authors": "Newell, R. G., & Siikamäki, J.",
+      "year": 2013,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w19224",
+      "cited_by_count": 105,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w19224",
+      "apa_citation": "Newell, R. G., & Siikamäki, J. (2013). Nudging Energy Efficiency Behavior: The Role of Information Labels. *Unknown Source*. https://doi.org/10.3386/w19224",
+      "openalex_id": "https://openalex.org/W4302093545",
+      "abstract": "We evaluate the effectiveness of energy efficiency labeling in guiding household decisions.Using a carefully designed choice experiment with alternative labels, we disentangle the relative importance of different types of information and intertemporal behavior (i.e., discounting) in guiding energy efficiency behavior.We find that simple information on the economic value of saving energy was the most important element guiding more cost-efficient investments in energy efficiency, with information ...",
+      "concepts": [
+        {
+          "name": "Efficient energy use",
+          "score": 0.44523483514785767
+        },
+        {
+          "name": "Computer science",
+          "score": 0.3899933993816376
+        },
+        {
+          "name": "Psychology",
+          "score": 0.34135496616363525
+        },
+        {
+          "name": "Environmental science",
+          "score": 0.33963125944137573
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.3275153636932373
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "The past, present, and future of consumer research",
+      "authors": "Malter, M., Holbrook, M. B., Kahn, B. E., Parker, J. R., & Lehmann, D. R.",
+      "year": 2020,
+      "journal": "Marketing Letters",
+      "doi": "https://doi.org/10.1007/s11002-020-09526-8",
+      "cited_by_count": 101,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11002-020-09526-8.pdf",
+      "apa_citation": "Malter, M., Holbrook, M. B., Kahn, B. E., Parker, J. R., & Lehmann, D. R. (2020). The past, present, and future of consumer research. *Marketing Letters*. https://doi.org/10.1007/s11002-020-09526-8",
+      "openalex_id": "https://openalex.org/W3034595243",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Polling",
+          "score": 0.7700701951980591
+        },
+        {
+          "name": "Consumption (sociology)",
+          "score": 0.7557348608970642
+        },
+        {
+          "name": "Consumer behaviour",
+          "score": 0.6561654806137085
+        },
+        {
+          "name": "Multidisciplinary approach",
+          "score": 0.5915393829345703
+        },
+        {
+          "name": "Marketing",
+          "score": 0.5701313018798828
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Private Accountability in an Age of Artificial Intelligence",
+      "authors": "Katyal, S.",
+      "year": 2020,
+      "journal": "Cambridge University Press eBooks",
+      "doi": "https://doi.org/10.1017/9781108680844.004",
+      "cited_by_count": 100,
+      "is_open_access": true,
+      "oa_url": "https://escholarship.org/content/qt18n256z1/qt18n256z1.pdf",
+      "apa_citation": "Katyal, S. (2020). Private Accountability in an Age of Artificial Intelligence. *Cambridge University Press eBooks*. https://doi.org/10.1017/9781108680844.004",
+      "openalex_id": "https://openalex.org/W2915430650",
+      "abstract": "In this Article, I explore the impending conflict between the protection of civil rights and artificial intelligence (AI). While both areas of law have amassed rich and well-developed areas of scholarly work and doctrinal support, a growing body of scholars are interrogating the intersection between them. This Article argues that the issues surrounding algorithmic accountability demonstrate a deeper, more structural tension within a new generation of disputes regarding law and technology. As I a...",
+      "concepts": [
+        {
+          "name": "Accountability",
+          "score": 0.8201011419296265
+        },
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.669925332069397
+        },
+        {
+          "name": "Political science",
+          "score": 0.5551584959030151
+        },
+        {
+          "name": "Law and economics",
+          "score": 0.525357186794281
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.4619458317756653
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Rationality Paradox of Nudge: Rational Tools of Government in a World of Bounded Rationality",
+      "authors": "Lodge, M., & Wegrich, K.",
+      "year": 2016,
+      "journal": "Law & Policy",
+      "doi": "https://doi.org/10.1111/lapo.12056",
+      "cited_by_count": 100,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/lapo.12056",
+      "apa_citation": "Lodge, M., & Wegrich, K. (2016). The Rationality Paradox of Nudge: Rational Tools of Government in a World of Bounded Rationality. *Law & Policy*. https://doi.org/10.1111/lapo.12056",
+      "openalex_id": "https://openalex.org/W2236017489",
+      "abstract": "Nudge and the wider behavioral economics approach has become increasingly dominant in contemporary political and policy discourse. While much attention has been paid to the attractions and criticisms of nudge (such as liberal paternalism), this article argues that nudge is based on a rationality paradox in that it represents an approach that despite its emphasis on bounded rationality, does not reflect on its own limits to rationality. The article considers the implications of this paradox by co...",
+      "concepts": [
+        {
+          "name": "Bounded rationality",
+          "score": 0.9192330837249756
+        },
+        {
+          "name": "Rationality",
+          "score": 0.8624876737594604
+        },
+        {
+          "name": "Ecological rationality",
+          "score": 0.7645736336708069
+        },
+        {
+          "name": "Paternalism",
+          "score": 0.6165145039558411
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.612932026386261
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Challenges in Banking the Rural Poor: Evidence from Kenya's Western Province",
+      "authors": "Dupas, P., Green, S., Keats, A., & Robinson, J.",
+      "year": 2012,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w17851",
+      "cited_by_count": 98,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w17851",
+      "apa_citation": "Dupas, P., Green, S., Keats, A., & Robinson, J. (2012). Challenges in Banking the Rural Poor: Evidence from Kenya's Western Province. *Unknown Source*. https://doi.org/10.3386/w17851",
+      "openalex_id": "https://openalex.org/W3140964028",
+      "abstract": "Most people in rural Africa do not have bank accounts.In this paper, we combine experimental and survey evidence from Western Kenya to document some of the supply and demand factors behind such low levels of financial inclusion.Our experiment had two parts.In the first part, we waived the fixed cost of opening a basic savings account at a local bank for a random subset of individuals who were initially unbanked.While 63% of people opened an account, only 18% actively used it.Survey evidence sugg...",
+      "concepts": [
+        {
+          "name": "Geography",
+          "score": 0.5179230570793152
+        },
+        {
+          "name": "Socioeconomics",
+          "score": 0.4092952609062195
+        },
+        {
+          "name": "Business",
+          "score": 0.4091285765171051
+        },
+        {
+          "name": "Economics",
+          "score": 0.2085529863834381
+        }
+      ],
+      "type": "preprint"
+    },
+    {
+      "title": "A Comparative Study of Dark Patterns Across Web and Mobile Modalities",
+      "authors": "Gunawan, J., Pradeep, A., Choffnes, D., Hartzog, W., & Wilson, C.",
+      "year": 2021,
+      "journal": "Proceedings of the ACM on Human-Computer Interaction",
+      "doi": "https://doi.org/10.1145/3479521",
+      "cited_by_count": 97,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3479521",
+      "apa_citation": "Gunawan, J., Pradeep, A., Choffnes, D., Hartzog, W., & Wilson, C. (2021). A Comparative Study of Dark Patterns Across Web and Mobile Modalities. *Proceedings of the ACM on Human-Computer Interaction*. https://doi.org/10.1145/3479521",
+      "openalex_id": "https://openalex.org/W3205400134",
+      "abstract": "Dark patterns are user interface elements that can influence a person's behavior against their intentions or best interests. Prior work identified these patterns in websites and mobile apps, but little is known about how the design of platforms might impact dark pattern manifestations and related human vulnerabilities. In this paper, we conduct a comparative study of mobile application, mobile browser, and web browser versions of 105 popular services to investigate variations in dark patterns ac...",
+      "concepts": [
+        {
+          "name": "Modalities",
+          "score": 0.5733774900436401
+        },
+        {
+          "name": "Mobile apps",
+          "score": 0.5459640622138977
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4984726905822754
+        },
+        {
+          "name": "Great Rift",
+          "score": 0.4498351216316223
+        },
+        {
+          "name": "Modality (human–computer interaction)",
+          "score": 0.4342860281467438
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "NUDGING FOR HEALTH: ON PUBLIC POLICY AND DESIGNING CHOICE ARCHITECTURE",
+      "authors": "Quigley, M.",
+      "year": 2013,
+      "journal": "Medical Law Review",
+      "doi": "https://doi.org/10.1093/medlaw/fwt022",
+      "cited_by_count": 97,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/medlaw/article-pdf/21/4/588/3321156/fwt022.pdf",
+      "apa_citation": "Quigley, M. (2013). NUDGING FOR HEALTH: ON PUBLIC POLICY AND DESIGNING CHOICE ARCHITECTURE. *Medical Law Review*. https://doi.org/10.1093/medlaw/fwt022",
+      "openalex_id": "https://openalex.org/W2148901089",
+      "abstract": "There have been recent policy moves aimed at encouraging individuals to lead healthier lives. The Cabinet Office has set up a 'nudge unit' with health as one of its priorities and behavioural approaches have started to be integrated into health-related domestic policy in a number of areas. Behavioural research has shown that that the way the environment is constructed can shape a person's choices within it. Thus, it is hoped that, by using insights from such research, people can be nudged toward...",
+      "concepts": [
+        {
+          "name": "Nudge theory",
+          "score": 0.8792848587036133
+        },
+        {
+          "name": "Choice architecture",
+          "score": 0.7656978964805603
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.6287257671356201
+        },
+        {
+          "name": "Cabinet (room)",
+          "score": 0.5883917212486267
+        },
+        {
+          "name": "Public relations",
+          "score": 0.5012383460998535
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Empirically Informed Regulation",
+      "authors": "Sunstein, C. R.",
+      "year": 2011,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 96,
+      "is_open_access": true,
+      "oa_url": "https://chicagounbound.uchicago.edu/uclrev/vol78/iss4/4",
+      "apa_citation": "Sunstein, C. R. (2011). Empirically Informed Regulation. *Unknown Source*.",
+      "openalex_id": "https://openalex.org/W2123655416",
+      "abstract": "In recent years, social scientists have been incorporating empirical findings about human behavior into economic models. These findings offer important insights for thinking about regulation and its likely consequences. They also offer some suggestions about the appropriate design of effective, low-cost, choice-preserving approaches to regulatory problems, including disclosure requirements, default rules, and simplification. A general lesson is that small, inexpensive policy initiatives can have...",
+      "concepts": [
+        {
+          "name": "Empirical research",
+          "score": 0.4871770739555359
+        },
+        {
+          "name": "Public economics",
+          "score": 0.43683624267578125
+        },
+        {
+          "name": "Management science",
+          "score": 0.3892250061035156
+        },
+        {
+          "name": "Economics",
+          "score": 0.37692344188690186
+        },
+        {
+          "name": "Risk analysis (engineering)",
+          "score": 0.3300588130950928
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Varieties of New Legal Realism: Can a New World Order Prompt a New Legal Theory",
+      "authors": "Nourse, V., & Shaffer, G.",
+      "year": 2009,
+      "journal": "Scholarship @ Cornell Law (Cornell University)",
+      "doi": "",
+      "cited_by_count": 96,
+      "is_open_access": true,
+      "oa_url": "https://scholarship.law.cornell.edu/clr/vol95/iss1/8",
+      "apa_citation": "Nourse, V., & Shaffer, G. (2009). Varieties of New Legal Realism: Can a New World Order Prompt a New Legal Theory. *Scholarship @ Cornell Law (Cornell University)*.",
+      "openalex_id": "https://openalex.org/W1955566579",
+      "abstract": "In 1930, during the Great Depression, Professor Karl Llewellyn declared in the Harvard Law Review that “ferment” was abroad in the land and legal scholarship, declaring “realism” a powerful scholarly force. In the past year, we have seen our own ferment: the world has shown us the folly of some of legal scholarship’s most powerful intellectual assumptions about the wisdom and rationality of markets and the inevitable failures of politics. Given current events, this article identifies and critiqu...",
+      "concepts": [
+        {
+          "name": "Legal realism",
+          "score": 0.8407913446426392
+        },
+        {
+          "name": "Empirical legal studies",
+          "score": 0.7518442869186401
+        },
+        {
+          "name": "Legal formalism",
+          "score": 0.728540301322937
+        },
+        {
+          "name": "Legal pluralism",
+          "score": 0.5994825959205627
+        },
+        {
+          "name": "Scholarship",
+          "score": 0.5489091873168945
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Implementation of Responsible Research and Innovation (RRI) Practices in Industry: Providing the Right Incentives",
+      "authors": "Gurzawska, A., Mäkinen, M., & Brey, P.",
+      "year": 2017,
+      "journal": "Sustainability",
+      "doi": "https://doi.org/10.3390/su9101759",
+      "cited_by_count": 96,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2071-1050/9/10/1759/pdf?version=1506667751",
+      "apa_citation": "Gurzawska, A., Mäkinen, M., & Brey, P. (2017). Implementation of Responsible Research and Innovation (RRI) Practices in Industry: Providing the Right Incentives. *Sustainability*. https://doi.org/10.3390/su9101759",
+      "openalex_id": "https://openalex.org/W2758506702",
+      "abstract": "Abstract: Responsible Research and Innovation (RRI) is a term used by policy-makers and academics to refer to research and innovation that is ethically acceptable and socially desirable. Despite the fact that the vast majority of research and innovation (R&amp;I) is funded and produced by industry, companies tend to have no awareness or recognition of this concept. This is unfortunate, as the RRI paradigm could be mutually beneficial for both business and society: it could help businesses realis...",
+      "concepts": [
+        {
+          "name": "Incentive",
+          "score": 0.7813102602958679
+        },
+        {
+          "name": "Responsible Research and Innovation",
+          "score": 0.7596579790115356
+        },
+        {
+          "name": "Business",
+          "score": 0.6093486547470093
+        },
+        {
+          "name": "Industrial organization",
+          "score": 0.44711631536483765
+        },
+        {
+          "name": "Marketing",
+          "score": 0.42106959223747253
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global China as Method",
+      "authors": "Franceschini, I., & Loubere, N.",
+      "year": 2022,
+      "journal": "Cambridge University Press eBooks",
+      "doi": "https://doi.org/10.1017/9781108999472",
+      "cited_by_count": 94,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E384D0A1545B1DBC554C878C3012011D/9781108995566AR.pdf/global-china-as-method.pdf",
+      "apa_citation": "Franceschini, I., & Loubere, N. (2022). Global China as Method. *Cambridge University Press eBooks*. https://doi.org/10.1017/9781108999472",
+      "openalex_id": "https://openalex.org/W4285491921",
+      "abstract": "Is China part of the world? Based on much of the political, media, and popular discourse in the West the answer is seemingly no. Even after four decades of integration into the global socioeconomic system, discussions of China continue to be underpinned by a core assumption: that the country represents a fundamentally different 'other' that somehow exists outside the 'real' world. Either implicitly or explicitly, China is generally depicted as an external force with the potential to impact on th...",
+      "concepts": [
+        {
+          "name": "China",
+          "score": 0.8455559015274048
+        },
+        {
+          "name": "Core (optical fiber)",
+          "score": 0.6296380758285522
+        },
+        {
+          "name": "Element (criminal law)",
+          "score": 0.5867816209793091
+        },
+        {
+          "name": "Political science",
+          "score": 0.5251258015632629
+        },
+        {
+          "name": "Politics",
+          "score": 0.5162034630775452
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Government Policy with Time Inconsistent Voters",
+      "authors": "Bisin, A., Lizzeri, A., & Yariv, L.",
+      "year": 2015,
+      "journal": "American Economic Review",
+      "doi": "https://doi.org/10.1257/aer.20131306",
+      "cited_by_count": 94,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/aer.20131306",
+      "apa_citation": "Bisin, A., Lizzeri, A., & Yariv, L. (2015). Government Policy with Time Inconsistent Voters. *American Economic Review*. https://doi.org/10.1257/aer.20131306",
+      "openalex_id": "https://openalex.org/W3122358362",
+      "abstract": "Behavioral economics presents a “paternalistic” rationale for benevolent government intervention. This paper presents a model of public debt where voters have self-control problems and attempt to commit using illiquid assets. In equilibrium, government accumulates debt to respond to individuals' desire to undo their commitments, which leads individuals to rebalance their portfolio, in turn feeding into a demand for further debt accumulation. As a consequence, (i) large (and distortionary) govern...",
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.811618447303772
+        },
+        {
+          "name": "Commit",
+          "score": 0.7173764705657959
+        },
+        {
+          "name": "Dynamic inconsistency",
+          "score": 0.6838808655738831
+        },
+        {
+          "name": "Debt",
+          "score": 0.6783040761947632
+        },
+        {
+          "name": "Government debt",
+          "score": 0.6072588562965393
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Race, Paternalism, and Foreign Aid: Evidence from U.S. Public Opinion",
+      "authors": "Baker, A.",
+      "year": 2015,
+      "journal": "American Political Science Review",
+      "doi": "https://doi.org/10.1017/s0003055414000549",
+      "cited_by_count": 93,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/18A3EDDE55B102D6E7A7D5E2DCBE8ADA/S0003055414000549a.pdf/div-class-title-race-paternalism-and-foreign-aid-evidence-from-u-s-public-opinion-div.pdf",
+      "apa_citation": "Baker, A. (2015). Race, Paternalism, and Foreign Aid: Evidence from U.S. Public Opinion. *American Political Science Review*. https://doi.org/10.1017/s0003055414000549",
+      "openalex_id": "https://openalex.org/W2148730632",
+      "abstract": "Virtually all previous studies of domestic economic redistribution find white Americans to be less enthusiastic about welfare for black recipients than for white recipients. When it comes to foreign aid and international redistribution across racial lines, I argue that prejudice manifests not in an uncharitable, resentful way but in a paternalistic way because intergroup contact is minimal and because of how the media portray black foreigners. Using two survey experiments, I show that white Amer...",
+      "concepts": [
+        {
+          "name": "Paternalism",
+          "score": 0.8670485019683838
+        },
+        {
+          "name": "Prejudice (legal term)",
+          "score": 0.5894908905029297
+        },
+        {
+          "name": "Redistribution (election)",
+          "score": 0.5386040210723877
+        },
+        {
+          "name": "Skepticism",
+          "score": 0.5214464068412781
+        },
+        {
+          "name": "White (mutation)",
+          "score": 0.5159162282943726
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Learning about job search: A field experiment with job seekers in Germany",
+      "authors": "Altmann, S., Falk, A., Jäger, S., & Zimmermann, F.",
+      "year": 2018,
+      "journal": "Journal of Public Economics",
+      "doi": "https://doi.org/10.1016/j.jpubeco.2018.05.003",
+      "cited_by_count": 91,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0047272718300859",
+      "apa_citation": "Altmann, S., Falk, A., Jäger, S., & Zimmermann, F. (2018). Learning about job search: A field experiment with job seekers in Germany. *Journal of Public Economics*. https://doi.org/10.1016/j.jpubeco.2018.05.003",
+      "openalex_id": "https://openalex.org/W3023101338",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Seekers",
+          "score": 0.9014157056808472
+        },
+        {
+          "name": "Economics",
+          "score": 0.4945373237133026
+        },
+        {
+          "name": "Labour economics",
+          "score": 0.45957255363464355
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.4513222575187683
+        },
+        {
+          "name": "Political science",
+          "score": 0.13868147134780884
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Behavioral Inattention",
+      "authors": "Gabaix, X.",
+      "year": 2017,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w24096",
+      "cited_by_count": 91,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w24096",
+      "apa_citation": "Gabaix, X. (2017). Behavioral Inattention. *Unknown Source*. https://doi.org/10.3386/w24096",
+      "openalex_id": "https://openalex.org/W4232011058",
+      "abstract": "Inattention is a central, unifying theme for much of behavioral economics.It permeates such disparate fields as microeconomics, macroeconomics, finance, public economics, and industrial organization.It enables us to think in a rather consistent way about behavioral biases, speculate about their origins, and trace out their implications for market outcomes.This survey first discusses the most basic models of attention, using a fairly unified framework.Then, it discusses the methods used to measur...",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.4945223033428192
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Optimal Taxation with Behavioral Agents",
+      "authors": "Farhi, E., & Gabaix, X.",
+      "year": 2015,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w21524",
+      "cited_by_count": 89,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w21524",
+      "apa_citation": "Farhi, E., & Gabaix, X. (2015). Optimal Taxation with Behavioral Agents. *Unknown Source*. https://doi.org/10.3386/w21524",
+      "openalex_id": "https://openalex.org/W1819735336",
+      "abstract": "This paper develops a theory of optimal taxation with behavioral agents. We use a general behavioral framework that encompasses a wide range of behavioral biases such as misperceptions, internalities and mental accounting. We revisit the three pillars of optimal taxation: Ramsey (linear commodity taxation to raise revenues and redistribute), Pigou (linear commodity taxation to correct externalities) and Mirrlees (nonlinear income taxation). We show how the canonical optimal tax formulas are modi...",
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.7815777063369751
+        },
+        {
+          "name": "Microeconomics",
+          "score": 0.402451753616333
+        },
+        {
+          "name": "Mathematical economics",
+          "score": 0.3248398005962372
+        }
+      ],
+      "type": "report"
+    }
+  ]
+}

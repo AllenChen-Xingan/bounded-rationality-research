@@ -1,0 +1,1770 @@
+{
+  "query": "adolescent mental health",
+  "total_count": 287686,
+  "page": 1,
+  "per_page": 50,
+  "total_pages": 5754,
+  "search_date": "2025-12-25T09:49:05.622719",
+  "filters": {
+    "concept": null,
+    "concepts": null,
+    "from_year": 2020,
+    "to_year": 2024,
+    "cited_by_count": null,
+    "open_access": false,
+    "peer_reviewed": false,
+    "type": null
+  },
+  "results": [
+    {
+      "title": "Global burden of 369 diseases and injuries in 204 countries and territories, 1990–2019: a systematic analysis for the Global Burden of Disease Study 2019",
+      "authors": "Vos, T., Lim, S. S., Abbafati, C., Abbas, K., Abbasi, M., Abbasifard, M., Abbasi‐Kangevari, M., Abbastabar, H., Abd-Allah, F., Abdelalim, A., Abdollahı, M., Abdollahpour, I., Abolhassani, H., Aboyans, V., Abrams, E. M., Abreu, L. G., Abrigo, M. R., Abu‐Raddad, L. J., Abushouk, A. I., ... Acebedo, A.",
+      "year": 2020,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(20)30925-9",
+      "cited_by_count": 17511,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673620309259/pdf",
+      "apa_citation": "Vos, T., Lim, S. S., Abbafati, C., Abbas, K., Abbasi, M., Abbasifard, M., Abbasi‐Kangevari, M., Abbastabar, H., Abd-Allah, F., Abdelalim, A., Abdollahı, M., Abdollahpour, I., Abolhassani, H., Aboyans, V., Abrams, E. M., Abreu, L. G., Abrigo, M. R., Abu‐Raddad, L. J., Abushouk, A. I., ... Acebedo, A. (2020). Global burden of 369 diseases and injuries in 204 countries and territories, 1990–2019: a systematic analysis for the Global Burden of Disease Study 2019. *The Lancet*. https://doi.org/10.1016/s0140-6736(20)30925-9",
+      "openalex_id": "https://openalex.org/W3092849554",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Burden of disease",
+          "score": 0.6977304220199585
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5043481588363647
+        },
+        {
+          "name": "Disease",
+          "score": 0.49789977073669434
+        },
+        {
+          "name": "Disease burden",
+          "score": 0.4721788465976715
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.4483446478843689
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews",
+      "authors": "Page, M. J., Moher, D., Bossuyt, P. M., Boutron, I., Hoffmann, T., Mulrow, C. D., Shamseer, L., Tetzlaff, J., Akl, E. A., Brennan, S., Chou, R., Glanville, J., Grimshaw, J., Hróbjartsson, A., Lalu, M. M., Li, T., Loder, E., Mayo‐Wilson, E., McDonald, S., ... McGuinness, L. A.",
+      "year": 2021,
+      "journal": "BMJ",
+      "doi": "https://doi.org/10.1136/bmj.n160",
+      "cited_by_count": 9430,
+      "is_open_access": true,
+      "oa_url": "https://www.bmj.com/content/bmj/372/bmj.n160.full.pdf",
+      "apa_citation": "Page, M. J., Moher, D., Bossuyt, P. M., Boutron, I., Hoffmann, T., Mulrow, C. D., Shamseer, L., Tetzlaff, J., Akl, E. A., Brennan, S., Chou, R., Glanville, J., Grimshaw, J., Hróbjartsson, A., Lalu, M. M., Li, T., Loder, E., Mayo‐Wilson, E., McDonald, S., ... McGuinness, L. A. (2021). PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. *BMJ*. https://doi.org/10.1136/bmj.n160",
+      "openalex_id": "https://openalex.org/W3123893780",
+      "abstract": "The methods and results of systematic reviews should be reported in sufficient detail to allow users to assess the trustworthiness and applicability of the review findings. The Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) statement was developed to facilitate transparent and complete reporting of systematic reviews and has been updated (to PRISMA 2020) to reflect recent advances in systematic review methodology and terminology. Here, we present the explanation and ...",
+      "concepts": [
+        {
+          "name": "Systematic review",
+          "score": 0.9191707968711853
+        },
+        {
+          "name": "Terminology",
+          "score": 0.676697313785553
+        },
+        {
+          "name": "Guideline",
+          "score": 0.5370238423347473
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5033356547355652
+        },
+        {
+          "name": "MEDLINE",
+          "score": 0.43978026509284973
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+      "authors": "Bull, F., Al-Ansari, S. S., Biddle, S., Borodulin, K., Buman, M. P., Cardon, G., Carty, C., Chaput, J., Chastin, S., Chou, R., Dempsey, P. C., DiPietro, L., Ekelund, U., Firth, J., Friedenreich, C. M., Garcia, L. M. T., Gichu, M., Jago, R., Katzmarzyk, P. T., ... Lambert, E. V.",
+      "year": 2020,
+      "journal": "British Journal of Sports Medicine",
+      "doi": "https://doi.org/10.1136/bjsports-2020-102955",
+      "cited_by_count": 9322,
+      "is_open_access": true,
+      "oa_url": "https://bjsm.bmj.com/content/bjsports/54/24/1451.full.pdf",
+      "apa_citation": "Bull, F., Al-Ansari, S. S., Biddle, S., Borodulin, K., Buman, M. P., Cardon, G., Carty, C., Chaput, J., Chastin, S., Chou, R., Dempsey, P. C., DiPietro, L., Ekelund, U., Firth, J., Friedenreich, C. M., Garcia, L. M. T., Gichu, M., Jago, R., Katzmarzyk, P. T., ... Lambert, E. V. (2020). World Health Organization 2020 guidelines on physical activity and sedentary behaviour. *British Journal of Sports Medicine*. https://doi.org/10.1136/bjsports-2020-102955",
+      "openalex_id": "https://openalex.org/W3108106255",
+      "abstract": "Objectives To describe new WHO 2020 guidelines on physical activity and sedentary behaviour. Methods The guidelines were developed in accordance with WHO protocols. An expert Guideline Development Group reviewed evidence to assess associations between physical activity and sedentary behaviour for an agreed set of health outcomes and population groups. The assessment used and systematically updated recent relevant systematic reviews; new primary reviews addressed additional health outcomes or sub...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.6978830099105835
+        },
+        {
+          "name": "Guideline",
+          "score": 0.6343278884887695
+        },
+        {
+          "name": "Physical activity",
+          "score": 0.5572390556335449
+        },
+        {
+          "name": "Population",
+          "score": 0.5010123252868652
+        },
+        {
+          "name": "Physical therapy",
+          "score": 0.4844701290130615
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Multidisciplinary research priorities for the COVID-19 pandemic: a call for action for mental health science",
+      "authors": "Holmes, E. A., O’Connor, R. C., Perry, V. H., Tracey, I., Wessely, S., Arseneault, L., Ballard, C., Christensen, H., Silver, R. C., Everall, I., Ford, T., John, A., Kabir, T., King, K., Madan, I., Michie, S., Przybylski, A. K., Shafran, R., Sweeney, A., ... Worthman, C. M.",
+      "year": 2020,
+      "journal": "The Lancet Psychiatry",
+      "doi": "https://doi.org/10.1016/s2215-0366(20)30168-1",
+      "cited_by_count": 5937,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2215036620301681/pdf",
+      "apa_citation": "Holmes, E. A., O’Connor, R. C., Perry, V. H., Tracey, I., Wessely, S., Arseneault, L., Ballard, C., Christensen, H., Silver, R. C., Everall, I., Ford, T., John, A., Kabir, T., King, K., Madan, I., Michie, S., Przybylski, A. K., Shafran, R., Sweeney, A., ... Worthman, C. M. (2020). Multidisciplinary research priorities for the COVID-19 pandemic: a call for action for mental health science. *The Lancet Psychiatry*. https://doi.org/10.1016/s2215-0366(20)30168-1",
+      "openalex_id": "https://openalex.org/W3015197879",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.8572162389755249
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.822684645652771
+        },
+        {
+          "name": "Call to action",
+          "score": 0.7803834676742554
+        },
+        {
+          "name": "Multidisciplinary approach",
+          "score": 0.7586584091186523
+        },
+        {
+          "name": "2019-20 coronavirus outbreak",
+          "score": 0.7468132972717285
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "2021 ESC Guidelines on cardiovascular disease prevention in clinical practice",
+      "authors": "Visseren, F. L., Mach, F., Smulders, Y. M., Carballo, D., Koskinas, K. C., Bäck, M., Bénétos, A., Biffi, A., Boavida, J., Capodanno, D., Cosyns, B., Crawford, C., Davos, C. H., Désormais, I., Angelantonio, E. D., Franco, O. H., Halvorsen, S., Hobbs, R., Hollander, M., ... Jankowska, E. A.",
+      "year": 2021,
+      "journal": "European Heart Journal",
+      "doi": "https://doi.org/10.1093/eurheartj/ehab484",
+      "cited_by_count": 5475,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/eurheartj/article-pdf/42/34/3227/45752329/ehab484.pdf",
+      "apa_citation": "Visseren, F. L., Mach, F., Smulders, Y. M., Carballo, D., Koskinas, K. C., Bäck, M., Bénétos, A., Biffi, A., Boavida, J., Capodanno, D., Cosyns, B., Crawford, C., Davos, C. H., Désormais, I., Angelantonio, E. D., Franco, O. H., Halvorsen, S., Hobbs, R., Hollander, M., ... Jankowska, E. A. (2021). 2021 ESC Guidelines on cardiovascular disease prevention in clinical practice. *European Heart Journal*. https://doi.org/10.1093/eurheartj/ehab484",
+      "openalex_id": "https://openalex.org/W3197233987",
+      "abstract": "International audience",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.8456151485443115
+        },
+        {
+          "name": "Medical prescription",
+          "score": 0.5726954936981201
+        },
+        {
+          "name": "Health professionals",
+          "score": 0.5053744912147522
+        },
+        {
+          "name": "Health care",
+          "score": 0.503964364528656
+        },
+        {
+          "name": "Ambiguity",
+          "score": 0.49366864562034607
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Long COVID: major findings, mechanisms and recommendations",
+      "authors": "Davis, H., McCorkell, L., Vogel, J. M., & Topol, E. J.",
+      "year": 2023,
+      "journal": "Nature Reviews Microbiology",
+      "doi": "https://doi.org/10.1038/s41579-022-00846-2",
+      "cited_by_count": 3656,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41579-022-00846-2.pdf",
+      "apa_citation": "Davis, H., McCorkell, L., Vogel, J. M., & Topol, E. J. (2023). Long COVID: major findings, mechanisms and recommendations. *Nature Reviews Microbiology*. https://doi.org/10.1038/s41579-022-00846-2",
+      "openalex_id": "https://openalex.org/W4316014106",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Intensive care medicine",
+          "score": 0.6300714015960693
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.48952826857566833
+        },
+        {
+          "name": "Medicine",
+          "score": 0.39763960242271423
+        },
+        {
+          "name": "Disease",
+          "score": 0.2719871699810028
+        },
+        {
+          "name": "Pathology",
+          "score": 0.10583269596099854
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Prevalence of stress, anxiety, depression among the general population during the COVID-19 pandemic: a systematic review and meta-analysis",
+      "authors": "Salari, N., Hosseinian‐Far, A., Jalali, R., Vaisi-Raygani, A., Rasoulpoor, S., Mohammadi, M., Rasoulpoor, S., & Khaledi‐Paveh, B.",
+      "year": 2020,
+      "journal": "Globalization and Health",
+      "doi": "https://doi.org/10.1186/s12992-020-00589-w",
+      "cited_by_count": 3568,
+      "is_open_access": true,
+      "oa_url": "https://globalizationandhealth.biomedcentral.com/counter/pdf/10.1186/s12992-020-00589-w",
+      "apa_citation": "Salari, N., Hosseinian‐Far, A., Jalali, R., Vaisi-Raygani, A., Rasoulpoor, S., Mohammadi, M., Rasoulpoor, S., & Khaledi‐Paveh, B. (2020). Prevalence of stress, anxiety, depression among the general population during the COVID-19 pandemic: a systematic review and meta-analysis. *Globalization and Health*. https://doi.org/10.1186/s12992-020-00589-w",
+      "openalex_id": "https://openalex.org/W3039647217",
+      "abstract": "Abstract Background The COVID-19 pandemic has had a significant impact on public mental health. Therefore, monitoring and oversight of the population mental health during crises such as a panedmic is an immediate priority. The aim of this study is to analyze the existing research works and findings in relation to the prevalence of stress, anxiety and depression in the general population during the COVID-19 pandemic. Method In this systematic review and meta-analysis, articles that have focused o...",
+      "concepts": [
+        {
+          "name": "Meta-analysis",
+          "score": 0.7887985110282898
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.7532522082328796
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.6073882579803467
+        },
+        {
+          "name": "Population",
+          "score": 0.5722426176071167
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5705841779708862
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The 5th edition of the World Health Organization Classification of Haematolymphoid Tumours: Myeloid and Histiocytic/Dendritic Neoplasms",
+      "authors": "Khoury, J. D., Solary, É., Abla, O., Akkari, Y., Alaggio, R., Apperley, J. F., Bejar, R., Berti, E., Busque, L., Chan, J. K. C., Chen, W., Chen, X., Chng, W. J., Choi, J., Colmenero, I., Coupland, S. E., Cross, N. C., Jong, D. d., Elghetany, M. T., ... Takahashi, E.",
+      "year": 2022,
+      "journal": "Leukemia",
+      "doi": "https://doi.org/10.1038/s41375-022-01613-1",
+      "cited_by_count": 3359,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41375-022-01613-1.pdf",
+      "apa_citation": "Khoury, J. D., Solary, É., Abla, O., Akkari, Y., Alaggio, R., Apperley, J. F., Bejar, R., Berti, E., Busque, L., Chan, J. K. C., Chen, W., Chen, X., Chng, W. J., Choi, J., Colmenero, I., Coupland, S. E., Cross, N. C., Jong, D. d., Elghetany, M. T., ... Takahashi, E. (2022). The 5th edition of the World Health Organization Classification of Haematolymphoid Tumours: Myeloid and Histiocytic/Dendritic Neoplasms. *Leukemia*. https://doi.org/10.1038/s41375-022-01613-1",
+      "openalex_id": "https://openalex.org/W4283271244",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Histiocyte",
+          "score": 0.7744158506393433
+        },
+        {
+          "name": "Myeloid",
+          "score": 0.665992259979248
+        },
+        {
+          "name": "Disease",
+          "score": 0.47935086488723755
+        },
+        {
+          "name": "Hematologic Neoplasms",
+          "score": 0.42444345355033875
+        },
+        {
+          "name": "Medicine",
+          "score": 0.4205273389816284
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Global, regional, and national burden of diabetes from 1990 to 2021, with projections of prevalence to 2050: a systematic analysis for the Global Burden of Disease Study 2021",
+      "authors": "Ong, K. L., Stafford, L. K., McLaughlin, S. A., Boyko, E. J., Stein, D. J., Smith, A., Dalton, B., Duprey, J., Cruz, J. A., Hagins, H., Lindstedt, P. A., Aali, A., Abate, Y. H., Abate, M. D., Abbasian, M., Abbasi-Kangevari, Z., Abbasi‐Kangevari, M., ElHafeez, S. A., Abd‐Rabu, R., ... Abdulah, D. M.",
+      "year": 2023,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(23)01301-6",
+      "cited_by_count": 3309,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673623013016/pdf",
+      "apa_citation": "Ong, K. L., Stafford, L. K., McLaughlin, S. A., Boyko, E. J., Stein, D. J., Smith, A., Dalton, B., Duprey, J., Cruz, J. A., Hagins, H., Lindstedt, P. A., Aali, A., Abate, Y. H., Abate, M. D., Abbasian, M., Abbasi-Kangevari, Z., Abbasi‐Kangevari, M., ElHafeez, S. A., Abd‐Rabu, R., ... Abdulah, D. M. (2023). Global, regional, and national burden of diabetes from 1990 to 2021, with projections of prevalence to 2050: a systematic analysis for the Global Burden of Disease Study 2021. *The Lancet*. https://doi.org/10.1016/s0140-6736(23)01301-6",
+      "openalex_id": "https://openalex.org/W4381799391",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Burden of disease",
+          "score": 0.6500304341316223
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6418356895446777
+        },
+        {
+          "name": "Diabetes mellitus",
+          "score": 0.5333903431892395
+        },
+        {
+          "name": "Disease",
+          "score": 0.5215499401092529
+        },
+        {
+          "name": "Disease burden",
+          "score": 0.4969480335712433
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Knowledge, attitudes, and practices towards COVID-19 among Chinese residents during the rapid rise period of the COVID-19 outbreak: a quick online cross-sectional survey",
+      "authors": "Zhong, B., Luo, W., Li, H., Zhang, Q., Liu, X., Li, W., & Li, Y.",
+      "year": 2020,
+      "journal": "International Journal of Biological Sciences",
+      "doi": "https://doi.org/10.7150/ijbs.45221",
+      "cited_by_count": 3203,
+      "is_open_access": true,
+      "oa_url": "https://www.ijbs.com/v16p1745.pdf",
+      "apa_citation": "Zhong, B., Luo, W., Li, H., Zhang, Q., Liu, X., Li, W., & Li, Y. (2020). Knowledge, attitudes, and practices towards COVID-19 among Chinese residents during the rapid rise period of the COVID-19 outbreak: a quick online cross-sectional survey. *International Journal of Biological Sciences*. https://doi.org/10.7150/ijbs.45221",
+      "openalex_id": "https://openalex.org/W3012731499",
+      "abstract": "Unprecedented measures have been adopted to control the rapid spread of the ongoing COVID-19 epidemic in China. People's adherence to control measures is affected by their knowledge, attitudes, and practices (KAP) towards COVID-19. In this study, we investigated Chinese residents' KAP towards COVID-19 during the rapid rise period of the outbreak. An online sample of Chinese residents was successfully recruited via the authors' networks with residents and popular media in Hubei, China. A self-dev...",
+      "concepts": [
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.7245241403579712
+        },
+        {
+          "name": "Outbreak",
+          "score": 0.5987670421600342
+        },
+        {
+          "name": "Cross-sectional study",
+          "score": 0.5746311545372009
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.5620042085647583
+        },
+        {
+          "name": "China",
+          "score": 0.5490999817848206
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global incidence, prevalence, years lived with disability (YLDs), disability-adjusted life-years (DALYs), and healthy life expectancy (HALE) for 371 diseases and injuries in 204 countries and territories and 811 subnational locations, 1990–2021: a systematic analysis for the Global Burden of Disease Study 2021",
+      "authors": "Ferrari, A. J., Santomauro, D., Aali, A., Abate, Y. H., Abbafati, C., Abbastabar, H., ElHafeez, S. A., Abdelmasseh, M., Abd‐Elsalam, S., Abdollahi, A., Abdullahi, A., Abegaz, K. H., Zúñiga, R. A. A., Aboagye, R. G., Abolhassani, H., Abreu, L. G., Abualruz, H., Abu‐Gharbieh, E., Abu-Rmeileh, N. M., ... Ackerman, I. N.",
+      "year": 2024,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(24)00757-8",
+      "cited_by_count": 3142,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673624007578/pdf",
+      "apa_citation": "Ferrari, A. J., Santomauro, D., Aali, A., Abate, Y. H., Abbafati, C., Abbastabar, H., ElHafeez, S. A., Abdelmasseh, M., Abd‐Elsalam, S., Abdollahi, A., Abdullahi, A., Abegaz, K. H., Zúñiga, R. A. A., Aboagye, R. G., Abolhassani, H., Abreu, L. G., Abualruz, H., Abu‐Gharbieh, E., Abu-Rmeileh, N. M., ... Ackerman, I. N. (2024). Global incidence, prevalence, years lived with disability (YLDs), disability-adjusted life-years (DALYs), and healthy life expectancy (HALE) for 371 diseases and injuries in 204 countries and territories and 811 subnational locations, 1990–2021: a systematic analysis for the Global Burden of Disease Study 2021. *The Lancet*. https://doi.org/10.1016/s0140-6736(24)00757-8",
+      "openalex_id": "https://openalex.org/W4394894573",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Life expectancy",
+          "score": 0.8074691295623779
+        },
+        {
+          "name": "Incidence (geometry)",
+          "score": 0.6134575009346008
+        },
+        {
+          "name": "Medicine",
+          "score": 0.536513090133667
+        },
+        {
+          "name": "Demography",
+          "score": 0.505312979221344
+        },
+        {
+          "name": "Years of potential life lost",
+          "score": 0.460105299949646
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Age at onset of mental disorders worldwide: large-scale meta-analysis of 192 epidemiological studies",
+      "authors": "Solmi, M., Raduà, J., Olivola, M., Croce, E., Soardo, L., Pablo, G. S. d., Shin, J. I., Kirkbride, J. B., Jones, P. B., Kim, J. H., Kim, J. Y., Carvalho, A. F., Seeman, M. V., Correll, C. U., & Fusar‐Poli, P.",
+      "year": 2021,
+      "journal": "Molecular Psychiatry",
+      "doi": "https://doi.org/10.1038/s41380-021-01161-7",
+      "cited_by_count": 3032,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41380-021-01161-7.pdf",
+      "apa_citation": "Solmi, M., Raduà, J., Olivola, M., Croce, E., Soardo, L., Pablo, G. S. d., Shin, J. I., Kirkbride, J. B., Jones, P. B., Kim, J. H., Kim, J. Y., Carvalho, A. F., Seeman, M. V., Correll, C. U., & Fusar‐Poli, P. (2021). Age at onset of mental disorders worldwide: large-scale meta-analysis of 192 epidemiological studies. *Molecular Psychiatry*. https://doi.org/10.1038/s41380-021-01161-7",
+      "openalex_id": "https://openalex.org/W3164324796",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.6652891039848328
+        },
+        {
+          "name": "Interquartile range",
+          "score": 0.6275162100791931
+        },
+        {
+          "name": "Epidemiology",
+          "score": 0.6017144322395325
+        },
+        {
+          "name": "Age of onset",
+          "score": 0.5839252471923828
+        },
+        {
+          "name": "Cohort",
+          "score": 0.547760546207428
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Rapid Systematic Review: The Impact of Social Isolation and Loneliness on the Mental Health of Children and Adolescents in the Context of COVID-19",
+      "authors": "Loades, M., Chatburn, E., Higson‐Sweeney, N., Reynolds, S., Shafran, R., Brigden, A., Linney, C., McManus, M., Borwick, C., & Crawley, E.",
+      "year": 2020,
+      "journal": "Journal of the American Academy of Child & Adolescent Psychiatry",
+      "doi": "https://doi.org/10.1016/j.jaac.2020.05.009",
+      "cited_by_count": 2758,
+      "is_open_access": true,
+      "oa_url": "http://www.jaacap.org/article/S0890856720303373/pdf",
+      "apa_citation": "Loades, M., Chatburn, E., Higson‐Sweeney, N., Reynolds, S., Shafran, R., Brigden, A., Linney, C., McManus, M., Borwick, C., & Crawley, E. (2020). Rapid Systematic Review: The Impact of Social Isolation and Loneliness on the Mental Health of Children and Adolescents in the Context of COVID-19. *Journal of the American Academy of Child & Adolescent Psychiatry*. https://doi.org/10.1016/j.jaac.2020.05.009",
+      "openalex_id": "https://openalex.org/W3032994313",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Loneliness",
+          "score": 0.9594224095344543
+        },
+        {
+          "name": "Social isolation",
+          "score": 0.8220338821411133
+        },
+        {
+          "name": "Mental health",
+          "score": 0.7530707120895386
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.6933245062828064
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6581847667694092
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Mental health before and during the COVID-19 pandemic: a longitudinal probability sample survey of the UK population",
+      "authors": "Pierce, M., Hope, H., Ford, T., Hatch, S. L., Hotopf, M., John, A., Kontopantelis, E., Webb, R. T., Wessely, S., McManus, S., & Abel, K. M.",
+      "year": 2020,
+      "journal": "The Lancet Psychiatry",
+      "doi": "https://doi.org/10.1016/s2215-0366(20)30308-4",
+      "cited_by_count": 2707,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2215036620303084/pdf",
+      "apa_citation": "Pierce, M., Hope, H., Ford, T., Hatch, S. L., Hotopf, M., John, A., Kontopantelis, E., Webb, R. T., Wessely, S., McManus, S., & Abel, K. M. (2020). Mental health before and during the COVID-19 pandemic: a longitudinal probability sample survey of the UK population. *The Lancet Psychiatry*. https://doi.org/10.1016/s2215-0366(20)30308-4",
+      "openalex_id": "https://openalex.org/W3044137491",
+      "abstract": "None.",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.7638765573501587
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.6127327084541321
+        },
+        {
+          "name": "Population",
+          "score": 0.5907395482063293
+        },
+        {
+          "name": "Demography",
+          "score": 0.5687580704689026
+        },
+        {
+          "name": "Longitudinal study",
+          "score": 0.559252917766571
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global Prevalence of Depressive and Anxiety Symptoms in Children and Adolescents During COVID-19",
+      "authors": "Racine, N., McArthur, B. A., Cooke, J. E., Eirich, R., Zhu, J., & Madigan, S.",
+      "year": 2021,
+      "journal": "JAMA Pediatrics",
+      "doi": "https://doi.org/10.1001/jamapediatrics.2021.2482",
+      "cited_by_count": 2462,
+      "is_open_access": true,
+      "oa_url": "https://jamanetwork.com/journals/jamapediatrics/articlepdf/2782796/jamapediatrics_racine_2021_oi_210043_1635371730.30932.pdf",
+      "apa_citation": "Racine, N., McArthur, B. A., Cooke, J. E., Eirich, R., Zhu, J., & Madigan, S. (2021). Global Prevalence of Depressive and Anxiety Symptoms in Children and Adolescents During COVID-19. *JAMA Pediatrics*. https://doi.org/10.1001/jamapediatrics.2021.2482",
+      "openalex_id": "https://openalex.org/W3190876559",
+      "abstract": "Pooled estimates obtained in the first year of the COVID-19 pandemic suggest that 1 in 4 youth globally are experiencing clinically elevated depression symptoms, while 1 in 5 youth are experiencing clinically elevated anxiety symptoms. These pooled estimates, which increased over time, are double of prepandemic estimates. An influx of mental health care utilization is expected, and allocation of resources to address child and adolescent mental health concerns are essential.",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.8684403896331787
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.7917219996452332
+        },
+        {
+          "name": "PsycINFO",
+          "score": 0.7418467998504639
+        },
+        {
+          "name": "Depression (economics)",
+          "score": 0.6315934062004089
+        },
+        {
+          "name": "Mental health",
+          "score": 0.5276966094970703
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Mitigate the effects of home confinement on children during the COVID-19 outbreak",
+      "authors": "Wang, G., Zhang, Y., Zhao, J., Zhang, J., & Jiang, F.",
+      "year": 2020,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(20)30547-x",
+      "cited_by_count": 2153,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S014067362030547X/pdf",
+      "apa_citation": "Wang, G., Zhang, Y., Zhao, J., Zhang, J., & Jiang, F. (2020). Mitigate the effects of home confinement on children during the COVID-19 outbreak. *The Lancet*. https://doi.org/10.1016/s0140-6736(20)30547-x",
+      "openalex_id": "https://openalex.org/W3009802373",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Outbreak",
+          "score": 0.8374130725860596
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.7743514776229858
+        },
+        {
+          "name": "Christian ministry",
+          "score": 0.6447420716285706
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.6234767436981201
+        },
+        {
+          "name": "China",
+          "score": 0.6219907999038696
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "New insights into the genetic etiology of Alzheimer’s disease and related dementias",
+      "authors": "Bellenguez, C., Küçükali, F., Jansen, I. E., Kleineidam, L., Moreno–Grau, S., Amin, N., Naj, A. C., Campos-Martín, R., Grenier‐Boley, B., Andrade, V., Holmans, P., Boland, A., Damotte, V., Lee, S. J. v. d., Costa, M. R., Kuulasmaa, T., Yang, Q., Rojas, I. d., Bis, J. C., ... Yaqub, A.",
+      "year": 2022,
+      "journal": "Nature Genetics",
+      "doi": "https://doi.org/10.1038/s41588-022-01024-z",
+      "cited_by_count": 2143,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41588-022-01024-z.pdf",
+      "apa_citation": "Bellenguez, C., Küçükali, F., Jansen, I. E., Kleineidam, L., Moreno–Grau, S., Amin, N., Naj, A. C., Campos-Martín, R., Grenier‐Boley, B., Andrade, V., Holmans, P., Boland, A., Damotte, V., Lee, S. J. v. d., Costa, M. R., Kuulasmaa, T., Yang, Q., Rojas, I. d., Bis, J. C., ... Yaqub, A. (2022). New insights into the genetic etiology of Alzheimer’s disease and related dementias. *Nature Genetics*. https://doi.org/10.1038/s41588-022-01024-z",
+      "openalex_id": "https://openalex.org/W4223591189",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Biology",
+          "score": 0.819371223449707
+        },
+        {
+          "name": "Etiology",
+          "score": 0.6855208873748779
+        },
+        {
+          "name": "Disease",
+          "score": 0.6589290499687195
+        },
+        {
+          "name": "Alzheimer's disease",
+          "score": 0.5756492614746094
+        },
+        {
+          "name": "Genetics",
+          "score": 0.46144619584083557
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Life’s Essential 8: Updating and Enhancing the American Heart Association’s Construct of Cardiovascular Health: A Presidential Advisory From the American Heart Association",
+      "authors": "Lloyd‐Jones, D. M., Allen, N. B., Anderson, C. A., Black, T., Brewer, L. C., Foraker, R. E., Grandner, M. A., Lavretsky, H., Perak, A. M., Sharma, G., & Rosamond, W. D.",
+      "year": 2022,
+      "journal": "Circulation",
+      "doi": "https://doi.org/10.1161/cir.0000000000001078",
+      "cited_by_count": 2132,
+      "is_open_access": true,
+      "oa_url": "https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001078",
+      "apa_citation": "Lloyd‐Jones, D. M., Allen, N. B., Anderson, C. A., Black, T., Brewer, L. C., Foraker, R. E., Grandner, M. A., Lavretsky, H., Perak, A. M., Sharma, G., & Rosamond, W. D. (2022). Life’s Essential 8: Updating and Enhancing the American Heart Association’s Construct of Cardiovascular Health: A Presidential Advisory From the American Heart Association. *Circulation*. https://doi.org/10.1161/cir.0000000000001078",
+      "openalex_id": "https://openalex.org/W4283695295",
+      "abstract": "In 2010, the American Heart Association defined a novel construct of cardiovascular health to promote a paradigm shift from a focus solely on disease treatment to one inclusive of positive health promotion and preservation across the life course in populations and individuals. Extensive subsequent evidence has provided insights into strengths and limitations of the original approach to defining and quantifying cardiovascular health. In response, the American Heart Association convened a writing ...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.7312625050544739
+        },
+        {
+          "name": "Cardiovascular health",
+          "score": 0.7256184220314026
+        },
+        {
+          "name": "Health promotion",
+          "score": 0.6245627999305725
+        },
+        {
+          "name": "Construct (python library)",
+          "score": 0.5702768564224243
+        },
+        {
+          "name": "Gerontology",
+          "score": 0.5393794178962708
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Prevalence and Characteristics of Autism Spectrum Disorder Among Children Aged 8 Years — Autism and Developmental Disabilities Monitoring Network, 11 Sites, United States, 2020",
+      "authors": "Maenner, M. J., Warren, Z., Williams, A. R., Amoakohene, E., Bakian, A. V., Bilder, D. A., Durkin, M. S., Fitzgerald, R. T., Furnier, S. M., Hughes, M. M., Ladd-Acosta, C. M., McArthur, D., Pas, E. T., Salinas, A., Vehorn, A., Williams, S. P., Esler, A., Grzybowski, A., Hall‐Lande, J., ... Nguyen, R. H.",
+      "year": 2023,
+      "journal": "MMWR Surveillance Summaries",
+      "doi": "https://doi.org/10.15585/mmwr.ss7202a1",
+      "cited_by_count": 2103,
+      "is_open_access": true,
+      "oa_url": "https://www.cdc.gov/mmwr/volumes/72/ss/pdfs/ss7202a1-H.pdf",
+      "apa_citation": "Maenner, M. J., Warren, Z., Williams, A. R., Amoakohene, E., Bakian, A. V., Bilder, D. A., Durkin, M. S., Fitzgerald, R. T., Furnier, S. M., Hughes, M. M., Ladd-Acosta, C. M., McArthur, D., Pas, E. T., Salinas, A., Vehorn, A., Williams, S. P., Esler, A., Grzybowski, A., Hall‐Lande, J., ... Nguyen, R. H. (2023). Prevalence and Characteristics of Autism Spectrum Disorder Among Children Aged 8 Years — Autism and Developmental Disabilities Monitoring Network, 11 Sites, United States, 2020. *MMWR Surveillance Summaries*. https://doi.org/10.15585/mmwr.ss7202a1",
+      "openalex_id": "https://openalex.org/W4360600181",
+      "abstract": "The continued increase among children identified with ASD, particularly among non-White children and girls, highlights the need for enhanced infrastructure to provide equitable diagnostic, treatment, and support services for all children with ASD. Similar to previous reporting periods, findings varied considerably across network sites, indicating the need for additional research to understand the nature of such differences and potentially apply successful identification strategies across states.",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.7531740665435791
+        },
+        {
+          "name": "Autism spectrum disorder",
+          "score": 0.6997058391571045
+        },
+        {
+          "name": "Autism",
+          "score": 0.6277444362640381
+        },
+        {
+          "name": "Pacific islanders",
+          "score": 0.6000551581382751
+        },
+        {
+          "name": "Pervasive developmental disorder",
+          "score": 0.5796492695808411
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "COVID-19 Vaccine Hesitancy Worldwide: A Concise Systematic Review of Vaccine Acceptance Rates",
+      "authors": "Sallam, M.",
+      "year": 2021,
+      "journal": "Vaccines",
+      "doi": "https://doi.org/10.3390/vaccines9020160",
+      "cited_by_count": 2078,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2076-393X/9/2/160/pdf?version=1614241496",
+      "apa_citation": "Sallam, M. (2021). COVID-19 Vaccine Hesitancy Worldwide: A Concise Systematic Review of Vaccine Acceptance Rates. *Vaccines*. https://doi.org/10.3390/vaccines9020160",
+      "openalex_id": "https://openalex.org/W3132264034",
+      "abstract": "Utility of vaccine campaigns to control coronavirus 2019 disease (COVID-19) is not merely dependent on vaccine efficacy and safety. Vaccine acceptance among the general public and healthcare workers appears to have a decisive role in the successful control of the pandemic. The aim of this review was to provide an up-to-date assessment of COVID-19 vaccination acceptance rates worldwide. A systematic search of the peer-reviewed English survey literature indexed in PubMed was done on 25 December 20...",
+      "concepts": [
+        {
+          "name": "Vaccination",
+          "score": 0.7040218114852905
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5998303890228271
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.5847908854484558
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.560914158821106
+        },
+        {
+          "name": "Public health",
+          "score": 0.47122135758399963
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Effects of COVID-19 Home Confinement on Eating Behaviour and Physical Activity: Results of the ECLB-COVID19 International Online Survey",
+      "authors": "Ammar, A., Brach, M., Trabelsi, K., Chtourou, H., Boukhris, O., Masmoudi, L., Bouaziz, B., Bentlage, E., How, D., Ahmed, M., Müller, P., Müller, N. G., Aloui, A., Hammouda, O., Paineiras-Domingos, L. L., Braakman‐Jansen, A., Wrede, C., Bastoni, S., Pernambuco, C. S., ... Mataruna-Dos-Santos, L. J.",
+      "year": 2020,
+      "journal": "Nutrients",
+      "doi": "https://doi.org/10.3390/nu12061583",
+      "cited_by_count": 2027,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2072-6643/12/6/1583/pdf?version=1593431017",
+      "apa_citation": "Ammar, A., Brach, M., Trabelsi, K., Chtourou, H., Boukhris, O., Masmoudi, L., Bouaziz, B., Bentlage, E., How, D., Ahmed, M., Müller, P., Müller, N. G., Aloui, A., Hammouda, O., Paineiras-Domingos, L. L., Braakman‐Jansen, A., Wrede, C., Bastoni, S., Pernambuco, C. S., ... Mataruna-Dos-Santos, L. J. (2020). Effects of COVID-19 Home Confinement on Eating Behaviour and Physical Activity: Results of the ECLB-COVID19 International Online Survey. *Nutrients*. https://doi.org/10.3390/nu12061583",
+      "openalex_id": "https://openalex.org/W3029840069",
+      "abstract": "Background: Public health recommendations and governmental measures during the COVID-19 pandemic have resulted in numerous restrictions on daily living including social distancing, isolation and home confinement. While these measures are imperative to abate the spreading of COVID-19, the impact of these restrictions on health behaviours and lifestyles at home is undefined. Therefore, an international online survey was launched in April 2020, in seven languages, to elucidate the behavioural and l...",
+      "concepts": [
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.6149013638496399
+        },
+        {
+          "name": "Social distance",
+          "score": 0.5713581442832947
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.5180085301399231
+        },
+        {
+          "name": "German",
+          "score": 0.5119518041610718
+        },
+        {
+          "name": "Public health",
+          "score": 0.5064660310745239
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Psychological interventions for people affected by the COVID-19 epidemic",
+      "authors": "Duan, L., & Zhu, G.",
+      "year": 2020,
+      "journal": "The Lancet Psychiatry",
+      "doi": "https://doi.org/10.1016/s2215-0366(20)30073-0",
+      "cited_by_count": 1928,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2215036620300730/pdf",
+      "apa_citation": "Duan, L., & Zhu, G. (2020). Psychological interventions for people affected by the COVID-19 epidemic. *The Lancet Psychiatry*. https://doi.org/10.1016/s2215-0366(20)30073-0",
+      "openalex_id": "https://openalex.org/W3007314898",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.8461532592773438
+        },
+        {
+          "name": "2019-20 coronavirus outbreak",
+          "score": 0.7273480296134949
+        },
+        {
+          "name": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)",
+          "score": 0.6747698187828064
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.6470162272453308
+        },
+        {
+          "name": "Betacoronavirus",
+          "score": 0.5530282258987427
+        }
+      ],
+      "type": "letter"
+    },
+    {
+      "title": "Neurological associations of COVID-19",
+      "authors": "Ellul, M. A., Benjamin, L., Singh, B., Lant, S., Michael, B. D., Easton, A., Kneen, R., Defres, S., Sejvar, J., Solomon, T., Ellul, M. A., Benjamin, L., Singh, B., Lant, S., Michael, B. D., Easton, A., Kneen, R., Defres, S., Sejvar, J., & Solomon, T.",
+      "year": 2020,
+      "journal": "The Lancet Neurology",
+      "doi": "https://doi.org/10.1016/s1474-4422(20)30221-0",
+      "cited_by_count": 1925,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S1474442220302210/pdf",
+      "apa_citation": "Ellul, M. A., Benjamin, L., Singh, B., Lant, S., Michael, B. D., Easton, A., Kneen, R., Defres, S., Sejvar, J., Solomon, T., Ellul, M. A., Benjamin, L., Singh, B., Lant, S., Michael, B. D., Easton, A., Kneen, R., Defres, S., Sejvar, J., & Solomon, T. (2020). Neurological associations of COVID-19. *The Lancet Neurology*. https://doi.org/10.1016/s1474-4422(20)30221-0",
+      "openalex_id": "https://openalex.org/W3024790435",
+      "abstract": "",
+      "concepts": [],
+      "type": "article"
+    },
+    {
+      "title": "Heavy Metals and Pesticides Toxicity in Agricultural Soil and Plants: Ecological Risks and Human Health Implications",
+      "authors": "Alengebawy, A., Abdelkhalek, S. T., Qureshi, S. R., & Wang, M.",
+      "year": 2021,
+      "journal": "Toxics",
+      "doi": "https://doi.org/10.3390/toxics9030042",
+      "cited_by_count": 1895,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/2305-6304/9/3/42/pdf?version=1614562166",
+      "apa_citation": "Alengebawy, A., Abdelkhalek, S. T., Qureshi, S. R., & Wang, M. (2021). Heavy Metals and Pesticides Toxicity in Agricultural Soil and Plants: Ecological Risks and Human Health Implications. *Toxics*. https://doi.org/10.3390/toxics9030042",
+      "openalex_id": "https://openalex.org/W3130661498",
+      "abstract": "Environmental problems have always received immense attention from scientists. Toxicants pollution is a critical environmental concern that has posed serious threats to human health and agricultural production. Heavy metals and pesticides are top of the list of environmental toxicants endangering nature. This review focuses on the toxic effect of heavy metals (cadmium (Cd), lead (Pb), copper (Cu), and zinc (Zn)) and pesticides (insecticides, herbicides, and fungicides) adversely influencing the ...",
+      "concepts": [
+        {
+          "name": "Pesticide",
+          "score": 0.7939623594284058
+        },
+        {
+          "name": "Bioaccumulation",
+          "score": 0.7895994186401367
+        },
+        {
+          "name": "Environmental chemistry",
+          "score": 0.6621927618980408
+        },
+        {
+          "name": "Human health",
+          "score": 0.5771781802177429
+        },
+        {
+          "name": "Environmental science",
+          "score": 0.5617562532424927
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Prevalence of SARS-CoV-2 in Spain (ENE-COVID): a nationwide, population-based seroepidemiological study",
+      "authors": "Pollán, M., Pérez‐Gómez, B., Pastor‐Barriuso, R., Oteo, J., Hernán, M. A., Pérez‐Olmeda, M., Sanmartín, J. L., Fernández-García, A., Cruz, I., Larrea, N. F. d., Molina, M., Rodríguez-Cabrera, F., Martín, M., Amador, P. M., Paniagua, J. L., Muñoz-Montalvo, J. F., Blanco, F., Yotti, R., Blanco, F., ... Fernández, R. G.",
+      "year": 2020,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(20)31483-5",
+      "cited_by_count": 1872,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673620314835/pdf",
+      "apa_citation": "Pollán, M., Pérez‐Gómez, B., Pastor‐Barriuso, R., Oteo, J., Hernán, M. A., Pérez‐Olmeda, M., Sanmartín, J. L., Fernández-García, A., Cruz, I., Larrea, N. F. d., Molina, M., Rodríguez-Cabrera, F., Martín, M., Amador, P. M., Paniagua, J. L., Muñoz-Montalvo, J. F., Blanco, F., Yotti, R., Blanco, F., ... Fernández, R. G. (2020). Prevalence of SARS-CoV-2 in Spain (ENE-COVID): a nationwide, population-based seroepidemiological study. *The Lancet*. https://doi.org/10.1016/s0140-6736(20)31483-5",
+      "openalex_id": "https://openalex.org/W3040552450",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.7992552518844604
+        },
+        {
+          "name": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)",
+          "score": 0.7570016384124756
+        },
+        {
+          "name": "2019-20 coronavirus outbreak",
+          "score": 0.6899060010910034
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6266888380050659
+        },
+        {
+          "name": "Virology",
+          "score": 0.5134199857711792
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "How mental health care should change as a consequence of the COVID-19 pandemic",
+      "authors": "Moreno, C., Wykes, T., Galderisi, S., Nordentoft, M., Crossley, N., Jones, N., Cannon, M., Correll, C. U., Byrne, L., Carr, S., Chen, E., Gorwood, P., Johnson, S., Kärkkäinen, H., Krystal, J. H., Lee, J., Lieberman, J. A., López‐Jaramillo, C., Männikkö, M., ... Phillips, M. R.",
+      "year": 2020,
+      "journal": "The Lancet Psychiatry",
+      "doi": "https://doi.org/10.1016/s2215-0366(20)30307-2",
+      "cited_by_count": 1830,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2215036620303072/pdf",
+      "apa_citation": "Moreno, C., Wykes, T., Galderisi, S., Nordentoft, M., Crossley, N., Jones, N., Cannon, M., Correll, C. U., Byrne, L., Carr, S., Chen, E., Gorwood, P., Johnson, S., Kärkkäinen, H., Krystal, J. H., Lee, J., Lieberman, J. A., López‐Jaramillo, C., Männikkö, M., ... Phillips, M. R. (2020). How mental health care should change as a consequence of the COVID-19 pandemic. *The Lancet Psychiatry*. https://doi.org/10.1016/s2215-0366(20)30307-2",
+      "openalex_id": "https://openalex.org/W3043299460",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.8247226476669312
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.8098582029342651
+        },
+        {
+          "name": "2019-20 coronavirus outbreak",
+          "score": 0.7355583310127258
+        },
+        {
+          "name": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)",
+          "score": 0.6675628423690796
+        },
+        {
+          "name": "Mental health",
+          "score": 0.5400868058204651
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Per- and Polyfluoroalkyl Substance Toxicity and Human Health Review: Current State of Knowledge and Strategies for Informing Future Research",
+      "authors": "Fenton, S. E., Ducatman, A., Boobis, A. R., DeWitt, J. C., Lau, C., Ng, C. A., Smith, J. S., & Roberts, S. M.",
+      "year": 2020,
+      "journal": "Environmental Toxicology and Chemistry",
+      "doi": "https://doi.org/10.1002/etc.4890",
+      "cited_by_count": 1820,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/etc.4890",
+      "apa_citation": "Fenton, S. E., Ducatman, A., Boobis, A. R., DeWitt, J. C., Lau, C., Ng, C. A., Smith, J. S., & Roberts, S. M. (2020). Per- and Polyfluoroalkyl Substance Toxicity and Human Health Review: Current State of Knowledge and Strategies for Informing Future Research. *Environmental Toxicology and Chemistry*. https://doi.org/10.1002/etc.4890",
+      "openalex_id": "https://openalex.org/W3091745167",
+      "abstract": "Abstract Reports of environmental and human health impacts of per- and polyfluoroalkyl substances (PFAS) have greatly increased in the peer-reviewed literature. The goals of the present review are to assess the state of the science regarding toxicological effects of PFAS and to develop strategies for advancing knowledge on the health effects of this large family of chemicals. Currently, much of the toxicity data available for PFAS are for a handful of chemicals, primarily legacy PFAS such as per...",
+      "concepts": [
+        {
+          "name": "Perfluorooctanoic acid",
+          "score": 0.7260124683380127
+        },
+        {
+          "name": "Adverse Outcome Pathway",
+          "score": 0.5582340955734253
+        },
+        {
+          "name": "Perfluorooctane",
+          "score": 0.5230792164802551
+        },
+        {
+          "name": "Human health",
+          "score": 0.4874894618988037
+        },
+        {
+          "name": "Toxicity",
+          "score": 0.4671940803527832
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Challenges and burden of the Coronavirus 2019 (COVID-19) pandemic for child and adolescent mental health: a narrative review to highlight clinical and research needs in the acute phase and the long return to normality",
+      "authors": "Fegert, J. M., Vitiello, B., Plener, P. L., & Clemens, V.",
+      "year": 2020,
+      "journal": "Child and Adolescent Psychiatry and Mental Health",
+      "doi": "https://doi.org/10.1186/s13034-020-00329-3",
+      "cited_by_count": 1814,
+      "is_open_access": true,
+      "oa_url": "https://capmh.biomedcentral.com/counter/pdf/10.1186/s13034-020-00329-3",
+      "apa_citation": "Fegert, J. M., Vitiello, B., Plener, P. L., & Clemens, V. (2020). Challenges and burden of the Coronavirus 2019 (COVID-19) pandemic for child and adolescent mental health: a narrative review to highlight clinical and research needs in the acute phase and the long return to normality. *Child and Adolescent Psychiatry and Mental Health*. https://doi.org/10.1186/s13034-020-00329-3",
+      "openalex_id": "https://openalex.org/W3024082351",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.7593446373939514
+        },
+        {
+          "name": "Child and adolescent psychiatry",
+          "score": 0.5639509558677673
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.5524175763130188
+        },
+        {
+          "name": "Psychosocial",
+          "score": 0.5126844644546509
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.47515082359313965
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Reproducible brain-wide association studies require thousands of individuals",
+      "authors": "Marek, S., Tervo‐Clemmens, B., Calabro, F. J., Montez, D. F., Kay, B. P., Hatoum, A. S., Donohue, M. R., Foran, W., Miller, R. L., Hendrickson, T., Malone, S. M., Kandala, S., Feczko, E., Miranda-Domínguez, Ó., Graham, A. M., Earl, E., Perrone, A., Cordova, M., Doyle, O., ... Moore, L. A.",
+      "year": 2022,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-022-04492-9",
+      "cited_by_count": 1813,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-022-04492-9.pdf",
+      "apa_citation": "Marek, S., Tervo‐Clemmens, B., Calabro, F. J., Montez, D. F., Kay, B. P., Hatoum, A. S., Donohue, M. R., Foran, W., Miller, R. L., Hendrickson, T., Malone, S. M., Kandala, S., Feczko, E., Miranda-Domínguez, Ó., Graham, A. M., Earl, E., Perrone, A., Cordova, M., Doyle, O., ... Moore, L. A. (2022). Reproducible brain-wide association studies require thousands of individuals. *Nature*. https://doi.org/10.1038/s41586-022-04492-9",
+      "openalex_id": "https://openalex.org/W4220838968",
+      "abstract": "Abstract Magnetic resonance imaging (MRI) has transformed our understanding of the human brain through well-replicated mapping of abilities to specific structures (for example, lesion studies) and functions 1–3 (for example, task functional MRI (fMRI)). Mental health research and care have yet to realize similar advances from MRI. A primary challenge has been replicating associations between inter-individual differences in brain structure or function and complex cognitive or mental health phenot...",
+      "concepts": [
+        {
+          "name": "Neuroimaging",
+          "score": 0.7490068674087524
+        },
+        {
+          "name": "Sample size determination",
+          "score": 0.7470398545265198
+        },
+        {
+          "name": "Replication (statistics)",
+          "score": 0.6430033445358276
+        },
+        {
+          "name": "Univariate",
+          "score": 0.598030686378479
+        },
+        {
+          "name": "Imaging genetics",
+          "score": 0.5185630917549133
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Sex and gender: modifiers of health, disease, and medicine",
+      "authors": "Mauvais‐Jarvis, F., Merz, C. N. B., Barnes, P. J., Brinton, R. D., Carrero, J. J., DeMeo, D. L., Vries, G. J. D., Epperson, C. N., Govindan, R., Klein, S. L., Lonardo, A., Maki, P. M., McCullough, L. D., Regitz‐Zagrosek, V., Regensteiner, J. G., Rubin, J. B., Sandberg, K., & Suzuki, A.",
+      "year": 2020,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(20)31561-0",
+      "cited_by_count": 1812,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673620315610/pdf",
+      "apa_citation": "Mauvais‐Jarvis, F., Merz, C. N. B., Barnes, P. J., Brinton, R. D., Carrero, J. J., DeMeo, D. L., Vries, G. J. D., Epperson, C. N., Govindan, R., Klein, S. L., Lonardo, A., Maki, P. M., McCullough, L. D., Regitz‐Zagrosek, V., Regensteiner, J. G., Rubin, J. B., Sandberg, K., & Suzuki, A. (2020). Sex and gender: modifiers of health, disease, and medicine. *The Lancet*. https://doi.org/10.1016/s0140-6736(20)31561-0",
+      "openalex_id": "https://openalex.org/W3057302762",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Disease",
+          "score": 0.7045359015464783
+        },
+        {
+          "name": "Biological sex",
+          "score": 0.6401963829994202
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6161178350448608
+        },
+        {
+          "name": "Affect (linguistics)",
+          "score": 0.6107933521270752
+        },
+        {
+          "name": "Epidemiology",
+          "score": 0.5979527235031128
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Impact of COVID-19 and lockdown on mental health of children and adolescents: A narrative review with recommendations",
+      "authors": "Singh, S., Roy, D., Sinha, K., Parveen, S., Sharma, G., & Joshi, G.",
+      "year": 2020,
+      "journal": "Psychiatry Research",
+      "doi": "https://doi.org/10.1016/j.psychres.2020.113429",
+      "cited_by_count": 1713,
+      "is_open_access": true,
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/7444649",
+      "apa_citation": "Singh, S., Roy, D., Sinha, K., Parveen, S., Sharma, G., & Joshi, G. (2020). Impact of COVID-19 and lockdown on mental health of children and adolescents: A narrative review with recommendations. *Psychiatry Research*. https://doi.org/10.1016/j.psychres.2020.113429",
+      "openalex_id": "https://openalex.org/W3081076087",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.824110746383667
+        },
+        {
+          "name": "Psychosocial",
+          "score": 0.6437066793441772
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.5724235773086548
+        },
+        {
+          "name": "Anxiety",
+          "score": 0.5554592609405518
+        },
+        {
+          "name": "Psychology",
+          "score": 0.5103644728660583
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "EANO guidelines on the diagnosis and treatment of diffuse gliomas of adulthood",
+      "authors": "Weller, M., Bent, M. J. v. d., Preusser, M., Rhun, É. L., Tonn, J. C., Minniti, G., Bendszus, M., Balañá, C., Chinot, O., Dirven, L., French, P. J., Hegi, M. E., Jakola, A. S., Platten, M., Roth, P., Rudà, R., Short, S., Smits, M., Taphoorn, M., ... Deimling, A. v.",
+      "year": 2020,
+      "journal": "Nature Reviews Clinical Oncology",
+      "doi": "https://doi.org/10.1038/s41571-020-00447-z",
+      "cited_by_count": 1667,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41571-020-00447-z.pdf",
+      "apa_citation": "Weller, M., Bent, M. J. v. d., Preusser, M., Rhun, É. L., Tonn, J. C., Minniti, G., Bendszus, M., Balañá, C., Chinot, O., Dirven, L., French, P. J., Hegi, M. E., Jakola, A. S., Platten, M., Roth, P., Rudà, R., Short, S., Smits, M., Taphoorn, M., ... Deimling, A. v. (2020). EANO guidelines on the diagnosis and treatment of diffuse gliomas of adulthood. *Nature Reviews Clinical Oncology*. https://doi.org/10.1038/s41571-020-00447-z",
+      "openalex_id": "https://openalex.org/W3110787789",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9103502631187439
+        },
+        {
+          "name": "Modalities",
+          "score": 0.6573895812034607
+        },
+        {
+          "name": "Radiation therapy",
+          "score": 0.583587646484375
+        },
+        {
+          "name": "Clinical trial",
+          "score": 0.5821866989135742
+        },
+        {
+          "name": "Pharmacotherapy",
+          "score": 0.5658196210861206
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Mental Health Surveillance Among Children — United States, 2013–2019",
+      "authors": "Bitsko, R. H., Claussen, A. H., Lichstein, J. C., Black, L. I., Jones, S. E., Danielson, M. L., Hoenig, J. M., Jack, S. P., Brody, D. J., Gyawali, S., Maenner, M. J., Warner, M., Holland, K. M., Perou, R., Crosby, A. E., Blumberg, S. J., Avenevoli, S., Kaminski, J. W., Ghandour, R. M., & Meyer, L. N.",
+      "year": 2022,
+      "journal": "MMWR Supplements",
+      "doi": "https://doi.org/10.15585/mmwr.su7102a1",
+      "cited_by_count": 1584,
+      "is_open_access": true,
+      "oa_url": "https://www.cdc.gov/mmwr/volumes/71/su/pdfs/su7102a1-H.pdf",
+      "apa_citation": "Bitsko, R. H., Claussen, A. H., Lichstein, J. C., Black, L. I., Jones, S. E., Danielson, M. L., Hoenig, J. M., Jack, S. P., Brody, D. J., Gyawali, S., Maenner, M. J., Warner, M., Holland, K. M., Perou, R., Crosby, A. E., Blumberg, S. J., Avenevoli, S., Kaminski, J. W., Ghandour, R. M., & Meyer, L. N. (2022). Mental Health Surveillance Among Children — United States, 2013–2019. *MMWR Supplements*. https://doi.org/10.15585/mmwr.su7102a1",
+      "openalex_id": "https://openalex.org/W4213436352",
+      "abstract": "Mental health encompasses a range of mental, emotional, social, and behavioral functioning and occurs along a continuum from good to poor. Previous research has documented that mental health among children and adolescents is associated with immediate and long-term physical health and chronic disease, health risk behaviors, social relationships, education, and employment. Public health surveillance of children's mental health can be used to monitor trends in prevalence across populations, increas...",
+      "concepts": [
+        {
+          "name": "Mental health",
+          "score": 0.7648463249206543
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.5459999442100525
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.5329948663711548
+        },
+        {
+          "name": "Public health",
+          "score": 0.5273217558860779
+        },
+        {
+          "name": "Suicide prevention",
+          "score": 0.5218145251274109
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The experiences of health-care providers during the COVID-19 crisis in China: a qualitative study",
+      "authors": "Liu, Q., Luo, D., Haase, J. E., Guo, Q., Wang, X. Q., Liu, S., Xia, L., Liu, Z., Yang, J., & Yang, B. X.",
+      "year": 2020,
+      "journal": "The Lancet Global Health",
+      "doi": "https://doi.org/10.1016/s2214-109x(20)30204-7",
+      "cited_by_count": 1570,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2214109X20302047/pdf",
+      "apa_citation": "Liu, Q., Luo, D., Haase, J. E., Guo, Q., Wang, X. Q., Liu, S., Xia, L., Liu, Z., Yang, J., & Yang, B. X. (2020). The experiences of health-care providers during the COVID-19 crisis in China: a qualitative study. *The Lancet Global Health*. https://doi.org/10.1016/s2214-109x(20)30204-7",
+      "openalex_id": "https://openalex.org/W3017527030",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Snowball sampling",
+          "score": 0.8644635677337646
+        },
+        {
+          "name": "Qualitative research",
+          "score": 0.6169572472572327
+        },
+        {
+          "name": "Health care",
+          "score": 0.5936325192451477
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5355818867683411
+        },
+        {
+          "name": "Nursing",
+          "score": 0.5152580738067627
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update",
+      "authors": "Schneider, B. J., Naidoo, J., Santomasso, B. D., Lacchetti, C., Adkins, S., Anadkat, M., Atkins, M. B., Brassil, K. J., Caterino, J. M., Chau, I., Davies, M. J., Ernstoff, M. S., Fecher, L., Ghosh, M., Jaiyesimi, I., Mammen, J. S., Naing, A., Nastoupil, L. J., Phillips, T., ... Porter, L. D.",
+      "year": 2021,
+      "journal": "Journal of Clinical Oncology",
+      "doi": "https://doi.org/10.1200/jco.21.01440",
+      "cited_by_count": 1543,
+      "is_open_access": true,
+      "oa_url": "https://ascopubs.org/doi/pdfdirect/10.1200/JCO.21.01440?role=tab",
+      "apa_citation": "Schneider, B. J., Naidoo, J., Santomasso, B. D., Lacchetti, C., Adkins, S., Anadkat, M., Atkins, M. B., Brassil, K. J., Caterino, J. M., Chau, I., Davies, M. J., Ernstoff, M. S., Fecher, L., Ghosh, M., Jaiyesimi, I., Mammen, J. S., Naing, A., Nastoupil, L. J., Phillips, T., ... Porter, L. D. (2021). Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update. *Journal of Clinical Oncology*. https://doi.org/10.1200/jco.21.01440",
+      "openalex_id": "https://openalex.org/W3210474759",
+      "abstract": "PURPOSE To increase awareness, outline strategies, and offer guidance on the recommended management of immune-related adverse events (irAEs) in patients treated with immune checkpoint inhibitor (ICPi) therapy. METHODS A multidisciplinary panel of medical oncology, dermatology, gastroenterology, rheumatology, pulmonology, endocrinology, neurology, hematology, emergency medicine, nursing, trialists, and advocacy experts was convened to update the guideline. Guideline development involved a systema...",
+      "concepts": [],
+      "type": "article"
+    },
+    {
+      "title": "Suicide risk and prevention during the COVID-19 pandemic",
+      "authors": "Gunnell, D., Appleby, L., Arensman, E., Hawton, K., John, A., Kapur, N., Khan, M. M., O’Connor, R. C., Pirkis, J., Appleby, L., Arensman, E., Caine, E. D., Chan, L. F., Chang, S., Chen, Y., Christensen, H., Dandona, R., Eddleston, M., Erlangsen, A., ... Gunnell, D.",
+      "year": 2020,
+      "journal": "The Lancet Psychiatry",
+      "doi": "https://doi.org/10.1016/s2215-0366(20)30171-1",
+      "cited_by_count": 1536,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2215036620301711/pdf",
+      "apa_citation": "Gunnell, D., Appleby, L., Arensman, E., Hawton, K., John, A., Kapur, N., Khan, M. M., O’Connor, R. C., Pirkis, J., Appleby, L., Arensman, E., Caine, E. D., Chan, L. F., Chang, S., Chen, Y., Christensen, H., Dandona, R., Eddleston, M., Erlangsen, A., ... Gunnell, D. (2020). Suicide risk and prevention during the COVID-19 pandemic. *The Lancet Psychiatry*. https://doi.org/10.1016/s2215-0366(20)30171-1",
+      "openalex_id": "https://openalex.org/W3017170519",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Pandemic",
+          "score": 0.6985300779342651
+        },
+        {
+          "name": "Mental health",
+          "score": 0.6409754157066345
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6115156412124634
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.5345629453659058
+        },
+        {
+          "name": "Suicide prevention",
+          "score": 0.5145835280418396
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Brain charts for the human lifespan",
+      "authors": "Bethlehem, R. A. I., Seidlitz, J., White, S. R., Vogel, J. W., Anderson, K., Adamson, C., Adler, S., Alexopoulos, G. S., Anagnostou, E., Areces-González, A., Astle, D. E., Auyeung, B., Ayub, M., Bae, J. H., Ball, G., Baron‐Cohen, S., Beare, R., Bedford, S. A., Benegal, V., ... Beyer, F.",
+      "year": 2022,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/s41586-022-04554-y",
+      "cited_by_count": 1504,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41586-022-04554-y.pdf",
+      "apa_citation": "Bethlehem, R. A. I., Seidlitz, J., White, S. R., Vogel, J. W., Anderson, K., Adamson, C., Adler, S., Alexopoulos, G. S., Anagnostou, E., Areces-González, A., Astle, D. E., Auyeung, B., Ayub, M., Bae, J. H., Ball, G., Baron‐Cohen, S., Beare, R., Bedford, S. A., Benegal, V., ... Beyer, F. (2022). Brain charts for the human lifespan. *Nature*. https://doi.org/10.1038/s41586-022-04554-y",
+      "openalex_id": "https://openalex.org/W4225246927",
+      "abstract": "Abstract Over the past few decades, neuroimaging has become a ubiquitous tool in basic research and clinical studies of the human brain. However, no reference standards currently exist to quantify individual differences in neuroimaging metrics over time, in contrast to growth charts for anthropometric traits such as height and weight 1 . Here we assemble an interactive open resource to benchmark brain morphology derived from any current or future sample of MRI data ( http://www.brainchart.io/ )....",
+      "concepts": [
+        {
+          "name": "Biology",
+          "score": 0.35597777366638184
+        },
+        {
+          "name": "Neuroscience",
+          "score": 0.3435002267360687
+        },
+        {
+          "name": "Computational biology",
+          "score": 0.34324756264686584
+        },
+        {
+          "name": "Computer science",
+          "score": 0.34062057733535767
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Genus Alistipes: Gut Bacteria With Emerging Implications to Inflammation, Cancer, and Mental Health",
+      "authors": "Parker, B. J., Wearsch, P. A., Veloo, A., & Rodriguez‐Palacios, A.",
+      "year": 2020,
+      "journal": "Frontiers in Immunology",
+      "doi": "https://doi.org/10.3389/fimmu.2020.00906",
+      "cited_by_count": 1490,
+      "is_open_access": true,
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fimmu.2020.00906/pdf",
+      "apa_citation": "Parker, B. J., Wearsch, P. A., Veloo, A., & Rodriguez‐Palacios, A. (2020). The Genus Alistipes: Gut Bacteria With Emerging Implications to Inflammation, Cancer, and Mental Health. *Frontiers in Immunology*. https://doi.org/10.3389/fimmu.2020.00906",
+      "openalex_id": "https://openalex.org/W3026296114",
+      "abstract": "<i>Alistipes</i> is a relatively new genus of bacteria isolated primarily from medical clinical samples, although at a low rate compared to other genus members of the <i>Bacteroidetes</i> phylum, which are highly relevant in dysbiosis and disease. According to the taxonomy database at The National Center for Biotechnology Information, the genus consists of 13 species: <i>Alistipes finegoldii, Alistipes putredinis, Alistipes onderdonkii, Alistipes shahii, Alistipes indistinctus, Alistipes senegal...",
+      "concepts": [
+        {
+          "name": "Biology",
+          "score": 0.6964942216873169
+        },
+        {
+          "name": "Dysbiosis",
+          "score": 0.6336551308631897
+        },
+        {
+          "name": "Bacteroidetes",
+          "score": 0.543769121170044
+        },
+        {
+          "name": "Microbiome",
+          "score": 0.32655683159828186
+        },
+        {
+          "name": "Bioinformatics",
+          "score": 0.24807727336883545
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Spatial, temporal, and demographic patterns in prevalence of smoking tobacco use and attributable disease burden in 204 countries and territories, 1990–2019: a systematic analysis from the Global Burden of Disease Study 2019",
+      "authors": "Reitsma, M. B., Kendrick, P., Ababneh, E., Abbafati, C., Abbasi‐Kangevari, M., Abdoli, A., Abedi, A., Abhilash, E. S., Abila, D. B., Aboyans, V., Abu-Rmeileh, N. M., Adebayo, O., Advani, S. M., Aghaali, M., Ahinkorah, B. O., Ahmad, S., Ahmadi, K., Ahmed, H., Aji, B., ... Akunna, C. J.",
+      "year": 2021,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(21)01169-7",
+      "cited_by_count": 1478,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673621011697/pdf",
+      "apa_citation": "Reitsma, M. B., Kendrick, P., Ababneh, E., Abbafati, C., Abbasi‐Kangevari, M., Abdoli, A., Abedi, A., Abhilash, E. S., Abila, D. B., Aboyans, V., Abu-Rmeileh, N. M., Adebayo, O., Advani, S. M., Aghaali, M., Ahinkorah, B. O., Ahmad, S., Ahmadi, K., Ahmed, H., Aji, B., ... Akunna, C. J. (2021). Spatial, temporal, and demographic patterns in prevalence of smoking tobacco use and attributable disease burden in 204 countries and territories, 1990–2019: a systematic analysis from the Global Burden of Disease Study 2019. *The Lancet*. https://doi.org/10.1016/s0140-6736(21)01169-7",
+      "openalex_id": "https://openalex.org/W3169262929",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.8018593192100525
+        },
+        {
+          "name": "Tobacco control",
+          "score": 0.6994685530662537
+        },
+        {
+          "name": "Disease burden",
+          "score": 0.6331768035888672
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.6221006512641907
+        },
+        {
+          "name": "Burden of disease",
+          "score": 0.578964114189148
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Prevalence and socio-demographic correlates of psychological health problems in Chinese adolescents during the outbreak of COVID-19",
+      "authors": "Zhou, S., Zhang, L., Wang, L., Guo, Z., Wang, J., Chen, J., Liu, M., Chen, X., & Chen, J.",
+      "year": 2020,
+      "journal": "European Child & Adolescent Psychiatry",
+      "doi": "https://doi.org/10.1007/s00787-020-01541-4",
+      "cited_by_count": 1475,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00787-020-01541-4.pdf",
+      "apa_citation": "Zhou, S., Zhang, L., Wang, L., Guo, Z., Wang, J., Chen, J., Liu, M., Chen, X., & Chen, J. (2020). Prevalence and socio-demographic correlates of psychological health problems in Chinese adolescents during the outbreak of COVID-19. *European Child & Adolescent Psychiatry*. https://doi.org/10.1007/s00787-020-01541-4",
+      "openalex_id": "https://openalex.org/W3021560368",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Anxiety",
+          "score": 0.8119642734527588
+        },
+        {
+          "name": "Clinical psychology",
+          "score": 0.558103084564209
+        },
+        {
+          "name": "Patient Health Questionnaire",
+          "score": 0.5543691515922546
+        },
+        {
+          "name": "Mental health",
+          "score": 0.5334838628768921
+        },
+        {
+          "name": "Psychiatry",
+          "score": 0.5082125663757324
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Basic psychological need theory: Advancements, critical themes, and future directions",
+      "authors": "Vansteenkiste, M., Ryan, R. M., & Soenens, B.",
+      "year": 2020,
+      "journal": "Motivation and Emotion",
+      "doi": "https://doi.org/10.1007/s11031-019-09818-1",
+      "cited_by_count": 1460,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11031-019-09818-1.pdf",
+      "apa_citation": "Vansteenkiste, M., Ryan, R. M., & Soenens, B. (2020). Basic psychological need theory: Advancements, critical themes, and future directions. *Motivation and Emotion*. https://doi.org/10.1007/s11031-019-09818-1",
+      "openalex_id": "https://openalex.org/W3001065916",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychology",
+          "score": 0.8123471736907959
+        },
+        {
+          "name": "Cognitive psychology",
+          "score": 0.4212941825389862
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.3648228645324707
+        },
+        {
+          "name": "Cognitive science",
+          "score": 0.33139610290527344
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Behavioral and Emotional Disorders in Children during the COVID-19 Epidemic",
+      "authors": "Jiao, W., Wang, L. N., Liu, J., Fang, S. F., Jiao, F. Y., Pettoello‐Mantovani, M., & Somekh, E.",
+      "year": 2020,
+      "journal": "The Journal of Pediatrics",
+      "doi": "https://doi.org/10.1016/j.jpeds.2020.03.013",
+      "cited_by_count": 1458,
+      "is_open_access": true,
+      "oa_url": "http://www.jpeds.com/article/S002234762030336X/pdf",
+      "apa_citation": "Jiao, W., Wang, L. N., Liu, J., Fang, S. F., Jiao, F. Y., Pettoello‐Mantovani, M., & Somekh, E. (2020). Behavioral and Emotional Disorders in Children during the COVID-19 Epidemic. *The Journal of Pediatrics*. https://doi.org/10.1016/j.jpeds.2020.03.013",
+      "openalex_id": "https://openalex.org/W3014138269",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.6716848611831665
+        },
+        {
+          "name": "Scopus",
+          "score": 0.615577220916748
+        },
+        {
+          "name": "China",
+          "score": 0.5970187783241272
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.5512319207191467
+        },
+        {
+          "name": "Outbreak",
+          "score": 0.5210461020469666
+        }
+      ],
+      "type": "editorial"
+    },
+    {
+      "title": "Functional Fear Predicts Public Health Compliance in the COVID-19 Pandemic",
+      "authors": "Harper, C. A., Satchell, L., Fido, D., & Latzman, R. D.",
+      "year": 2020,
+      "journal": "International Journal of Mental Health and Addiction",
+      "doi": "https://doi.org/10.1007/s11469-020-00281-5",
+      "cited_by_count": 1455,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11469-020-00281-5.pdf",
+      "apa_citation": "Harper, C. A., Satchell, L., Fido, D., & Latzman, R. D. (2020). Functional Fear Predicts Public Health Compliance in the COVID-19 Pandemic. *International Journal of Mental Health and Addiction*. https://doi.org/10.1007/s11469-020-00281-5",
+      "openalex_id": "https://openalex.org/W3017894014",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Health psychology",
+          "score": 0.7953375577926636
+        },
+        {
+          "name": "Public health",
+          "score": 0.759701132774353
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.7097058892250061
+        },
+        {
+          "name": "Framing (construction)",
+          "score": 0.5167405009269714
+        },
+        {
+          "name": "Government (linguistics)",
+          "score": 0.5012598037719727
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "How Structural Racism Works — Racist Policies as a Root Cause of U.S. Racial Health Inequities",
+      "authors": "Bailey, Z., Feldman, J. M., & Bassett, M. T.",
+      "year": 2020,
+      "journal": "New England Journal of Medicine",
+      "doi": "https://doi.org/10.1056/nejmms2025396",
+      "cited_by_count": 1443,
+      "is_open_access": true,
+      "oa_url": "https://www.nejm.org/doi/pdf/10.1056/NEJMms2025396?articleTools=true",
+      "apa_citation": "Bailey, Z., Feldman, J. M., & Bassett, M. T. (2020). How Structural Racism Works — Racist Policies as a Root Cause of U.S. Racial Health Inequities. *New England Journal of Medicine*. https://doi.org/10.1056/nejmms2025396",
+      "openalex_id": "https://openalex.org/W3111105858",
+      "abstract": "In the 5 years since one of us published \"#Black LivesMatter -A Challenge to the Medical and Public Health Communities\" in the Journal, 1 we have seen a sea change in the recognition of racism as a durable feature of U.S. society and of its high cost in Black lives.Elected officials, corporate leaders, and academics alike use the slogan \"Black Lives Matter,\" which has also been widely adopted by members of the public, who by the millions protested the extrajudicial killing of George Floyd. 2 Wit...",
+      "concepts": [
+        {
+          "name": "Racism",
+          "score": 0.8885749578475952
+        },
+        {
+          "name": "Sociology",
+          "score": 0.5274192094802856
+        },
+        {
+          "name": "Criminology",
+          "score": 0.503940999507904
+        },
+        {
+          "name": "Population",
+          "score": 0.420653760433197
+        },
+        {
+          "name": "Political science",
+          "score": 0.3896973729133606
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "COVID-19, school closures, and child poverty: a social crisis in the making",
+      "authors": "Lancker, W. V., & Parolin, Z.",
+      "year": 2020,
+      "journal": "The Lancet Public Health",
+      "doi": "https://doi.org/10.1016/s2468-2667(20)30084-0",
+      "cited_by_count": 1425,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S2468266720300840/pdf",
+      "apa_citation": "Lancker, W. V., & Parolin, Z. (2020). COVID-19, school closures, and child poverty: a social crisis in the making. *The Lancet Public Health*. https://doi.org/10.1016/s2468-2667(20)30084-0",
+      "openalex_id": "https://openalex.org/W3014463639",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Poverty",
+          "score": 0.6989749670028687
+        },
+        {
+          "name": "Scopus",
+          "score": 0.5386114120483398
+        },
+        {
+          "name": "Globe",
+          "score": 0.5253250598907471
+        },
+        {
+          "name": "Social distance",
+          "score": 0.5172289609909058
+        },
+        {
+          "name": "Political science",
+          "score": 0.46316492557525635
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The World Health Organization (WHO) approach to healthy ageing",
+      "authors": "Rudnicka, E., Napierała, P., Podfigurna, A., Męczekalski, B., Smolarczyk, R., & Grymowicz, M.",
+      "year": 2020,
+      "journal": "Maturitas",
+      "doi": "https://doi.org/10.1016/j.maturitas.2020.05.018",
+      "cited_by_count": 1415,
+      "is_open_access": true,
+      "oa_url": "http://www.maturitas.org/article/S0378512220302826/pdf",
+      "apa_citation": "Rudnicka, E., Napierała, P., Podfigurna, A., Męczekalski, B., Smolarczyk, R., & Grymowicz, M. (2020). The World Health Organization (WHO) approach to healthy ageing. *Maturitas*. https://doi.org/10.1016/j.maturitas.2020.05.018",
+      "openalex_id": "https://openalex.org/W3032592468",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Healthy ageing",
+          "score": 0.7741186618804932
+        },
+        {
+          "name": "Population ageing",
+          "score": 0.6713502407073975
+        },
+        {
+          "name": "Active ageing",
+          "score": 0.6044901013374329
+        },
+        {
+          "name": "Action plan",
+          "score": 0.579856276512146
+        },
+        {
+          "name": "Medicine",
+          "score": 0.57625412940979
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Ranking the effectiveness of worldwide COVID-19 government interventions",
+      "authors": "Haug, N., Geyrhofer, L., Londei, A., Dervić, E., Desvars-Larrive, A., Loreto, V., Pinior, B., Thurner, S., & Klimek, P.",
+      "year": 2020,
+      "journal": "Nature Human Behaviour",
+      "doi": "https://doi.org/10.1038/s41562-020-01009-0",
+      "cited_by_count": 1405,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41562-020-01009-0.pdf",
+      "apa_citation": "Haug, N., Geyrhofer, L., Londei, A., Dervić, E., Desvars-Larrive, A., Loreto, V., Pinior, B., Thurner, S., & Klimek, P. (2020). Ranking the effectiveness of worldwide COVID-19 government interventions. *Nature Human Behaviour*. https://doi.org/10.1038/s41562-020-01009-0",
+      "openalex_id": "https://openalex.org/W3106386073",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.6978329420089722
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6257123947143555
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.5899560451507568
+        },
+        {
+          "name": "Ranking (information retrieval)",
+          "score": 0.5816660523414612
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.5173599123954773
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Depression, Anxiety and Stress during COVID-19: Associations with Changes in Physical Activity, Sleep, Tobacco and Alcohol Use in Australian Adults",
+      "authors": "Stanton, R., To, Q. G., Khalesi, S., Williams, S. L., Alley, S., Thwaite, T. L., Fenning, A., & Vandelanotte, C.",
+      "year": 2020,
+      "journal": "International Journal of Environmental Research and Public Health",
+      "doi": "https://doi.org/10.3390/ijerph17114065",
+      "cited_by_count": 1401,
+      "is_open_access": true,
+      "oa_url": "https://www.mdpi.com/1660-4601/17/11/4065/pdf?version=1591509300",
+      "apa_citation": "Stanton, R., To, Q. G., Khalesi, S., Williams, S. L., Alley, S., Thwaite, T. L., Fenning, A., & Vandelanotte, C. (2020). Depression, Anxiety and Stress during COVID-19: Associations with Changes in Physical Activity, Sleep, Tobacco and Alcohol Use in Australian Adults. *International Journal of Environmental Research and Public Health*. https://doi.org/10.3390/ijerph17114065",
+      "openalex_id": "https://openalex.org/W3033503208",
+      "abstract": "The novel coronavirus (COVID-19) has enforced dramatic changes to daily living including economic and health impacts. Evidence for the impact of these changes on our physical and mental health and health behaviors is limited. We examined the associations between psychological distress and changes in selected health behaviors since the onset of COVID-19 in Australia. An online survey was distributed in April 2020 and included measures of depression, anxiety, stress, physical activity, sleep, alco...",
+      "concepts": [
+        {
+          "name": "Anxiety",
+          "score": 0.7831841707229614
+        },
+        {
+          "name": "Depression (economics)",
+          "score": 0.6180823445320129
+        },
+        {
+          "name": "Mental health",
+          "score": 0.5413545966148376
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.5302823185920715
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5243611335754395
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Changes in physical activity and sedentary behaviours from before to during the COVID-19 pandemic lockdown: a systematic review",
+      "authors": "Stockwell, S., Trott, M., Tully, M. A., Shin, J. I., Barnett, Y., Butler, L. T., McDermott, D. T., Schuch, F. B., & Smith, L.",
+      "year": 2021,
+      "journal": "BMJ Open Sport & Exercise Medicine",
+      "doi": "https://doi.org/10.1136/bmjsem-2020-000960",
+      "cited_by_count": 1378,
+      "is_open_access": true,
+      "oa_url": "https://bmjopensem.bmj.com/content/bmjosem/7/1/e000960.full.pdf",
+      "apa_citation": "Stockwell, S., Trott, M., Tully, M. A., Shin, J. I., Barnett, Y., Butler, L. T., McDermott, D. T., Schuch, F. B., & Smith, L. (2021). Changes in physical activity and sedentary behaviours from before to during the COVID-19 pandemic lockdown: a systematic review. *BMJ Open Sport & Exercise Medicine*. https://doi.org/10.1136/bmjsem-2020-000960",
+      "openalex_id": "https://openalex.org/W3128856334",
+      "abstract": "Objective In March 2020, several countries banned unnecessary outdoor activities during COVID-19, commonly called ‘lockdowns. These lockdowns have the potential to impact associated levels of physical activity and sedentary behaviour. Given the numerous health outcomes associated with physical activity and sedentary behaviour, the aim of this review was to summarise literature that investigated differences in physical activity and sedentary behaviour before vs during the COVID-19 lockdown. Desig...",
+      "concepts": [
+        {
+          "name": "Physical activity",
+          "score": 0.7591284513473511
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.6221930384635925
+        },
+        {
+          "name": "Psychological intervention",
+          "score": 0.5739727020263672
+        },
+        {
+          "name": "Pandemic",
+          "score": 0.5190373063087463
+        },
+        {
+          "name": "Sedentary lifestyle",
+          "score": 0.5133060812950134
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "CDC Clinical Practice Guideline for Prescribing Opioids for Pain<b>—</b>United States, 2022",
+      "authors": "Dowell, D., Ragan, K., Jones, C. M., Baldwin, G., & Chou, R.",
+      "year": 2022,
+      "journal": "MMWR Recommendations and Reports",
+      "doi": "https://doi.org/10.15585/mmwr.rr7103a1",
+      "cited_by_count": 1353,
+      "is_open_access": true,
+      "oa_url": "https://www.cdc.gov/mmwr/volumes/71/rr/pdfs/rr7103a1-H.pdf",
+      "apa_citation": "Dowell, D., Ragan, K., Jones, C. M., Baldwin, G., & Chou, R. (2022). CDC Clinical Practice Guideline for Prescribing Opioids for Pain<b>—</b>United States, 2022. *MMWR Recommendations and Reports*. https://doi.org/10.15585/mmwr.rr7103a1",
+      "openalex_id": "https://openalex.org/W4308369850",
+      "abstract": "This guideline provides recommendations for clinicians providing pain care, including those prescribing opioids, for outpatients aged ≥18 years. It updates the CDC Guideline for Prescribing Opioids for Chronic Pain - United States, 2016 (MMWR Recomm Rep 2016;65[No. RR-1]:1-49) and includes recommendations for managing acute (duration of <1 month), subacute (duration of 1-3 months), and chronic (duration of >3 months) pain. The recommendations do not apply to pain related to sickle cell disease o...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9039969444274902
+        },
+        {
+          "name": "Guideline",
+          "score": 0.867327094078064
+        },
+        {
+          "name": "Chronic pain",
+          "score": 0.5883464217185974
+        },
+        {
+          "name": "Medical prescription",
+          "score": 0.5304837822914124
+        },
+        {
+          "name": "Family medicine",
+          "score": 0.4912659525871277
+        }
+      ],
+      "type": "article"
+    }
+  ]
+}

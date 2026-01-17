@@ -1,0 +1,3588 @@
+{
+  "query": "behavioral economics decision",
+  "total_count": 6637,
+  "page": 1,
+  "per_page": 100,
+  "total_pages": 67,
+  "search_date": "2026-01-17T13:20:24.003669",
+  "filters": {
+    "concept": null,
+    "concepts": null,
+    "from_year": 1980,
+    "to_year": null,
+    "cited_by_count": ">200",
+    "open_access": false,
+    "peer_reviewed": false,
+    "type": null
+  },
+  "results": [
+    {
+      "title": "Fitting Linear Mixed-Effects Models Using<b>lme4</b>",
+      "authors": "Bates, D. M., Mächler, M., Bolker, B. M., & Walker, S.",
+      "year": 2015,
+      "journal": "Journal of Statistical Software",
+      "doi": "https://doi.org/10.18637/jss.v067.i01",
+      "cited_by_count": 79471,
+      "is_open_access": true,
+      "oa_url": "https://www.jstatsoft.org/index.php/jss/article/view/v067i01/v67i01.pdf",
+      "apa_citation": "Bates, D. M., Mächler, M., Bolker, B. M., & Walker, S. (2015). Fitting Linear Mixed-Effects Models Using<b>lme4</b>. *Journal of Statistical Software*. https://doi.org/10.18637/jss.v067.i01",
+      "openalex_id": "https://openalex.org/W1951724000",
+      "abstract": "Maximum likelihood or restricted maximum likelihood (REML) estimates of the parameters in linear mixed-effects models can be determined using the lmer function in the lme4 package for R. As for most model-fitting functions in R, the model is described in an lmer call by a formula, in this case including both fixed- and random-effects terms. The formula and data together determine a numerical representation of the model from which the profiled deviance or the profiled REML criterion can be evalua...",
+      "concepts": [
+        {
+          "name": "Restricted maximum likelihood",
+          "score": 0.8522703647613525
+        },
+        {
+          "name": "Deviance (statistics)",
+          "score": 0.82362961769104
+        },
+        {
+          "name": "Mixed model",
+          "score": 0.6247803568840027
+        },
+        {
+          "name": "Smoothing",
+          "score": 0.5928418040275574
+        },
+        {
+          "name": "Applied mathematics",
+          "score": 0.5896173715591431
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Development and Distortion of Malaysian Public- Private Partnerships: Patronage, Privatised Profits and Pitfalls DOI: 10.1111/j.1467- 8500.2009.00655.x",
+      "authors": "Beh, L.",
+      "year": 2010,
+      "journal": "Intellectum (Universidad de La Sabana)",
+      "doi": "https://doi.org/10.1111/j.1467-",
+      "cited_by_count": 16137,
+      "is_open_access": true,
+      "oa_url": "http://civis.se/Cifras-de-la-situacion-de-los-y",
+      "apa_citation": "Beh, L. (2010). Development and Distortion of Malaysian Public- Private Partnerships: Patronage, Privatised Profits and Pitfalls DOI: 10.1111/j.1467- 8500.2009.00655.x. *Intellectum (Universidad de La Sabana)*. https://doi.org/10.1111/j.1467-",
+      "openalex_id": "https://openalex.org/W1797402740",
+      "abstract": "[EN] This paper investigates how ownership affects the investment-cash flow sensitivityby taking into account the non-linearities of ownership with respect to firmvalue, and using a free cash flow index and a criterion for financial constraintsto disentangle underinvestment and overinvestment. Interesting results are pro-vided by estimating using the Generalized Method of Moments to eliminate theendogeneity problem. The alignment of interests between owners and managersand the monitoring by conc...",
+      "concepts": [
+        {
+          "name": "Distortion (music)",
+          "score": 0.6107169389724731
+        },
+        {
+          "name": "Business",
+          "score": 0.5136079788208008
+        },
+        {
+          "name": "Economics",
+          "score": 0.43465837836265564
+        },
+        {
+          "name": "Finance",
+          "score": 0.4195302128791809
+        },
+        {
+          "name": "Accounting",
+          "score": 0.3663935661315918
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Dynamic capabilities: what are they?",
+      "authors": "Eisenhardt, K. M., & Martin, J. A.",
+      "year": 2000,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/1097-0266(200010/11)21:10/11<1105::aid-smj133>3.0.co;2-e",
+      "cited_by_count": 14046,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/1097-0266%28200010/11%2921%3A10/11%3C1105%3A%3AAID-SMJ133%3E3.0.CO%3B2-E",
+      "apa_citation": "Eisenhardt, K. M., & Martin, J. A. (2000). Dynamic capabilities: what are they?. *Strategic Management Journal*. https://doi.org/10.1002/1097-0266(200010/11)21:10/11<1105::aid-smj133>3.0.co;2-e",
+      "openalex_id": "https://openalex.org/W2089402107",
+      "abstract": "This paper focuses on dynamic capabilities and, more generally, the resource-based view of the firm. We argue that dynamic capabilities are a set of specific and identifiable processes such as product development, strategic decision making, and alliancing. They are neither vague nor tautological. Although dynamic capabilities are idiosyncratic in their details and path dependent in their emergence, they have significant commonalities across firms (popularly termed 'best practice'). This suggests...",
+      "concepts": [
+        {
+          "name": "Dynamic capabilities",
+          "score": 0.9030559062957764
+        },
+        {
+          "name": "Leverage (statistics)",
+          "score": 0.6466384530067444
+        },
+        {
+          "name": "Dynamic decision-making",
+          "score": 0.504149317741394
+        },
+        {
+          "name": "Resource (disambiguation)",
+          "score": 0.4501587450504303
+        },
+        {
+          "name": "Industrial organization",
+          "score": 0.4436870515346527
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global, regional, and national incidence, prevalence, and years lived with disability for 354 diseases and injuries for 195 countries and territories, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017",
+      "authors": "James, S. L., Abate, D., Abate, K. H., Abay, S. M., Abbafati, C., Abbasi, N., Abbastabar, H., Abd-Allah, F., Abdela, J., Abdelalim, A., Abdollahpour, I., Abdulkader, R. S., Zegeye, A., Abera, S. F., Abil, O. Z., Abraha, H. N., Abu‐Raddad, L. J., Abu-Rmeileh, N. M. E., Accrombessi, M., ... Acharya, D.",
+      "year": 2018,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(18)32279-7",
+      "cited_by_count": 13507,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673618322797/pdf",
+      "apa_citation": "James, S. L., Abate, D., Abate, K. H., Abay, S. M., Abbafati, C., Abbasi, N., Abbastabar, H., Abd-Allah, F., Abdela, J., Abdelalim, A., Abdollahpour, I., Abdulkader, R. S., Zegeye, A., Abera, S. F., Abil, O. Z., Abraha, H. N., Abu‐Raddad, L. J., Abu-Rmeileh, N. M. E., Accrombessi, M., ... Acharya, D. (2018). Global, regional, and national incidence, prevalence, and years lived with disability for 354 diseases and injuries for 195 countries and territories, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017. *The Lancet*. https://doi.org/10.1016/s0140-6736(18)32279-7",
+      "openalex_id": "https://openalex.org/W2912654919",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Incidence (geometry)",
+          "score": 0.7433581948280334
+        },
+        {
+          "name": "Burden of disease",
+          "score": 0.5724391937255859
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5583836436271667
+        },
+        {
+          "name": "Disease",
+          "score": 0.4724835753440857
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.4570673704147339
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global, regional, and national incidence, prevalence, and years lived with disability for 328 diseases and injuries for 195 countries, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016",
+      "authors": "Vos, T., Abajobir, A. A., Abate, K. H., Abbafati, C., Abbas, K., Abd-Allah, F., Abdulkader, R. S., Abdulle, A., Abebo, T. A., Abera, S. F., Aboyans, V., Abu‐Raddad, L. J., Ackerman, I. N., Adamu, A. A., Adetokunboh, O., Afarideh, M., Afshin, A., Agarwal, S., Aggarwal, R., ... Agrawal, A.",
+      "year": 2017,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(17)32154-2",
+      "cited_by_count": 13275,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673617321542/pdf",
+      "apa_citation": "Vos, T., Abajobir, A. A., Abate, K. H., Abbafati, C., Abbas, K., Abd-Allah, F., Abdulkader, R. S., Abdulle, A., Abebo, T. A., Abera, S. F., Aboyans, V., Abu‐Raddad, L. J., Ackerman, I. N., Adamu, A. A., Adetokunboh, O., Afarideh, M., Afshin, A., Agarwal, S., Aggarwal, R., ... Agrawal, A. (2017). Global, regional, and national incidence, prevalence, and years lived with disability for 328 diseases and injuries for 195 countries, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016. *The Lancet*. https://doi.org/10.1016/s0140-6736(17)32154-2",
+      "openalex_id": "https://openalex.org/W2751884637",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Incidence (geometry)",
+          "score": 0.7112920880317688
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6231419444084167
+        },
+        {
+          "name": "Burden of disease",
+          "score": 0.5833873748779297
+        },
+        {
+          "name": "Disease",
+          "score": 0.5236461162567139
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.4794853627681732
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Least angle regression",
+      "authors": "Efron, B., Hastie, T., Johnstone, I. M., & Tibshirani, R.",
+      "year": 2004,
+      "journal": "The Annals of Statistics",
+      "doi": "https://doi.org/10.1214/009053604000000067",
+      "cited_by_count": 9355,
+      "is_open_access": true,
+      "oa_url": "https://projecteuclid.org/journals/annals-of-statistics/volume-32/issue-2/Least-angle-regression/10.1214/009053604000000067.pdf",
+      "apa_citation": "Efron, B., Hastie, T., Johnstone, I. M., & Tibshirani, R. (2004). Least angle regression. *The Annals of Statistics*. https://doi.org/10.1214/009053604000000067",
+      "openalex_id": "https://openalex.org/W2063978378",
+      "abstract": "The purpose of model selection algorithms such as All Subsets, Forward Selection and Backward Elimination is to choose a linear model on the basis of the same set of data to which the model will be applied. Typically we have available a large collection of possible covariates from which we hope to select a parsimonious set for the efficient prediction of a response variable. Least Angle Regression (LARS), a new model selection algorithm, is a useful and less greedy version of traditional forward...",
+      "concepts": [
+        {
+          "name": "Lasso (programming language)",
+          "score": 0.7148442268371582
+        },
+        {
+          "name": "Ordinary least squares",
+          "score": 0.6799951791763306
+        },
+        {
+          "name": "Mathematics",
+          "score": 0.5967425107955933
+        },
+        {
+          "name": "Algorithm",
+          "score": 0.5062398314476013
+        },
+        {
+          "name": "Selection (genetic algorithm)",
+          "score": 0.5050309300422668
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Reinforcement Learning: A Survey",
+      "authors": "Kaelbling, L. P., Littman, M. L., & Moore, A.",
+      "year": 1996,
+      "journal": "Journal of Artificial Intelligence Research",
+      "doi": "https://doi.org/10.1613/jair.301",
+      "cited_by_count": 8577,
+      "is_open_access": true,
+      "oa_url": "https://www.jair.org/index.php/jair/article/download/10166/24110",
+      "apa_citation": "Kaelbling, L. P., Littman, M. L., & Moore, A. (1996). Reinforcement Learning: A Survey. *Journal of Artificial Intelligence Research*. https://doi.org/10.1613/jair.301",
+      "openalex_id": "https://openalex.org/W2107726111",
+      "abstract": "This paper surveys the field of reinforcement learning from a computer-science perspective. It is written to be accessible to researchers familiar with machine learning. Both the historical basis of the field and a broad selection of current work are summarized. Reinforcement learning is the problem faced by an agent that learns behavior through trial-and-error interactions with a dynamic environment. The work described here has a resemblance to work in psychology, but differs considerably in th...",
+      "concepts": [
+        {
+          "name": "Reinforcement learning",
+          "score": 0.8780721426010132
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6580080986022949
+        },
+        {
+          "name": "Reinforcement",
+          "score": 0.5217393636703491
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5168231129646301
+        },
+        {
+          "name": "Markov decision process",
+          "score": 0.5127854943275452
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global, regional, and national age-sex-specific mortality for 282 causes of death in 195 countries and territories, 1980–2017: a systematic analysis for the Global Burden of Disease Study 2017",
+      "authors": "Roth, G. A., Abate, D., Abate, K. H., Abay, S. M., Abbafati, C., Abbasi, N., Abbastabar, H., Abd-Allah, F., Abdela, J., Abdelalim, A., Abdollahpour, I., Abdulkader, R. S., Abebe, H. T., Abebe, M., Zegeye, A., Abejie, A. N., Abera, S. F., Abil, O. Z., Abraha, H. N., ... Roba, A. A.",
+      "year": 2018,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(18)32203-7",
+      "cited_by_count": 8370,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673618322037/pdf",
+      "apa_citation": "Roth, G. A., Abate, D., Abate, K. H., Abay, S. M., Abbafati, C., Abbasi, N., Abbastabar, H., Abd-Allah, F., Abdela, J., Abdelalim, A., Abdollahpour, I., Abdulkader, R. S., Abebe, H. T., Abebe, M., Zegeye, A., Abejie, A. N., Abera, S. F., Abil, O. Z., Abraha, H. N., ... Roba, A. A. (2018). Global, regional, and national age-sex-specific mortality for 282 causes of death in 195 countries and territories, 1980–2017: a systematic analysis for the Global Burden of Disease Study 2017. *The Lancet*. https://doi.org/10.1016/s0140-6736(18)32203-7",
+      "openalex_id": "https://openalex.org/W2899736836",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Verbal autopsy",
+          "score": 0.6028820276260376
+        },
+        {
+          "name": "Cause of death",
+          "score": 0.5600994229316711
+        },
+        {
+          "name": "Demography",
+          "score": 0.5477931499481201
+        },
+        {
+          "name": "Estimation",
+          "score": 0.5269306898117065
+        },
+        {
+          "name": "Population",
+          "score": 0.5100627541542053
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "EFFECTS OF BIODIVERSITY ON ECOSYSTEM FUNCTIONING: A CONSENSUS OF CURRENT KNOWLEDGE",
+      "authors": "Hooper, D. U., Chapin, F. S., Ewel, J. J., Hector, A., Inchausti, P., Lavorel, S., Lawton, J. H., Lodge, D. M., Loreau, M., Naeem, S., Schmid, B., Setälä, H., Symstad, A. J., Vandermeer, J., & Wardle, D. A.",
+      "year": 2005,
+      "journal": "Ecological Monographs",
+      "doi": "https://doi.org/10.1890/04-0922",
+      "cited_by_count": 7753,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1890/04-0922",
+      "apa_citation": "Hooper, D. U., Chapin, F. S., Ewel, J. J., Hector, A., Inchausti, P., Lavorel, S., Lawton, J. H., Lodge, D. M., Loreau, M., Naeem, S., Schmid, B., Setälä, H., Symstad, A. J., Vandermeer, J., & Wardle, D. A. (2005). EFFECTS OF BIODIVERSITY ON ECOSYSTEM FUNCTIONING: A CONSENSUS OF CURRENT KNOWLEDGE. *Ecological Monographs*. https://doi.org/10.1890/04-0922",
+      "openalex_id": "https://openalex.org/W2103317434",
+      "abstract": "33 pages",
+      "concepts": [
+        {
+          "name": "Biodiversity",
+          "score": 0.7531918287277222
+        },
+        {
+          "name": "Ecosystem",
+          "score": 0.7380067110061646
+        },
+        {
+          "name": "Ecosystem services",
+          "score": 0.6221842765808105
+        },
+        {
+          "name": "Ecology",
+          "score": 0.5965970158576965
+        },
+        {
+          "name": "Environmental resource management",
+          "score": 0.5403708219528198
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The economic institutions of capitalism firms, markets, relational contracting",
+      "authors": "Williamson, O. E.",
+      "year": 1987,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 7348,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Williamson, O. E. (1987). The economic institutions of capitalism firms, markets, relational contracting. *Unknown Source*.",
+      "openalex_id": "https://openalex.org/W3122093892",
+      "abstract": "This study is based on the belief that economic organization is shaped by transaction cost economizing decisions. It sets out the basic principles of transaction cost economics, applies the basic arguments to economic institutions, and develops public policy implications. Any issue that arises, or can be recast as a matter of contracting, is usefully examined in terms of transaction costs. Transaction cost economics maintains that governance of contractual relations is mainly achieved through in...",
+      "concepts": [
+        {
+          "name": "Opportunism",
+          "score": 0.871970534324646
+        },
+        {
+          "name": "Transaction cost",
+          "score": 0.7816787958145142
+        },
+        {
+          "name": "Corporate governance",
+          "score": 0.6299139857292175
+        },
+        {
+          "name": "Bounded rationality",
+          "score": 0.6080009937286377
+        },
+        {
+          "name": "New institutional economics",
+          "score": 0.5918333530426025
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Simple statistical gradient-following algorithms for connectionist reinforcement learning",
+      "authors": "Williams, R. J.",
+      "year": 1992,
+      "journal": "Machine Learning",
+      "doi": "https://doi.org/10.1007/bf00992696",
+      "cited_by_count": 7334,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/BF00992696.pdf",
+      "apa_citation": "Williams, R. J. (1992). Simple statistical gradient-following algorithms for connectionist reinforcement learning. *Machine Learning*. https://doi.org/10.1007/bf00992696",
+      "openalex_id": "https://openalex.org/W2119717200",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Reinforcement learning",
+          "score": 0.8258216977119446
+        },
+        {
+          "name": "Connectionism",
+          "score": 0.7855746746063232
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6905362606048584
+        },
+        {
+          "name": "Simple (philosophy)",
+          "score": 0.5880454182624817
+        },
+        {
+          "name": "Reinforcement",
+          "score": 0.5560203194618225
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Planetary Boundaries: Exploring the Safe Operating Space for Humanity",
+      "authors": "Rockström, J., Steffen, W., Noone, K. J., Persson, Å., Chapin, F. S., Lambin, É. F., Lenton, T. M., Scheffer, M., Folke, C., Schellnhuber, H. J., Nykvist, B., Wit, C. A. d., Hughes, T. P., Leeuw, S. v. d., Rodhe, H., Sörlin, S., Snyder, P. K., Costanza, R., Svedin, U., ... Falkenmark, M.",
+      "year": 2009,
+      "journal": "Ecology and Society",
+      "doi": "https://doi.org/10.5751/es-03180-140232",
+      "cited_by_count": 6817,
+      "is_open_access": true,
+      "oa_url": "https://www.ecologyandsociety.org/vol14/iss2/art32/ES-2009-3180.pdf",
+      "apa_citation": "Rockström, J., Steffen, W., Noone, K. J., Persson, Å., Chapin, F. S., Lambin, É. F., Lenton, T. M., Scheffer, M., Folke, C., Schellnhuber, H. J., Nykvist, B., Wit, C. A. d., Hughes, T. P., Leeuw, S. v. d., Rodhe, H., Sörlin, S., Snyder, P. K., Costanza, R., Svedin, U., ... Falkenmark, M. (2009). Planetary Boundaries: Exploring the Safe Operating Space for Humanity. *Ecology and Society*. https://doi.org/10.5751/es-03180-140232",
+      "openalex_id": "https://openalex.org/W2105414963",
+      "abstract": "\"Anthropogenic pressures on the Earth System have reached a scale where abrupt global environmental change can no longer be excluded. We propose a new approach to global sustainability in which we define planetary boundaries within which we expect that humanity can operate safely. Transgressing one or more planetary boundaries may be deleterious or even catastrophic due to the risk of crossing thresholds that will trigger non-linear, abrupt environmental change within continental- to planetary-s...",
+      "concepts": [
+        {
+          "name": "Humanity",
+          "score": 0.833176851272583
+        },
+        {
+          "name": "Planetary boundaries",
+          "score": 0.5136279463768005
+        },
+        {
+          "name": "Space (punctuation)",
+          "score": 0.43428534269332886
+        },
+        {
+          "name": "Physics",
+          "score": 0.4177170395851135
+        },
+        {
+          "name": "Environmental ethics",
+          "score": 0.40204426646232605
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global, regional, and national burden of stroke and its risk factors, 1990–2019: a systematic analysis for the Global Burden of Disease Study 2019",
+      "authors": "Feigin, V. L., Stark, B., Johnson, C. O., Roth, G. A., Bisignano, C., Gebreheat, G., Abbasifard, M., Abbasi‐Kangevari, M., Abd-Allah, F., Abedi, V., Abualhasan, A., Abu-Rmeileh, N. M., Abushouk, A. I., Adebayo, O., Agarwal, G., Agasthi, P., Ahinkorah, B. O., Ahmad, S., Ahmadi, S., ... Salih, Y. A.",
+      "year": 2021,
+      "journal": "The Lancet Neurology",
+      "doi": "https://doi.org/10.1016/s1474-4422(21)00252-0",
+      "cited_by_count": 6720,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S1474442221002520/pdf",
+      "apa_citation": "Feigin, V. L., Stark, B., Johnson, C. O., Roth, G. A., Bisignano, C., Gebreheat, G., Abbasifard, M., Abbasi‐Kangevari, M., Abd-Allah, F., Abedi, V., Abualhasan, A., Abu-Rmeileh, N. M., Abushouk, A. I., Adebayo, O., Agarwal, G., Agasthi, P., Ahinkorah, B. O., Ahmad, S., Ahmadi, S., ... Salih, Y. A. (2021). Global, regional, and national burden of stroke and its risk factors, 1990–2019: a systematic analysis for the Global Burden of Disease Study 2019. *The Lancet Neurology*. https://doi.org/10.1016/s1474-4422(21)00252-0",
+      "openalex_id": "https://openalex.org/W3197233575",
+      "abstract": "Bill & Melinda Gates Foundation.",
+      "concepts": [
+        {
+          "name": "Burden of disease",
+          "score": 0.684810996055603
+        },
+        {
+          "name": "Stroke (engine)",
+          "score": 0.6343256235122681
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5376604199409485
+        },
+        {
+          "name": "Disease",
+          "score": 0.5270557403564453
+        },
+        {
+          "name": "Disease burden",
+          "score": 0.4355413615703583
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Problem of Pattern and Scale in Ecology: The Robert H. MacArthur Award Lecture",
+      "authors": "Levin, S. A.",
+      "year": 1992,
+      "journal": "Ecology",
+      "doi": "https://doi.org/10.2307/1941447",
+      "cited_by_count": 6640,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.2307/1941447",
+      "apa_citation": "Levin, S. A. (1992). The Problem of Pattern and Scale in Ecology: The Robert H. MacArthur Award Lecture. *Ecology*. https://doi.org/10.2307/1941447",
+      "openalex_id": "https://openalex.org/W2322480672",
+      "abstract": "It is argued that the problem of pattern and scale is the central problem in ecology, unifying population biology and ecosystems science, and marrying basic and applied ecology. Applied challenges, such as the prediction of the ecological causes and consequences of global climate change, require the interfacing of phenomena that occur on very different scales of space, time, and ecological organization. Furthermore, there is no single natural scale at which ecological phenomena should be studied...",
+      "concepts": [
+        {
+          "name": "Ecology",
+          "score": 0.7379971146583557
+        },
+        {
+          "name": "Scale (ratio)",
+          "score": 0.536323070526123
+        },
+        {
+          "name": "Biological dispersal",
+          "score": 0.534599244594574
+        },
+        {
+          "name": "Temporal scales",
+          "score": 0.5039457678794861
+        },
+        {
+          "name": "Spatial ecology",
+          "score": 0.47982048988342285
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Evaluating the public health impact of health promotion interventions: the RE-AIM framework.",
+      "authors": "Glasgow, R. E., Vogt, T., & Boles, S. M.",
+      "year": 1999,
+      "journal": "American Journal of Public Health",
+      "doi": "https://doi.org/10.2105/ajph.89.9.1322",
+      "cited_by_count": 6611,
+      "is_open_access": true,
+      "oa_url": "http://ajph.aphapublications.org/doi/pdf/10.2105/AJPH.89.9.1322",
+      "apa_citation": "Glasgow, R. E., Vogt, T., & Boles, S. M. (1999). Evaluating the public health impact of health promotion interventions: the RE-AIM framework.. *American Journal of Public Health*. https://doi.org/10.2105/ajph.89.9.1322",
+      "openalex_id": "https://openalex.org/W2120079020",
+      "abstract": "Progress in public health and community-based interventions has been hampered by the lack of a comprehensive evaluation framework appropriate to such programs. Multilevel interventions that incorporate policy, environmental, and individual components should be evaluated with measurements suited to their settings, goals, and purpose. In this commentary, the authors propose a model (termed the RE-AIM model) for evaluating public health interventions that assesses 5 dimensions: reach, efficacy, ado...",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.7867540717124939
+        },
+        {
+          "name": "Public health",
+          "score": 0.75514817237854
+        },
+        {
+          "name": "Health promotion",
+          "score": 0.5917084813117981
+        },
+        {
+          "name": "Public health interventions",
+          "score": 0.5372315645217896
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.45947614312171936
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Dimensionalizing Cultures: The Hofstede Model in Context",
+      "authors": "Hofstede, G.",
+      "year": 2011,
+      "journal": "Online Readings in Psychology and Culture",
+      "doi": "https://doi.org/10.9707/2307-0919.1014",
+      "cited_by_count": 6400,
+      "is_open_access": true,
+      "oa_url": "https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1014&context=orpc",
+      "apa_citation": "Hofstede, G. (2011). Dimensionalizing Cultures: The Hofstede Model in Context. *Online Readings in Psychology and Culture*. https://doi.org/10.9707/2307-0919.1014",
+      "openalex_id": "https://openalex.org/W2133535394",
+      "abstract": "This article describes briefly the Hofstede model of six dimensions of national cultures: Power Distance, Uncertainty Avoidance, Individualism/Collectivism, Masculinity/Femininity, Long/Short Term Orientation, and Indulgence/Restraint. It shows the conceptual and research efforts that preceded it and led up to it, and once it had become a paradigm for comparing cultures, research efforts that followed and built on it. The article stresses that dimensions depend on the level of aggregation; it de...",
+      "concepts": [
+        {
+          "name": "Hofstede's cultural dimensions theory",
+          "score": 0.9401171207427979
+        },
+        {
+          "name": "Uncertainty avoidance",
+          "score": 0.8329475522041321
+        },
+        {
+          "name": "Masculinity",
+          "score": 0.6249757409095764
+        },
+        {
+          "name": "Collectivism",
+          "score": 0.589871883392334
+        },
+        {
+          "name": "Femininity",
+          "score": 0.586266815662384
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Partial Least Squares Structural Equation Modeling (PLS-SEM) Using R",
+      "authors": "Hair, J. F., Hult, G. T. M., Ringle, C. M., Sarstedt, M., Danks, N. P., & Ray, S.",
+      "year": 2021,
+      "journal": "Classroom companion: business",
+      "doi": "https://doi.org/10.1007/978-3-030-80519-7",
+      "cited_by_count": 6303,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007%2F978-3-030-80519-7.pdf",
+      "apa_citation": "Hair, J. F., Hult, G. T. M., Ringle, C. M., Sarstedt, M., Danks, N. P., & Ray, S. (2021). Partial Least Squares Structural Equation Modeling (PLS-SEM) Using R. *Classroom companion: business*. https://doi.org/10.1007/978-3-030-80519-7",
+      "openalex_id": "https://openalex.org/W3210383951",
+      "abstract": "A Primer on Partial Least Squares Structural Equation Modeling (PLS-SEM) was published (Hair, Hult, Ringle, & Sarstedt",
+      "concepts": [
+        {
+          "name": "Partial least squares regression",
+          "score": 0.9119930267333984
+        },
+        {
+          "name": "Structural equation modeling",
+          "score": 0.8530136942863464
+        },
+        {
+          "name": "Mathematics",
+          "score": 0.42993465065956116
+        },
+        {
+          "name": "Statistics",
+          "score": 0.3672962188720703
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Global, regional, and national burden of chronic kidney disease, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017",
+      "authors": "Bikbov, B., Purcell, C., Levey, A. S., Smith, M., Abdoli, A., Abebe, M., Adebayo, O., Afarideh, M., Agarwal, S. K., Agudelo‐Botero, M., Ahmadian, E., Al‐Aly, Z., Alipour, V., Almasi‐Hashiani, A., Al‐Raddadi, R., Alvis‐Guzmán, N., Mini, G., Andrei, T., Andrei, C. L., ... Andualem, Z.",
+      "year": 2020,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(20)30045-3",
+      "cited_by_count": 6064,
+      "is_open_access": true,
+      "oa_url": "https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(20)30045-3.pdf",
+      "apa_citation": "Bikbov, B., Purcell, C., Levey, A. S., Smith, M., Abdoli, A., Abebe, M., Adebayo, O., Afarideh, M., Agarwal, S. K., Agudelo‐Botero, M., Ahmadian, E., Al‐Aly, Z., Alipour, V., Almasi‐Hashiani, A., Al‐Raddadi, R., Alvis‐Guzmán, N., Mini, G., Andrei, T., Andrei, C. L., ... Andualem, Z. (2020). Global, regional, and national burden of chronic kidney disease, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017. *The Lancet*. https://doi.org/10.1016/s0140-6736(20)30045-3",
+      "openalex_id": "https://openalex.org/W3005957464",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Kidney disease",
+          "score": 0.8431363105773926
+        },
+        {
+          "name": "Medicine",
+          "score": 0.8358414769172668
+        },
+        {
+          "name": "Epidemiology",
+          "score": 0.5477544069290161
+        },
+        {
+          "name": "Renal function",
+          "score": 0.5319457650184631
+        },
+        {
+          "name": "Disease",
+          "score": 0.5147371292114258
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Open for innovation: the role of openness in explaining innovation performance among U.K. manufacturing firms",
+      "authors": "Laursen, K., & Salter, A.",
+      "year": 2005,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/smj.507",
+      "cited_by_count": 6018,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.507",
+      "apa_citation": "Laursen, K., & Salter, A. (2005). Open for innovation: the role of openness in explaining innovation performance among U.K. manufacturing firms. *Strategic Management Journal*. https://doi.org/10.1002/smj.507",
+      "openalex_id": "https://openalex.org/W2087712586",
+      "abstract": "Abstract A central part of the innovation process concerns the way firms go about organizing search for new ideas that have commercial potential. New models of innovation have suggested that many innovative firms have changed the way they search for new ideas, adopting open search strategies that involve the use of a wide range of external actors and sources to help them achieve and sustain innovation. Using a large‐scale sample of industrial firms, this paper links search strategy to innovative...",
+      "concepts": [
+        {
+          "name": "Openness to experience",
+          "score": 0.8846822381019592
+        },
+        {
+          "name": "Open innovation",
+          "score": 0.7327545285224915
+        },
+        {
+          "name": "Industrial organization",
+          "score": 0.6020145416259766
+        },
+        {
+          "name": "Sample (material)",
+          "score": 0.5598258972167969
+        },
+        {
+          "name": "Business",
+          "score": 0.5310526490211487
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Shared Socioeconomic Pathways and their energy, land use, and greenhouse gas emissions implications: An overview",
+      "authors": "Riahi, K., Vuuren, D. P. v., Kriegler, E., Edmonds, J., O’Neill, B. C., Fujimori, S., Bauer, N., Calvin, K., Dellink, R., Fricko, O., Lutz, W., Popp, A., Cuaresma, J. C., KC, S., Leimbach, M., Jiang, L., Kram, T., Rao, S., Emmerling, J., ... Ebi, K. L.",
+      "year": 2016,
+      "journal": "Global Environmental Change",
+      "doi": "https://doi.org/10.1016/j.gloenvcha.2016.05.009",
+      "cited_by_count": 5918,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0959378016300681?via%3Dihub",
+      "apa_citation": "Riahi, K., Vuuren, D. P. v., Kriegler, E., Edmonds, J., O’Neill, B. C., Fujimori, S., Bauer, N., Calvin, K., Dellink, R., Fricko, O., Lutz, W., Popp, A., Cuaresma, J. C., KC, S., Leimbach, M., Jiang, L., Kram, T., Rao, S., Emmerling, J., ... Ebi, K. L. (2016). The Shared Socioeconomic Pathways and their energy, land use, and greenhouse gas emissions implications: An overview. *Global Environmental Change*. https://doi.org/10.1016/j.gloenvcha.2016.05.009",
+      "openalex_id": "https://openalex.org/W2410390527",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Greenhouse gas",
+          "score": 0.74075847864151
+        },
+        {
+          "name": "Baseline (sea)",
+          "score": 0.7352562546730042
+        },
+        {
+          "name": "Climate change",
+          "score": 0.6198920011520386
+        },
+        {
+          "name": "Land use",
+          "score": 0.5347282886505127
+        },
+        {
+          "name": "Natural resource economics",
+          "score": 0.5033456683158875
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Antibiotic resistance threats in the United States, 2019",
+      "authors": "(U.S.), C. f. D. C. a. P.",
+      "year": 2019,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.15620/cdc:82532",
+      "cited_by_count": 5809,
+      "is_open_access": true,
+      "oa_url": "https://stacks.cdc.gov/view/cdc/82532/cdc_82532_DS1.pdf",
+      "apa_citation": "(U.S.), C. f. D. C. a. P. (2019). Antibiotic resistance threats in the United States, 2019. *Unknown Source*. https://doi.org/10.15620/cdc:82532",
+      "openalex_id": "https://openalex.org/W4242318543",
+      "abstract": "This report is dedicated to the 48,700 families who lose a loved one each year to antibiotic resistance or Clostridioides difficile, and the countless healthcare providers, public health experts, innovators, and others who are fighting back with everything they have.",
+      "concepts": [
+        {
+          "name": "Antibiotic resistance",
+          "score": 0.7167370319366455
+        },
+        {
+          "name": "Resistance (ecology)",
+          "score": 0.5346353054046631
+        },
+        {
+          "name": "Antibiotics",
+          "score": 0.49080905318260193
+        },
+        {
+          "name": "Microbiology",
+          "score": 0.258916437625885
+        },
+        {
+          "name": "Biology",
+          "score": 0.23966187238693237
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Investor Psychology and Security Market Under‐ and Overreactions",
+      "authors": "Daniel, K., Hirshleifer, D., & Subrahmanyam, A.",
+      "year": 1998,
+      "journal": "The Journal of Finance",
+      "doi": "https://doi.org/10.1111/0022-1082.00077",
+      "cited_by_count": 5633,
+      "is_open_access": true,
+      "oa_url": "http://deepblue.lib.umich.edu/bitstream/2027.42/73431/1/0022-1082.00077.pdf",
+      "apa_citation": "Daniel, K., Hirshleifer, D., & Subrahmanyam, A. (1998). Investor Psychology and Security Market Under‐ and Overreactions. *The Journal of Finance*. https://doi.org/10.1111/0022-1082.00077",
+      "openalex_id": "https://openalex.org/W2128633294",
+      "abstract": "ABSTRACT We propose a theory of securities market under‐ and overreactions based on two well‐known psychological biases: investor overconfidence about the precision of private information; and biased self‐attribution, which causes asymmetric shifts in investors' confidence as a function of their investment outcomes. We show that overconfidence implies negative long‐lag autocorrelations, excess volatility, and, when managerial actions are correlated with stock mispricing, public‐event‐based retur...",
+      "concepts": [
+        {
+          "name": "Overconfidence effect",
+          "score": 0.8954295516014099
+        },
+        {
+          "name": "Economics",
+          "score": 0.6268904805183411
+        },
+        {
+          "name": "Predictability",
+          "score": 0.6211004257202148
+        },
+        {
+          "name": "Financial economics",
+          "score": 0.5493466854095459
+        },
+        {
+          "name": "Volatility (finance)",
+          "score": 0.49694326519966125
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Health effects of dietary risks in 195 countries, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017",
+      "authors": "Afshin, A., Sur, P. J., Fay, K., Cornaby, L., Ferrara, G., Salama, J. S., Mullany, E. C., Abate, K. H., Abbafati, C., Zegeye, A., Afarideh, M., Aggarwal, A., Agrawal, S., Akinyemiju, T., Alahdab, F., Bacha, U., Bachman, V. F., Badali, H., Badawi, A., ... Benseñor, I. M.",
+      "year": 2019,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(19)30041-8",
+      "cited_by_count": 5354,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673619300418/pdf",
+      "apa_citation": "Afshin, A., Sur, P. J., Fay, K., Cornaby, L., Ferrara, G., Salama, J. S., Mullany, E. C., Abate, K. H., Abbafati, C., Zegeye, A., Afarideh, M., Aggarwal, A., Agrawal, S., Akinyemiju, T., Alahdab, F., Bacha, U., Bachman, V. F., Badali, H., Badawi, A., ... Benseñor, I. M. (2019). Health effects of dietary risks in 195 countries, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017. *The Lancet*. https://doi.org/10.1016/s0140-6736(19)30041-8",
+      "openalex_id": "https://openalex.org/W2928467655",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.8189408183097839
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.7517142295837402
+        },
+        {
+          "name": "Burden of disease",
+          "score": 0.5801404118537903
+        },
+        {
+          "name": "Population",
+          "score": 0.5414741635322571
+        },
+        {
+          "name": "Disease burden",
+          "score": 0.5291918516159058
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Twitter mood predicts the stock market",
+      "authors": "Bollen, J., Mao, H., & Zeng, X.",
+      "year": 2011,
+      "journal": "Journal of Computational Science",
+      "doi": "https://doi.org/10.1016/j.jocs.2010.12.007",
+      "cited_by_count": 4990,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/1010.3003",
+      "apa_citation": "Bollen, J., Mao, H., & Zeng, X. (2011). Twitter mood predicts the stock market. *Journal of Computational Science*. https://doi.org/10.1016/j.jocs.2010.12.007",
+      "openalex_id": "https://openalex.org/W2171468534",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Mood",
+          "score": 0.7933640480041504
+        },
+        {
+          "name": "Psychology",
+          "score": 0.49982476234436035
+        },
+        {
+          "name": "Granger causality",
+          "score": 0.4951988756656647
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.4362678527832031
+        },
+        {
+          "name": "Affect (linguistics)",
+          "score": 0.43364042043685913
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Using social and behavioural science to support COVID-19 pandemic response",
+      "authors": "Bavel, J. J. V., Baicker, K., Boggio, P. S., Capraro, V., Cichocka, A., Cikara, M., Crockett, M. J., Crum, A. J., Douglas, K. M., Druckman, J., Drury, J., Dube, O., Ellemers, N., Finkel, E. J., Fowler, J. H., Gelfand, M. J., Han, S., Haslam, S. A., Jetten, J., ... Kitayama, S.",
+      "year": 2020,
+      "journal": "Nature Human Behaviour",
+      "doi": "https://doi.org/10.1038/s41562-020-0884-z",
+      "cited_by_count": 4945,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41562-020-0884-z.pdf",
+      "apa_citation": "Bavel, J. J. V., Baicker, K., Boggio, P. S., Capraro, V., Cichocka, A., Cikara, M., Crockett, M. J., Crum, A. J., Douglas, K. M., Druckman, J., Drury, J., Dube, O., Ellemers, N., Finkel, E. J., Fowler, J. H., Gelfand, M. J., Han, S., Haslam, S. A., Jetten, J., ... Kitayama, S. (2020). Using social and behavioural science to support COVID-19 pandemic response. *Nature Human Behaviour*. https://doi.org/10.1038/s41562-020-0884-z",
+      "openalex_id": "https://openalex.org/W3016902371",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Pandemic",
+          "score": 0.8052583932876587
+        },
+        {
+          "name": "Coronavirus disease 2019 (COVID-19)",
+          "score": 0.656110405921936
+        },
+        {
+          "name": "Coping (psychology)",
+          "score": 0.6486135125160217
+        },
+        {
+          "name": "Behavioural sciences",
+          "score": 0.5652469396591187
+        },
+        {
+          "name": "Public health",
+          "score": 0.5182914137840271
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The REporting of studies Conducted using Observational Routinely-collected health Data (RECORD) Statement",
+      "authors": "Benchimol, E. I., Smeeth, L., Guttmann, A., Harron, K., Moher, D., Petersen, I., Sørensen, H. T., Elm, E. v., & Langan, S.",
+      "year": 2015,
+      "journal": "PLoS Medicine",
+      "doi": "https://doi.org/10.1371/journal.pmed.1001885",
+      "cited_by_count": 4751,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1001885&type=printable",
+      "apa_citation": "Benchimol, E. I., Smeeth, L., Guttmann, A., Harron, K., Moher, D., Petersen, I., Sørensen, H. T., Elm, E. v., & Langan, S. (2015). The REporting of studies Conducted using Observational Routinely-collected health Data (RECORD) Statement. *PLoS Medicine*. https://doi.org/10.1371/journal.pmed.1001885",
+      "openalex_id": "https://openalex.org/W2163278718",
+      "abstract": "Routinely collected health data, obtained for administrative and clinical purposes without specific a priori research goals, are increasingly used for research. The rapid evolution and availability of these data have revealed issues not addressed by existing reporting guidelines, such as Strengthening the Reporting of Observational Studies in Epidemiology (STROBE). The REporting of studies Conducted using Observational Routinely collected health Data (RECORD) statement was created to fill these ...",
+      "concepts": [
+        {
+          "name": "Checklist",
+          "score": 0.8715739846229553
+        },
+        {
+          "name": "Observational study",
+          "score": 0.8710813522338867
+        },
+        {
+          "name": "Strengthening the reporting of observational studies in epidemiology",
+          "score": 0.7613326907157898
+        },
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.48640015721321106
+        },
+        {
+          "name": "Consolidated Standards of Reporting Trials",
+          "score": 0.4757556617259979
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Recent Developments in the Econometrics of Program Evaluation",
+      "authors": "Imbens, G. W., & Wooldridge, J. M.",
+      "year": 2009,
+      "journal": "Journal of Economic Literature",
+      "doi": "https://doi.org/10.1257/jel.47.1.5",
+      "cited_by_count": 4701,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jel.47.1.5",
+      "apa_citation": "Imbens, G. W., & Wooldridge, J. M. (2009). Recent Developments in the Econometrics of Program Evaluation. *Journal of Economic Literature*. https://doi.org/10.1257/jel.47.1.5",
+      "openalex_id": "https://openalex.org/W3121385028",
+      "abstract": "Many empirical questions in economics and other social sciences depend on causal effects of programs or policies. In the last two decades, much research has been done on the econometric and statistical analysis of such causal effects. This recent theoretical literature has built on, and combined features of, earlier work in both the statistics and econometrics literatures. It has by now reached a level of maturity that makes it an important tool in many areas of empirical research in economics, ...",
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.5947758555412292
+        },
+        {
+          "name": "Empirical research",
+          "score": 0.5031940340995789
+        },
+        {
+          "name": "Maturity (psychological)",
+          "score": 0.41323941946029663
+        },
+        {
+          "name": "Econometrics",
+          "score": 0.3578379154205322
+        },
+        {
+          "name": "Regional science",
+          "score": 0.3246990442276001
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Machine Learning: Algorithms, Real-World Applications and Research Directions",
+      "authors": "Sarker, I. H.",
+      "year": 2021,
+      "journal": "SN Computer Science",
+      "doi": "https://doi.org/10.1007/s42979-021-00592-x",
+      "cited_by_count": 4586,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s42979-021-00592-x.pdf",
+      "apa_citation": "Sarker, I. H. (2021). Machine Learning: Algorithms, Real-World Applications and Research Directions. *SN Computer Science*. https://doi.org/10.1007/s42979-021-00592-x",
+      "openalex_id": "https://openalex.org/W3135028703",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7448223829269409
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.7327531576156616
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.7309389114379883
+        },
+        {
+          "name": "Key (lock)",
+          "score": 0.5393595099449158
+        },
+        {
+          "name": "Big data",
+          "score": 0.503102719783783
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Does Gamification Work? -- A Literature Review of Empirical Studies on Gamification",
+      "authors": "Hamari, J., Koivisto, J., & Sarsa, H.",
+      "year": 2014,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1109/hicss.2014.377",
+      "cited_by_count": 4559,
+      "is_open_access": true,
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/6751593/6758592/06758978.pdf",
+      "apa_citation": "Hamari, J., Koivisto, J., & Sarsa, H. (2014). Does Gamification Work? -- A Literature Review of Empirical Studies on Gamification. *Unknown Source*. https://doi.org/10.1109/hicss.2014.377",
+      "openalex_id": "https://openalex.org/W1998933811",
+      "abstract": "This paper reviews peer-reviewed empirical studies on gamification. We create a framework for examining the effects of gamification by drawing from the definitions of gamification and the discussion on motivational affordances. The literature review covers results, independent variables (examined motivational affordances), dependent variables (examined psychological/behavioral outcomes from gamification), the contexts of gamification, and types of studies performed on the gamified systems. The p...",
+      "concepts": [
+        {
+          "name": "Affordance",
+          "score": 0.9395670890808105
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6499987840652466
+        },
+        {
+          "name": "Empirical research",
+          "score": 0.6338926553726196
+        },
+        {
+          "name": "Computer science",
+          "score": 0.4702141582965851
+        },
+        {
+          "name": "Psychology",
+          "score": 0.4198567867279053
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Validation of the theoretical domains framework for use in behaviour change and implementation research",
+      "authors": "Cane, J. E., O’Connor, D., & Michie, S.",
+      "year": 2012,
+      "journal": "Implementation Science",
+      "doi": "https://doi.org/10.1186/1748-5908-7-37",
+      "cited_by_count": 4456,
+      "is_open_access": true,
+      "oa_url": "https://implementationscience.biomedcentral.com/counter/pdf/10.1186/1748-5908-7-37",
+      "apa_citation": "Cane, J. E., O’Connor, D., & Michie, S. (2012). Validation of the theoretical domains framework for use in behaviour change and implementation research. *Implementation Science*. https://doi.org/10.1186/1748-5908-7-37",
+      "openalex_id": "https://openalex.org/W2077109464",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Health informatics",
+          "score": 0.7642578482627869
+        },
+        {
+          "name": "Health services research",
+          "score": 0.7328701019287109
+        },
+        {
+          "name": "Health administration",
+          "score": 0.6742934584617615
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6499866247177124
+        },
+        {
+          "name": "Public health",
+          "score": 0.5917859077453613
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "On Pixel-Wise Explanations for Non-Linear Classifier Decisions by Layer-Wise Relevance Propagation",
+      "authors": "Bach, S., Binder, A., Montavon, G., Klauschen, F., Müller, K., & Samek, W.",
+      "year": 2015,
+      "journal": "PLoS ONE",
+      "doi": "https://doi.org/10.1371/journal.pone.0130140",
+      "cited_by_count": 4360,
+      "is_open_access": true,
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0130140&type=printable",
+      "apa_citation": "Bach, S., Binder, A., Montavon, G., Klauschen, F., Müller, K., & Samek, W. (2015). On Pixel-Wise Explanations for Non-Linear Classifier Decisions by Layer-Wise Relevance Propagation. *PLoS ONE*. https://doi.org/10.1371/journal.pone.0130140",
+      "openalex_id": "https://openalex.org/W1787224781",
+      "abstract": "Understanding and interpreting classification decisions of automated image classification systems is of high value in many applications, as it allows to verify the reasoning of the system and provides additional information to the human expert. Although machine learning methods are solving very successfully a plethora of tasks, they have in most cases the disadvantage of acting as a black box, not providing any information about what made them arrive at a particular decision. This work proposes ...",
+      "concepts": [
+        {
+          "name": "MNIST database",
+          "score": 0.8276654481887817
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7965663075447083
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.7739659547805786
+        },
+        {
+          "name": "Pixel",
+          "score": 0.6444779634475708
+        },
+        {
+          "name": "Pascal (unit)",
+          "score": 0.6318199634552002
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "International regimes, transactions, and change: embedded liberalism in the postwar economic order",
+      "authors": "Ruggie, J. G.",
+      "year": 1982,
+      "journal": "International Organization",
+      "doi": "https://doi.org/10.1017/s0020818300018993",
+      "cited_by_count": 4357,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/238A600FEFE7EDBC2DDAB30E6A28B4D9/S0020818300018993a.pdf/div-class-title-international-regimes-transactions-and-change-embedded-liberalism-in-the-postwar-economic-order-div.pdf",
+      "apa_citation": "Ruggie, J. G. (1982). International regimes, transactions, and change: embedded liberalism in the postwar economic order. *International Organization*. https://doi.org/10.1017/s0020818300018993",
+      "openalex_id": "https://openalex.org/W1992680417",
+      "abstract": "The prevailing model of international economic regimes is strictly positivistic in its epistemological orientation and stresses the distribution of material power capabilities in its explanatory logic. It is inadequate to account for the current set of international economic regimes and for the differences between past and present regimes. The model elaborated here departs from the prevailing view in two respects, while adhering to it in a third. First, it argues that regimes comprise not simply...",
+      "concepts": [
+        {
+          "name": "Demise",
+          "score": 0.6268088221549988
+        },
+        {
+          "name": "Meaning (existential)",
+          "score": 0.608788251876831
+        },
+        {
+          "name": "Realm",
+          "score": 0.5916271805763245
+        },
+        {
+          "name": "Liberalism",
+          "score": 0.5235376358032227
+        },
+        {
+          "name": "Order (exchange)",
+          "score": 0.5172886848449707
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Eclectic Paradigm of International Production: A Restatement and Some Possible Extensions",
+      "authors": "Dunning, J. H.",
+      "year": 1988,
+      "journal": "Journal of International Business Studies",
+      "doi": "https://doi.org/10.1057/palgrave.jibs.8490372",
+      "cited_by_count": 4194,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1057/palgrave.jibs.8490372.pdf",
+      "apa_citation": "Dunning, J. H. (1988). The Eclectic Paradigm of International Production: A Restatement and Some Possible Extensions. *Journal of International Business Studies*. https://doi.org/10.1057/palgrave.jibs.8490372",
+      "openalex_id": "https://openalex.org/W2081561609",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "International business",
+          "score": 0.8065643310546875
+        },
+        {
+          "name": "Production (economics)",
+          "score": 0.7011856436729431
+        },
+        {
+          "name": "Relation (database)",
+          "score": 0.5832332372665405
+        },
+        {
+          "name": "Positive economics",
+          "score": 0.5392635464668274
+        },
+        {
+          "name": "Economics",
+          "score": 0.508004903793335
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Bayesian model averaging: a tutorial (with comments by M. Clyde, David Draper and E. I. George, and a rejoinder by the authors",
+      "authors": "Hoeting, J. A., Madigan, D., Raftery, A. E., & Volinsky, C.",
+      "year": 1999,
+      "journal": "Statistical Science",
+      "doi": "https://doi.org/10.1214/ss/1009212519",
+      "cited_by_count": 4094,
+      "is_open_access": true,
+      "oa_url": "https://projecteuclid.org/journals/statistical-science/volume-14/issue-4/Bayesian-model-averaging--a-tutorial-with-comments-by-M/10.1214/ss/1009212519.pdf",
+      "apa_citation": "Hoeting, J. A., Madigan, D., Raftery, A. E., & Volinsky, C. (1999). Bayesian model averaging: a tutorial (with comments by M. Clyde, David Draper and E. I. George, and a rejoinder by the authors. *Statistical Science*. https://doi.org/10.1214/ss/1009212519",
+      "openalex_id": "https://openalex.org/W1603903339",
+      "abstract": "Standard statistical practice ignores model uncertainty. Data analysts typically select a model from some class of models and then proceed as if the selected model had generated the data. This approach ignores the uncertainty in model selection, leading to over-confident inferences and decisions that are more risky than one thinks they are. Bayesian model averaging (BMA)provides a coherent mechanism for accounting for this model uncertainty. Several methods for implementing BMA have recently eme...",
+      "concepts": [
+        {
+          "name": "George (robot)",
+          "score": 0.6753450632095337
+        },
+        {
+          "name": "Model selection",
+          "score": 0.6602432131767273
+        },
+        {
+          "name": "Computer science",
+          "score": 0.6261692643165588
+        },
+        {
+          "name": "Bayesian probability",
+          "score": 0.6225641965866089
+        },
+        {
+          "name": "Bayesian inference",
+          "score": 0.5652586817741394
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A review on genetic algorithm: past, present, and future",
+      "authors": "Katoch, S., Chauhan, S. S., & Kumar, V.",
+      "year": 2020,
+      "journal": "Multimedia Tools and Applications",
+      "doi": "https://doi.org/10.1007/s11042-020-10139-6",
+      "cited_by_count": 4073,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11042-020-10139-6.pdf",
+      "apa_citation": "Katoch, S., Chauhan, S. S., & Kumar, V. (2020). A review on genetic algorithm: past, present, and future. *Multimedia Tools and Applications*. https://doi.org/10.1007/s11042-020-10139-6",
+      "openalex_id": "https://openalex.org/W3094704314",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.8450918793678284
+        },
+        {
+          "name": "Genetic algorithm",
+          "score": 0.6449242830276489
+        },
+        {
+          "name": "Fitness function",
+          "score": 0.5659072399139404
+        },
+        {
+          "name": "Quality control and genetic algorithms",
+          "score": 0.4618943929672241
+        },
+        {
+          "name": "Algorithm",
+          "score": 0.4313383102416992
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Systematic review of research on artificial intelligence applications in higher education – where are the educators?",
+      "authors": "Zawacki‐Richter, O., Marín, V. I., Bond, M., & Gouverneur, F.",
+      "year": 2019,
+      "journal": "International Journal of Educational Technology in Higher Education",
+      "doi": "https://doi.org/10.1186/s41239-019-0171-0",
+      "cited_by_count": 4006,
+      "is_open_access": true,
+      "oa_url": "https://educationaltechnologyjournal.springeropen.com/track/pdf/10.1186/s41239-019-0171-0",
+      "apa_citation": "Zawacki‐Richter, O., Marín, V. I., Bond, M., & Gouverneur, F. (2019). Systematic review of research on artificial intelligence applications in higher education – where are the educators?. *International Journal of Educational Technology in Higher Education*. https://doi.org/10.1186/s41239-019-0171-0",
+      "openalex_id": "https://openalex.org/W2981863007",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Personalization",
+          "score": 0.6892635226249695
+        },
+        {
+          "name": "Profiling (computer programming)",
+          "score": 0.6379835605621338
+        },
+        {
+          "name": "Higher education",
+          "score": 0.5153176784515381
+        },
+        {
+          "name": "Scale (ratio)",
+          "score": 0.4708171486854553
+        },
+        {
+          "name": "Inclusion (mineral)",
+          "score": 0.4631836414337158
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Evaluating Online Labor Markets for Experimental Research: Amazon.com's Mechanical Turk",
+      "authors": "Berinsky, A. J., Huber, G. A., & Lenz, G.",
+      "year": 2012,
+      "journal": "Political Analysis",
+      "doi": "https://doi.org/10.1093/pan/mpr057",
+      "cited_by_count": 4002,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/348F95C0FBCF21C3B37D66EB432F3BA5/S1047198700013875a.pdf/div-class-title-evaluating-online-labor-markets-for-experimental-research-amazon-com-s-mechanical-turk-div.pdf",
+      "apa_citation": "Berinsky, A. J., Huber, G. A., & Lenz, G. (2012). Evaluating Online Labor Markets for Experimental Research: Amazon.com's Mechanical Turk. *Political Analysis*. https://doi.org/10.1093/pan/mpr057",
+      "openalex_id": "https://openalex.org/W2119298903",
+      "abstract": "We examine the trade-offs associated with using Amazon.com 's Mechanical Turk (MTurk) interface for subject recruitment. We first describe MTurk and its promise as a vehicle for performing low-cost and easy-to-field experiments. We then assess the internal and external validity of experiments performed using MTurk, employing a framework that can be used to evaluate other subject pools. We first investigate the characteristics of samples drawn from the MTurk population. We show that respondents r...",
+      "concepts": [
+        {
+          "name": "Replicate",
+          "score": 0.9060401916503906
+        },
+        {
+          "name": "Amazon rainforest",
+          "score": 0.8371427059173584
+        },
+        {
+          "name": "Sample (material)",
+          "score": 0.6133012175559998
+        },
+        {
+          "name": "Population",
+          "score": 0.5616734027862549
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5235081315040588
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Mixed MNL models for discrete response",
+      "authors": "McFadden, D., & Train, K.",
+      "year": 2000,
+      "journal": "Journal of Applied Econometrics",
+      "doi": "https://doi.org/10.1002/1099-1255(200009/10)15:5<447::aid-jae570>3.0.co;2-1",
+      "cited_by_count": 3978,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/1099-1255%28200009/10%2915%3A5%3C447%3A%3AAID-JAE570%3E3.0.CO%3B2-1",
+      "apa_citation": "McFadden, D., & Train, K. (2000). Mixed MNL models for discrete response. *Journal of Applied Econometrics*. https://doi.org/10.1002/1099-1255(200009/10)15:5<447::aid-jae570>3.0.co;2-1",
+      "openalex_id": "https://openalex.org/W2137344397",
+      "abstract": "This paper considers mixed, or random coefficients, multinomial logit (MMNL) models for discrete response, and establishes the following results. Under mild regularity conditions, any discrete choice model derived from random utility maximization has choice probabilities that can be approximated as closely as one pleases by a MMNL model. Practical estimation of a parametric mixing family can be carried out by Maximum Simulated Likelihood Estimation or Method of Simulated Moments, and easily comp...",
+      "concepts": [
+        {
+          "name": "Discrete choice",
+          "score": 0.8017951250076294
+        },
+        {
+          "name": "Mixed logit",
+          "score": 0.7300320863723755
+        },
+        {
+          "name": "Mixing (physics)",
+          "score": 0.7028159499168396
+        },
+        {
+          "name": "Multinomial logistic regression",
+          "score": 0.6346762180328369
+        },
+        {
+          "name": "Parametric statistics",
+          "score": 0.5876064300537109
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A Value-Belief-Norm Theory of Support for Social Movements: The Case of Environmentalism",
+      "authors": "Stern, P. C., Dietz, T., Abel, T. D., Guagnano, G. A., & Kalof, L.",
+      "year": 1999,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 3967,
+      "is_open_access": true,
+      "oa_url": "https://cedar.wwu.edu/hcop_facpubs/1",
+      "apa_citation": "Stern, P. C., Dietz, T., Abel, T. D., Guagnano, G. A., & Kalof, L. (1999). A Value-Belief-Norm Theory of Support for Social Movements: The Case of Environmentalism. *Unknown Source*.",
+      "openalex_id": "https://openalex.org/W2131643775",
+      "abstract": "We present a theory of the basis of support for a social movement. Three types of support (citizenship actions, policy support and acceptance, and personal-sphere behaviors that accord with movement principles) are empirically distinct from each other and from committed activism. Drawing on theoretical work on values and norm-activation processes, we propose a value-belief-norm (VBN) theory of movement support. Individuals who accept a movement's basic values, believe that valued objects are thr...",
+      "concepts": [
+        {
+          "name": "Environmentalism",
+          "score": 0.6946298480033875
+        },
+        {
+          "name": "Norm (philosophy)",
+          "score": 0.6877905130386353
+        },
+        {
+          "name": "Obligation",
+          "score": 0.5880826115608215
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.5391967296600342
+        },
+        {
+          "name": "Theory of planned behavior",
+          "score": 0.4969210922718048
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Knowledge of the Firm and the Evolutionary Theory of the Multinational Corporation",
+      "authors": "Kogut, B., & Zander, U.",
+      "year": 1993,
+      "journal": "Journal of International Business Studies",
+      "doi": "https://doi.org/10.1057/palgrave.jibs.8490248",
+      "cited_by_count": 3940,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1057/palgrave.jibs.8490248.pdf",
+      "apa_citation": "Kogut, B., & Zander, U. (1993). Knowledge of the Firm and the Evolutionary Theory of the Multinational Corporation. *Journal of International Business Studies*. https://doi.org/10.1057/palgrave.jibs.8490248",
+      "openalex_id": "https://openalex.org/W3152457815",
+      "abstract": "Firms are social communities that specialize in the creation and internal transfer of knowledge. The multinational corporation arises not out of the failure of markets for the buying and selling of knowledge, but out of its superior efficiency as an organizational vehicle by which to transfer this knowledge across borders. We test the claim that firms specialize in the internal transfer of tacit knowledge by empirically examining the decision to transfer the capability to manufacture new product...",
+      "concepts": [
+        {
+          "name": "Multinational corporation",
+          "score": 0.921197772026062
+        },
+        {
+          "name": "Subsidiary",
+          "score": 0.7750223875045776
+        },
+        {
+          "name": "Knowledge transfer",
+          "score": 0.6615240573883057
+        },
+        {
+          "name": "Industrial organization",
+          "score": 0.6492137908935547
+        },
+        {
+          "name": "Tacit knowledge",
+          "score": 0.6214843988418579
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Towards a dynamic theory of strategy",
+      "authors": "Porter, M. E.",
+      "year": 1991,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/smj.4250121008",
+      "cited_by_count": 3857,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.4250121008",
+      "apa_citation": "Porter, M. E. (1991). Towards a dynamic theory of strategy. *Strategic Management Journal*. https://doi.org/10.1002/smj.4250121008",
+      "openalex_id": "https://openalex.org/W2068448011",
+      "abstract": "This paper reviews the progress of the strategy field towards developing a truly dynamic theory of strategy. It separates the theory of strategy into the causes of superior performance at a given period in time (termed the cross-sectional problem) and the dynamic process by which competitive positions are created (termed the longitudinal problem). The cross-sectional problem is logically prior to a consideration of dynamics, and better understood. The paper then reviews three promising streams o...",
+      "concepts": [
+        {
+          "name": "Dynamic capabilities",
+          "score": 0.5594719648361206
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5555663704872131
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5234445929527283
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.4995126724243164
+        },
+        {
+          "name": "Competitive advantage",
+          "score": 0.47061923146247864
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Behavioral Game Theory: Experiments in Strategic Interaction",
+      "authors": "Camerer, C. F.",
+      "year": 2003,
+      "journal": "Unknown Source",
+      "doi": "",
+      "cited_by_count": 3836,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Camerer, C. F. (2003). Behavioral Game Theory: Experiments in Strategic Interaction. *Unknown Source*.",
+      "openalex_id": "https://openalex.org/W1713503745",
+      "abstract": "Game theory, the formalized study of strategy, began in the 1940s by asking how emotionless geniuses should play games, but ignored until recently how average people with emotions and limited foresight actually play games. This book marks the first substantial and authoritative effort to close this gap. Colin Camerer, one of the field's leading figures, uses psychological principles and hundreds of experiments to develop mathematical theories of reciprocity, limited strategizing, and learning, w...",
+      "concepts": [
+        {
+          "name": "Game theory",
+          "score": 0.5921726226806641
+        },
+        {
+          "name": "Behavioral economics",
+          "score": 0.5202016234397888
+        },
+        {
+          "name": "Dictator game",
+          "score": 0.44246309995651245
+        },
+        {
+          "name": "Experimental economics",
+          "score": 0.420250803232193
+        },
+        {
+          "name": "Futures studies",
+          "score": 0.41207355260849
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "INDIVIDUAL RISK ATTITUDES: MEASUREMENT, DETERMINANTS, AND BEHAVIORAL CONSEQUENCES",
+      "authors": "Dohmen, T., Falk, A., Huffman, D., Sunde, U., Schupp, J., & Wagner, G. G.",
+      "year": 2011,
+      "journal": "Journal of the European Economic Association",
+      "doi": "https://doi.org/10.1111/j.1542-4774.2011.01015.x",
+      "cited_by_count": 3789,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/jeea/article-pdf/9/3/522/10314305/jeea0522.pdf",
+      "apa_citation": "Dohmen, T., Falk, A., Huffman, D., Sunde, U., Schupp, J., & Wagner, G. G. (2011). INDIVIDUAL RISK ATTITUDES: MEASUREMENT, DETERMINANTS, AND BEHAVIORAL CONSEQUENCES. *Journal of the European Economic Association*. https://doi.org/10.1111/j.1542-4774.2011.01015.x",
+      "openalex_id": "https://openalex.org/W2106098322",
+      "abstract": "This paper studies risk attitudes using a large representative survey and a complementary experiment conducted with a representative subject pool in subjects' homes. Using a question asking people about their willingness to take risks \"in general\", we find that gender, age, height, and parental background have an economically significant impact on willingness to take risks. The experiment confirms the behavioral validity of this measure, using paid lottery choices. Turning to other questions abo...",
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.573131799697876
+        },
+        {
+          "name": "Behavioral risk",
+          "score": 0.4597184658050537
+        },
+        {
+          "name": "Psychology",
+          "score": 0.39846062660217285
+        },
+        {
+          "name": "Econometrics",
+          "score": 0.34859469532966614
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.27481985092163086
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "An Overview of the Schwartz Theory of Basic Values",
+      "authors": "Schwartz, S. H.",
+      "year": 2012,
+      "journal": "Online Readings in Psychology and Culture",
+      "doi": "https://doi.org/10.9707/2307-0919.1116",
+      "cited_by_count": 3729,
+      "is_open_access": true,
+      "oa_url": "https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&context=orpc",
+      "apa_citation": "Schwartz, S. H. (2012). An Overview of the Schwartz Theory of Basic Values. *Online Readings in Psychology and Culture*. https://doi.org/10.9707/2307-0919.1116",
+      "openalex_id": "https://openalex.org/W1986829999",
+      "abstract": "This article presents an overview of the Schwartz theory of basic human values. It discusses the nature of values and spells out the features that are common to all values and what distinguishes one value from another. The theory identifies ten basic personal values that are recognized across cultures and explains where they come from. At the heart of the theory is the idea that values form a circular structure that reflects the motivations each value expresses. This circular structure, that cap...",
+      "concepts": [
+        {
+          "name": "Human values",
+          "score": 0.6085383892059326
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.5905061960220337
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.4558012783527374
+        },
+        {
+          "name": "Epistemology",
+          "score": 0.45471712946891785
+        },
+        {
+          "name": "Psychology",
+          "score": 0.440321683883667
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Social and Economic Networks",
+      "authors": "Jackson, M. O.",
+      "year": 2010,
+      "journal": "Princeton University Press eBooks",
+      "doi": "https://doi.org/10.2307/j.ctvcm4gh1",
+      "cited_by_count": 3712,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Jackson, M. O. (2010). Social and Economic Networks. *Princeton University Press eBooks*. https://doi.org/10.2307/j.ctvcm4gh1",
+      "openalex_id": "https://openalex.org/W1533368239",
+      "abstract": "Networks of relationships help determine the careers that people choose, the jobs they obtain, the products they buy, and how they vote. The many aspects of our lives that are governed by social networks make it critical to understand how they impact behavior, which network structures are likely to emerge in a society, and why we organize ourselves as we do. In Social and Economic Networks, Matthew Jackson offers a comprehensive introduction to social and economic networks, drawing on the latest...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.35009562969207764
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Oxytocin increases trust in humans",
+      "authors": "Kosfeld, M., Heinrichs, M., Zak, P. J., Fischbacher, U., & Fehr, E.",
+      "year": 2005,
+      "journal": "Nature",
+      "doi": "https://doi.org/10.1038/nature03701",
+      "cited_by_count": 3626,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/nature03701.pdf",
+      "apa_citation": "Kosfeld, M., Heinrichs, M., Zak, P. J., Fischbacher, U., & Fehr, E. (2005). Oxytocin increases trust in humans. *Nature*. https://doi.org/10.1038/nature03701",
+      "openalex_id": "https://openalex.org/W2138559331",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Prosocial behavior",
+          "score": 0.7658828496932983
+        },
+        {
+          "name": "Oxytocin",
+          "score": 0.64146488904953
+        },
+        {
+          "name": "Politics",
+          "score": 0.6329554915428162
+        },
+        {
+          "name": "Legitimacy",
+          "score": 0.5326337814331055
+        },
+        {
+          "name": "Friendship",
+          "score": 0.5107126235961914
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "CEO Overconfidence and Corporate Investment",
+      "authors": "Malmendier, U., & Tate, G. A.",
+      "year": 2005,
+      "journal": "The Journal of Finance",
+      "doi": "https://doi.org/10.1111/j.1540-6261.2005.00813.x",
+      "cited_by_count": 3592,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.2005.00813.x",
+      "apa_citation": "Malmendier, U., & Tate, G. A. (2005). CEO Overconfidence and Corporate Investment. *The Journal of Finance*. https://doi.org/10.1111/j.1540-6261.2005.00813.x",
+      "openalex_id": "https://openalex.org/W3123502919",
+      "abstract": "ABSTRACT We argue that managerial overconfidence can account for corporate investment distortions. Overconfident managers overestimate the returns to their investment projects and view external funds as unduly costly. Thus, they overinvest when they have abundant internal funds, but curtail investment when they require external financing. We test the overconfidence hypothesis, using panel data on personal portfolio and corporate investment decisions of Forbes 500 CEOs. We classify CEOs as overco...",
+      "concepts": [
+        {
+          "name": "Overconfidence effect",
+          "score": 0.9751831293106079
+        },
+        {
+          "name": "Investment (military)",
+          "score": 0.579516589641571
+        },
+        {
+          "name": "Cash flow",
+          "score": 0.5689697265625
+        },
+        {
+          "name": "External financing",
+          "score": 0.5464668273925781
+        },
+        {
+          "name": "Equity (law)",
+          "score": 0.5384755730628967
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Progress in information technology and tourism management: 20 years on and 10 years after the Internet—The state of eTourism research",
+      "authors": "Buhalis, D., & Law, R.",
+      "year": 2008,
+      "journal": "Tourism Management",
+      "doi": "https://doi.org/10.1016/j.tourman.2008.01.005",
+      "cited_by_count": 3575,
+      "is_open_access": true,
+      "oa_url": "http://eprints.bournemouth.ac.uk/5126/1/TMA_eTourism_20years_Buhalis%26Law_FINAL_.pdf",
+      "apa_citation": "Buhalis, D., & Law, R. (2008). Progress in information technology and tourism management: 20 years on and 10 years after the Internet—The state of eTourism research. *Tourism Management*. https://doi.org/10.1016/j.tourman.2008.01.005",
+      "openalex_id": "https://openalex.org/W2041711461",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Tourism",
+          "score": 0.8847607374191284
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.7698900103569031
+        },
+        {
+          "name": "The Internet",
+          "score": 0.7034931778907776
+        },
+        {
+          "name": "Context (archaeology)",
+          "score": 0.6650121212005615
+        },
+        {
+          "name": "Marketing",
+          "score": 0.5011370182037354
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "From sectoral systems of innovation to socio-technical systems",
+      "authors": "Geels, F. W.",
+      "year": 2004,
+      "journal": "Research Policy",
+      "doi": "https://doi.org/10.1016/j.respol.2004.01.015",
+      "cited_by_count": 3550,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0048733304000496",
+      "apa_citation": "Geels, F. W. (2004). From sectoral systems of innovation to socio-technical systems. *Research Policy*. https://doi.org/10.1016/j.respol.2004.01.015",
+      "openalex_id": "https://openalex.org/W2143834698",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.6421366930007935
+        },
+        {
+          "name": "Black box",
+          "score": 0.5861032605171204
+        },
+        {
+          "name": "Sociology",
+          "score": 0.5190173387527466
+        },
+        {
+          "name": "Innovation system",
+          "score": 0.5081624984741211
+        },
+        {
+          "name": "Sociotechnical system",
+          "score": 0.4862124025821686
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The law and economics of self-dealing",
+      "authors": "Djankov, S., Porta, R. L., López‐de‐Silanes, F., & Shleifer, A.",
+      "year": 2008,
+      "journal": "Journal of Financial Economics",
+      "doi": "https://doi.org/10.1016/j.jfineco.2007.02.007",
+      "cited_by_count": 3507,
+      "is_open_access": true,
+      "oa_url": "https://dare.uva.nl/personal/pure/en/publications/the-law-and-economics-of-selfdealing(05153401-baa0-4ee6-ac3f-ce41e70e3413).html",
+      "apa_citation": "Djankov, S., Porta, R. L., López‐de‐Silanes, F., & Shleifer, A. (2008). The law and economics of self-dealing. *Journal of Financial Economics*. https://doi.org/10.1016/j.jfineco.2007.02.007",
+      "openalex_id": "https://openalex.org/W3125469707",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Expropriation",
+          "score": 0.9238845109939575
+        },
+        {
+          "name": "Shareholder",
+          "score": 0.7110985517501831
+        },
+        {
+          "name": "Index (typography)",
+          "score": 0.711071252822876
+        },
+        {
+          "name": "Enforcement",
+          "score": 0.6521217823028564
+        },
+        {
+          "name": "Database transaction",
+          "score": 0.5731694102287292
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Acceptability of healthcare interventions: an overview of reviews and development of a theoretical framework",
+      "authors": "Sekhon, M., Cartwright, M., & Francis, J.",
+      "year": 2017,
+      "journal": "BMC Health Services Research",
+      "doi": "https://doi.org/10.1186/s12913-017-2031-8",
+      "cited_by_count": 3481,
+      "is_open_access": true,
+      "oa_url": "https://bmchealthservres.biomedcentral.com/track/pdf/10.1186/s12913-017-2031-8",
+      "apa_citation": "Sekhon, M., Cartwright, M., & Francis, J. (2017). Acceptability of healthcare interventions: an overview of reviews and development of a theoretical framework. *BMC Health Services Research*. https://doi.org/10.1186/s12913-017-2031-8",
+      "openalex_id": "https://openalex.org/W2582406074",
+      "abstract": "Despite frequent claims that healthcare interventions have assessed acceptability, it is evident that acceptability research could be more robust. The proposed definition of acceptability and the TFA can inform assessment tools and evaluations of the acceptability of new or existing interventions.",
+      "concepts": [
+        {
+          "name": "Nursing research",
+          "score": 0.8561488389968872
+        },
+        {
+          "name": "Health informatics",
+          "score": 0.8357006311416626
+        },
+        {
+          "name": "Health administration",
+          "score": 0.7926139831542969
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6904008984565735
+        },
+        {
+          "name": "Public health",
+          "score": 0.5845615863800049
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global, regional, and national burden of diabetes from 1990 to 2021, with projections of prevalence to 2050: a systematic analysis for the Global Burden of Disease Study 2021",
+      "authors": "Ong, K. L., Stafford, L. K., McLaughlin, S. A., Boyko, E. J., Stein, D. J., Smith, A., Dalton, B., Duprey, J., Cruz, J. A., Hagins, H., Lindstedt, P. A., Aali, A., Abate, Y. H., Abate, M. D., Abbasian, M., Abbasi-Kangevari, Z., Abbasi‐Kangevari, M., ElHafeez, S. A., Abd‐Rabu, R., ... Abdulah, D. M.",
+      "year": 2023,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(23)01301-6",
+      "cited_by_count": 3475,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673623013016/pdf",
+      "apa_citation": "Ong, K. L., Stafford, L. K., McLaughlin, S. A., Boyko, E. J., Stein, D. J., Smith, A., Dalton, B., Duprey, J., Cruz, J. A., Hagins, H., Lindstedt, P. A., Aali, A., Abate, Y. H., Abate, M. D., Abbasian, M., Abbasi-Kangevari, Z., Abbasi‐Kangevari, M., ElHafeez, S. A., Abd‐Rabu, R., ... Abdulah, D. M. (2023). Global, regional, and national burden of diabetes from 1990 to 2021, with projections of prevalence to 2050: a systematic analysis for the Global Burden of Disease Study 2021. *The Lancet*. https://doi.org/10.1016/s0140-6736(23)01301-6",
+      "openalex_id": "https://openalex.org/W4381799391",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Burden of disease",
+          "score": 0.6500304341316223
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6418356895446777
+        },
+        {
+          "name": "Diabetes mellitus",
+          "score": 0.5333903431892395
+        },
+        {
+          "name": "Disease",
+          "score": 0.5215499401092529
+        },
+        {
+          "name": "Disease burden",
+          "score": 0.4969480335712433
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Alcohol use and burden for 195 countries and territories, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016",
+      "authors": "Griswold, M., Fullman, N., Hawley, C., Arian, N., Zimsen, S. R. M., Tymeson, H., Venkateswaran, V., Tapp, A. D., Forouzanfar, M. H., Salama, J. S., Abate, K. H., Abate, D., Abay, S. M., Abbafati, C., Abdulkader, R. S., Zegeye, A., Aboyans, V., Abrar, M. M., Acharya, P., ... Adetokunboh, O.",
+      "year": 2018,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(18)31310-2",
+      "cited_by_count": 3429,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673618313102/pdf",
+      "apa_citation": "Griswold, M., Fullman, N., Hawley, C., Arian, N., Zimsen, S. R. M., Tymeson, H., Venkateswaran, V., Tapp, A. D., Forouzanfar, M. H., Salama, J. S., Abate, K. H., Abate, D., Abay, S. M., Abbafati, C., Abdulkader, R. S., Zegeye, A., Aboyans, V., Abrar, M. M., Acharya, P., ... Adetokunboh, O. (2018). Alcohol use and burden for 195 countries and territories, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016. *The Lancet*. https://doi.org/10.1016/s0140-6736(18)31310-2",
+      "openalex_id": "https://openalex.org/W2889517514",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Burden of disease",
+          "score": 0.7953645586967468
+        },
+        {
+          "name": "Disease burden",
+          "score": 0.598927915096283
+        },
+        {
+          "name": "Medicine",
+          "score": 0.5293477177619934
+        },
+        {
+          "name": "Disease",
+          "score": 0.5016589164733887
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.48861390352249146
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Management of Hyperglycemia in Type 2 Diabetes, 2018. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)",
+      "authors": "Davies, M. J., D’Alessio, D. A., Fradkin, J., Kernan, W. N., Mathieu, C., Mingrone, G., Rossing, P., Τσάπας, Α., Wexler, D. J., & Buse, J. B.",
+      "year": 2018,
+      "journal": "Diabetes Care",
+      "doi": "https://doi.org/10.2337/dci18-0033",
+      "cited_by_count": 3406,
+      "is_open_access": true,
+      "oa_url": "https://care.diabetesjournals.org/content/diacare/41/12/2669.full.pdf",
+      "apa_citation": "Davies, M. J., D’Alessio, D. A., Fradkin, J., Kernan, W. N., Mathieu, C., Mingrone, G., Rossing, P., Τσάπας, Α., Wexler, D. J., & Buse, J. B. (2018). Management of Hyperglycemia in Type 2 Diabetes, 2018. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD). *Diabetes Care*. https://doi.org/10.2337/dci18-0033",
+      "openalex_id": "https://openalex.org/W2894993577",
+      "abstract": "The American Diabetes Association and the European Association for the Study of Diabetes convened a panel to update the prior position statements, published in 2012 and 2015, on the management of type 2 diabetes in adults. A systematic evaluation of the literature since 2014 informed new recommendations. These include additional focus on lifestyle management and diabetes self-management education and support. For those with obesity, efforts targeting weight loss, including lifestyle, medication,...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9381700754165649
+        },
+        {
+          "name": "Diabetes mellitus",
+          "score": 0.7976880073547363
+        },
+        {
+          "name": "Type 2 diabetes",
+          "score": 0.7766242623329163
+        },
+        {
+          "name": "Kidney disease",
+          "score": 0.5493159890174866
+        },
+        {
+          "name": "Diabetes management",
+          "score": 0.4763753116130829
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Impact of pesticides use in agriculture: their benefits and hazards",
+      "authors": "Aktar, M. W., Sengupta, D., & Chowdhury, A.",
+      "year": 2009,
+      "journal": "Interdisciplinary Toxicology",
+      "doi": "https://doi.org/10.2478/v10102-009-0001-7",
+      "cited_by_count": 3389,
+      "is_open_access": true,
+      "oa_url": "https://sciendo.com/pdf/10.2478/v10102-009-0001-7",
+      "apa_citation": "Aktar, M. W., Sengupta, D., & Chowdhury, A. (2009). Impact of pesticides use in agriculture: their benefits and hazards. *Interdisciplinary Toxicology*. https://doi.org/10.2478/v10102-009-0001-7",
+      "openalex_id": "https://openalex.org/W2158809385",
+      "abstract": "Impact of pesticides use in agriculture: their benefits and hazards",
+      "concepts": [
+        {
+          "name": "Pesticide",
+          "score": 0.7517907023429871
+        },
+        {
+          "name": "Medicine",
+          "score": 0.6420799493789673
+        },
+        {
+          "name": "Agriculture",
+          "score": 0.5766783952713013
+        },
+        {
+          "name": "Environmental health",
+          "score": 0.5632399916648865
+        },
+        {
+          "name": "Toxicology",
+          "score": 0.39290720224380493
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The interdisciplinary study of coordination",
+      "authors": "Malone, T. W., & Crowston, K.",
+      "year": 1994,
+      "journal": "ACM Computing Surveys",
+      "doi": "https://doi.org/10.1145/174666.174668",
+      "cited_by_count": 3382,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/174666.174668",
+      "apa_citation": "Malone, T. W., & Crowston, K. (1994). The interdisciplinary study of coordination. *ACM Computing Surveys*. https://doi.org/10.1145/174666.174668",
+      "openalex_id": "https://openalex.org/W2128677857",
+      "abstract": "This survey characterizes an emerging research area, sometimes called coordination theory , that focuses on the interdisciplinary study of coordination. Research in this area uses and extends ideas about coordination from disciplines such as computer science, organization theory, operations research, economics, linguistics, and psychology. A key insight of the framework presented here is that coordination can be seen as the process of managing dependencies among activities. Further progress, the...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.7966787815093994
+        },
+        {
+          "name": "Perspective (graphical)",
+          "score": 0.6238172054290771
+        },
+        {
+          "name": "Process (computing)",
+          "score": 0.5562242269515991
+        },
+        {
+          "name": "Key (lock)",
+          "score": 0.524217963218689
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.5114833116531372
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Strategic alliances and interfirm knowledge transfer",
+      "authors": "Mowery, D. C., Oxley, J. E., & Silverman, B. S.",
+      "year": 1996,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/smj.4250171108",
+      "cited_by_count": 3378,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.4250171108",
+      "apa_citation": "Mowery, D. C., Oxley, J. E., & Silverman, B. S. (1996). Strategic alliances and interfirm knowledge transfer. *Strategic Management Journal*. https://doi.org/10.1002/smj.4250171108",
+      "openalex_id": "https://openalex.org/W1497947628",
+      "abstract": "Abstract This paper examines interfirm knowledge transfers within strategic alliances. Using a new measure of changes in alliance partners' technological capabilities, based on the citation patterns of their patent portfolios, we analyze changes in the extent to which partner firms' technological resources ‘overlap’ as a result of alliance participation. This measure allows us to test hypotheses from the literature on interfirm knowledge transfer in alliances, with interesting results: we find s...",
+      "concepts": [
+        {
+          "name": "Alliance",
+          "score": 0.8812295794487
+        },
+        {
+          "name": "Absorptive capacity",
+          "score": 0.7010964751243591
+        },
+        {
+          "name": "Business",
+          "score": 0.6930606365203857
+        },
+        {
+          "name": "Knowledge transfer",
+          "score": 0.6743094325065613
+        },
+        {
+          "name": "Industrial organization",
+          "score": 0.61064213514328
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global incidence, prevalence, years lived with disability (YLDs), disability-adjusted life-years (DALYs), and healthy life expectancy (HALE) for 371 diseases and injuries in 204 countries and territories and 811 subnational locations, 1990–2021: a systematic analysis for the Global Burden of Disease Study 2021",
+      "authors": "Ferrari, A. J., Santomauro, D., Aali, A., Abate, Y. H., Abbafati, C., Abbastabar, H., ElHafeez, S. A., Abdelmasseh, M., Abd‐Elsalam, S., Abdollahi, A., Abdullahi, A., Abegaz, K. H., Zúñiga, R. A. A., Aboagye, R. G., Abolhassani, H., Abreu, L. G., Abualruz, H., Abu‐Gharbieh, E., Abu-Rmeileh, N. M., ... Ackerman, I. N.",
+      "year": 2024,
+      "journal": "The Lancet",
+      "doi": "https://doi.org/10.1016/s0140-6736(24)00757-8",
+      "cited_by_count": 3368,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S0140673624007578/pdf",
+      "apa_citation": "Ferrari, A. J., Santomauro, D., Aali, A., Abate, Y. H., Abbafati, C., Abbastabar, H., ElHafeez, S. A., Abdelmasseh, M., Abd‐Elsalam, S., Abdollahi, A., Abdullahi, A., Abegaz, K. H., Zúñiga, R. A. A., Aboagye, R. G., Abolhassani, H., Abreu, L. G., Abualruz, H., Abu‐Gharbieh, E., Abu-Rmeileh, N. M., ... Ackerman, I. N. (2024). Global incidence, prevalence, years lived with disability (YLDs), disability-adjusted life-years (DALYs), and healthy life expectancy (HALE) for 371 diseases and injuries in 204 countries and territories and 811 subnational locations, 1990–2021: a systematic analysis for the Global Burden of Disease Study 2021. *The Lancet*. https://doi.org/10.1016/s0140-6736(24)00757-8",
+      "openalex_id": "https://openalex.org/W4394894573",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Life expectancy",
+          "score": 0.8074691295623779
+        },
+        {
+          "name": "Incidence (geometry)",
+          "score": 0.6134575009346008
+        },
+        {
+          "name": "Medicine",
+          "score": 0.536513090133667
+        },
+        {
+          "name": "Demography",
+          "score": 0.505312979221344
+        },
+        {
+          "name": "Years of potential life lost",
+          "score": 0.460105299949646
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Entrepreneurial Orientation and Business Performance: An Assessment of past Research and Suggestions for the Future",
+      "authors": "Rauch, A., Wiklund, J., Lumpkin, G. T., & Fresé, M.",
+      "year": 2009,
+      "journal": "Entrepreneurship Theory and Practice",
+      "doi": "https://doi.org/10.1111/j.1540-6520.2009.00308.x",
+      "cited_by_count": 3359,
+      "is_open_access": true,
+      "oa_url": "http://hdl.handle.net/10036/4249",
+      "apa_citation": "Rauch, A., Wiklund, J., Lumpkin, G. T., & Fresé, M. (2009). Entrepreneurial Orientation and Business Performance: An Assessment of past Research and Suggestions for the Future. *Entrepreneurship Theory and Practice*. https://doi.org/10.1111/j.1540-6520.2009.00308.x",
+      "openalex_id": "https://openalex.org/W2146618193",
+      "abstract": "Entrepreneurial orientation (EO) has received substantial conceptual and empirical attention, representing one of the few areas in entrepreneurship research where a cumulative body of knowledge is developing. The time is therefore ripe to document, to review, and to evaluate the cumulative knowledge on the relationship between EO and business performance. Extending beyond qualitative assessment, we undertook a meta–analysis exploring the magnitude of the EO–performance relationship and assessed ...",
+      "concepts": [
+        {
+          "name": "Entrepreneurial orientation",
+          "score": 0.816650390625
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6043273210525513
+        },
+        {
+          "name": "Entrepreneurship",
+          "score": 0.5946289300918579
+        },
+        {
+          "name": "Empirical research",
+          "score": 0.49924182891845703
+        },
+        {
+          "name": "Orientation (vector space)",
+          "score": 0.46619266271591187
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Causal Inference without Balance Checking: Coarsened Exact Matching",
+      "authors": "Iacus, S. M., King, G., & Porro, G.",
+      "year": 2011,
+      "journal": "Political Analysis",
+      "doi": "https://doi.org/10.1093/pan/mpr013",
+      "cited_by_count": 3358,
+      "is_open_access": true,
+      "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5ABCF5B3FC3089A87FD59CECBB3465C0/S1047198700012985a.pdf/div-class-title-causal-inference-without-balance-checking-coarsened-exact-matching-div.pdf",
+      "apa_citation": "Iacus, S. M., King, G., & Porro, G. (2011). Causal Inference without Balance Checking: Coarsened Exact Matching. *Political Analysis*. https://doi.org/10.1093/pan/mpr013",
+      "openalex_id": "https://openalex.org/W2029941278",
+      "abstract": "We discuss a method for improving causal inferences called “Coarsened Exact Matching” (CEM), and the new “Monotonic Imbalance Bounding” (MIB) class of matching methods from which CEM is derived. We summarize what is known about CEM and MIB, derive and illustrate several new desirable statistical properties of CEM, and then propose a variety of useful extensions. We show that CEM possesses a wide range of statistical properties not available in most other matching methods but is at the same time ...",
+      "concepts": [
+        {
+          "name": "Computer science",
+          "score": 0.8072725534439087
+        },
+        {
+          "name": "Matching (statistics)",
+          "score": 0.7188072204589844
+        },
+        {
+          "name": "Bounding overwatch",
+          "score": 0.7057244181632996
+        },
+        {
+          "name": "Causal inference",
+          "score": 0.6366421580314636
+        },
+        {
+          "name": "Inference",
+          "score": 0.5750038623809814
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Deciphering the Liquidity and Credit Crunch 2007–2008",
+      "authors": "Brunnermeier, M. K.",
+      "year": 2009,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.23.1.77",
+      "cited_by_count": 3338,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.23.1.77",
+      "apa_citation": "Brunnermeier, M. K. (2009). Deciphering the Liquidity and Credit Crunch 2007–2008. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.23.1.77",
+      "openalex_id": "https://openalex.org/W3126113144",
+      "abstract": "The financial market turmoil in 2007 and 2008 has led to the most severe financial crisis since the Great Depression and threatens to have large repercussions on the real economy. The bursting of the housing bubble forced banks to write down several hundred billion dollars in bad loans caused by mortgage delinquencies. At the same time, the stock market capitalization of the major banks declined by more than twice as much. While the overall mortgage losses are large on an absolute scale, they ar...",
+      "concepts": [
+        {
+          "name": "Market liquidity",
+          "score": 0.6828622817993164
+        },
+        {
+          "name": "Stock market",
+          "score": 0.6384360194206238
+        },
+        {
+          "name": "Credit crunch",
+          "score": 0.5700454711914062
+        },
+        {
+          "name": "Financial system",
+          "score": 0.5579560995101929
+        },
+        {
+          "name": "Financial crisis",
+          "score": 0.5544713735580444
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A survey of trust and reputation systems for online service provision",
+      "authors": "Jøsang, A., Ismail, R., & Boyd, C.",
+      "year": 2005,
+      "journal": "Decision Support Systems",
+      "doi": "https://doi.org/10.1016/j.dss.2005.05.019",
+      "cited_by_count": 3267,
+      "is_open_access": true,
+      "oa_url": "https://linkinghub.elsevier.com/science/article/pii/S0167923605000849",
+      "apa_citation": "Jøsang, A., Ismail, R., & Boyd, C. (2005). A survey of trust and reputation systems for online service provision. *Decision Support Systems*. https://doi.org/10.1016/j.dss.2005.05.019",
+      "openalex_id": "https://openalex.org/W2097726984",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Reputation",
+          "score": 0.9381859302520752
+        },
+        {
+          "name": "Reputation system",
+          "score": 0.722548246383667
+        },
+        {
+          "name": "Database transaction",
+          "score": 0.7037817239761353
+        },
+        {
+          "name": "Incentive",
+          "score": 0.6832785606384277
+        },
+        {
+          "name": "Service (business)",
+          "score": 0.5558797717094421
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global, regional, and national burden of stroke, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016",
+      "authors": "Johnson, C. O., Nguyen, M., Roth, G. A., Nichols, E., Alam, S., Abate, D., Abd-Allah, F., Abdelalim, A., Abraha, H. N., Abu-Rmeileh, N. M., Adebayo, O., Adeoye, A. M., Agarwal, G., Agrawal, S., Aichour, A. N., Aichour, I., Aichour, M. T. E., Alahdab, F., Ali, R., ... Alvis‐Guzmán, N.",
+      "year": 2019,
+      "journal": "The Lancet Neurology",
+      "doi": "https://doi.org/10.1016/s1474-4422(19)30034-1",
+      "cited_by_count": 3244,
+      "is_open_access": true,
+      "oa_url": "http://www.thelancet.com/article/S1474442219300341/pdf",
+      "apa_citation": "Johnson, C. O., Nguyen, M., Roth, G. A., Nichols, E., Alam, S., Abate, D., Abd-Allah, F., Abdelalim, A., Abraha, H. N., Abu-Rmeileh, N. M., Adebayo, O., Adeoye, A. M., Agarwal, G., Agrawal, S., Aichour, A. N., Aichour, I., Aichour, M. T. E., Alahdab, F., Ali, R., ... Alvis‐Guzmán, N. (2019). Global, regional, and national burden of stroke, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016. *The Lancet Neurology*. https://doi.org/10.1016/s1474-4422(19)30034-1",
+      "openalex_id": "https://openalex.org/W2921112006",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Burden of disease",
+          "score": 0.7330924272537231
+        },
+        {
+          "name": "Stroke (engine)",
+          "score": 0.686752200126648
+        },
+        {
+          "name": "Disease",
+          "score": 0.5318987369537354
+        },
+        {
+          "name": "Medicine",
+          "score": 0.47889581322669983
+        },
+        {
+          "name": "Disease burden",
+          "score": 0.4495771825313568
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Confronting the challenges of participatory culture : media education for the 21st century",
+      "authors": "Jenkins, H.",
+      "year": 2009,
+      "journal": "BiblioBoard Library Catalog (Open Research Library)",
+      "doi": "",
+      "cited_by_count": 3188,
+      "is_open_access": true,
+      "oa_url": "https://openresearchlibrary.org/ext/api/media/035b2379-8107-48cf-a023-14a25c7f4243/assets/external_content.pdf",
+      "apa_citation": "Jenkins, H. (2009). Confronting the challenges of participatory culture : media education for the 21st century. *BiblioBoard Library Catalog (Open Research Library)*.",
+      "openalex_id": "https://openalex.org/W2112957339",
+      "abstract": "Many teens today who use the Internet are actively involved in participatory cultures—joining online communities (Facebook, message boards, game clans), producing creative work in new forms (digital sampling, modding, fan videomaking, fan fiction), working in teams to complete tasks and develop new knowledge (as in Wikipedia), and shaping the flow of media (as in blogging or podcasting). A growing body of scholarship suggests potential benefits of these activities, including opportunities for pe...",
+      "concepts": [
+        {
+          "name": "Participatory culture",
+          "score": 0.6004663705825806
+        },
+        {
+          "name": "Public relations",
+          "score": 0.5450222492218018
+        },
+        {
+          "name": "Social media",
+          "score": 0.5091909766197205
+        },
+        {
+          "name": "Citizen journalism",
+          "score": 0.5043574571609497
+        },
+        {
+          "name": "Scholarship",
+          "score": 0.4616715908050537
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "The Nature of Theory in Information Systems1",
+      "authors": "Gregor",
+      "year": 2006,
+      "journal": "MIS Quarterly",
+      "doi": "https://doi.org/10.2307/25148742",
+      "cited_by_count": 3147,
+      "is_open_access": true,
+      "oa_url": "https://openresearch-repository.anu.edu.au/bitstreams/77077d0f-f636-40a8-89fb-d2d2365ad7ad/download",
+      "apa_citation": "Gregor (2006). The Nature of Theory in Information Systems1. *MIS Quarterly*. https://doi.org/10.2307/25148742",
+      "openalex_id": "https://openalex.org/W2151020819",
+      "abstract": "The aim of this research essay is to examine the structural nature of theory in Information Systems. Despite the importance of theory, questions relating to its form and structure are neglected in comparison with questions relating to epistemology. The essay addresses issues of causality, explanation, prediction, and generalization that underlie an understanding of theory. A taxonomy is proposed that classifies information systems theories with respect to the manner in which four central goals a...",
+      "concepts": [
+        {
+          "name": "Information system",
+          "score": 0.5247148275375366
+        },
+        {
+          "name": "Knowledge management",
+          "score": 0.4142625629901886
+        },
+        {
+          "name": "Business",
+          "score": 0.4057933986186981
+        },
+        {
+          "name": "Computer science",
+          "score": 0.398759663105011
+        },
+        {
+          "name": "Engineering",
+          "score": 0.2825546860694885
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Patient-centred access to health care: conceptualising access at the interface of health systems and populations",
+      "authors": "Lévesque, J., Harris, M., & Russell, G.",
+      "year": 2013,
+      "journal": "International Journal for Equity in Health",
+      "doi": "https://doi.org/10.1186/1475-9276-12-18",
+      "cited_by_count": 3142,
+      "is_open_access": true,
+      "oa_url": "https://equityhealthj.biomedcentral.com/counter/pdf/10.1186/1475-9276-12-18",
+      "apa_citation": "Lévesque, J., Harris, M., & Russell, G. (2013). Patient-centred access to health care: conceptualising access at the interface of health systems and populations. *International Journal for Equity in Health*. https://doi.org/10.1186/1475-9276-12-18",
+      "openalex_id": "https://openalex.org/W2139726867",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Health care",
+          "score": 0.6428682804107666
+        },
+        {
+          "name": "Variety (cybernetics)",
+          "score": 0.5015056133270264
+        },
+        {
+          "name": "Health services research",
+          "score": 0.49248847365379333
+        },
+        {
+          "name": "Conceptual framework",
+          "score": 0.4732666015625
+        },
+        {
+          "name": "Population",
+          "score": 0.46670031547546387
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "The Impact of Trade on Intra-Industry Reallocations and Aggregate Industry Productivity",
+      "authors": "Melitz, M.",
+      "year": 2002,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w8881",
+      "cited_by_count": 3056,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w8881",
+      "apa_citation": "Melitz, M. (2002). The Impact of Trade on Intra-Industry Reallocations and Aggregate Industry Productivity. *Unknown Source*. https://doi.org/10.3386/w8881",
+      "openalex_id": "https://openalex.org/W2548687046",
+      "abstract": "This paper builds a dynamic industry model with heterogeneous firms that explains why international trade induces reallocations of resources among firms in an industry.The paper shows how the exposure to trade will induce only the more productive firms to enter the export market (while some less productive firms continue to produce only for the domestic market) and will simultaneously force the least productive firms to exit.It then shows how further increases in the industry's exposure to trade...",
+      "concepts": [
+        {
+          "name": "Productivity",
+          "score": 0.6482380628585815
+        },
+        {
+          "name": "Aggregate (composite)",
+          "score": 0.557504415512085
+        },
+        {
+          "name": "Intra-industry trade",
+          "score": 0.5471699237823486
+        },
+        {
+          "name": "Industrial organization",
+          "score": 0.4848088324069977
+        },
+        {
+          "name": "Multifactor productivity",
+          "score": 0.46765249967575073
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "An institution-based view of international business strategy: a focus on emerging economies",
+      "authors": "Peng, M. W., Wang, D. Y. L., & Jiang, Y.",
+      "year": 2008,
+      "journal": "Journal of International Business Studies",
+      "doi": "https://doi.org/10.1057/palgrave.jibs.8400377",
+      "cited_by_count": 3039,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1057/palgrave.jibs.8400377.pdf",
+      "apa_citation": "Peng, M. W., Wang, D. Y. L., & Jiang, Y. (2008). An institution-based view of international business strategy: a focus on emerging economies. *Journal of International Business Studies*. https://doi.org/10.1057/palgrave.jibs.8400377",
+      "openalex_id": "https://openalex.org/W2088078282",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Corporation",
+          "score": 0.7476111054420471
+        },
+        {
+          "name": "Emerging markets",
+          "score": 0.7401769161224365
+        },
+        {
+          "name": "International business",
+          "score": 0.7044610381126404
+        },
+        {
+          "name": "China",
+          "score": 0.6688889265060425
+        },
+        {
+          "name": "Tripod (photography)",
+          "score": 0.5914465188980103
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Financial Development and Economic Growth: Views and Agenda",
+      "authors": "Levine, R.",
+      "year": 1999,
+      "journal": "World Bank policy research working paper",
+      "doi": "https://doi.org/10.1596/1813-9450-1678",
+      "cited_by_count": 3032,
+      "is_open_access": false,
+      "oa_url": "",
+      "apa_citation": "Levine, R. (1999). Financial Development and Economic Growth: Views and Agenda. *World Bank policy research working paper*. https://doi.org/10.1596/1813-9450-1678",
+      "openalex_id": "https://openalex.org/W2161965672",
+      "abstract": "No AccessPolicy Research Working Papers21 Jun 2013Financial Development and Economic Growth: Views and AgendaAuthors/Editors: Ross LevineRoss Levinehttps://doi.org/10.1596/1813-9450-1678SectionsAboutPDF (3.4 MB) ToolsAdd to favoritesDownload CitationsTrack Citations ShareFacebookTwitterLinked In Abstract:October 1996 A growing body of theoretical and empirical work would push even skeptics toward the belief that the development of financial markets and institutions is critical to economic growth...",
+      "concepts": [
+        {
+          "name": "Finance",
+          "score": 0.44918641448020935
+        },
+        {
+          "name": "Business",
+          "score": 0.42621666193008423
+        },
+        {
+          "name": "Economics",
+          "score": 0.3342139422893524
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "An Introduction to Spatial Econometrics",
+      "authors": "LeSage, J. P.",
+      "year": 2008,
+      "journal": "Revue d économie industrielle",
+      "doi": "https://doi.org/10.4000/rei.3887",
+      "cited_by_count": 3019,
+      "is_open_access": true,
+      "oa_url": "https://journals.openedition.org/rei/pdf/3887",
+      "apa_citation": "LeSage, J. P. (2008). An Introduction to Spatial Econometrics. *Revue d économie industrielle*. https://doi.org/10.4000/rei.3887",
+      "openalex_id": "https://openalex.org/W1977414200",
+      "abstract": "An introduction to spatial econometric models and methods is provided that discusses spatial autoregressive processes that can be used to extend conventional regression models. Estimation and interpretation of these models are illustrated with an applied example that examines the relationship between commuting to work times and transportation mode choice for a sample of 3,110 US counties in the year 2000. These extensions to conventional regression models are useful when modeling cross-sectional...",
+      "concepts": [
+        {
+          "name": "Spatial econometrics",
+          "score": 0.7732648253440857
+        },
+        {
+          "name": "Econometrics",
+          "score": 0.7328441739082336
+        },
+        {
+          "name": "Autoregressive model",
+          "score": 0.6619574427604675
+        },
+        {
+          "name": "Econometric model",
+          "score": 0.519846498966217
+        },
+        {
+          "name": "Regression analysis",
+          "score": 0.5106311440467834
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Interventions for preventing obesity in children",
+      "authors": "Brown, T., Moore, T. H., Hooper, L., Gao, Y., Zayegh, A., Ijaz, S., Elwenspoek, M., Foxen, S. C., Magee, L., O’Malley, C., Waters, E., & Summerbell, C.",
+      "year": 2019,
+      "journal": "Cochrane Database of Systematic Reviews",
+      "doi": "https://doi.org/10.1002/14651858.cd001871.pub4",
+      "cited_by_count": 3000,
+      "is_open_access": true,
+      "oa_url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001871.pub4/pdf/full",
+      "apa_citation": "Brown, T., Moore, T. H., Hooper, L., Gao, Y., Zayegh, A., Ijaz, S., Elwenspoek, M., Foxen, S. C., Magee, L., O’Malley, C., Waters, E., & Summerbell, C. (2019). Interventions for preventing obesity in children. *Cochrane Database of Systematic Reviews*. https://doi.org/10.1002/14651858.cd001871.pub4",
+      "openalex_id": "https://openalex.org/W2772482629",
+      "abstract": "Interventions that include diet combined with physical activity interventions can reduce the risk of obesity (zBMI and BMI) in young children aged 0 to 5 years. There is weaker evidence from a single study that dietary interventions may be beneficial.However, interventions that focus only on physical activity do not appear to be effective in children of this age. In contrast, interventions that only focus on physical activity can reduce the risk of obesity (BMI) in children aged 6 to 12 years, a...",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.7204481959342957
+        },
+        {
+          "name": "Obesity",
+          "score": 0.5004942417144775
+        },
+        {
+          "name": "Medicine",
+          "score": 0.40640178322792053
+        },
+        {
+          "name": "Psychology",
+          "score": 0.3775489926338196
+        },
+        {
+          "name": "Nursing",
+          "score": 0.11093637347221375
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Trajectories of the Earth System in the Anthropocene",
+      "authors": "Steffen, W., Rockström, J., Richardson, K., Lenton, T. M., Folke, C., Liverman, D., Summerhayes, C., Barnosky, A. D., Cornell, S., Crucifix, M., Donges, J. F., Fetzer, I., Lade, S. J., Scheffer, M., Winkelmann, R., & Schellnhuber, H. J.",
+      "year": 2018,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "doi": "https://doi.org/10.1073/pnas.1810141115",
+      "cited_by_count": 2971,
+      "is_open_access": true,
+      "oa_url": "https://www.pnas.org/content/pnas/115/33/8252.full.pdf",
+      "apa_citation": "Steffen, W., Rockström, J., Richardson, K., Lenton, T. M., Folke, C., Liverman, D., Summerhayes, C., Barnosky, A. D., Cornell, S., Crucifix, M., Donges, J. F., Fetzer, I., Lade, S. J., Scheffer, M., Winkelmann, R., & Schellnhuber, H. J. (2018). Trajectories of the Earth System in the Anthropocene. *Proceedings of the National Academy of Sciences*. https://doi.org/10.1073/pnas.1810141115",
+      "openalex_id": "https://openalex.org/W2886281704",
+      "abstract": "We explore the risk that self-reinforcing feedbacks could push the Earth System toward a planetary threshold that, if crossed, could prevent stabilization of the climate at intermediate temperature rises and cause continued warming on a “Hothouse Earth” pathway even as human emissions are reduced. Crossing the threshold would lead to a much higher global average temperature than any interglacial in the past 1.2 million years and to sea levels significantly higher than at any time in the Holocene...",
+      "concepts": [
+        {
+          "name": "Anthropocene",
+          "score": 0.9681408405303955
+        },
+        {
+          "name": "Earth (classical element)",
+          "score": 0.6747276782989502
+        },
+        {
+          "name": "Astrobiology",
+          "score": 0.640943169593811
+        },
+        {
+          "name": "Earth system science",
+          "score": 0.6379973888397217
+        },
+        {
+          "name": "Earth science",
+          "score": 0.42994681000709534
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Big data analytics in healthcare: promise and potential",
+      "authors": "Raghupathi, W., & Raghupathi, V.",
+      "year": 2014,
+      "journal": "Health Information Science and Systems",
+      "doi": "https://doi.org/10.1186/2047-2501-2-3",
+      "cited_by_count": 2955,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1186%2F2047-2501-2-3.pdf",
+      "apa_citation": "Raghupathi, W., & Raghupathi, V. (2014). Big data analytics in healthcare: promise and potential. *Health Information Science and Systems*. https://doi.org/10.1186/2047-2501-2-3",
+      "openalex_id": "https://openalex.org/W2120751691",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Big data",
+          "score": 0.9021635055541992
+        },
+        {
+          "name": "Data science",
+          "score": 0.775963306427002
+        },
+        {
+          "name": "Analytics",
+          "score": 0.7102943658828735
+        },
+        {
+          "name": "Health care",
+          "score": 0.6775502562522888
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5843726396560669
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Learning and protection of proprietary assets in strategic alliances: building relational capital",
+      "authors": "Kale, P., Singh, H., & Perlmutter, H. V.",
+      "year": 2000,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/(sici)1097-0266(200003)21:3<217::aid-smj95>3.0.co;2-y",
+      "cited_by_count": 2931,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/%28SICI%291097-0266%28200003%2921%3A3%3C217%3A%3AAID-SMJ95%3E3.0.CO%3B2-Y",
+      "apa_citation": "Kale, P., Singh, H., & Perlmutter, H. V. (2000). Learning and protection of proprietary assets in strategic alliances: building relational capital. *Strategic Management Journal*. https://doi.org/10.1002/(sici)1097-0266(200003)21:3<217::aid-smj95>3.0.co;2-y",
+      "openalex_id": "https://openalex.org/W2030799799",
+      "abstract": "One of the main reasons that firms participate in alliances is to learn know-how and capabilities from their alliance partners. At the same time firms want to protect themselves from the opportunistic behavior of their partner to retain their own core proprietary assets. Most research has generally viewed the achievement of these objectives as mutually exclusive. In contrast, we provide empirical evidence using large-sample survey data to show that when firms build relational capital in conjunct...",
+      "concepts": [
+        {
+          "name": "Alliance",
+          "score": 0.876449704170227
+        },
+        {
+          "name": "Relational capital",
+          "score": 0.7592769861221313
+        },
+        {
+          "name": "Business",
+          "score": 0.6865170001983643
+        },
+        {
+          "name": "Sample (material)",
+          "score": 0.5636127591133118
+        },
+        {
+          "name": "Capital (architecture)",
+          "score": 0.5400221347808838
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Innovation, organizational capabilities, and the born-global firm",
+      "authors": "Knight, G., & Cavusgil, S. T.",
+      "year": 2004,
+      "journal": "Journal of International Business Studies",
+      "doi": "https://doi.org/10.1057/palgrave.jibs.8400071",
+      "cited_by_count": 2892,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1057/palgrave.jibs.8400071.pdf",
+      "apa_citation": "Knight, G., & Cavusgil, S. T. (2004). Innovation, organizational capabilities, and the born-global firm. *Journal of International Business Studies*. https://doi.org/10.1057/palgrave.jibs.8400071",
+      "openalex_id": "https://openalex.org/W2127709152",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Internationalization",
+          "score": 0.8952203989028931
+        },
+        {
+          "name": "International business",
+          "score": 0.8068689703941345
+        },
+        {
+          "name": "Leverage (statistics)",
+          "score": 0.6384137868881226
+        },
+        {
+          "name": "Organizational culture",
+          "score": 0.5772619247436523
+        },
+        {
+          "name": "Explication",
+          "score": 0.5476346611976624
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "In Search of Attention",
+      "authors": "Da, Z., Engelberg, J., & Gao, P.",
+      "year": 2011,
+      "journal": "The Journal of Finance",
+      "doi": "https://doi.org/10.1111/j.1540-6261.2011.01679.x",
+      "cited_by_count": 2866,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.2011.01679.x",
+      "apa_citation": "Da, Z., Engelberg, J., & Gao, P. (2011). In Search of Attention. *The Journal of Finance*. https://doi.org/10.1111/j.1540-6261.2011.01679.x",
+      "openalex_id": "https://openalex.org/W3122136669",
+      "abstract": "ABSTRACT We propose a new and direct measure of investor attention using search frequency in Google (Search Volume Index (SVI)). In a sample of Russell 3000 stocks from 2004 to 2008, we find that SVI (1) is correlated with but different from existing proxies of investor attention; (2) captures investor attention in a more timely fashion and (3) likely measures the attention of retail investors. An increase in SVI predicts higher stock prices in the next 2 weeks and an eventual price reversal wit...",
+      "concepts": [
+        {
+          "name": "Index (typography)",
+          "score": 0.5696417689323425
+        },
+        {
+          "name": "Stock (firearms)",
+          "score": 0.5122632384300232
+        },
+        {
+          "name": "Monetary economics",
+          "score": 0.4674713611602783
+        },
+        {
+          "name": "Business",
+          "score": 0.45457974076271057
+        },
+        {
+          "name": "Financial economics",
+          "score": 0.4422800838947296
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Three pillars of sustainability: in search of conceptual origins",
+      "authors": "Purvis, B., Mao, Y., & Robinson, D.",
+      "year": 2018,
+      "journal": "Sustainability Science",
+      "doi": "https://doi.org/10.1007/s11625-018-0627-5",
+      "cited_by_count": 2841,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11625-018-0627-5.pdf",
+      "apa_citation": "Purvis, B., Mao, Y., & Robinson, D. (2018). Three pillars of sustainability: in search of conceptual origins. *Sustainability Science*. https://doi.org/10.1007/s11625-018-0627-5",
+      "openalex_id": "https://openalex.org/W2888940799",
+      "abstract": "The three pillar conception of (social, economic and environmental) sustainability, commonly represented by three intersecting circles with overall sustainability at the centre, has become ubiquitous. With a view to identifying the genesis and theoretical foundations of this conception, this paper reviews and discusses relevant historical sustainability literature. From this we find that there is no single point of origin of this three pillar conception, but rather a gradual emergence from vario...",
+      "concepts": [
+        {
+          "name": "Landscape ecology",
+          "score": 0.7434682250022888
+        },
+        {
+          "name": "Sustainability",
+          "score": 0.6716091632843018
+        },
+        {
+          "name": "Sustainable development",
+          "score": 0.5637865662574768
+        },
+        {
+          "name": "Sustainability science",
+          "score": 0.47902101278305054
+        },
+        {
+          "name": "Environmental planning",
+          "score": 0.3919506072998047
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Technological Opportunity and Spillovers of R&amp;D: Evidence from Firms' Patents, Profits and Market Value",
+      "authors": "Jaffe, A. B.",
+      "year": 1986,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w1815",
+      "cited_by_count": 2835,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w1815",
+      "apa_citation": "Jaffe, A. B. (1986). Technological Opportunity and Spillovers of R&amp;D: Evidence from Firms' Patents, Profits and Market Value. *Unknown Source*. https://doi.org/10.3386/w1815",
+      "openalex_id": "https://openalex.org/W3121537542",
+      "abstract": "This paper presents evidence that firms' patents, profits and market value are systematically related to the \"technological position' of firms' research programs.Further, firms are seen to \"move\" in technology space in response to the pattern of contemporaneous profits at different positions.These movements tend to erode excess returns.\"Spillovers\" of R&D are modelled by examining whether the R&D of neighboring firms in technology space has an observable impact on the firm's R&D success.Firms wh...",
+      "concepts": [
+        {
+          "name": "Liberian dollar",
+          "score": 0.6694479584693909
+        },
+        {
+          "name": "Economics",
+          "score": 0.659744143486023
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.578436553478241
+        },
+        {
+          "name": "Profit (economics)",
+          "score": 0.5347529649734497
+        },
+        {
+          "name": "Position (finance)",
+          "score": 0.5238352417945862
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "The narrative constitution of identity: A relational and network approach",
+      "authors": "Somers, M. R.",
+      "year": 1994,
+      "journal": "Theory and Society",
+      "doi": "https://doi.org/10.1007/bf00992905",
+      "cited_by_count": 2830,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/BF00992905.pdf",
+      "apa_citation": "Somers, M. R. (1994). The narrative constitution of identity: A relational and network approach. *Theory and Society*. https://doi.org/10.1007/bf00992905",
+      "openalex_id": "https://openalex.org/W1995453178",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Constitution",
+          "score": 0.8545963168144226
+        },
+        {
+          "name": "Narrative",
+          "score": 0.7596224546432495
+        },
+        {
+          "name": "Identity (music)",
+          "score": 0.665703535079956
+        },
+        {
+          "name": "Sociology",
+          "score": 0.5683227181434631
+        },
+        {
+          "name": "Epistemology",
+          "score": 0.4693259596824646
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Estimating Standard Errors in Finance Panel Data Sets: Comparing Approaches",
+      "authors": "Petersen, M. A.",
+      "year": 2006,
+      "journal": "SSRN Electronic Journal",
+      "doi": "https://doi.org/10.2139/ssrn.661481",
+      "cited_by_count": 2810,
+      "is_open_access": true,
+      "oa_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=661481",
+      "apa_citation": "Petersen, M. A. (2006). Estimating Standard Errors in Finance Panel Data Sets: Comparing Approaches. *SSRN Electronic Journal*. https://doi.org/10.2139/ssrn.661481",
+      "openalex_id": "https://openalex.org/W2146299832",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Econometrics",
+          "score": 0.48906832933425903
+        },
+        {
+          "name": "Panel data",
+          "score": 0.4521702229976654
+        },
+        {
+          "name": "Computer science",
+          "score": 0.3944011628627777
+        },
+        {
+          "name": "Economics",
+          "score": 0.31493711471557617
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Towards a theory of ecosystems",
+      "authors": "Jacobides, M. G., Cennamo, C., & Gawer, A.",
+      "year": 2018,
+      "journal": "Strategic Management Journal",
+      "doi": "https://doi.org/10.1002/smj.2904",
+      "cited_by_count": 2745,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.2904",
+      "apa_citation": "Jacobides, M. G., Cennamo, C., & Gawer, A. (2018). Towards a theory of ecosystems. *Strategic Management Journal*. https://doi.org/10.1002/smj.2904",
+      "openalex_id": "https://openalex.org/W2799670133",
+      "abstract": "Research Summary: The recent surge of interest in “ecosystems” in strategy research and practice has mainly focused on what ecosystems are and how they operate. We complement this literature by considering when and why ecosystems emerge, and what makes them distinct from other governance forms. We argue that modularity enables ecosystem emergence as it allows a set of distinct yet interdependent organizations to coordinate without full hierarchical fiat. We show how ecosystems address multilater...",
+      "concepts": [
+        {
+          "name": "Interdependence",
+          "score": 0.6708953380584717
+        },
+        {
+          "name": "Modularity (biology)",
+          "score": 0.6670296788215637
+        },
+        {
+          "name": "Ecosystem",
+          "score": 0.6102221012115479
+        },
+        {
+          "name": "Mainstream",
+          "score": 0.5553511381149292
+        },
+        {
+          "name": "Set (abstract data type)",
+          "score": 0.5416067838668823
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The effects of bonus schemes on accounting decisions",
+      "authors": "Healy, P. M.",
+      "year": 2011,
+      "journal": "DSpace@MIT (Massachusetts Institute of Technology)",
+      "doi": "",
+      "cited_by_count": 2740,
+      "is_open_access": true,
+      "oa_url": "http://hdl.handle.net/1721.1/47541",
+      "apa_citation": "Healy, P. M. (2011). The effects of bonus schemes on accounting decisions. *DSpace@MIT (Massachusetts Institute of Technology)*.",
+      "openalex_id": "https://openalex.org/W2090650059",
+      "abstract": "Studies examining managerial accounting decisions postulate that executives rewarded by earnings-based bonuses select accounting procedures that increase their compensation. The empirical results of these studies are conflicting. This paper analyzes the format of typical bonus contracts, providing a more complete characterization of their accounting incentive effects than earlier studies. The test results suggest that (1) accrual policies of managers are related to income-reporting incentives of...",
+      "concepts": [
+        {
+          "name": "Accrual",
+          "score": 0.8756674528121948
+        },
+        {
+          "name": "Incentive",
+          "score": 0.7483075857162476
+        },
+        {
+          "name": "Accounting",
+          "score": 0.7408556938171387
+        },
+        {
+          "name": "Earnings",
+          "score": 0.6225825548171997
+        },
+        {
+          "name": "Compensation (psychology)",
+          "score": 0.6147041320800781
+        }
+      ],
+      "type": "book"
+    },
+    {
+      "title": "Why Do U.S. Firms Hold So Much More Cash than They Used To?",
+      "authors": "Bates, T. W., Kahle, K. M., & Stulz, R. M.",
+      "year": 2009,
+      "journal": "The Journal of Finance",
+      "doi": "https://doi.org/10.1111/j.1540-6261.2009.01492.x",
+      "cited_by_count": 2703,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.2009.01492.x",
+      "apa_citation": "Bates, T. W., Kahle, K. M., & Stulz, R. M. (2009). Why Do U.S. Firms Hold So Much More Cash than They Used To?. *The Journal of Finance*. https://doi.org/10.1111/j.1540-6261.2009.01492.x",
+      "openalex_id": "https://openalex.org/W3121720731",
+      "abstract": "ABSTRACT The average cash‐to‐assets ratio for U.S. industrial firms more than doubles from 1980 to 2006. A measure of the economic importance of this increase is that at the end of the sample period, the average firm can retire all debt obligations with its cash holdings. Cash ratios increase because firms' cash flows become riskier. In addition, firms change: They hold fewer inventories and receivables and are increasingly R&amp;D intensive. While the precautionary motive for cash holdings play...",
+      "concepts": [
+        {
+          "name": "Cash",
+          "score": 0.7728450298309326
+        },
+        {
+          "name": "Cash and cash equivalents",
+          "score": 0.6627691984176636
+        },
+        {
+          "name": "Monetary economics",
+          "score": 0.6211487054824829
+        },
+        {
+          "name": "Cash conversion cycle",
+          "score": 0.5681549310684204
+        },
+        {
+          "name": "Cash flow statement",
+          "score": 0.5678963661193848
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Gender Wage Gap: Extent, Trends, and Explanations",
+      "authors": "Blau, F. D., & Kahn, L. M.",
+      "year": 2017,
+      "journal": "Journal of Economic Literature",
+      "doi": "https://doi.org/10.1257/jel.20160995",
+      "cited_by_count": 2700,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jel.20160995",
+      "apa_citation": "Blau, F. D., & Kahn, L. M. (2017). The Gender Wage Gap: Extent, Trends, and Explanations. *Journal of Economic Literature*. https://doi.org/10.1257/jel.20160995",
+      "openalex_id": "https://openalex.org/W3123015728",
+      "abstract": "Using Panel Study of Income Dynamics (PSID) microdata over the 1980–2010 period, we provide new empirical evidence on the extent of and trends in the gender wage gap, which declined considerably during this time. By 2010, conventional human capital variables taken together explained little of the gender wage gap, while gender differences in occupation and industry continued to be important. Moreover, the gender pay gap declined much more slowly at the top of the wage distribution than at the mid...",
+      "concepts": [
+        {
+          "name": "Microdata (statistics)",
+          "score": 0.7895073890686035
+        },
+        {
+          "name": "Wage",
+          "score": 0.6918020248413086
+        },
+        {
+          "name": "Human capital",
+          "score": 0.6822461485862732
+        },
+        {
+          "name": "Economics",
+          "score": 0.6454017162322998
+        },
+        {
+          "name": "Salience (neuroscience)",
+          "score": 0.6093325614929199
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "New Evidence and Perspectives on Mergers",
+      "authors": "Andrade, G., Mitchell, M. L., & Stafford, E.",
+      "year": 2001,
+      "journal": "The Journal of Economic Perspectives",
+      "doi": "https://doi.org/10.1257/jep.15.2.103",
+      "cited_by_count": 2693,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.15.2.103",
+      "apa_citation": "Andrade, G., Mitchell, M. L., & Stafford, E. (2001). New Evidence and Perspectives on Mergers. *The Journal of Economic Perspectives*. https://doi.org/10.1257/jep.15.2.103",
+      "openalex_id": "https://openalex.org/W3123914693",
+      "abstract": "As in previous decades, merger activity clusters by industry during the 1990s. One particular kind of industry shock, deregulation, becomes a dominant factor, accountings for nearly half of the merger activity since the late 1980s. In contrast to the 1980s, mergers in the 1990s are mostly stock swaps, and hostile takeovers virtually disappear. Over our 1973 to 1998 sample period, the announcement-period stock market response to mergers is positive for the combined merging parties, suggesting tha...",
+      "concepts": [
+        {
+          "name": "Mergers and acquisitions",
+          "score": 0.7434254884719849
+        },
+        {
+          "name": "Shareholder",
+          "score": 0.7112811207771301
+        },
+        {
+          "name": "Business",
+          "score": 0.614167332649231
+        },
+        {
+          "name": "Deregulation",
+          "score": 0.563194990158081
+        },
+        {
+          "name": "Stock (firearms)",
+          "score": 0.5297452211380005
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Potential to Narrow Uncertainty in Regional Climate Predictions",
+      "authors": "Hawkins, E., & Sutton, R.",
+      "year": 2009,
+      "journal": "Bulletin of the American Meteorological Society",
+      "doi": "https://doi.org/10.1175/2009bams2607.1",
+      "cited_by_count": 2665,
+      "is_open_access": true,
+      "oa_url": "https://journals.ametsoc.org/downloadpdf/journals/bams/90/8/2009bams2607_1.pdf",
+      "apa_citation": "Hawkins, E., & Sutton, R. (2009). The Potential to Narrow Uncertainty in Regional Climate Predictions. *Bulletin of the American Meteorological Society*. https://doi.org/10.1175/2009bams2607.1",
+      "openalex_id": "https://openalex.org/W1996653992",
+      "abstract": "Faced by the realities of a changing climate, decision makers in a wide variety of organisations are increasingly seeking quantitative predictions of regional and local climate. An important issue for these decision makers, and for organisations that fund climate research, is what is the potential for climate science to deliver improvements - especially reductions in uncertainty - in such predictions? Uncertainty in climate predictions arises from three distinct sources: internal variability, mo...",
+      "concepts": [
+        {
+          "name": "Climate change",
+          "score": 0.6817222237586975
+        },
+        {
+          "name": "Climate science",
+          "score": 0.6662855744361877
+        },
+        {
+          "name": "Climate model",
+          "score": 0.6435214281082153
+        },
+        {
+          "name": "Uncertainty",
+          "score": 0.5947983860969543
+        },
+        {
+          "name": "Adaptation (eye)",
+          "score": 0.5942208766937256
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Skill Content of Recent Technological Change: An Empirical Exploration",
+      "authors": "Autor, D., Levy, F., & Murnane, R. J.",
+      "year": 2001,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.3386/w8337",
+      "cited_by_count": 2626,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.3386/w8337",
+      "apa_citation": "Autor, D., Levy, F., & Murnane, R. J. (2001). The Skill Content of Recent Technological Change: An Empirical Exploration. *Unknown Source*. https://doi.org/10.3386/w8337",
+      "openalex_id": "https://openalex.org/W3124990081",
+      "abstract": "DYLG + $XWRU )UDQN /HY\\ 'HSDUWPHQW RI (",
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.715557336807251
+        },
+        {
+          "name": "Content (measure theory)",
+          "score": 0.6514917016029358
+        },
+        {
+          "name": "Technological change",
+          "score": 0.5192318558692932
+        },
+        {
+          "name": "Macroeconomics",
+          "score": 0.3132902979850769
+        },
+        {
+          "name": "Mathematics",
+          "score": 0.09768196940422058
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "title": "Capital Structure Decisions: Which Factors Are Reliably Important?",
+      "authors": "Frank, M. Z., & Goyal, V. K.",
+      "year": 2009,
+      "journal": "Financial Management",
+      "doi": "https://doi.org/10.1111/j.1755-053x.2009.01026.x",
+      "cited_by_count": 2625,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1755-053X.2009.01026.x",
+      "apa_citation": "Frank, M. Z., & Goyal, V. K. (2009). Capital Structure Decisions: Which Factors Are Reliably Important?. *Financial Management*. https://doi.org/10.1111/j.1755-053x.2009.01026.x",
+      "openalex_id": "https://openalex.org/W2091596451",
+      "abstract": "This paper examines the relative importance of many factors in the capital structure decisions of publicly traded American firms from 1950 to 2003. The most reliable factors for explaining market leverage are: median industry leverage (+ effect on leverage), market‐to‐book assets ratio (−), tangibility (+), profits (−), log of assets (+), and expected inflation (+). In addition, we find that dividend‐paying firms tend to have lower leverage. When considering book leverage, somewhat similar effec...",
+      "concepts": [
+        {
+          "name": "Leverage (statistics)",
+          "score": 0.8740940093994141
+        },
+        {
+          "name": "Capital structure",
+          "score": 0.7178652286529541
+        },
+        {
+          "name": "Dividend",
+          "score": 0.6144387125968933
+        },
+        {
+          "name": "Monetary economics",
+          "score": 0.5522480010986328
+        },
+        {
+          "name": "Economics",
+          "score": 0.4894038736820221
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Model Inversion Attacks that Exploit Confidence Information and Basic Countermeasures",
+      "authors": "Fredrikson, M., Jha, S., & Ristenpart, T.",
+      "year": 2015,
+      "journal": "Unknown Source",
+      "doi": "https://doi.org/10.1145/2810103.2813677",
+      "cited_by_count": 2624,
+      "is_open_access": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/2810103.2813677",
+      "apa_citation": "Fredrikson, M., Jha, S., & Ristenpart, T. (2015). Model Inversion Attacks that Exploit Confidence Information and Basic Countermeasures. *Unknown Source*. https://doi.org/10.1145/2810103.2813677",
+      "openalex_id": "https://openalex.org/W2051267297",
+      "abstract": "Machine-learning (ML) algorithms are increasingly utilized in privacy-sensitive applications such as predicting lifestyle choices, making medical diagnoses, and facial recognition. In a model inversion attack, recently introduced in a case study of linear classifiers in personalized medicine by Fredrikson et al., adversarial access to an ML model is abused to learn sensitive genomic information about individuals. Whether model inversion attacks apply to settings outside theirs, however, is unkno...",
+      "concepts": [
+        {
+          "name": "Exploit",
+          "score": 0.8281739354133606
+        },
+        {
+          "name": "Computer science",
+          "score": 0.7960236072540283
+        },
+        {
+          "name": "Machine learning",
+          "score": 0.702056884765625
+        },
+        {
+          "name": "Artificial intelligence",
+          "score": 0.5505667924880981
+        },
+        {
+          "name": "Decision tree",
+          "score": 0.5167195200920105
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The role of artificial intelligence in achieving the Sustainable Development Goals",
+      "authors": "Vinuesa, R., Azizpour, H., Leite, I., Balaam, M., Dignum, V., Domisch, S., Felländer, A., Langhans, S. D., Tegmark, M., & Nerini, F. F.",
+      "year": 2020,
+      "journal": "Nature Communications",
+      "doi": "https://doi.org/10.1038/s41467-019-14108-y",
+      "cited_by_count": 2608,
+      "is_open_access": true,
+      "oa_url": "https://www.nature.com/articles/s41467-019-14108-y.pdf",
+      "apa_citation": "Vinuesa, R., Azizpour, H., Leite, I., Balaam, M., Dignum, V., Domisch, S., Felländer, A., Langhans, S. D., Tegmark, M., & Nerini, F. F. (2020). The role of artificial intelligence in achieving the Sustainable Development Goals. *Nature Communications*. https://doi.org/10.1038/s41467-019-14108-y",
+      "openalex_id": "https://openalex.org/W3000603264",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Accountability",
+          "score": 0.7068088054656982
+        },
+        {
+          "name": "Transparency (behavior)",
+          "score": 0.6986192464828491
+        },
+        {
+          "name": "Sustainable development",
+          "score": 0.6417397260665894
+        },
+        {
+          "name": "Productivity",
+          "score": 0.5751434564590454
+        },
+        {
+          "name": "Computer science",
+          "score": 0.3778139352798462
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Private Benefits of Control: An International Comparison",
+      "authors": "Dyck, A., & Zingales, L.",
+      "year": 2004,
+      "journal": "The Journal of Finance",
+      "doi": "https://doi.org/10.1111/j.1540-6261.2004.00642.x",
+      "cited_by_count": 2596,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.2004.00642.x",
+      "apa_citation": "Dyck, A., & Zingales, L. (2004). Private Benefits of Control: An International Comparison. *The Journal of Finance*. https://doi.org/10.1111/j.1540-6261.2004.00642.x",
+      "openalex_id": "https://openalex.org/W3123748565",
+      "abstract": "ABSTRACT We estimate private benefits of control in 39 countries using 393 controlling blocks sales. On average the value of control is 14 percent, but in some countries can be as low as −4 percent, in others as high a +65 percent. As predicted by theory, higher private benefits of control are associated with less developed capital markets, more concentrated ownership, and more privately negotiated privatizations. We also analyze what institutions are most important in curbing private benefits. ...",
+      "concepts": [
+        {
+          "name": "Enforcement",
+          "score": 0.8015637397766113
+        },
+        {
+          "name": "Private benefits of control",
+          "score": 0.7399539947509766
+        },
+        {
+          "name": "Control (management)",
+          "score": 0.6934553384780884
+        },
+        {
+          "name": "Business",
+          "score": 0.5238463878631592
+        },
+        {
+          "name": "Value (mathematics)",
+          "score": 0.4861711859703064
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "A review of intervention studies aimed at household energy conservation",
+      "authors": "Abrahamse, W., Steg, L., Vlek, C., & Rothengatter, T.",
+      "year": 2005,
+      "journal": "Journal of Environmental Psychology",
+      "doi": "https://doi.org/10.1016/j.jenvp.2005.08.002",
+      "cited_by_count": 2596,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S027249440500054X",
+      "apa_citation": "Abrahamse, W., Steg, L., Vlek, C., & Rothengatter, T. (2005). A review of intervention studies aimed at household energy conservation. *Journal of Environmental Psychology*. https://doi.org/10.1016/j.jenvp.2005.08.002",
+      "openalex_id": "https://openalex.org/W2103599714",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Psychological intervention",
+          "score": 0.7519668340682983
+        },
+        {
+          "name": "Intervention (counseling)",
+          "score": 0.7047389149665833
+        },
+        {
+          "name": "Energy (signal processing)",
+          "score": 0.5972191095352173
+        },
+        {
+          "name": "Antecedent (behavioral psychology)",
+          "score": 0.5525170564651489
+        },
+        {
+          "name": "Psychology",
+          "score": 0.551474392414093
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Functions of innovation systems: A new approach for analysing technological change",
+      "authors": "Hekkert, M. P., Suurs, R. A., Negro, S. O., Kuhlmann, S., & Smits, R.",
+      "year": 2006,
+      "journal": "Technological Forecasting and Social Change",
+      "doi": "https://doi.org/10.1016/j.techfore.2006.03.002",
+      "cited_by_count": 2586,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0040162506000564",
+      "apa_citation": "Hekkert, M. P., Suurs, R. A., Negro, S. O., Kuhlmann, S., & Smits, R. (2006). Functions of innovation systems: A new approach for analysing technological change. *Technological Forecasting and Social Change*. https://doi.org/10.1016/j.techfore.2006.03.002",
+      "openalex_id": "https://openalex.org/W1999997471",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Process (computing)",
+          "score": 0.5762341022491455
+        },
+        {
+          "name": "Computer science",
+          "score": 0.5734652280807495
+        },
+        {
+          "name": "Technological change",
+          "score": 0.558939516544342
+        },
+        {
+          "name": "Field (mathematics)",
+          "score": 0.5138847827911377
+        },
+        {
+          "name": "Innovation system",
+          "score": 0.5018367767333984
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Global, Regional, and National Cancer Incidence, Mortality, Years of Life Lost, Years Lived With Disability, and Disability-Adjusted Life-Years for 29 Cancer Groups, 1990 to 2017",
+      "authors": "Fitzmaurice, C., Abate, D., Abbasi, N., Abbastabar, H., Abd-Allah, F., Abdel‐Rahman, O., Abdelalim, A., Abdoli, A., Abdollahpour, I., Abdulle, A. S. M., Abebe, N. D., Abraha, H. N., Abu‐Raddad, L. J., Abualhasan, A., Adedeji, I. A., Advani, S. M., Afarideh, M., Afshari, M., Aghaali, M., ... Agius, D.",
+      "year": 2019,
+      "journal": "JAMA Oncology",
+      "doi": "https://doi.org/10.1001/jamaoncol.2019.2996",
+      "cited_by_count": 2580,
+      "is_open_access": true,
+      "oa_url": "https://jamanetwork.com/journals/jamaoncology/articlepdf/2752381/jamaoncology_fitzmaurice_2019_oi_190065_1611691230.74331.pdf",
+      "apa_citation": "Fitzmaurice, C., Abate, D., Abbasi, N., Abbastabar, H., Abd-Allah, F., Abdel‐Rahman, O., Abdelalim, A., Abdoli, A., Abdollahpour, I., Abdulle, A. S. M., Abebe, N. D., Abraha, H. N., Abu‐Raddad, L. J., Abualhasan, A., Adedeji, I. A., Advani, S. M., Afarideh, M., Afshari, M., Aghaali, M., ... Agius, D. (2019). Global, Regional, and National Cancer Incidence, Mortality, Years of Life Lost, Years Lived With Disability, and Disability-Adjusted Life-Years for 29 Cancer Groups, 1990 to 2017. *JAMA Oncology*. https://doi.org/10.1001/jamaoncol.2019.2996",
+      "openalex_id": "https://openalex.org/W3211488171",
+      "abstract": "Importance Cancer and other noncommunicable diseases (NCDs) are now widely recognized as a threat to global development. The latest United Nations high-level meeting on NCDs reaffirmed this observation and also highlighted the slow progress in meeting the 2011 Political Declaration on the Prevention and Control of Noncommunicable Diseases and the third Sustainable Development Goal. Lack of situational analyses, priority setting, and budgeting have been identified as major obstacles in achieving ...",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9158706665039062
+        },
+        {
+          "name": "Cancer",
+          "score": 0.5959151387214661
+        },
+        {
+          "name": "Incidence (geometry)",
+          "score": 0.5898956060409546
+        },
+        {
+          "name": "Cancer incidence",
+          "score": 0.5841949582099915
+        },
+        {
+          "name": "Years of potential life lost",
+          "score": 0.5775542259216309
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "The Law of Attrition",
+      "authors": "Eysenbach, G.",
+      "year": 2005,
+      "journal": "Journal of Medical Internet Research",
+      "doi": "https://doi.org/10.2196/jmir.7.1.e11",
+      "cited_by_count": 2567,
+      "is_open_access": true,
+      "oa_url": "https://www.jmir.org/2005/1/e11/PDF",
+      "apa_citation": "Eysenbach, G. (2005). The Law of Attrition. *Journal of Medical Internet Research*. https://doi.org/10.2196/jmir.7.1.e11",
+      "openalex_id": "https://openalex.org/W2031201873",
+      "abstract": "In an ongoing effort of this Journal to develop and further the theories, models, and best practices around eHealth research, this paper argues for the need for a \"science of attrition\", that is, a need to develop models for discontinuation of eHealth applications and the related phenomenon of participants dropping out of eHealth trials. What I call \"law of attrition\" here is the observation that in any eHealth trial a substantial proportion of users drop out before completion or stop using the ...",
+      "concepts": [
+        {
+          "name": "eHealth",
+          "score": 0.9176757335662842
+        },
+        {
+          "name": "Attrition",
+          "score": 0.8892468214035034
+        },
+        {
+          "name": "Clinical trial",
+          "score": 0.5388284921646118
+        },
+        {
+          "name": "The Internet",
+          "score": 0.5346264839172363
+        },
+        {
+          "name": "Population",
+          "score": 0.48855456709861755
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Overview of Problem-based Learning: Deﬁnitions and Distinctions",
+      "authors": "Savery, J.",
+      "year": 2006,
+      "journal": "Interdisciplinary Journal of Problem-based Learning",
+      "doi": "https://doi.org/10.7771/1541-5015.1002",
+      "cited_by_count": 2563,
+      "is_open_access": true,
+      "oa_url": "https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1002&context=ijpbl",
+      "apa_citation": "Savery, J. (2006). Overview of Problem-based Learning: Deﬁnitions and Distinctions. *Interdisciplinary Journal of Problem-based Learning*. https://doi.org/10.7771/1541-5015.1002",
+      "openalex_id": "https://openalex.org/W2117405980",
+      "abstract": "Problem-based learning (PBL) is an instructional approach that has been used successfully for over 30 years and continues to gain acceptance in multiple disciplines. It is an instructional (and curricular) learner-centered approach that empowers learners to conduct research, integrate theory and practice, and apply knowledge and skills to develop a viable solution to a defined problem. This overview presents a brief history, followed by a discussion of the similarities and differences between PB...",
+      "concepts": [
+        {
+          "name": "Experiential learning",
+          "score": 0.8387572765350342
+        },
+        {
+          "name": "Problem-based learning",
+          "score": 0.6534191370010376
+        },
+        {
+          "name": "Mathematics education",
+          "score": 0.4950222373008728
+        },
+        {
+          "name": "Psychology",
+          "score": 0.48125359416007996
+        },
+        {
+          "name": "Computer science",
+          "score": 0.37656447291374207
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Salience and Taxation: Theory and Evidence",
+      "authors": "Chetty, R., Looney, A., & Kroft, K.",
+      "year": 2009,
+      "journal": "American Economic Review",
+      "doi": "https://doi.org/10.1257/aer.99.4.1145",
+      "cited_by_count": 2551,
+      "is_open_access": true,
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/aer.99.4.1145",
+      "apa_citation": "Chetty, R., Looney, A., & Kroft, K. (2009). Salience and Taxation: Theory and Evidence. *American Economic Review*. https://doi.org/10.1257/aer.99.4.1145",
+      "openalex_id": "https://openalex.org/W2145542433",
+      "abstract": "Using two strategies, we show that consumers underreact to taxes that are not salient. First, using a field experiment in a grocery store, we find that posting tax-inclusive price tags reduces demand by 8 percent. Second, increases in taxes included in posted prices reduce alcohol consumption more than increases in taxes applied at the register. We develop a theoretical framework for applied welfare analysis that accommodates salience effects and other optimization failures. The simple formulas ...",
+      "concepts": [
+        {
+          "name": "Salience (neuroscience)",
+          "score": 0.9135688543319702
+        },
+        {
+          "name": "Salient",
+          "score": 0.748055100440979
+        },
+        {
+          "name": "Economics",
+          "score": 0.7006640434265137
+        },
+        {
+          "name": "Tax incidence",
+          "score": 0.6587749719619751
+        },
+        {
+          "name": "Public economics",
+          "score": 0.5336620807647705
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Chapter 4European guidelinesfor the management of chronicnonspecific low back pain",
+      "authors": "Airaksinen, O., Brox, J. I., Cedraschi, C., Hildebrandt, J., Klaber-Moffett, J., Kovacs, F. M., Mannion, A. F., Reis, S. M. d., Staal, J. B., Ursin, H., Zanoli, G., & Pain, O. b. o. t. C. B. W. G. o. G. f. C. L. B.",
+      "year": 2006,
+      "journal": "European Spine Journal",
+      "doi": "https://doi.org/10.1007/s00586-006-1072-1",
+      "cited_by_count": 2550,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00586-006-1072-1.pdf",
+      "apa_citation": "Airaksinen, O., Brox, J. I., Cedraschi, C., Hildebrandt, J., Klaber-Moffett, J., Kovacs, F. M., Mannion, A. F., Reis, S. M. d., Staal, J. B., Ursin, H., Zanoli, G., & Pain, O. b. o. t. C. B. W. G. o. G. f. C. L. B. (2006). Chapter 4European guidelinesfor the management of chronicnonspecific low back pain. *European Spine Journal*. https://doi.org/10.1007/s00586-006-1072-1",
+      "openalex_id": "https://openalex.org/W1969646198",
+      "abstract": "",
+      "concepts": [
+        {
+          "name": "Medicine",
+          "score": 0.9369201064109802
+        },
+        {
+          "name": "Neurosurgery",
+          "score": 0.7411474585533142
+        },
+        {
+          "name": "Low back pain",
+          "score": 0.5702069997787476
+        },
+        {
+          "name": "Chronic pain",
+          "score": 0.557734489440918
+        },
+        {
+          "name": "Pain management",
+          "score": 0.49043819308280945
+        }
+      ],
+      "type": "article"
+    },
+    {
+      "title": "Socioeconomic Inequalities in Depression: A Meta-Analysis",
+      "authors": "Lorant, V.",
+      "year": 2003,
+      "journal": "American Journal of Epidemiology",
+      "doi": "https://doi.org/10.1093/aje/kwf182",
+      "cited_by_count": 2547,
+      "is_open_access": true,
+      "oa_url": "https://academic.oup.com/aje/article-pdf/157/2/98/204059/kwf182.pdf",
+      "apa_citation": "Lorant, V. (2003). Socioeconomic Inequalities in Depression: A Meta-Analysis. *American Journal of Epidemiology*. https://doi.org/10.1093/aje/kwf182",
+      "openalex_id": "https://openalex.org/W2165626243",
+      "abstract": "Low socioeconomic status (SES) is generally associated with high psychiatric morbidity, more disability, and poorer access to health care. Among psychiatric disorders, depression exhibits a more controversial association with SES. The authors carried out a meta-analysis to evaluate the magnitude, shape, and modifiers of such an association. The search found 51 prevalence studies, five incidence studies, and four persistence studies meeting the criteria. A random effects model was applied to the ...",
+      "concepts": [
+        {
+          "name": "Socioeconomic status",
+          "score": 0.8061168193817139
+        },
+        {
+          "name": "Odds",
+          "score": 0.7882853746414185
+        },
+        {
+          "name": "Odds ratio",
+          "score": 0.765198826789856
+        },
+        {
+          "name": "Depression (economics)",
+          "score": 0.6767761707305908
+        },
+        {
+          "name": "Demography",
+          "score": 0.5706103444099426
+        }
+      ],
+      "type": "review"
+    },
+    {
+      "title": "Toward an integrative social identity model of collective action: A quantitative research synthesis of three socio-psychological perspectives.",
+      "authors": "Zomeren, M. v., Postmes, T., & Spears, R.",
+      "year": 2008,
+      "journal": "Psychological Bulletin",
+      "doi": "https://doi.org/10.1037/0033-2909.134.4.504",
+      "cited_by_count": 2536,
+      "is_open_access": true,
+      "oa_url": "https://research.vu.nl/en/publications/43cc0d8e-767b-452f-84fd-87f973c47006",
+      "apa_citation": "Zomeren, M. v., Postmes, T., & Spears, R. (2008). Toward an integrative social identity model of collective action: A quantitative research synthesis of three socio-psychological perspectives.. *Psychological Bulletin*. https://doi.org/10.1037/0033-2909.134.4.504",
+      "openalex_id": "https://openalex.org/W2170298027",
+      "abstract": "An integrative social identity model of collective action (SIMCA) is developed that incorporates 3 socio-psychological perspectives on collective action. Three meta-analyses synthesized a total of 182 effects of perceived injustice, efficacy, and identity on collective action (corresponding to these socio-psychological perspectives). Results showed that, in isolation, all 3 predictors had medium-sized (and causal) effects. Moreover, results showed the importance of social identity in predicting ...",
+      "concepts": [
+        {
+          "name": "Injustice",
+          "score": 0.834089457988739
+        },
+        {
+          "name": "Collective action",
+          "score": 0.8205485343933105
+        },
+        {
+          "name": "Social psychology",
+          "score": 0.713971734046936
+        },
+        {
+          "name": "Psychology",
+          "score": 0.6962968111038208
+        },
+        {
+          "name": "Identity (music)",
+          "score": 0.6486747860908508
+        }
+      ],
+      "type": "review"
+    }
+  ]
+}
